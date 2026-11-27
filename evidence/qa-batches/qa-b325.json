@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0665",
       "source_sha256": "1729af6de07c7d3d94f148e87ebf8ac54c84f784036cb0dd47dc3326882d3cdc",
-      "translation_sha256": "116241ef4c8412d78808d4161b6dcc12b030a89b72a47166adfa7244465547dd",
+      "translation_sha256": "7aa24c809dbd80d9cedcb81053eb4aba82985732672fb7c8724a0ce656afd7bc",
       "source_bytes": 7246,
-      "translation_bytes": 14510,
+      "translation_bytes": 14611,
       "source_coverage_complete": true,
       "segments": 8,
       "math_multiset_parity": false,
@@ -91,13 +91,36 @@
           "rationale": "A clean inference may lie above a topmost dirty inference. Cleanliness relative to the full proof implies the upper subproof is regular, and a fresh name makes the selected inference clean without creating new collisions. For the displayed universal case, a reused c above would itself make a dirty inference, so the substitution lemma's hypothesis is met.",
           "precise_review_question": "Does the revised induction measure decrease strictly for both universal introduction and the remaining existential-elimination exercise?",
           "location_needle": "தூய்மையற்ற தனிமாறி அனுமானங்கள் அதிகபட்சம்"
+        },
+        {
+          "audit_id": "TA-REAUDIT-071",
+          "unit_id": "OLP-0665",
+          "kind": "source-closed-term-scope-and-caption-clarification",
+          "action": "Make the chapter closed-term convention explicit; align caption vocabulary where applicable.",
+          "source_issue_or_choice": "The substitution lemma and table captions do not restate the closed-term convention from the quantifier rule explanation.",
+          "chosen_treatment": "State that the substituting term contains no variables; retain all displayed rule formulas and existing eigenvariable corrections.",
+          "alternatives_considered": "Leave the convention implicit or assert an unsupported extension to variable-containing terms.",
+          "rationale": "Frozen rules-proofs.tex defines the existential witness as a closed term, and N1/N2 correspond under that convention.",
+          "precise_review_question": "Do the lemma and table side conditions explicitly preserve the chapter quantifier-rule convention?",
+          "location_needle": "TA-REAUDIT-071",
+          "segment_id": "OLP-0665-S02",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/NATURAL-QUANTIFIER-REVIEW.md",
+          "reader_summary_ta": "இந்த அத்தியாயத்தின் அளவையடை விதிகளில் பயன்படுத்தப்படும் சொல் மாறிகள் இல்லாத மூடிய சொல் என்பது வெளிப்படையாகக் கூறப்படுகிறது."
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
@@ -129,7 +152,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

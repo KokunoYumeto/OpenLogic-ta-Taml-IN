@@ -163,9 +163,44 @@
 \end{table}
 }
 
-இந்த விதிகளைச் சேர்ப்பதால் கிடைக்கும் முறைமைகள்,
-\olref{tab:logics-rules} இல் தரப்பட்ட தருக்கங்களுக்குச் சரியானவையாகவும்
-நிறைவானவையாகவும் உள்ளன.
+% SOURCE CORRECTION TA-REAUDIT-231: identify each signature, frame scope and Cut proof.
+\olref{tab:logics-rules} இல் ஒவ்வொரு வரிக்கும் குறிப்பிட்டுள்ள
+விதிகளை $\Log{LK}$ உடன் சேர்க்கிறோம். \Cut{} உட்படப் பெறப்படும்
+கணியங்கள் அந்தந்த தருக்கங்களுக்குச் சரியானவையும் நிறைவானவையும் ஆகும்.
+$5$ விதிகளின் முழுப் பக்க வாய்பாட்டு வடிவங்களை $\Log{S5}$ இல்,
+அணுகுறவு ஒரு சமானத் தொடர்பாக உள்ள மாதிரிகளுக்குப் பயன்படுத்துகிறோம்.
+தற்சுட்டும் யூக்ளிடியமுமான தொடர்பு சமச்சீரும் கடத்தலும் கொண்டிருப்பதால்
+அது ஒரு சமானத் தொடர்பு.
+
+ஒரு தொடரணி ஓர் உலகில் பொய்யாகும்போது அதன் இடப்பக்க வாய்பாடுகள்
+அனைத்தும் மெய், வலப்பக்க வாய்பாடுகள் அனைத்தும் பொய். வாய்ப்புநிலை விதியின்
+முடிவு இவ்வாறு பொய்யாகும் உலகிலிருந்து, முன்கூற்றுத் தொடரணி பொய்யாகும்
+உலகைத் தேர்ந்தெடுக்கலாம். $\Log{K}$ விதிகளுக்கு முதன்மை வாய்பாட்டின்
+வாய்ப்புநிலைச் செய்குறி அந்தச் சான்று உலகைத் தருகிறது. $T$ விதிக்கு அதே
+உலகையும் $D$ விதிக்கு தொடர் நிபந்தனை உறுதிப்படுத்தும் ஒரு வாரிசையும்
+எடுக்கலாம். $B$ விதிகளில் சான்று உலகிலிருந்து தொடக்க உலகிற்குத்
+திரும்பும் அம்பு உண்டு. $4$ விதிகளில் சான்று உலகின் வாரிசுகளும்
+தொடக்க உலகின் வாரிசுகளே. $5$ விதிகளில் இரு உலகங்களுக்கும் ஒரே
+வாரிசுத் தொகுதி. இவ்வுறவுகள் பக்க வாய்பாடுகளின் தேவையான மெய்,
+பொய் மதிப்புகளை முன்கூற்றில் உறுதிப்படுத்துகின்றன.
+
+நிறைவுத்தன்மைக்கு, அந்தந்த அடிகோள் கணியத்தின் நிறுவல்களைத் தொடரணிக்
+கணியத்தில் உருவகப்படுத்தலாம். கூற்றுத் தருக்க ஏற்புடைமைகள் $\Log{LK}$
+இல் நிறுவப்படுகின்றன. $\Ax{K}$ க்கு
+$!A\lif !B,!A\Sequent !B$ மீது $\Box$ விதியைப் பயன்படுத்தி, பின்
+உட்கிடைகளை வலப்பக்கம் அறிமுகப்படுத்துகிறோம். $\Diamond$ மட்டும்
+அடிப்படையாகும்போது, இரு பக்கங்களுக்கிடையில் மறுப்புகளை நகர்த்தி
+$\Box !C$ ஐ $\lnot\Diamond\lnot !C$ என விரித்து அதே நகர்வைப்
+பெறலாம். இவ்வாறே காலியான இடப்பக்கத்துடன் இன்றியமையாக்கல் கிடைக்கிறது.
+இரு செய்குறிகளும் அடிப்படையாகும்போது இருமை நிறுவல்
+\olref[prk]{sec} இல் உள்ளது. \Cut{} மூலம் மோடஸ் போனென்ஸை
+உருவகப்படுத்தலாம். அடையாளத் தொடரணியில் உரிய வாய்ப்புநிலை விதியையும்
+தேவையான கூற்றுத் தருக்க விதிகளையும் பயன்படுத்தினால்
+$\Ax{T},\Ax{D},\Ax{B},\Ax{4},\Ax{5}$ இன் பொருத்தமான வடிவங்கள் கிடைக்கும்.
+எடுத்துக்காட்டாக, இரு செய்குறிகளும் அடிப்படையாகும்போது $B\Box$ விதி
+$\Diamond !A\Sequent\Diamond !A$ இலிருந்து
+$!A\Sequent\Box\Diamond !A$ ஐத் தருகிறது. $4$, $5$ க்கான
+நிறுவல்கள் கீழே தரப்பட்டுள்ளன.
 
 \begin{table}
   \begin{center}
@@ -173,21 +208,25 @@
       \hline
       தருக்கம் & $R$ இன் பண்பு \dots & விதிகள்\\
       \hline
-      $\Log{T} = \Log{KT}$ & தற்சுட்டு & $\Box$,
+      $\Log{T} = \Log{KT}$ & தற்சுட்டு & \iftag{prvBox}{$\Box$, }{}%
+      \iftag{prvDiamond}{$\Diamond$, }{}%
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}
       \\ \hline
-      $\Log{D} = \Log{KD}$ & தொடர் & $\Box$,
+      $\Log{D} = \Log{KD}$ & தொடர் & \iftag{prvBox}{$\Box$, }{}%
+      \iftag{prvDiamond}{$\Diamond$, }{}%
       \iftag{prvBox}{%
         \iftag{prvDiamond}{D}{D$\Box$}}{D$\Diamond$}
       \\ \hline
-      $\Log{K4}$ & கடத்தும் & $\Box$,
+      $\Log{K4}$ & கடத்தும் & \iftag{prvBox}{$\Box$, }{}%
+      \iftag{prvDiamond}{$\Diamond$, }{}%
       \iftag{prvBox}{4$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{B} = \Log{KTB}$ & தற்சுட்டு, & $\Box$,
+      $\Log{B} = \Log{KTB}$ & தற்சுட்டு, & \iftag{prvBox}{$\Box$, }{}%
+      \iftag{prvDiamond}{$\Diamond$, }{}%
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -196,7 +235,8 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{B$\Diamond$}{}
       \\ \hline
-      $\Log{S4} = \Log{KT4}$ & தற்சுட்டு, & $\Box$,
+      $\Log{S4} = \Log{KT4}$ & தற்சுட்டு, & \iftag{prvBox}{$\Box$, }{}%
+      \iftag{prvDiamond}{$\Diamond$, }{}%
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -205,7 +245,8 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{S5} = \Log{KT5}$ & தற்சுட்டு, & $\Box$,
+      $\Log{S5} = \Log{KT5}$ & தற்சுட்டு, & \iftag{prvBox}{$\Box$, }{}%
+      \iftag{prvDiamond}{$\Diamond$, }{}%
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -298,11 +339,26 @@
 \end{ex}
 }
 \begin{ex}
-\Log{S5} க்கான தொடரணிக் கணியம் \Cut{} விதி இல்லாமல் நிறைவானது அல்ல;
-எடுத்துக்காட்டாக, \iftag{prvBox}{$\Diamond\Box !A \lif !A$}%
-{$!A \lif \Box\Diamond !A$} என்பது~$\Log{S5}$ இல் செல்லுபடியானது, ஆனால்
-\Cut{} இல்லாமல் அதற்கு நிறுவல் இல்லை. \Cut{} ஐப் பயன்படுத்தும்
-!!a{derivation} இதோ:
+இவ்விதிகளைக் கொண்ட $\Log{S5}$ தொடரணிக் கணியம் \Cut{} இல்லாமல்
+நிறைவானதன்று. எடுத்துக்காட்டாக,
+\iftag{prvBox}{$\Diamond\Box p \lif p$}{$p \lif \Box\Diamond p$}
+என்பது $\Log{S5}$ இல் ஏற்புடையது. இங்கு $p$ ஓர் அணு வாய்பாடு.
+
+முடிவிலிருந்து \Cut{} இல்லாமல் பின்னோக்கிச் சென்றால், உட்கிடை
+விதியும் தேவையான மறுப்பு விதியும் தரும் தொடரணி
+\iftag{prvBox}{\iftag{prvDiamond}{$\Diamond\Box p\Sequent p$}%
+{$\Sequent p,\Box\lnot\Box p$}}{$\Diamond\lnot\Diamond p,p\Sequent$}
+ஆகும். அமைப்பு விதிகள் ஒரே வாய்பாட்டின் படிகளை நீக்கவோ பெருக்கவோ
+இடமாற்றவோ மட்டுமே முடியும். முழு உட்கிடை அல்லது அதன் வெளிப்புற
+மறுப்பு இருக்கும் வரை வாய்ப்புநிலை விதி பொருந்தாது. அவை நீங்கிய பின்
+மேலுள்ள தொடரணியின் இரு வாய்பாடுகளும் வேண்டும். அவற்றில் ஒன்றை
+நீக்கினால், ஒரே தற்சுட்டு உலகில் $p$ இன் மெய்ம்மதிப்பைத் தேர்ந்து
+அந்தத் தொடரணியைப் பொய்யாக்கலாம். இரண்டும் இருக்கும்போது அணு
+வாய்பாடான $p$ வாய்ப்புநிலை விதியைத் தடுக்கிறது. எந்த நிலையிலும்
+ஒரே வாய்பாடு இரு பக்கங்களிலும் வருவதில்லை. ஆகவே அடையாள அடிகோளையும்
+அடைய முடியாது.
+
+பொதுவான $!A$ க்கு \Cut{} ஐப் பயன்படுத்தும் !!a{derivation} இதோ:
 \begin{prooftree}
 \iftag{prvBox}{\iftag{prvDiamond}{% both [] and <> primitive
 \Axiom$\Box !A \fCenter \Box!A$
@@ -344,11 +400,13 @@
 \UnaryInf$\lnot\Diamond!A , \Diamond!A \fCenter$
 \RightLabel{5$\Diamond$}
 \UnaryInf$\Diamond\lnot\Diamond!A , \Diamond!A\fCenter$
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCenter $
 
 \RightLabel{\Cut}
-\BinaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
+\BinaryInf$!A,\Diamond\lnot\Diamond!A\fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$!A \fCenter \lnot\Diamond\lnot\Diamond!A$
 \RightLabel{\RightR{\lif}}

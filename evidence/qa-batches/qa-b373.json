@@ -29,6 +29,7 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
@@ -45,7 +46,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -31,17 +31,24 @@
   $\lambda$-வரையறுக்கிறது என்று கொள்க.
   % SOURCE CORRECTION TA-LAM-044: the lemma defines g; h is not introduced in this proof.
     % SOURCE CORRECTION TA-LAM-045: close the recursive call before closing the two abstractions.
-  $g$ ஐ !!{lambda define} செய்ய ஒரு தேடல் சார்பையும் ஒரு நிலைப்புள்ளிச்
+  % SOURCE CORRECTION TA-REAUDIT-197: retain the tested function argument f at every recursive Search call.
+  $g$ ஐ !!{lambda define}[infinitive] ஒரு தேடல் சார்பையும் ஒரு நிலைப்புள்ளிச்
   சேர்ப்பானையும் பயன்படுத்துகிறோம்:
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
-        \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, \vec{x} (\fn{Succ}\, y))]]\\
+        \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, f\, \vec{x} (\fn{Succ}\, y))]]\\
     H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
   \end{align*}
-  இங்கு $Y$ ஏதேனும் ஒரு நிலைப்புள்ளிச் சேர்ப்பான். முறைசாரா வகையில்
+  % SOURCE CORRECTION TA-REAUDIT-198: use the declared function g in the output and TuringY for directed unfolding; regularity includes totality.
+  இங்குள்ள ஒருதிசைக் குறைப்புகளுக்கு $Y$ என்பது
+  \olref[fp]{defn:Turing-Y} இன் டியூரிங் நிலைப்புள்ளிச் சேர்ப்பான்.
+  ஒழுங்கானது என்பதில் $f$ ஒரு முழுச் சார்பு என்பதும், ஒவ்வொரு அளவுருத்
+  தொகுப்புக்கும் பூச்சிய மதிப்பைத் தரும் ஏதோ ஒரு உள்ளீடு இருப்பதும் அடங்கும்.
+  முறைசாரா வகையில்
   கூறினால், $\fn{Search}$ ஒரு தன்குறிப்புச் சார்பு:~$y$ இலிருந்து தொடங்கி,
   $f\, \vec x\, y$ பூச்சியமா என்று சோதிக்கிறது; அவ்வாறெனில்~$y$ ஐத்
-  திருப்பித்தருகிறது; இல்லையெனில் $\fn{Succ}\, y$ உடன் தன்னையே அழைக்கிறது.
+  திருப்பித்தருகிறது; இல்லையெனில் அதே $f$, $\vec x$ ஆகியவற்றைக் காத்து
+  $\fn{Succ}\, y$ உடன் தன்னையே அழைக்கிறது.
   ஆகவே $(Y \, \fn{Search}) F
   \num{n_1}\dots\num{n_k}\,\num{0}$ ஆனது $f(n_1,
   \dots, n_k, m) = 0$ ஆகும் மீச்சிறு~$m$ ஐத் திருப்பித்தருகிறது.
@@ -56,7 +63,7 @@
     \intertext{இல்லையெனில். $f$ ஒழுங்கானது என்பதால்
       $f(n_1, \dots, n_k, y) = 0$ ஆக அமையும் ஏதோ ஒரு $y$ உள்ளது; எனவே}
     (Y \, \fn{Search}) F \num{n_1} \dots\num{n_k}\,\num{0}
-    & \red \num{h(n_1, \dots, n_k)}.
+    & \red \num{g(n_1, \dots, n_k)}.
     \end{align*}
 \end{proof}
 

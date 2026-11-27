@@ -8,8 +8,9 @@
 
 படிநிலைகளை $V_\alpha$-களாக வரையறுத்துள்ளோம்; மேலும் ஒவ்வொரு கணமும்
 ஏதோ ஒரு படிநிலையின் உட்கணம் என்று அறிவோம். ஆகவே ஒரு கணத்தின்
-\emph{தரநிலையை} வரையறுக்கலாம். உள்ளுணர்வின்படி, $A$ இன் தரநிலை என்பது
-$A$ முதன்முதலில் உருவான தருணம். இன்னும் துல்லியமாக:
+\emph{தரநிலையை} வரையறுக்கலாம். $A$ இன் தரநிலை என்பது அதன் உறுப்புகள் அனைத்தும் கிடைக்கும்
+முதல் படிநிலையின் வரிசையெண். அடுத்த படிநிலையில் $A$ தானே
+ஓர் உறுப்பாகிறது. இன்னும் துல்லியமாக:
 
 \begin{defn}\ollabel{defnsetrank}
 ஒவ்வொரு கணம் $A$ க்கும், $A \subseteq V_\alpha$ ஆக அமையும் மீச்சிறு
@@ -37,14 +38,20 @@ $\setrank{x} \in \alpha$ எனில் $x \subseteq V_{\setrank{x}} \in
 V_\alpha$; ஆகவே $V_\alpha$ ஆற்றலுடையது என்பதால்
 (\olref[Valphabasic]{Valphabasicprops} ஐப் பலமுறை பயன்படுத்தி)
 $x \in V_\alpha$. மறுதிசையில், $x \in V_\alpha$ எனில்
-$x \subseteq V_\alpha$; ஆகவே $\setrank{x} \leq \alpha$.
-இப்போது ஓர் எளிய முடிவிலிக்கடந்த தொகுத்தறிதல் உண்மையில்
-$\setrank{x} \in \alpha$ என்று காட்டுகிறது.
+$x \subseteq V_\alpha$. கண்டிப்பான தரநிலை வரம்பை நிறுவ, $\alpha$ மீது
+முடிவிலிக்கடந்த தொகுத்தறிதலைப் பயன்படுத்துவோம். பூச்சியப் படிநிலையில்
+உறுப்புகள் இல்லை. $\alpha=\ordsucc{\beta}$ எனில், அடுக்குக்கண
+வரையறையால் $x\subseteq V_\beta$; எனவே $\setrank{x}\leq\beta<\alpha$.
+$\alpha$ ஓர் எல்லை எனில், சேர்ப்பு வரையறையால் ஏதோ ஒரு $\beta\in\alpha$
+க்கு $x\in V_\beta$. தொகுத்தறிதல் கருதுகோள் $\setrank{x}<\beta$
+என்பதைத் தருகிறது; ஆகவே $\setrank{x}\in\alpha$.
 % SOURCE CORRECTION TA-STH-016: replace the contradictory “x is not in V_alpha” conclusion with the required strict rank inequality.
 \end{proof}
 \begin{prob}
-	\olref[sth][spine][rank]{valphalowerrank} இல் குறிப்பிடப்பட்ட எளிய
-	முடிவிலிக்கடந்த தொகுத்தறிதலை நிறைவுசெய்க.
+	\olref[sth][spine][rank]{valphalowerrank} இன் முடிவிலிக்கடந்த
+	தொகுத்தறிதலில், எல்லை நேர்வில் $\beta$ எவ்வாறு கிடைக்கிறது என்பதை
+	விளக்குக. ஒரு கணம் முதன்முதலில் எந்தப் படிநிலையில் உறுப்பாகிறது
+	என்பதை அத்தேற்றத்திலிருந்து வருவிக்கவும்.
 \end{prob}
 
 \begin{prop}\ollabel{rankmemberslower}
@@ -92,6 +99,8 @@ $\setrank{A} = \supstrict_{x \in A}\setrank{x}$.
 \end{prop}
 
 \begin{proof}
+மாற்றீட்டின்படி $\Setabs{\setrank{x}}{x\in A}$ என்ற கணம் உள்ளது.
+அதன் மீச்சிறு கண்டிப்பான மேல்வரம்பு
 $\alpha = \supstrict_{x \in A}\setrank{x}$ என்க.
 \olref{rankmemberslower} இன்படி $\alpha \leq \setrank{A}$. ஆனால்
 $x \in A$ எனில் $\setrank{x} \in \alpha$; ஆகவே
@@ -109,7 +118,10 @@ $A \subseteq V_\alpha$, அதாவது $\setrank{A} \leq \alpha$.
 முடிவிலிக்கடந்த தொகுத்தறிதலுக்காகக் கொள்க. இப்போது
 \olref{ranksupstrict} இன்படி $\setrank{\alpha} =
 \supstrict_{\beta \in \alpha}\setrank{\beta} =
-\supstrict_{\beta \in \alpha}\beta = \alpha$.
+\supstrict_{\beta \in \alpha}\beta = \alpha$. கடைசி சமன்பாட்டில்,
+$\alpha$ அதன் உறுப்புகள் அனைத்தையும்விடப் பெரியது; அதைவிடச் சிறிய
+ஒரு வரிசையெண் $\alpha$ வின் உறுப்பே என்பதால் தனக்கே கண்டிப்பான
+மேல்வரம்பாகாது.
 % 	First note that $\setrank{\alpha} \neq \beta$ for any $\beta \in
 % 	\alpha$. For otherwise we would have $\beta = \setrank{\beta} \in
 % 	\setrank{\alpha} = \beta$ by \olref{rankmemberslower}, i.e.,
@@ -136,10 +148,12 @@ $\ZFminus + \text{ஒழுங்குமை}$ ஐப் பயன்படு�
 \end{prop}
 
 \begin{proof}
-$A \neq \emptyset$ ஐ நிலைப்படுத்தி, சாத்தியமானவற்றுள் மீச்சிறு தரநிலையுடைய
-ஏதோ ஒரு $B \in A$ ஐ எடுத்துக்கொள்க. $c \in B$ எனில்,
+$A \neq \emptyset$ ஐ நிலைப்படுத்துக. $A$ இன் உறுப்புகளின்
+தரநிலைகளில் ஒரு மீச்சிறு வரிசையெண் உண்டு. அத்தரநிலையுடைய
+ஒரு $B \in A$ ஐ எடுத்துக்கொள்க. $c \in B$ எனில்,
 \olref{rankmemberslower} இன்படி $\setrank{c} \in \setrank{B}$;
-ஆகவே $B$-இன் தேர்வின்படி $c \notin A$.
+ஆகவே $B$-இன் தேர்வின்படி $c \notin A$. எனவே $A\cap B=\emptyset$;
+இதுவே அடித்தள அடிகோள் கோரும் சான்று.
 \end{proof}
 
 \end{document}

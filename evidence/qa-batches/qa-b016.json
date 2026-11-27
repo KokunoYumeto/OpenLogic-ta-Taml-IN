@@ -4,17 +4,19 @@
     {
       "unit_id": "OLP-0033",
       "source_sha256": "4471def29c2da48dcb01635adf692cd0bc89cb6885636db149f4b2d86ff4e9fa",
-      "translation_sha256": "e54078883c5cde11d24244ab8efa57fb780b397f2eb2706a12551776d07a6dfb",
+      "translation_sha256": "950580379ee5088d3630e3c418bacb4ae5f219998716296ebf27a0dee6912966",
       "source_bytes": 9198,
-      "translation_bytes": 21383,
+      "translation_bytes": 21562,
       "source_coverage_complete": true,
       "segments": 16,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\overline{Z}$"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
-      "environment_parity": true,
+      "identifier_parity": false,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -23,19 +25,146 @@
         "enm",
         "include",
         "logic",
+        "nen",
         "open",
         "rrrrrrr",
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-345",
+          "unit_id": "OLP-0033",
+          "segment_id": "OLP-0033-S01",
+          "kind": "diagonal-nonempty-and-comprehension",
+          "action": "வெற்றல்லாத கணத்துக்கே மேற்கோர்த்தல் சார்பைக் கொண்டு எண்ணிடத்தக்க தன்மையைச் சோதிக்கிறோம். மூலைவிட்ட உட்கணத்தின் உறுப்புகள் வரையறையிலேயே நேர்ம முழுக்களாகக் கட்டுப்படுத்தப்பட்டுள்ளன.",
+          "chosen_treatment": "வெற்றல்லாத கணத்துக்கே மேற்கோர்த்தல் சார்பைக் கொண்டு எண்ணிடத்தக்க தன்மையைச் சோதிக்கிறோம். மூலைவிட்ட உட்கணத்தின் உறுப்புகள் வரையறையிலேயே நேர்ம முழுக்களாகக் கட்டுப்படுத்தப்பட்டுள்ளன.",
+          "source_issue_or_choice": "The surjection criterion presupposes a nonempty set. The diagonal subset belongs to the power set by the explicit bound of the comprehension.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The surjection criterion presupposes a nonempty set. The diagonal subset belongs to the power set by the explicit bound of the comprehension.",
+          "reader_summary_ta": "வெற்றல்லாத கணத்துக்கே மேற்கோர்த்தல் சார்பைக் கொண்டு எண்ணிடத்தக்க தன்மையைச் சோதிக்கிறோம். மூலைவிட்ட உட்கணத்தின் உறுப்புகள் வரையறையிலேயே நேர்ம முழுக்களாகக் கட்டுப்படுத்தப்பட்டுள்ளன.",
+          "reader_label_ta": "எண்ணிடத்தக்க தன்மைக்கான வெற்றல்லாத கண நிபந்தனை",
+          "reader_question_ta": "மூலைவிட்டக் கணம் நேர்ம முழுக்களின் உட்கணம் என்பதற்கு எந்த வரையறை உதவுகிறது?",
+          "precise_review_question": "மூலைவிட்டக் கணம் நேர்ம முழுக்களின் உட்கணம் என்பதற்கு எந்த வரையறை உதவுகிறது?",
+          "location_needle": "வெற்றல்லாத எந்த !!{enumerable} கணம்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SIZE-OPENING-REVIEW.json",
+          "source_sha256": "4471def29c2da48dcb01635adf692cd0bc89cb6885636db149f4b2d86ff4e9fa",
+          "before_translation_sha256": "e54078883c5cde11d24244ab8efa57fb780b397f2eb2706a12551776d07a6dfb",
+          "after_translation_sha256": "c33129c9c4983982a1b04b8a8bb8a6b5f82f18074f561dd56cff72c6cca644a2",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\overline{Z}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\overline"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-512",
+          "unit_id": "OLP-0033",
+          "segment_id": "OLP-0033-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olsection{\\printtoken{S}{nonenumerable} கணங்கள்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "4471def29c2da48dcb01635adf692cd0bc89cb6885636db149f4b2d86ff4e9fa",
+          "before_translation_sha256": "c33129c9c4983982a1b04b8a8bb8a6b5f82f18074f561dd56cff72c6cca644a2",
+          "after_translation_sha256": "189e035f91c6d5a1c8b1bfffc70340eb16a50b9ec875ed68523bc21eb3d417fd",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-896",
+          "unit_id": "OLP-0033",
+          "segment_id": "OLP-0033-S01",
+          "kind": "source-cross-reference",
+          "action": "முடிவுறாத இருமத் தொடர்களும் அடுக்குக் கணமும் எண்ணிடத்தகாதவை என்பதற்கான சுருக்கமான மாற்று நிறுவலுக்கு இந்தச் சுட்டி செல்கிறது.",
+          "chosen_treatment": "முடிவுறாத இருமத் தொடர்களும் அடுக்குக் கணமும் எண்ணிடத்தகாதவை என்பதற்கான சுருக்கமான மாற்று நிறுவலுக்கு இந்தச் சுட்டி செல்கிறது.",
+          "source_issue_or_choice": "The introduction compares this non-enumerability proof with its more concise counterpart. The frozen source directs readers to the alternative definitions of enumerability (enm-alt). The counterpart with proofs of the binary-sequence and power-set theorems is nen-alt.",
+          "rationale": "The introduction compares this non-enumerability proof with its more concise counterpart. The frozen source directs readers to the alternative definitions of enumerability (enm-alt). The counterpart with proofs of the binary-sequence and power-set theorems is nen-alt.",
+          "reader_summary_ta": "முடிவுறாத இருமத் தொடர்களும் அடுக்குக் கணமும் எண்ணிடத்தகாதவை என்பதற்கான சுருக்கமான மாற்று நிறுவலுக்கு இந்தச் சுட்டி செல்கிறது.",
+          "reader_label_ta": "எண்ணிடத்தகாமையின் மாற்று நிறுவல்",
+          "reader_question_ta": "எண்ணிடத்தகாமைக்கான சுருக்கமான மாற்று நிறுவல் எங்கே உள்ளது?",
+          "precise_review_question": "The introduction compares this non-enumerability proof with its more concise counterpart. The frozen source directs readers to the alternative definitions of enumerability (enm-alt). The counterpart with proofs of the binary-sequence and power-set theorems is nen-alt.",
+          "location_needle": "\\olref[nen-alt]{sec} இல் உள்ள வடிவத்தை விட",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/NON-ENUMERABILITY-REFERENCE-CORRECTION-722.json",
+          "source_sha256": "4471def29c2da48dcb01635adf692cd0bc89cb6885636db149f4b2d86ff4e9fa",
+          "before_translation_sha256": "189e035f91c6d5a1c8b1bfffc70340eb16a50b9ec875ed68523bc21eb3d417fd",
+          "after_translation_sha256": "950580379ee5088d3630e3c418bacb4ae5f219998716296ebf27a0dee6912966",
+          "identifier_replacements": [
+            {
+              "from": "\\olref[enm-alt]{sec}",
+              "to": "\\olref[nen-alt]{sec}",
+              "count": 1
+            }
+          ],
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\overline"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -43,7 +172,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -33,6 +33,15 @@
   & (!A \lif \lfalse) \lif \lnot !A \ollabel{ax:lfalse2}\\
   & \lnot\lnot !A \lif !A \ollabel{ax:dne}
 \end{align}
+\iftag{prvIff}{%
+ஆதிநிலை இருநிபந்தனைக்கு மேலும் இரு அடிகோள் வடிவங்கள் உள்ளன:
+\begin{align}
+  & (!A \liff !B) \lif ((!A \lif !B) \land (!B \lif !A))
+    \ollabel{ax:liff1}\\
+  & ((!A \lif !B) \land (!B \lif !A)) \lif (!A \liff !B)
+    \ollabel{ax:liff2}
+\end{align}
+}{}
 \end{defn}
 
 % SEGMENT OLP-0114-S03

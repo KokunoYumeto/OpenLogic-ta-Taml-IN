@@ -4,20 +4,30 @@
     {
       "unit_id": "OLP-0595",
       "source_sha256": "ffe4c3f0a800bd7893a39e68d109ca1eb9662b5f29cda42393cbc5777cf557c4",
-      "translation_sha256": "7895c511b1215cf6493562676b1c02227f9181bd9b845d77008cf9b0424d77da",
+      "translation_sha256": "42ed51791e3081c8274e2bcf96e197adb8732082a8f756fb89da3076e926ac56",
       "source_bytes": 3605,
-      "translation_bytes": 7188,
+      "translation_bytes": 7662,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": false,
       "missing_math": [
         "$B\\subseteqR$",
         "\\begin{align*}B&=\\ran{f}\\\\R&=\\Setabs{\\tuple{f(\\alpha),f(\\beta)}\\inA\\timesA}{\\alpha\\in\\beta}.\\end{align*}",
+        "$f\\colon\\alpha\\to\\tuple{A,R}$",
+        "$g\\colon\\beta\\to\\tuple{B,S}$",
+        "$\\comp{f^{-1}}{g}\\colonA\\toB$",
         "$\\cardeq{\\cardeq{A\\disjointsumB}{A\\timesB}}{M}$"
       ],
       "extra_math": [
+        "$\\alpha$",
         "$B\\subseteqA$",
+        "$f\\colon\\alpha\\toA$",
         "\\begin{align*}B&=\\ran{f}\\\\R&=\\Setabs{\\tuple{f(\\xi),f(\\eta)}\\inA\\timesA}{\\xi\\in\\eta\\in\\alpha}.\\end{align*}",
+        "$\\tuple{A,R}$",
+        "$\\tuple{B,S}$",
+        "$\\beta$",
+        "$g\\colon\\beta\\toB$",
+        "$\\comp{f^{-1}}{(\\funrestrictionto{g}{\\alpha})}\\colonA\\toB$",
         "$\\cardeq{A\\disjointsumB}{M}$",
         "$\\cardeq{A\\timesB}{M}$"
       ],
@@ -113,8 +123,9 @@
         {
           "audit_id": "TA-STH-041",
           "unit_id": "OLP-0595",
-          "kind": "cardinal-sum-product-comparison-typing",
-          "action": "Replaced a nested equinumerosity expression between a proposition and M with the two intended equinumerosity claims for disjoint union and Cartesian product.",
+          "kind": "editorial-equinumerosity-chain-unpacking",
+          "classification_status": "prior source-error claim retracted; editorial presentation retained",
+          "action": "Rendered the valid chained equinumerosity as two equivalent comparisons with M for readability; no mathematical source defect is asserted.",
           "expected_missing_math": [
             "$\\cardeq{\\cardeq{A\\disjointsumB}{A\\timesB}}{M}$"
           ],
@@ -124,33 +135,83 @@
           ],
           "expected_missing_commands": [],
           "expected_extra_commands": [],
-          "source_issue_or_choice": "The closing example nests cardeq(A disjoint-sum B,A times B) as the first argument of another cardeq with M. The inner expression is a proposition, not a set whose size can be compared with M, and the intended AC statement concerns each operation separately.",
+          "source_issue_or_choice": "The frozen macro defines cardeq(X,Y) as X approximately equals Y. The nested source therefore prints the valid chain A disjoint-sum B approximately equals A times B approximately equals M. Tamil states the equivalent two comparisons with M explicitly.",
           "chosen_treatment": "வெட்டாக் கூட்டுத்தொகையும் பெருக்கற்கணமும் ஒவ்வொன்றாக பெரிய கணம் M உடன் சமஎண்ணிக்கையுடையவை என்ற இரண்டு கூற்றுகளாகக் கூறுகிறது.",
-          "alternatives_considered": "Keeping the ill-typed nested expression or only claiming that sum and product are equinumerous to each other.",
-          "rationale": "When A and B are infinite and comparable under Choice, both their disjoint union and their product have the size of the larger carrier, as the referenced theorem states.",
-          "precise_review_question": "Are both sum and product separately compared with the larger set M, with no proposition passed as a set argument?",
-          "location_needle": "SOURCE CORRECTION TA-STH-041"
+          "alternatives_considered": "Retain the valid chained notation verbatim; both presentations express the same equinumerosity relations.",
+          "rationale": "The macro expansion is a standard chain S approximately equals P approximately equals M. Equinumerosity is transitive and symmetric, so this entails and is entailed by S approximately equals M and P approximately equals M.",
+          "precise_review_question": "Does the two-claim Tamil presentation preserve the valid equinumerosity chain?",
+          "historical_claim": "The previous TA-STH-041 record called the nested macro ill-typed and treated the Tamil wording as a source repair. That claim is superseded, not erased from released historical evidence.",
+          "macro_evidence": "upstream/open-logic-config.sty:956; frozen revision 9620cc73f9c8e0ad003c514a5d3748f29611c4c0; SHA256 76af3674c68139572b71de9908d690700cd7e324d221d649930ecda020935724",
+          "location_needle": "EDITORIAL PRESENTATION TA-STH-041"
+        },
+        {
+          "audit_id": "TA-REAUDIT-705",
+          "unit_id": "OLP-0595",
+          "segment_id": "OLP-0595-S03",
+          "kind": "hartogs-and-choice-proof",
+          "action": "வரிசை ஓரினச்சார்புகளின் துணைச்சார்பகங்கள் அவற்றின் அடிப்படைக் கணங்கள். சிறிய வரிசையெண்ணுக்குக் கட்டுப்படுத்திய சார்பைப் பயன்படுத்தி உட்செலுத்தல் கிடைக்கிறது.",
+          "chosen_treatment": "வரிசை ஓரினச்சார்புகளின் துணைச்சார்பகங்கள் அவற்றின் அடிப்படைக் கணங்கள். சிறிய வரிசையெண்ணுக்குக் கட்டுப்படுத்திய சார்பைப் பயன்படுத்தி உட்செலுத்தல் கிடைக்கிறது.",
+          "source_issue_or_choice": "In the Hartogs comparison the isomorphism functions take values in the carriers A and B, not in the ordered pairs that encode the orders. When alpha is included in beta, compose the inverse of f with the restriction of g to alpha. Also use the chapter’s established wording for the transitivity of the set of order types.",
+          "rationale": "In the Hartogs comparison the isomorphism functions take values in the carriers A and B, not in the ordered pairs that encode the orders. When alpha is included in beta, compose the inverse of f with the restriction of g to alpha. Also use the chapter’s established wording for the transitivity of the set of order types.",
+          "alternatives_considered": "Keep the original proof strategy, with the carrier and bounded restrictions explicit.",
+          "reader_summary_ta": "வரிசை ஓரினச்சார்புகளின் துணைச்சார்பகங்கள் அவற்றின் அடிப்படைக் கணங்கள். சிறிய வரிசையெண்ணுக்குக் கட்டுப்படுத்திய சார்பைப் பயன்படுத்தி உட்செலுத்தல் கிடைக்கிறது.",
+          "reader_label_ta": "ஹார்டாக்ஸ் ஒப்பீட்டில் ஓரினச்சார்புகள்",
+          "reader_question_ta": "வரிசை ஓரினச்சார்புகளின் துணைச்சார்பகங்கள் எவை?",
+          "precise_review_question": "வரிசை ஓரினச்சார்புகளின் துணைச்சார்பகங்கள் எவை?",
+          "location_needle": "இன்படி $\\alpha$ இலிருந்து $\\tuple{A,R}$ க்கும்,",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/HARTOGS-CHOICE-CORRECTIONS-722.json",
+          "source_sha256": "ffe4c3f0a800bd7893a39e68d109ca1eb9662b5f29cda42393cbc5777cf557c4",
+          "before_translation_sha256": "6ca0087adfbc1ebc83c55c889750b7127352f9c4930bf6c563c1b512fbd196f1",
+          "after_translation_sha256": "42ed51791e3081c8274e2bcf96e197adb8732082a8f756fb89da3076e926ac56",
+          "expected_missing_math": [
+            "$f\\colon\\alpha\\to\\tuple{A,R}$",
+            "$g\\colon\\beta\\to\\tuple{B,S}$",
+            "$\\comp{f^{-1}}{g}\\colonA\\toB$"
+          ],
+          "expected_extra_math": [
+            "$\\alpha$",
+            "$f\\colon\\alpha\\toA$",
+            "$\\tuple{A,R}$",
+            "$\\tuple{B,S}$",
+            "$\\beta$",
+            "$g\\colon\\beta\\toB$",
+            "$\\comp{f^{-1}}{(\\funrestrictionto{g}{\\alpha})}\\colonA\\toB$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\alpha",
+            "\\alpha",
+            "\\beta",
+            "\\funrestrictionto"
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
-        "\\alpha",
-        "\\beta",
         "\\beta"
       ],
       "extra_commands": [
+        "\\alpha",
         "\\in",
         "\\xi",
         "\\xi",
         "\\eta",
-        "\\eta"
+        "\\eta",
+        "\\funrestrictionto"
       ],
       "command_parity_or_audited_correction": true
     }
@@ -159,7 +220,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

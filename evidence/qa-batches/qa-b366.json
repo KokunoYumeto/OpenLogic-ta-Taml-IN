@@ -4,17 +4,19 @@
     {
       "unit_id": "OLP-0710",
       "source_sha256": "47a378e14f141af32aa2dd70a066166b587f0c649d4bfaed5921e96789af73d4",
-      "translation_sha256": "9800548758f58b99f905996abe4f623cf564beb2b7f6601972137b98997dbc5e",
+      "translation_sha256": "37eefc3f453b06ca87e5c29d93e5f9e5e19d699961feb936457b295eca22462c",
       "source_bytes": 2518,
-      "translation_bytes": 3098,
+      "translation_bytes": 3839,
       "source_coverage_complete": true,
       "segments": 2,
       "math_multiset_parity": false,
       "missing_math": [
-        "$!A(t),\\lforall[x][!A(x)]\\Gamma\\fCenter\\Delta$"
+        "$!A(t),\\lforall[x][!A(x)]\\Gamma\\fCenter\\Delta$",
+        "$\\Gamma\\fCenter\\lforall[x][!A(x)]$"
       ],
       "extra_math": [
-        "$!A(t),\\lforall[x][!A(x)],\\Gamma\\fCenter\\Delta$"
+        "$!A(t),\\lforall[x][!A(x)],\\Gamma\\fCenter\\Delta$",
+        "$\\Gamma\\fCenter\\Delta,\\lforall[x][!A(x)]$"
       ],
       "token_key_parity": true,
       "identifier_parity": false,
@@ -52,26 +54,61 @@
           "expected_missing_commands": [],
           "expected_extra_commands": [],
           "source_issue_or_choice": "The frozen mG3i left-universal premise runs the retained quantified formula directly into Gamma without the comma present in its conclusion. Its inert header says rules-G3c and tab:G3c duplicates the separate classical G3c table label. The final mG1m/mG1i caption assertion has no adjacent mG1i table in the frozen corpus and is kept as a source-attributed comparison rather than silently generalized from G1i.",
-          "chosen_treatment": "Insert only the left-universal premise comma and use rules-mG3i in the inert comment plus tab:mG3i for the distinct table. Preserve every other multi-conclusion rule, all Delta contexts and the source's exact mG1m/mG1i caption claim, recording its limited independent corroboration in the source audit.",
+          "chosen_treatment": "Retain the left-universal comma, distinct mG3i table label and header from this bounded correction. The separate TA-REAUDIT-126 also restores universal-right Delta and explicitly attributes the unprovided minimal-system comparison; the historical all-other-judgments preservation claim is not a current whole-unit assertion.",
           "alternatives_considered": "Keep the malformed juxtaposition and colliding label; convert all multi-conclusion premises to singleton succedents; rewrite the mG1m comparison using unprovided rules inferred from G1i.",
           "rationale": "The adjacent G3c and G3i left-universal rules and mG3i's own conclusion separate formula occurrences and multiset contexts with commas. The caption names mG3i and explicitly allows multiset Delta, so the table's distinct identity and multi-conclusion judgments should remain. No frozen mG1i rule table supports additional minimal-system corrections.",
-          "precise_review_question": "Is the only changed proof judgment the comma-separated left-universal premise, does tab:mG3i avoid the G3c collision, and are all multi-conclusion Delta contexts preserved?",
-          "location_needle": "\\ollabel{tab:mG3i}"
+          "precise_review_question": "Are the independently verified comma and table-identity repairs retained alongside the separately recorded universal-right context repair and limited source comparison?",
+          "location_needle": "\\ollabel{tab:mG3i}",
+          "historical_claim_fields": {
+            "chosen_treatment": "Insert only the left-universal premise comma and use rules-mG3i in the inert comment plus tab:mG3i for the distinct table. Preserve every other multi-conclusion rule, all Delta contexts and the source's exact mG1m/mG1i caption claim, recording its limited independent corroboration in the source audit.",
+            "precise_review_question": "Is the only changed proof judgment the comma-separated left-universal premise, does tab:mG3i avoid the G3c collision, and are all multi-conclusion Delta contexts preserved?"
+          }
+        },
+        {
+          "audit_id": "TA-REAUDIT-126",
+          "unit_id": "OLP-0710",
+          "segment_id": "OLP-0710-S01",
+          "kind": "table-core-language-and-retained-formal-repairs",
+          "action": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections. Restore the surrounding succedent Delta in the multi-conclusion universal-right conclusion and mark the unprovided mG1m/mG1i comparison as source-attributed.",
+          "source_issue_or_choice": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections. Restore the surrounding succedent Delta in the multi-conclusion universal-right conclusion and mark the unprovided mG1m/mG1i comparison as source-attributed.",
+          "chosen_treatment": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections. Restore the surrounding succedent Delta in the multi-conclusion universal-right conclusion and mark the unprovided mG1m/mG1i comparison as source-attributed.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-126",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Delta"
+          ],
+          "reader_summary_ta": "அட்டவணையின் விரிக்கப்பட்ட மொழியும் சமத்துவ விதியின்மையும் குறிக்கப்பட்டன; செல்லுபடியான முந்தைய விதி மற்றும் சிட்டைத் திருத்தங்கள் தக்கவைக்கப்பட்டன. பல-முடிவு பொது வலவிதியின் முடிவில் பின்பக்கச் சூழல் தக்கவைக்கப்பட்டது.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md",
+          "normalized_math_replacements": [
+            {
+              "from": "$\\Gamma\\fCenter\\lforall[x][!A(x)]$",
+              "to": "$\\Gamma\\fCenter\\Delta,\\lforall[x][!A(x)]$",
+              "count": 1
+            }
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Delta"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -79,7 +116,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

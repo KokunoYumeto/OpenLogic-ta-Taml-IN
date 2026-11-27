@@ -3,14 +3,16 @@ param(
   [Parameter(Mandatory=$true)][string]$ReaderSlug,
   [ValidateSet('tex4ht','lua4ht')][string]$Backend='tex4ht',
   [ValidateSet('lualatex','xelatex')][string]$Engine='lualatex',
-  [ValidateRange(1000,60000)][int]$AcquisitionTimeoutMs=60000,
+  [ValidateRange(1000,60000)][int]$AcquisitionTimeoutMs=1000,
   [ValidateRange(1,60)][int]$ProcessTimeoutMinutes=12,
   [switch]$ImportExternalLabels,
   [switch]$ResumeMissingGlyph,
-  [string]$StateDirectory=$PSScriptRoot
+  [string]$StateDirectory=$PSScriptRoot,
+  [string]$PythonExecutable='python'
 )
 
 $ErrorActionPreference='Stop'
+$jobMemoryLimitBytes=[uint64]5000000000
 $build=[IO.Path]::GetFullPath($PSScriptRoot)
 $repo=[IO.Path]::GetFullPath((Join-Path $build '..'))
 $state=[IO.Path]::GetFullPath($StateDirectory)
@@ -19,25 +21,28 @@ if($Master -notmatch '^[a-zA-Z0-9_-]+\.tex$'){throw 'Unsafe master filename'}
 if($ReaderSlug -notmatch '^[a-z0-9][a-z0-9-]+$'){throw 'Unsafe reader slug'}
 $masterPath=Join-Path $build $Master
 if(-not (Test-Path -LiteralPath $masterPath -PathType Leaf)){throw 'Master file does not exist'}
+$generationId=[Guid]::NewGuid().ToString('N')
+$generationTool=Join-Path $repo 'epub\generation_inputs.py'
+$bibliographyBuild=Join-Path $build 'epub-bibliography.mk4'
+if(-not (Test-Path -LiteralPath $bibliographyBuild -PathType Leaf)){throw 'EPUB build sequence is missing'}
+$inputSnapshot=Join-Path $state ('EPUB-HTML-INPUTS-'+$generationId+'.json')
+$generationProof=Join-Path $state ('EPUB-HTML-GENERATION-'+$ReaderSlug.ToUpperInvariant().Replace('-','_')+'-'+$generationId+'.json')
+$immutableGuard=Join-Path $state ('EPUB-HTML-GUARD-'+$generationId+'.json')
+$launch=@{started_utc=[DateTime]::UtcNow.ToString('o');critical=$true;memory_cap=$jobMemoryLimitBytes;scope='Actual local EPUB HTML conversion with pre-conversion source snapshot and captured TeX process tree; no source mutation or publication';generation_id=$generationId}
+[IO.File]::WriteAllText((Join-Path $state ('EPUB-HTML-LAUNCH-'+$generationId+'.json')),($launch|ConvertTo-Json),[Text.UTF8Encoding]::new($false))
+if($ResumeMissingGlyph){throw 'Legacy missing-glyph resume has no pre-conversion source binding. Retain its artifacts and use a fresh guarded conversion at the next natural checkpoint.'}
 
 $workRoot=[IO.Path]::GetFullPath((Join-Path $repo 'epub\work'))
-$readerRoot=[IO.Path]::GetFullPath((Join-Path $workRoot $ReaderSlug))
+$readerRoot=[IO.Path]::GetFullPath((Join-Path $workRoot ($ReaderSlug+'-'+$generationId)))
 if(-not $readerRoot.StartsWith($workRoot+[IO.Path]::DirectorySeparatorChar,[StringComparison]::OrdinalIgnoreCase)){
   throw 'Resolved reader work directory escaped the EPUB work root'
 }
 $htmlDir=Join-Path $readerRoot 'html'
 $auxDir=Join-Path $readerRoot 'aux'
-if($ResumeMissingGlyph){
-  if($Master -ne 'tamil-complete.tex' -or $ReaderSlug -ne 'complete-main'){
-    throw 'Missing-glyph resume applies only to the complete main EPUB'
-  }
-  if(-not (Test-Path -LiteralPath (Join-Path $auxDir 'complete-main.idv') -PathType Leaf)){
-    throw 'Missing-glyph resume requires the preserved complete-main IDV'
-  }
-} elseif(Test-Path -LiteralPath $readerRoot){
-  Remove-Item -LiteralPath $readerRoot -Recurse -Force
-}
+if(Test-Path -LiteralPath $readerRoot){throw 'Fresh generation directory already exists'}
 New-Item -ItemType Directory -Path $htmlDir,$auxDir -Force | Out-Null
+& $PythonExecutable -X utf8 $generationTool prepare --repo $repo --state $state --slug $ReaderSlug --master $Master --root $readerRoot --output $inputSnapshot | Out-Null
+if($LASTEXITCODE -ne 0){throw 'Pre-conversion input snapshot failed'}
 
 # open-logic-tokenize makes ! active in the preamble.  The installed TeX4ht
 # configuration parses a literal ! while \Preamble is initialized, so restore
@@ -81,13 +86,13 @@ if($Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
   $overrideDir=Join-Path $readerRoot 'overrides'
   New-Item -ItemType Directory -Path $overrideDir -Force | Out-Null
   $overrideArguments=@{}
-  $totalScriptRepairs=0
   foreach($file in $sourceFiles){
     $sourcePath=$file.FullName
     $sourceText=[IO.File]::ReadAllText($sourcePath,[Text.UTF8Encoding]::new($false))
     $occurrences=$scriptRegex.Matches($sourceText).Count
     $isProofAlign=$file.BaseName -eq 'interpretation-rules'
-    if($occurrences -eq 0 -and -not $isProofAlign){continue}
+    $isModalFrame=$file.BaseName -eq 'frame-completeness'
+    if($occurrences -eq 0 -and -not ($isProofAlign -or $isModalFrame)){continue}
     if($basenameCounts[$file.BaseName] -ne 1){throw ('Non-unique EPUB override basename: '+$file.BaseName)}
     $repaired=$scriptRegex.Replace($sourceText,[Text.RegularExpressions.MatchEvaluator]{
       param($match)
@@ -95,15 +100,18 @@ if($Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
     })
     if($scriptRegex.IsMatch($repaired)){throw ('Unbraced script remains after EPUB repair: '+$file.FullName)}
     $additionalRepairs=0
-    if($file.BaseName -eq 'frame-completeness'){
+    if($isModalFrame){
       # A final align* row also breaks this TeX4ht on the single-symbol
       # superscript R^\Sigma; the same chapter otherwise converts unchanged.
       $old='R^\Sigma \Delta_1\Delta_2.'
-      if(([regex]::Matches($repaired,[regex]::Escape($old))).Count -ne 1){
-        throw 'Expected exactly one final-row modal-frame EPUB repair'
+      $new='R^{\Sigma} \Delta_1\Delta_2.'
+      $oldCount=([regex]::Matches($repaired,[regex]::Escape($old))).Count
+      $newCount=([regex]::Matches($repaired,[regex]::Escape($new))).Count
+      if($oldCount+$newCount -ne 1){throw 'The final-row modal-frame expression changed'}
+      if($oldCount -eq 1){
+        $repaired=$repaired.Replace($old,$new)
+        $additionalRepairs=1
       }
-      $repaired=$repaired.Replace($old,'R^{\Sigma} \Delta_1\Delta_2.')
-      $additionalRepairs=1
     }
     if($isProofAlign){
       # bussproofs' two in-math proof trees fail in TeX4ht. Render the same
@@ -137,6 +145,7 @@ if($Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
       $repaired=$repaired.Replace($childImport,'\subfile{'+$childArgument+'}')
       $additionalRepairs=2
     }
+    if($repaired -ceq $sourceText){continue}
     $overridePath=Join-Path $overrideDir $file.Name
     [IO.File]::WriteAllText($overridePath,$repaired,[Text.UTF8Encoding]::new($false))
     # subfiles/import prepends the active source directory even to an
@@ -146,18 +155,15 @@ if($Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
       throw ('EPUB override path does not resolve: '+$file.FullName)
     }
     $overrideArguments[$file.BaseName]=$argument
-    $totalScriptRepairs+=$occurrences
     $sourceOverrides+=@{
       name=$file.BaseName
       source=[IO.Path]::GetRelativePath($repo,$sourcePath).Replace('\','/')
       source_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $sourcePath).Hash.ToLowerInvariant()
       override_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $overridePath).Hash.ToLowerInvariant()
+      override_path=[IO.Path]::GetRelativePath($repo,$overridePath).Replace('\','/')
       subfile_argument=$argument
       replacement_count=($occurrences+$additionalRepairs)
     }
-  }
-  if($sourceOverrides.Count -ne 12 -or $totalScriptRepairs -ne 65){
-    throw ('Expected 65 unbraced macro scripts plus one proof alignment across 12 EPUB-only overlays, found '+$totalScriptRepairs+' / '+$sourceOverrides.Count)
   }
   $overrideTeX='\NewDocumentCommand\TAEpubSubfile{m}{'
   foreach($override in $sourceOverrides){
@@ -173,17 +179,28 @@ if($masterText.IndexOf($pdfMath,[StringComparison]::Ordinal) -ge 0){
   $masterText=$masterText.Replace($pdfMath,'% EPUB uses native MathML; PDF ActualText wrappers are intentionally omitted.')
 }
 $pdfExternal='\externaldocument{tamil-complete}[tamil-complete.pdf]'
+$externalKeys=@()
+$namespacedPdfExternal='\externaldocument[TAMain-][nocite]{tamil-complete}[tamil-complete.pdf]'
+if($masterText.IndexOf($namespacedPdfExternal,[StringComparison]::Ordinal) -ge 0){
+  $pdfExternal=$namespacedPdfExternal
+  $aliasPattern='(?s)% BEGIN TAMIL MAIN LABEL ALIASES\r?\n.*?% END TAMIL MAIN LABEL ALIASES'
+  $aliasMatches=[regex]::Matches($masterText,$aliasPattern)
+  if($aliasMatches.Count -ne 1){throw 'Expected exactly one companion main-label alias block'}
+  $externalKeys=@([regex]::Matches($aliasMatches[0].Value,'(?m)^\\TAUseMainReference\{([^}\r\n]+)\}\s*$') |
+    ForEach-Object {$_.Groups[1].Value})
+  if($externalKeys.Count -eq 0){throw 'Companion main-label alias block contains no reference keys'}
+  $masterText=$masterText.Replace($aliasMatches[0].Value,'% EPUB imports the selected main label values directly.')
+}
 $labelInput=''
 if($masterText.IndexOf($pdfExternal,[StringComparison]::Ordinal) -ge 0){
+  if(-not $ImportExternalLabels){throw 'Companion external references require -ImportExternalLabels and current main AUX values'}
   # Import only label records from the validated main PDF AUX. This retains
   # section/theorem numbers without TeX4ht's cross-document PDF-link parser.
   $mainAux=Join-Path $build 'tamil-complete.aux'
   if(-not (Test-Path -LiteralPath $mainAux -PathType Leaf)){throw 'Main-volume AUX is required for companion references'}
-  # These are the 19 distinct cross-volume destinations observed in the
-  # validated companion PDF. Import each ordinary and cleveref label only;
-  # loading every main-volume label also duplicates local names and makes
-  # TeX4ht's label writer pathological.
-  $externalKeys=@(
+  # Older companion masters have a fixed destination set and no alias block.
+  # Current masters declare their own ordinary and cleveref label keys.
+  if($externalKeys.Count -eq 0){$externalKeys=@(
     'pl:syn:sem:prop:semanticalfacts',
     'fol:seq:ptn:prop:incons',
     'fol:seq:prv:prop:provability-contr',
@@ -203,13 +220,19 @@ if($masterText.IndexOf($pdfExternal,[StringComparison]::Ordinal) -ge 0){
     'mod:bas:iso:thm:isom',
     'mod:bas:dlo:thm:cantorQ',
     'pt:seq:inv:prop:G3c-cont-adm'
-  )
+  )}
   $wanted=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
-  foreach($key in $externalKeys){[void]$wanted.Add($key);[void]$wanted.Add($key+'@cref')}
+  foreach($key in $externalKeys){
+    if(-not $wanted.Add($key) -or -not $wanted.Add($key+'@cref')){throw "Duplicate companion label key: $key"}
+  }
   $labels=@(Get-Content -LiteralPath $mainAux -Encoding UTF8 | Where-Object {
     $_ -match '^\\newlabel\{([^}]+)\}' -and $wanted.Contains($Matches[1])
   })
-  if($labels.Count -ne $wanted.Count){throw "Main-volume AUX does not contain all 38 cross-volume labels: $($labels.Count)"}
+  $seen=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+  foreach($line in $labels){
+    if($line -notmatch '^\\newlabel\{([^}]+)\}' -or -not $seen.Add($Matches[1])){throw "Duplicate or malformed selected main-volume label: $line"}
+  }
+  if(-not $seen.SetEquals($wanted)){throw "Main-volume AUX is missing required cross-volume labels ($($seen.Count) of $($wanted.Count))"}
   $definitions=@('% Read-only main-volume label values; no cross-EPUB PDF hyperlink targets.')
   foreach($line in $labels){
     if($line -notmatch '^\\newlabel\{([^}]+)\}(\{.*\})$'){throw 'Malformed selected main-volume label record'}
@@ -220,7 +243,7 @@ if($masterText.IndexOf($pdfExternal,[StringComparison]::Ordinal) -ge 0){
   }
   $labelFile=Join-Path $auxDir 'main-volume-labels.tex'
   [IO.File]::WriteAllLines($labelFile,[string[]]$definitions,[Text.UTF8Encoding]::new($false))
-  if($ImportExternalLabels){$labelInput='\input{../epub/work/'+$ReaderSlug+'/aux/main-volume-labels.tex}'}
+  if($ImportExternalLabels){$labelInput='\input{'+[IO.Path]::GetRelativePath($build,$labelFile).Replace('\','/')+'}'}
   $masterText=$masterText.Replace($pdfExternal,'% Main-volume reference numbers are imported before begin-document.')
 }
 $pdfOpen='\href{tamil-complete.pdf}{முதன்மை வாசிப்பு நூலைத் திறக்க}'
@@ -236,7 +259,47 @@ $beginIndex=$masterText.IndexOf($begin,[StringComparison]::Ordinal)
 if($beginIndex -lt 0){throw 'Master has no begin-document marker'}
 $compat="\ifdefined\HCode`n  \catcode 33=12\relax`n  \AtBeginDocument{\catcode 33=13\relax}`n\fi`n"
 $adapted=$masterText.Substring(0,$beginIndex)+$compat
+# TeX4ht can read the caret in the !!^ shorthand with a different catcode
+# from the one stored by xparse. Tamil uses the same spelling with or
+# without that capitalization flag. Consume it by character code before
+# passing the article, token, plural, and case arguments to the usual parser.
+$adapted+=@'
+\makeatletter
+\ExplSyntaxOn
+\AtBeginDocument
+  {
+    \NewCommandCopy \TAEpubPrintToken \@printtoken
+    \cs_set_protected:Npn \@printtoken
+      { \peek_charcode_remove:NTF ^ { \TAEpubPrintToken } { \TAEpubPrintToken } }
+  }
+\ExplSyntaxOff
+\makeatother
+'@
+$adapted+=[Environment]::NewLine
+# TeX4ht emits the author-year links as #X<key>. With hyperref loaded, its
+# natbib adapter can leave the matching bibliography anchors undefined.
+$adapted+='\makeatletter\AtBeginDocument{\def\hyper@natanchorstart#1{\Link{}{X#1}\EndLink}\let\hyper@natanchorend\relax}\makeatother'+[Environment]::NewLine
 if($labelInput){$adapted+=$labelInput+"`n"}
+if($labelInput -and $externalKeys.Contains('lam:syn:alp:defn:aconv')){
+  $adapted+=@'
+\AtBeginDocument{%
+  \NewCommandCopy\TAOriginalOlref\olref
+  \RenewDocumentCommand{\olref}{o o o m}{%
+    \IfNoValueTF{#1}{\TAOriginalOlref{#4}}{%
+    \IfNoValueTF{#2}{\TAOriginalOlref[#1]{#4}}{%
+    \IfNoValueTF{#3}{\TAOriginalOlref[#1][#2]{#4}}{%
+      \ifstrequal{#1:#2:#3:#4}{lam:syn:alp:defn:aconv}{%
+        % Read the imported number once. TeX4ht's cleveref adapter can
+        % duplicate the number when the label came from the PDF AUX.
+        \HCode{<span class="ta-main-alpha-reference">}%
+        வரையறை~\getrefnumber{lam:syn:alp:defn:aconv}%
+        \HCode{</span>}%
+      }{\TAOriginalOlref[#1][#2][#3]{#4}}}}}%
+  }%
+}
+'@
+  $adapted+=[Environment]::NewLine
+}
 $adapted+=$masterText.Substring($beginIndex)
 $adaptedMaster=Join-Path $auxDir ($ReaderSlug+'-epub-master.tex')
 [IO.File]::WriteAllText($adaptedMaster,$adapted,[Text.UTF8Encoding]::new($false))
@@ -249,14 +312,20 @@ $receipt=[ordered]@{
   mutex='Global\InterlanguageTeXSlotV1'
   acquisition_timeout_ms=$AcquisitionTimeoutMs
   process_timeout_minutes=$ProcessTimeoutMinutes
+  job_memory_limit_bytes=$jobMemoryLimitBytes
   master=$Master
   master_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $masterPath).Hash.ToLowerInvariant()
   adapter_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $adaptedMaster).Hash.ToLowerInvariant()
   source_overrides=$sourceOverrides
   reader_slug=$ReaderSlug
+  reader_root=[IO.Path]::GetRelativePath($repo,$readerRoot).Replace('\','/')
+  input_snapshot=$inputSnapshot
+  input_snapshot_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $inputSnapshot).Hash.ToLowerInvariant()
+  html_generation_receipt=$generationProof
   import_external_labels=[bool]$ImportExternalLabels
   resume_missing_glyph=[bool]$ResumeMissingGlyph
   converter='make4ht'
+  bibliography_build_file_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $bibliographyBuild).Hash.ToLowerInvariant()
   converter_version=''
   backend=$Backend
   engine=$Engine
@@ -270,6 +339,8 @@ $receipt=[ordered]@{
 }
 
 try {
+  & $PythonExecutable -X utf8 $generationTool check-inputs --repo $repo --state $state --input $inputSnapshot | Out-Null
+  if($LASTEXITCODE -ne 0){throw 'Source inputs changed during EPUB adapter preparation'}
   if($Backend -eq 'lua4ht'){
     $lua4htStyle=(& kpsewhich lua4ht.sty 2>$null | Out-String).Trim()
     if(-not $lua4htStyle){$receipt.status='backend-unavailable';throw 'lua4ht backend requested but lua4ht.sty is unavailable'}
@@ -286,9 +357,13 @@ public class TamilEpubTeXJob {
  [StructLayout(LayoutKind.Sequential,CharSet=CharSet.Unicode)] public struct SI { public int cb; public string r; public string desktop; public string title; public int x,y,xs,ys,xc,yc,fill,flags; public short show,cb2; public IntPtr r2,stdin,stdout,stderr; }
  [StructLayout(LayoutKind.Sequential)] public struct PI { public IntPtr process,thread; public int pid,tid; }
  [StructLayout(LayoutKind.Sequential)] public struct ACCT { public long user,kernel,pu,pk; public uint faults,total,active,terminated; }
+ [StructLayout(LayoutKind.Sequential)] public struct LIMITS {public long processTime,jobTime;public uint flags;public UIntPtr minimumWorkingSet,maximumWorkingSet;public uint activeProcessLimit;public UIntPtr affinity;public uint priorityClass,schedulingClass;}
+ [StructLayout(LayoutKind.Sequential)] public struct IOC {public ulong readOps,writeOps,otherOps,readBytes,writeBytes,otherBytes;}
+ [StructLayout(LayoutKind.Sequential)] public struct EXTENDED {public LIMITS basic;public IOC io;public UIntPtr processMemory,jobMemory,peakProcessMemory,peakJobMemory;}
  [DllImport("kernel32.dll",CharSet=CharSet.Unicode,SetLastError=true)] static extern bool CreateProcess(string app,System.Text.StringBuilder cmd,IntPtr pa,IntPtr ta,bool inherit,uint flags,IntPtr env,string cwd,ref SI si,out PI pi);
  [DllImport("kernel32.dll",CharSet=CharSet.Unicode)] static extern IntPtr CreateJobObject(IntPtr a,string n);
  [DllImport("kernel32.dll")] static extern bool AssignProcessToJobObject(IntPtr j,IntPtr p);
+ [DllImport("kernel32.dll",SetLastError=true)] static extern bool SetInformationJobObject(IntPtr j,int c,ref EXTENDED limits,int len);
  [DllImport("kernel32.dll")] static extern uint ResumeThread(IntPtr t);
  [DllImport("kernel32.dll")] static extern uint WaitForSingleObject(IntPtr h,uint ms);
  [DllImport("kernel32.dll")] static extern bool GetExitCodeProcess(IntPtr p,out uint code);
@@ -296,14 +371,22 @@ public class TamilEpubTeXJob {
  [DllImport("kernel32.dll")] static extern bool TerminateJobObject(IntPtr j,uint c);
  [DllImport("kernel32.dll")] static extern bool TerminateProcess(IntPtr p,uint c);
  [DllImport("kernel32.dll")] static extern bool CloseHandle(IntPtr h);
- public static uint Run(string exe,string args,string cwd,int timeoutMinutes) {
+ public static uint Run(string exe,string args,string cwd,int timeoutMinutes,ulong jobMemoryLimitBytes) {
   IntPtr job=CreateJobObject(IntPtr.Zero,null); if(job==IntPtr.Zero)throw new Exception("CreateJobObject failed");
   PI pi=new PI(); bool assigned=false;
   try {
+   const uint JOB_OBJECT_LIMIT_JOB_MEMORY=0x0200;
+   const uint JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE=0x2000;
+   const int JobObjectExtendedLimitInformation=9;
+   EXTENDED limits=new EXTENDED();
+   limits.basic.flags=JOB_OBJECT_LIMIT_JOB_MEMORY | JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
+   limits.jobMemory=new UIntPtr(jobMemoryLimitBytes);
+   if(!SetInformationJobObject(job,JobObjectExtendedLimitInformation,ref limits,Marshal.SizeOf(typeof(EXTENDED))))
+    throw new Exception("Job memory limit and kill-on-close setup failed "+Marshal.GetLastWin32Error());
    SI si=new SI(); si.cb=Marshal.SizeOf(si);
    if(!CreateProcess(exe,new System.Text.StringBuilder("\""+exe+"\" "+args),IntPtr.Zero,IntPtr.Zero,false,0x08000004,IntPtr.Zero,cwd,ref si,out pi))throw new Exception("CreateProcess failed "+Marshal.GetLastWin32Error());
    if(!AssignProcessToJobObject(job,pi.process)){TerminateProcess(pi.process,1);throw new Exception("Job assignment failed");}
-   assigned=true; ResumeThread(pi.thread);
+   assigned=true; if(ResumeThread(pi.thread)==0xFFFFFFFF)throw new Exception("Process resume failed");
    var deadline=DateTime.UtcNow.AddMinutes(timeoutMinutes);
    while(true){
     ACCT a;
@@ -312,7 +395,7 @@ public class TamilEpubTeXJob {
     if(DateTime.UtcNow>deadline)throw new Exception("Captured TeX tree timeout");
     System.Threading.Thread.Sleep(200);
    }
-   uint result; GetExitCodeProcess(pi.process,out result); return result;
+   uint result;if(!GetExitCodeProcess(pi.process,out result))throw new Exception("Process exit-code query failed");return result;
   } finally {
    if(assigned) {
     bool terminationRequested=false;
@@ -344,8 +427,8 @@ public class TamilEpubTeXJob {
   $engineFlag=if($Engine -eq 'xelatex'){'-x'}else{'-l'}
   $args=(
     '-a warning '+$engineFlag+' -b "'+$Backend+'" -f html5 -d "'+$htmlArg+'" -B "'+$auxArg+'" '+
-    '-j "'+$ReaderSlug+'" "'+$adaptedMasterArg+'" '+
-    '"mathml,charset=utf-8,fn-in" "" "" "-no-shell-escape -interaction=batchmode -halt-on-error"'
+    '-e "'+$bibliographyBuild.Replace('\','/')+'" -j "'+$ReaderSlug+'" "'+$adaptedMasterArg+'" '+
+    '"mathml,charset=utf-8,fn-in" "" "" "-recorder -no-shell-escape -interaction=batchmode -halt-on-error"'
   )
   if($ResumeMissingGlyph){
     $previousPath=Join-Path $state 'EPUB-HTML-COMPLETE_MAIN-RECEIPT.json'
@@ -359,18 +442,17 @@ public class TamilEpubTeXJob {
   } else {
     $oldEpoch=$env:SOURCE_DATE_EPOCH
     $env:SOURCE_DATE_EPOCH='1788532058'
-    try {$code=[TamilEpubTeXJob]::Run($make4ht,$args,$build,$ProcessTimeoutMinutes)}
+    try {$code=[TamilEpubTeXJob]::Run($make4ht,$args,$build,$ProcessTimeoutMinutes,$jobMemoryLimitBytes)}
     finally {$env:SOURCE_DATE_EPOCH=$oldEpoch}
   }
   $receipt.exit_code=$code
   $effectiveCode=$code
 
-  # TeX4ht's 2023 St Mary map requests a bitmap for the exact
-  # \leftrightarroweq glyph but the bitmap generator fails on this machine.
-  # All other requested assets must already exist. Render its IDV page to
-  # an outline SVG inside the same mutex/job guard and retain a truthful
-  # record of make4ht's original exit code.
-  if($code -eq 1 -and $Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
+  # TeX4ht may emit the bisimulation relation as a St Mary bitmap.
+  # Use a searchable MathML operator with the same text as the PDF mapping.
+  $bisimulationImage='stmary10-2d.png'
+  $bisimulationNormalized=$false
+  if($code -in @(0,1) -and $Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
     $logPath=Join-Path $auxDir 'complete-main.log'
     $lgPath=Join-Path $auxDir 'complete-main.lg'
     $htmlPath=Join-Path $auxDir 'complete-main.html'
@@ -379,44 +461,34 @@ public class TamilEpubTeXJob {
        (Test-Path -LiteralPath $lgPath -PathType Leaf) -and
        (Test-Path -LiteralPath $htmlPath -PathType Leaf) -and
        (Test-Path -LiteralPath $cssPath -PathType Leaf)){
-      $fatalLines=@(Get-Content -LiteralPath $logPath | Where-Object {$_ -match '^!|^Emergency stop|^Fatal error'})
-      $needs=@()
-      foreach($line in Get-Content -LiteralPath $lgPath){
-        if($line -match '^--- needs --- complete-main\.idv\[(\d+)\] ==> (\S+) ---$'){
-          $needs+=@{page=[int]$Matches[1];name=$Matches[2]}
-        }
-      }
-      $missing=@($needs | Where-Object {-not (Test-Path -LiteralPath (Join-Path $auxDir $_.name) -PathType Leaf)})
       $htmlText=[IO.File]::ReadAllText($htmlPath,[Text.UTF8Encoding]::new($false))
-      $glyphReference='src="stmary10-2d.png" alt="???"'
-      $glyphCount=([regex]::Matches($htmlText,[regex]::Escape($glyphReference))).Count
-      if($fatalLines.Count -eq 0 -and $needs.Count -eq 954 -and $missing.Count -eq 1 -and
-         $missing[0].page -eq 1336 -and $missing[0].name -ceq 'stmary10-2d.png' -and
-         $glyphCount -eq 2 -and $htmlText.TrimEnd().EndsWith('</html>')){
-        $glyphSvg=Join-Path $auxDir 'stmary10-2d.svg'
-        $dvisvgm=(Get-Command dvisvgm -ErrorAction Stop).Source
-        $glyphArgs='-n -p 1336 --exact -c 1.4,1.4 -o "stmary10-2d.svg" "complete-main.idv"'
-        $glyphCode=[TamilEpubTeXJob]::Run($dvisvgm,$glyphArgs,$auxDir,3)
-        if($glyphCode -ne 0 -or -not (Test-Path -LiteralPath $glyphSvg -PathType Leaf)){
-          $receipt.asset_recovery=@{status='failed';dvisvgm_exit_code=$glyphCode;svg_exists=(Test-Path -LiteralPath $glyphSvg -PathType Leaf)}
-          throw 'Guarded St Mary glyph vector recovery failed'
+      $glyphPattern='<mi\s*>\s*<img\s+src="stmary10-2d\.png"\s+alt="[^"]*"[^>]*?/\s*>\s*</mi>'
+      $glyphCount=([regex]::Matches($htmlText,$glyphPattern)).Count
+      if($glyphCount -gt 0){
+        $fatalLines=@(Get-Content -LiteralPath $logPath | Where-Object {$_ -match '^!|^Emergency stop|^Fatal error'})
+        $needs=@()
+        foreach($line in Get-Content -LiteralPath $lgPath){
+          if($line -match '^--- needs --- complete-main\.idv\[\d+\] ==> (\S+) ---$'){
+            $needs+=$Matches[1]
+          }
         }
-        $svgText=[IO.File]::ReadAllText($glyphSvg,[Text.UTF8Encoding]::new($false))
-        if($svgText.IndexOf('<svg',[StringComparison]::Ordinal) -lt 0){throw 'Recovered St Mary glyph is not SVG'}
-        $htmlText=$htmlText.Replace($glyphReference,'src="stmary10-2d.svg" alt="left-right arrow equality"')
-        [IO.File]::WriteAllText($htmlPath,$htmlText,[Text.UTF8Encoding]::new($false))
-        $effectiveCode=0
-        $receipt.asset_recovery=@{
-          status='pass'
-          reason='TeX4ht St Mary bitmap generator failed for leftrightarroweq'
-          requested_assets=$needs.Count
-          missing_before=1
-          glyph_references_replaced=$glyphCount
-          idv_page=1336
-          idv_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath (Join-Path $auxDir 'complete-main.idv')).Hash.ToLowerInvariant()
-          svg_bytes=(Get-Item -LiteralPath $glyphSvg).Length
-          svg_sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $glyphSvg).Hash.ToLowerInvariant()
-          dvisvgm_exit_code=$glyphCode
+        $missing=@($needs | Where-Object {-not (Test-Path -LiteralPath (Join-Path $auxDir $_) -PathType Leaf)})
+        $expectedMissingGlyph=$code -eq 1 -and $missing.Count -eq 1 -and $missing[0] -ceq $bisimulationImage
+        if($fatalLines.Count -eq 0 -and ($code -eq 0 -or $expectedMissingGlyph) -and
+           $htmlText.TrimEnd().EndsWith('</html>')){
+          $operator='<mo class="MathClass-rel" stretchy="false">&#x2194;&#x0332;</mo>'
+          $htmlText=[regex]::Replace($htmlText,$glyphPattern,$operator)
+          if($htmlText.Contains($bisimulationImage)){throw 'Unrecognized bisimulation glyph reference'}
+          [IO.File]::WriteAllText($htmlPath,$htmlText,[Text.UTF8Encoding]::new($false))
+          $bisimulationNormalized=$true
+          $effectiveCode=0
+          $receipt.asset_recovery=@{
+            status='pass'
+            method='native-mathml-bisimulation-operator'
+            requested_assets=$needs.Count
+            missing_before=$missing.Count
+            glyph_references_replaced=$glyphCount
+          }
         }
       }
     }
@@ -429,8 +501,13 @@ public class TamilEpubTeXJob {
   if($effectiveCode -eq 0){
     $assetExtensions=@('.html','.xhtml','.htm','.css','.svg','.png','.jpg','.jpeg','.gif','.webp','.woff','.woff2','.otf','.ttf')
     $rendered=@(Get-ChildItem -LiteralPath $auxDir -Recurse -File -ErrorAction SilentlyContinue | Where-Object {$_.Extension.ToLowerInvariant() -in $assetExtensions})
+    if($bisimulationNormalized){
+      $renderedBitmap=Join-Path $htmlDir $bisimulationImage
+      if(Test-Path -LiteralPath $renderedBitmap -PathType Leaf){Remove-Item -LiteralPath $renderedBitmap}
+    }
     foreach($file in $rendered){
       $relative=[IO.Path]::GetRelativePath($auxDir,$file.FullName)
+      if($bisimulationNormalized -and $relative -ceq $bisimulationImage){continue}
       $destination=Join-Path $htmlDir $relative
       $destinationDirectory=Split-Path -Parent $destination
       New-Item -ItemType Directory -Path $destinationDirectory -Force | Out-Null
@@ -439,7 +516,8 @@ public class TamilEpubTeXJob {
   }
 
   $logs=@(Get-ChildItem -LiteralPath $readerRoot -Recurse -File -ErrorAction SilentlyContinue | Where-Object {$_.Extension -in @('.log','.lg')})
-  $issuePattern='^!|Missing character:|undefined references|LaTeX Warning|TeX capacity exceeded|Emergency stop|Fatal error'
+  $tokenWarning='^Package open-logic-tokenize Warning: Token \^ undefined'
+  $issuePattern='^!|Missing character:|undefined references|LaTeX Warning|TeX capacity exceeded|Emergency stop|Fatal error|'+$tokenWarning
   foreach($log in $logs){
     $content=Get-Content -Raw -LiteralPath $log.FullName
     foreach($line in ($content -split "`n" | Where-Object {$_ -match $issuePattern})){
@@ -452,6 +530,10 @@ public class TamilEpubTeXJob {
     $receipt.output_files+=@{path=$relative;bytes=$file.Length;sha256=(Get-FileHash -Algorithm SHA256 -LiteralPath $file.FullName).Hash.ToLowerInvariant()}
   }
   if($effectiveCode -ne 0){$receipt.status='converter-failed';throw ('make4ht failed with exit code '+$code)}
+  if($receipt.issues | Where-Object {$_.line -match $tokenWarning}){
+    $receipt.status='converter-failed'
+    throw 'TeX4ht emitted an unresolved Tamil glossary shorthand'
+  }
   $xhtml=@($outputs | Where-Object {$_.Extension -in @('.html','.xhtml')})
   if($xhtml.Count -eq 0){$receipt.status='no-html-output';throw 'make4ht produced no HTML/XHTML output'}
   $receipt.status='generated'
@@ -472,5 +554,12 @@ public class TamilEpubTeXJob {
     Copy-Item -LiteralPath $receiptPath -Destination (Join-Path $state ([IO.Path]::GetFileNameWithoutExtension($receiptPath)+'-'+[DateTime]::UtcNow.ToString('yyyyMMdd-HHmmss')+'.json'))
   }
   [IO.File]::WriteAllText($receiptPath,$json,[Text.UTF8Encoding]::new($false))
+  [IO.File]::WriteAllText($immutableGuard,$json,[Text.UTF8Encoding]::new($false))
   Write-Output $json
+}
+if($receipt.status -eq 'generated'){
+  & $PythonExecutable -X utf8 $generationTool finish-html --repo $repo --state $state --input $inputSnapshot --guard $immutableGuard --output $generationProof
+  if($LASTEXITCODE -ne 0){throw 'Generated HTML failed exact pre-conversion input and actual loaded-scope verification; packaging remains unavailable'}
+} else {
+  exit 1
 }

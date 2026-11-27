@@ -4,14 +4,18 @@
     {
       "unit_id": "OLP-0162",
       "source_sha256": "50975f7de07ff4167fcf30249770ab3a4eaac7df0ae1f38d0c8f15ca7f87d530",
-      "translation_sha256": "6e54afc365bbcb10a137c3116b5bc5fd3e9d86af9d5344b7284415c281ab7757",
+      "translation_sha256": "971729bbbe3d34a052234559947edf5e6f596d56dd1a3307ab1012ed045d1cdb",
       "source_bytes": 2646,
-      "translation_bytes": 4153,
+      "translation_bytes": 4267,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{multline*}\\Value{\\times(\\Obj{two},+(\\Obj{three},\\Obj{zero}))}{M}=\\\\\\begin{aligned}&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Value{+(\\Obj{three},\\Obj{zero})}{M})\\\\&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Assign{+}{M}(\\Value{\\Obj{three}}{M},\\Value{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(\\Assign{\\Obj{two}}{M},\\Assign{+}{M}(\\Assign{\\Obj{three}}{M},\\Assign{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(2,\\Assign{+}{M}(3,0))\\\\&=\\Assign{\\times}{M}(2,3)\\\\&=6\\end{aligned}\\end{multline*}"
+      ],
+      "extra_math": [
+        "\\begin{multline*}\\Value{\\times(\\Obj{two},+(\\Obj{three},\\Obj{zero}))}{M}\\\\\\begin{aligned}&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Value{+(\\Obj{three},\\Obj{zero})}{M})\\\\&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Assign{+}{M}(\\Value{\\Obj{three}}{M},\\Value{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(\\Assign{\\Obj{two}}{M},\\Assign{+}{M}(\\Assign{\\Obj{three}}{M},\\Assign{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(2,\\Assign{+}{M}(3,0))\\\\&=\\Assign{\\times}{M}(2,3)\\\\&=6\\end{aligned}\\end{multline*}"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -25,9 +29,53 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-581",
+          "unit_id": "OLP-0162",
+          "segment_id": "OLP-0162-S01",
+          "kind": "coverage-equivalence-and-equality",
+          "action": "மூடப்பட்ட கட்டமைப்பில் பொருட்களத்தின் ஒவ்வோர் உறுப்பும் ஒரு மூடிய சொல்லால் பெயரிடப்படுகிறது.",
+          "chosen_treatment": "மூடப்பட்ட கட்டமைப்பில் பொருட்களத்தின் ஒவ்வோர் உறுப்பும் ஒரு மூடிய சொல்லால் பெயரிடப்படுகிறது.",
+          "source_issue_or_choice": "Give the reverse implication in the definition of coverage and remove the duplicate equality at the display break.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Give the reverse implication in the definition of coverage and remove the duplicate equality at the display break.",
+          "reader_summary_ta": "மூடப்பட்ட கட்டமைப்பில் பொருட்களத்தின் ஒவ்வோர் உறுப்பும் ஒரு மூடிய சொல்லால் பெயரிடப்படுகிறது.",
+          "reader_label_ta": "மூடிய சொற்களும் மூடப்பட்ட கட்டமைப்பும்",
+          "reader_question_ta": "ஒரு கட்டமைப்பு மூடப்பட்டது என்பதற்குத் தேவையானதும் போதுமானதுமான நிபந்தனை என்ன?",
+          "precise_review_question": "ஒரு கட்டமைப்பு மூடப்பட்டது என்பதற்குத் தேவையானதும் போதுமானதுமான நிபந்தனை என்ன?",
+          "location_needle": "அப்போதும் அப்போது மட்டுமே, அந்த",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FIRST-ORDER-AND-TERMINOLOGY-REVIEW.json",
+          "source_sha256": "50975f7de07ff4167fcf30249770ab3a4eaac7df0ae1f38d0c8f15ca7f87d530",
+          "before_translation_sha256": "6e54afc365bbcb10a137c3116b5bc5fd3e9d86af9d5344b7284415c281ab7757",
+          "after_translation_sha256": "971729bbbe3d34a052234559947edf5e6f596d56dd1a3307ab1012ed045d1cdb",
+          "expected_missing_math": [
+            "\\begin{multline*}\\Value{\\times(\\Obj{two},+(\\Obj{three},\\Obj{zero}))}{M}=\\\\\\begin{aligned}&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Value{+(\\Obj{three},\\Obj{zero})}{M})\\\\&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Assign{+}{M}(\\Value{\\Obj{three}}{M},\\Value{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(\\Assign{\\Obj{two}}{M},\\Assign{+}{M}(\\Assign{\\Obj{three}}{M},\\Assign{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(2,\\Assign{+}{M}(3,0))\\\\&=\\Assign{\\times}{M}(2,3)\\\\&=6\\end{aligned}\\end{multline*}"
+          ],
+          "expected_extra_math": [
+            "\\begin{multline*}\\Value{\\times(\\Obj{two},+(\\Obj{three},\\Obj{zero}))}{M}\\\\\\begin{aligned}&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Value{+(\\Obj{three},\\Obj{zero})}{M})\\\\&=\\Assign{\\times}{M}(\\Value{\\Obj{two}}{M},\\Assign{+}{M}(\\Value{\\Obj{three}}{M},\\Value{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(\\Assign{\\Obj{two}}{M},\\Assign{+}{M}(\\Assign{\\Obj{three}}{M},\\Assign{\\Obj{zero}}{M}))\\\\&=\\Assign{\\times}{M}(2,\\Assign{+}{M}(3,0))\\\\&=\\Assign{\\times}{M}(2,3)\\\\&=6\\end{aligned}\\end{multline*}"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -40,7 +88,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

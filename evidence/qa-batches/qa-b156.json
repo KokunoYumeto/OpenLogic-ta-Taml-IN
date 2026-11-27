@@ -4,23 +4,37 @@
     {
       "unit_id": "OLP-0291",
       "source_sha256": "d5b487962fa2cdb7c4aa920366ccd501d5b83c9e9308861906906b802cd856ef",
-      "translation_sha256": "ca762f5d03b5e05e9cd9fc293184657fecc806c76bdd8991b29ac3896f746ec8",
+      "translation_sha256": "dd06860db9940186997634194180ffdc714e88193093531fb81e727a9b1e8999",
       "source_bytes": 4929,
-      "translation_bytes": 11102,
+      "translation_bytes": 11521,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
         "$!A(x_0,\\dots,x_k,y)$",
         "$\\lforall[y][(!A_f(\\num{n_0},\\dots,\\num{n_k},y)\\lif\\num{l}=y)]$",
-        "$A_f(\\num{n_0},\\dots,\\num{n_k},(s)_1)$"
+        "$\\delta$",
+        "$\\Th{Q}\\Proves!A_f(\\num{n_0},\\dots,\\num{n_k},\\num{f(n_0,\\dots,n_k)})$",
+        "$R(n_0,\\dots,n_k,s)$",
+        "\\[R(n_0,\\dots,n_k,s)\\quad\\quad\\Prf[\\Th{Q}]((s)_0,A(n_0,\\dots,n_k,(s)_1))\\]",
+        "$A_f(\\num{n_0},\\dots,\\num{n_k},(s)_1)$",
+        "$s=\\tuple{\\Gn{\\delta},f(n_0,\\dots,n_k)}$"
       ],
       "extra_math": [
+        "$\\Th{Q}$",
+        "$\\Th{Q}$",
         "$!A_f(x_0,\\dots,x_k,y)$",
+        "$m=f(n_0,\\dots,n_k)$",
         "$\\Th{Q}\\Proves\\lforall[y][(!A_f(\\num{n_0},\\dots,\\num{n_k},y)\\lif\\num{l}=y)]$",
-        "$A_f(\\num{n_0},\\dots,\\num{n_k},\\num{(s)_1})$"
+        "$d$",
+        "$d$",
+        "$!A_f(\\num{n_0},\\dots,\\num{n_k},\\num{(s)_1})$",
+        "$s$",
+        "\\[R(n_0,\\dots,n_k,s)\\defiffs=\\tuple{(s)_0,(s)_1}\\land\\Prf[\\Th{Q}]((s)_0,A(n_0,\\dots,n_k,(s)_1)).\\]",
+        "$!A_f(\\num{n_0},\\dots,\\num{n_k},\\num{f(n_0,\\dots,n_k)})$",
+        "$s=\\tuple{d,f(n_0,\\dots,n_k)}$"
       ],
-      "token_key_parity": true,
+      "token_key_parity": false,
       "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -160,22 +174,185 @@
           "rationale": "Conditional fallbacks keep this exact chapter readable by itself and automatically restore every stable link in the final cumulative edition.",
           "precise_review_question": "Do all four fallback sites identify their omitted results accurately without inventing numbers or weakening the proof dependencies?",
           "location_needle": "READER FALLBACK TA-READER-REF-013"
+        },
+        {
+          "audit_id": "TA-REAUDIT-671",
+          "unit_id": "OLP-0291",
+          "segment_id": "OLP-0291-S01",
+          "kind": "representable-computation-proof-pair",
+          "action": "தேடலில் சான்றுக் குறியீடும் சார்பு மதிப்பும் சேர்ந்த எண் சோடியைப் பயன்படுத்துகிறோம்.",
+          "chosen_treatment": "தேடலில் சான்றுக் குறியீடும் சார்பு மதிப்பும் சேர்ந்த எண் சோடியைப் பயன்படுத்துகிறோம்.",
+          "source_issue_or_choice": "The least-witness search ranges over proper pair codes and returns the represented value. Retain the historical formula and numeral corrections. Describe the witness uniformly across proof calculi.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The least-witness search ranges over proper pair codes and returns the represented value. Retain the historical formula and numeral corrections. Describe the witness uniformly across proof calculi.",
+          "reader_summary_ta": "தேடலில் சான்றுக் குறியீடும் சார்பு மதிப்பும் சேர்ந்த எண் சோடியைப் பயன்படுத்துகிறோம்.",
+          "reader_label_ta": "வருவித்தல் சான்றும் சார்பு மதிப்பும்",
+          "reader_question_ta": "எண் சோடியின் இரண்டாவது உறுப்பு எதைக் குறிக்கிறது?",
+          "precise_review_question": "எண் சோடியின் இரண்டாவது உறுப்பு எதைக் குறிக்கிறது?",
+          "location_needle": "s=\\tuple{(s)_0,(s)_1}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/REPRESENTABILITY-REVIEW-707.json",
+          "source_sha256": "d5b487962fa2cdb7c4aa920366ccd501d5b83c9e9308861906906b802cd856ef",
+          "before_translation_sha256": "ca762f5d03b5e05e9cd9fc293184657fecc806c76bdd8991b29ac3896f746ec8",
+          "after_translation_sha256": "83f568c767cb50cb45c820cebd1b51161e7a5edfeb5a0c04557cd60b690464af",
+          "expected_missing_math": [
+            "$\\delta$",
+            "$\\Th{Q}\\Proves!A_f(\\num{n_0},\\dots,\\num{n_k},\\num{f(n_0,\\dots,n_k)})$",
+            "$R(n_0,\\dots,n_k,s)$",
+            "\\[R(n_0,\\dots,n_k,s)\\quad\\quad\\Prf[\\Th{Q}]((s)_0,A(n_0,\\dots,n_k,(s)_1))\\]",
+            "$A_f(\\num{n_0},\\dots,\\num{n_k},\\num{(s)_1})$",
+            "$s=\\tuple{\\Gn{\\delta},f(n_0,\\dots,n_k)}$"
+          ],
+          "expected_extra_math": [
+            "$\\Th{Q}$",
+            "$d$",
+            "$d$",
+            "$!A_f(\\num{n_0},\\dots,\\num{n_k},\\num{(s)_1})$",
+            "$s$",
+            "\\[R(n_0,\\dots,n_k,s)\\defiffs=\\tuple{(s)_0,(s)_1}\\land\\Prf[\\Th{Q}]((s)_0,A(n_0,\\dots,n_k,(s)_1)).\\]",
+            "$!A_f(\\num{n_0},\\dots,\\num{n_k},\\num{f(n_0,\\dots,n_k)})$",
+            "$s=\\tuple{d,f(n_0,\\dots,n_k)}$"
+          ],
+          "expected_missing_commands": [
+            "\\dots",
+            "\\Proves",
+            "\\quad",
+            "\\quad",
+            "\\delta",
+            "\\delta",
+            "\\Gn"
+          ],
+          "expected_extra_commands": [
+            "\\defiff",
+            "\\tuple",
+            "\\land"
+          ],
+          "expected_missing_tokens": [
+            "formula",
+            "derivation",
+            "derivation",
+            "derivation",
+            "derivation"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-719",
+          "unit_id": "OLP-0291",
+          "segment_id": "OLP-0291-S01",
+          "kind": "translation-equivalence",
+          "action": "இருவழி நிபந்தனையையும் நிறுவலின் இரு திசைகளையும் வெளிப்படையாகக் கூறுகிறது.",
+          "chosen_treatment": "இருவழி நிபந்தனையையும் நிறுவலின் இரு திசைகளையும் வெளிப்படையாகக் கூறுகிறது.",
+          "source_issue_or_choice": "Replace the malformed biconditional in the representability lemma with the established Tamil equivalence, and state the two proof directions.",
+          "rationale": "Replace the malformed biconditional in the representability lemma with the established Tamil equivalence, and state the two proof directions.",
+          "reader_summary_ta": "இருவழி நிபந்தனையையும் நிறுவலின் இரு திசைகளையும் வெளிப்படையாகக் கூறுகிறது.",
+          "reader_label_ta": "பிரதிநிதித்துவத்தின் இருவழி நிபந்தனை",
+          "reader_question_ta": "சார்பின் மதிப்புக்கும் வருவிக்கத்தன்மைக்கும் இடையிலான தொடர்பு என்ன?",
+          "precise_review_question": "Replace the malformed biconditional in the representability lemma with the established Tamil equivalence, and state the two proof directions.",
+          "location_needle": "\\quad\\text{அப்போதும் அப்போது மட்டுமே}\\quad m = f(n_0, \\dots, n_k).",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/PROOF-AND-REPRESENTABILITY-CORRECTIONS-722.json",
+          "source_sha256": "d5b487962fa2cdb7c4aa920366ccd501d5b83c9e9308861906906b802cd856ef",
+          "before_translation_sha256": "83f568c767cb50cb45c820cebd1b51161e7a5edfeb5a0c04557cd60b690464af",
+          "after_translation_sha256": "90a2aa5be5885387b30c906045a6edc46fa4d8186cca69b27b17b1c713dcca31",
+          "expected_missing_math": [
+            "$l=f(n_0,\\dots,n_k)$"
+          ],
+          "expected_extra_math": [
+            "$m=f(n_0,\\dots,n_k)$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-1076",
+          "unit_id": "OLP-0291",
+          "segment_id": "OLP-0291-S01",
+          "kind": "representability-output-witness-and-model-reference",
+          "action": "சார்பின் மதிப்பை வரையறுத்தல்; அடிகோள் சோதனையையும் தரநிலை மாதிரி மேற்கோளையும் துல்லியப்படுத்துதல்",
+          "chosen_treatment": "சார்பின் மதிப்பை வரையறுத்தல்; அடிகோள் சோதனையையும் தரநிலை மாதிரி மேற்கோளையும் துல்லியப்படுத்துதல்",
+          "source_issue_or_choice": "Restore the omitted definition l=f(n_0,...,n_k) before applying the two representability clauses. A derivation found by the informal search must be from the axioms of Q. Use the actual compiled label of the standard-model definition so the cumulative reader exposes the reference.",
+          "rationale": "Restore the omitted definition l=f(n_0,...,n_k) before applying the two representability clauses. A derivation found by the informal search must be from the axioms of Q. Use the actual compiled label of the standard-model definition so the cumulative reader exposes the reference.",
+          "reader_summary_ta": "சார்பின் மதிப்பை வரையறுத்தல்; அடிகோள் சோதனையையும் தரநிலை மாதிரி மேற்கோளையும் துல்லியப்படுத்துதல்",
+          "reader_label_ta": "சார்பின் மதிப்பும் தரநிலை மாதிரியும்",
+          "reader_question_ta": "சார்பின் உண்மையான மதிப்பு எவ்வாறு குறிக்கப்படுகிறது?",
+          "precise_review_question": "Restore the omitted definition l=f(n_0,...,n_k) before applying the two representability clauses. A derivation found by the informal search must be from the axioms of Q. Use the actual compiled label of the standard-model definition so the cumulative reader exposes the reference.",
+          "location_needle": "$l = f(n_0, \\dots, n_k)$ என்க.",
+          "alternatives_considered": "Use the explicit implication, source definition of the true output, and actual destination.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/REPRESENTABILITY-WITNESS-CORRECTION-722.json",
+          "source_sha256": "d5b487962fa2cdb7c4aa920366ccd501d5b83c9e9308861906906b802cd856ef",
+          "before_translation_sha256": "90a2aa5be5885387b30c906045a6edc46fa4d8186cca69b27b17b1c713dcca31",
+          "after_translation_sha256": "dd06860db9940186997634194180ffdc714e88193093531fb81e727a9b1e8999",
+          "identifier_replacements": [
+            {
+              "from": "\\oliflabeldef{inc:def::def:standard-model}",
+              "to": "\\oliflabeldef{inc:int:def:def:standard-model}",
+              "count": 1
+            }
+          ],
+          "expected_extra_identifiers": [],
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Th{Q}$",
+            "$l=f(n_0,\\dots,n_k)$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Th",
+            "\\dots"
+          ]
         }
       ],
+      "missing_tokens": [
+        "formula",
+        "derivation",
+        "derivation",
+        "derivation",
+        "derivation"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
-      "missing_commands": [],
+      "missing_commands": [
+        "\\quad",
+        "\\quad",
+        "\\delta",
+        "\\delta",
+        "\\Gn"
+      ],
       "extra_commands": [
         "\\Th",
-        "\\Proves",
+        "\\Th",
         "\\num",
         "\\oliflabeldef",
         "\\oliflabeldef",
         "\\oliflabeldef",
-        "\\oliflabeldef"
+        "\\oliflabeldef",
+        "\\defiff",
+        "\\tuple",
+        "\\land"
       ],
       "command_parity_or_audited_correction": true
     }
@@ -184,7 +361,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

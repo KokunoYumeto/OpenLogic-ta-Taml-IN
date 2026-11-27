@@ -4,17 +4,25 @@
     {
       "unit_id": "OLP-0039",
       "source_sha256": "a075f6c63879101314fb20fa493acfb38d78ff24095bb55914f2af4527e1ad3e",
-      "translation_sha256": "850ae1c53d16df56ce4f63024ade6ce779fe8aeb5e6082e91ca431955c5e8ea8",
+      "translation_sha256": "9bd639c29740295f88a1112aaa1482c8f4b695e672adada6572a4b6b1942e9b5",
       "source_bytes": 6574,
-      "translation_bytes": 15538,
+      "translation_bytes": 16777,
       "source_coverage_complete": true,
       "segments": 9,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
-      "identifier_parity": true,
-      "environment_parity": true,
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$A$"
+      ],
+      "extra_math": [
+        "$\\Nat$",
+        "$\\Nat$",
+        "$\\Nat$",
+        "$\\Nat$",
+        "$\\Nat$"
+      ],
+      "token_key_parity": false,
+      "identifier_parity": false,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -30,7 +38,8 @@
         "rrrrrrr",
         "section",
         "sfr",
-        "siz"
+        "siz",
+        "sth"
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [
@@ -67,15 +76,168 @@
           "rationale": "The immediately following cases define both complementary flips.",
           "precise_review_question": "Does the repaired instruction match both branches of the displayed definition?",
           "location_needle": "ஒவ்வொரு $1$ ஐயும் $0$ ஆகவும்"
+        },
+        {
+          "audit_id": "TA-REAUDIT-350",
+          "unit_id": "OLP-0039",
+          "segment_id": "OLP-0039-S02",
+          "kind": "alternate-diagonal-enumerations-and-function-set-reference",
+          "action": "வெற்றல்லாத கணத்தின் எண்ணிடத்தக்க தன்மைக்கு இயல் எண்களிலிருந்து மேற்கோர்த்தல் சார்பு இருப்பது சமானம். முடிவுறு பட்டியலின் இறுதி மதிப்பை மீண்டும் இடுவதன் மூலம் முடிவுறாத குறியீட்டுப் பட்டியலைப் பெறலாம்.",
+          "chosen_treatment": "வெற்றல்லாத கணத்தின் எண்ணிடத்தக்க தன்மைக்கு இயல் எண்களிலிருந்து மேற்கோர்த்தல் சார்பு இருப்பது சமானம். முடிவுறு பட்டியலின் இறுதி மதிப்பை மீண்டும் இடுவதன் மூலம் முடிவுறாத குறியீட்டுப் பட்டியலைப் பெறலாம்.",
+          "source_issue_or_choice": "Absence of a bijection from the naturals alone does not rule out finite enumerations. Show why the diagonal arguments suffice and link the footnote to the present function-set definition.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Absence of a bijection from the naturals alone does not rule out finite enumerations. Show why the diagonal arguments suffice and link the footnote to the present function-set definition.",
+          "reader_summary_ta": "வெற்றல்லாத கணத்தின் எண்ணிடத்தக்க தன்மைக்கு இயல் எண்களிலிருந்து மேற்கோர்த்தல் சார்பு இருப்பது சமானம். முடிவுறு பட்டியலின் இறுதி மதிப்பை மீண்டும் இடுவதன் மூலம் முடிவுறாத குறியீட்டுப் பட்டியலைப் பெறலாம்.",
+          "reader_label_ta": "மாற்று மூலைவிட்ட நிறுவலும் பட்டியலின் சார்பகமும்",
+          "reader_question_ta": "முடிவுறு பட்டியலின் உறுப்புகளை இயல் எண்களால் எவ்வாறு மீண்டும் குறியிடலாம்?",
+          "precise_review_question": "முடிவுறு பட்டியலின் உறுப்புகளை இயல் எண்களால் எவ்வாறு மீண்டும் குறியிடலாம்?",
+          "location_needle": "\\oliflabeldef{sth:card-arithmetic:opps:sec}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SIZE-END-REVIEW.json",
+          "source_sha256": "a075f6c63879101314fb20fa493acfb38d78ff24095bb55914f2af4527e1ad3e",
+          "before_translation_sha256": "850ae1c53d16df56ce4f63024ade6ce779fe8aeb5e6082e91ca431955c5e8ea8",
+          "after_translation_sha256": "3edd6ca235f5457fcd49e7909ca012fcb573d745700676874f8b8e8420a0acc7",
+          "expected_missing_math": [
+            "$A$"
+          ],
+          "expected_extra_math": [
+            "$\\Nat$",
+            "$\\Nat$",
+            "$\\Nat$",
+            "$\\Nat$",
+            "$\\Nat$"
+          ],
+          "expected_missing_commands": [
+            "\\emph"
+          ],
+          "expected_extra_commands": [
+            "\\Nat",
+            "\\Nat",
+            "\\Nat",
+            "\\Nat",
+            "\\Nat"
+          ],
+          "expected_missing_tokens": [
+            "nonenumerable"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "identifier_replacements": [
+            {
+              "from": "\\oliflabeldef{sfr:card-arithmetic:card-opps:sec}",
+              "to": "\\oliflabeldef{sth:card-arithmetic:opps:sec}",
+              "count": 1
+            },
+            {
+              "from": "\\olref[sfr][card-arithmetic][card-opps]{sec}",
+              "to": "\\olref[sth][card-arithmetic][opps]{sec}",
+              "count": 1
+            }
+          ],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        },
+        {
+          "audit_id": "TA-REAUDIT-517",
+          "unit_id": "OLP-0039",
+          "segment_id": "OLP-0039-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olsection{\\printtoken{S}{nonenumerable} கணங்கள்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "a075f6c63879101314fb20fa493acfb38d78ff24095bb55914f2af4527e1ad3e",
+          "before_translation_sha256": "3edd6ca235f5457fcd49e7909ca012fcb573d745700676874f8b8e8420a0acc7",
+          "after_translation_sha256": "3a416a7bdeca253663ebd2dab2ffa423a03b74ed1b7aa724407e1471411f49b5",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-897",
+          "unit_id": "OLP-0039",
+          "segment_id": "OLP-0039-S02",
+          "kind": "untranslated-numeral-suffix",
+          "action": "அடிக்குறிப்பில் பூச்சியங்களும் ஒன்றுகளும் தமிழ் இலக்கணத்தின்படி குறிக்கப்படுகின்றன.",
+          "chosen_treatment": "அடிக்குறிப்பில் பூச்சியங்களும் ஒன்றுகளும் தமிழ் இலக்கணத்தின்படி குறிக்கப்படுகின்றன.",
+          "source_issue_or_choice": "The conditional omega-sequence footnote retains the English plural s after the numeral 1. Use Tamil plural morphology for both numerals while retaining every formula.",
+          "rationale": "The conditional omega-sequence footnote retains the English plural s after the numeral 1. Use Tamil plural morphology for both numerals while retaining every formula.",
+          "reader_summary_ta": "அடிக்குறிப்பில் பூச்சியங்களும் ஒன்றுகளும் தமிழ் இலக்கணத்தின்படி குறிக்கப்படுகின்றன.",
+          "reader_label_ta": "இருமத் தொடரின் அடிக்குறிப்பு",
+          "reader_question_ta": "இருமத் தொடரில் எந்த இரு இலக்கங்கள் இடம்பெறுகின்றன?",
+          "precise_review_question": "The conditional omega-sequence footnote retains the English plural s after the numeral 1. Use Tamil plural morphology for both numerals while retaining every formula.",
+          "location_needle": "$0$ களாலும் $1$ களாலும் ஆன எல்லா $\\omega$-தொடர்களின்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/ALTERNATE-DIAGONAL-REDUCTION-NUMERALS-CORRECTION-722.json",
+          "source_sha256": "a075f6c63879101314fb20fa493acfb38d78ff24095bb55914f2af4527e1ad3e",
+          "before_translation_sha256": "3a416a7bdeca253663ebd2dab2ffa423a03b74ed1b7aa724407e1471411f49b5",
+          "after_translation_sha256": "9bd639c29740295f88a1112aaa1482c8f4b695e672adada6572a4b6b1942e9b5",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
+      "missing_tokens": [
+        "nonenumerable"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end",
+        "\\emph"
+      ],
+      "extra_commands": [
+        "\\Nat",
+        "\\Nat",
+        "\\Nat",
+        "\\Nat",
+        "\\Nat"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -83,7 +245,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

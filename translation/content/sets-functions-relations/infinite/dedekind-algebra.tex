@@ -22,7 +22,7 @@
 	\\ அதாவது, $0 \notin \ran{s}$
 	\\ அதாவது, $\forall x\ s(x) \neq 0$
 	\item வெவ்வேறு எண்களுக்கு வெவ்வேறு தொடரிகள் உள்ளன
-	\\ அதாவது, $s$ ஓர் !!a{injection}
+	\\ அதாவது, $s$ ஓர் !!{injection}
 	\\ அதாவது, $\forall x \forall y (s(x) = s(y) \lif x = y)$
 	\item\ollabel{repeatedapplication} தொடரிச் சார்பை $0$ மீது
     மீண்டும் மீண்டும் பயன்படுத்துவதன் மூலம் ஒவ்வோர் எண்ணும் பெறப்படுகிறது.
@@ -34,8 +34,8 @@
 \olref{repeatedapplication} என்ற நிபந்தனையைப் பின்வருமாறு
 கணக்கோட்பாட்டு முறையில் மறுவடிவமைத்ததே டெடெகிண்டின் முன்னேற்றம்:
 \begin{enumerate}
-	\item[3$'$.] இயல் எண்கள், தொடரிச் சார்பின் கீழ்
-	\emph{மூடப்பட்டுள்ள} மீச்சிறு கணம்;
+	\item[3$'$.] இயல் எண்களின் கணம், $0$ ஐக் கொண்டதும் தொடரிச் சார்பின் கீழ்
+	\emph{மூடப்பட்டதுமான} மீச்சிறு கணம்;
     அதாவது, அந்தக் கணத்தின் எந்த !!{element} மீதும் $s$ ஐப்
     பயன்படுத்தினால், அந்தக் கணத்தின் மற்றோர் !!{element}[acc]ப் பெறுகிறோம்.
 \end{enumerate}
@@ -43,42 +43,44 @@
 
 % SEGMENT OLP-0051-S02
 \begin{defn}\ollabel{Closure}
-	எந்தச் சார்பு $f$ க்கும், $(\forall x \in X)f(x) \in X$ என
-    இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, கணம் $X$ ஆனது
-    $f$-\emph{மூடப்பட்டது} ஆகும்.
-    இப்போது எந்த $o$ க்கும் பின்வருமாறு வரையறுக்க:
-	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{o \in X\text{ மற்றும் }X
-\text{ ஆனது $f$-மூடப்பட்டது}}$$
+$f\colon A\to A$ என்க. $X\subseteq A$ எனில்,
+$(\forall x\in X)f(x)\in X$ ஆக இருக்கும்போது, அப்போதும் அப்போது
+மட்டுமே, $X$ ஆனது $f$-\emph{மூடப்பட்டது} என்கிறோம்.
+ஒவ்வொரு $o\in A$ க்கும்
+\[
+\closureofunder{f}{o}=\bigcap\Setabs{X\in\Pow{A}}{o\in X
+\text{ மற்றும் }X\text{ ஆனது $f$-மூடப்பட்டது}}
+\]
+என வரையறுக்கிறோம்.
 \end{defn}
 
 % SEGMENT OLP-0051-S03
-எனவே $\closureofunder{f}{o}$ என்பது, $o$ ஐ ஓர் !!a{element} ஆகக்
+எனவே $\closureofunder{f}{o}$ என்பது, $o$ ஐ ஓர் !!{element} ஆகக்
 கொண்ட எல்லா $f$-மூடிய கணங்களின் வெட்டாகும்.
 அப்படியானால், உள்ளுணர்வின்படி, $\closureofunder{f}{o}$ என்பது
-$o$ ஐ ஓர் !!a{element} ஆகக் கொண்ட \emph{மீச்சிறு} $f$-மூடிய கணம்.
+$o$ ஐ ஓர் !!{element} ஆகக் கொண்ட \emph{மீச்சிறு} $f$-மூடிய கணம்.
 பின்வரும் முடிவு அந்த உள்ளுணர்வைத் துல்லியமாக்குகிறது:
 \begin{lem}\ollabel{closureproperties}
-	எந்தச் சார்பு $f$ க்கும், அதன் சார்பகமும் வீச்சகமும் ஒரே கணம்
-    $A$ ஆகவும், எந்த $o \in A$ க்கும்:
+	எந்தச் சார்பு $f\colon A\to A$ க்கும் எந்த $o\in A$ க்கும்:
 	\begin{enumerate}
 		\item\ollabel{closurehaselem} $o \in \closureofunder{f}{o}$; மேலும்
 		\item\ollabel{closureclosed} $\closureofunder{f}{o}$ ஆனது $f$-மூடப்பட்டது; மேலும்
-		\item\ollabel{closuresmallest} $X$ ஆனது $f$-மூடப்பட்டும் $o \in
-		X$ எனவும் இருந்தால், $\closureofunder{f}{o} \subseteq X$
+		\item\ollabel{closuresmallest} $X\subseteq A$ ஆனது $f$-மூடப்பட்டும் $o\in X$
+		எனவும் இருந்தால், $\closureofunder{f}{o} \subseteq X$
 	\end{enumerate}
 \end{lem}
 
 % SEGMENT OLP-0051-S04
 \begin{proof}
-$o$ ஐ ஓர் !!a{element} ஆகக் கொண்ட குறைந்தது ஒரு $f$-மூடிய கணம்
-உள்ளது என்பதை கவனிக்கவும்; அது $\ran{f}\cup \{o\}$.
+$A$ ஆனது $o$ ஐ ஓர் !!{element} ஆகக் கொண்ட $f$-மூடிய கணம்.
+எனவே வரையறையிலுள்ள உட்கணங்களின் குடும்பம் வெற்றற்றது.
 எனவே இத்தகைய கணங்கள் \emph{அனைத்தின்} வெட்டான
 $\closureofunder{f}{o}$ உள்ளது.
 இப்போது \olref{closurehaselem}--\olref{closuresmallest} ஐச்
 சரிபார்க்க வேண்டும்.
 
 \olref{closurehaselem} ஐப் பொறுத்தவரை:
-$o$ ஐ ஓர் !!a{element} ஆகக் கொண்ட கணங்களின் வெட்டாக இருப்பதால்,
+$o$ ஐ ஓர் !!{element} ஆகக் கொண்ட கணங்களின் வெட்டாக இருப்பதால்,
 $o \in \closureofunder{f}{o}$.
 
 \olref{closureclosed} ஐப் பொறுத்தவரை:
@@ -100,20 +102,21 @@ $f \colon A \to A$ என்ற ஒரு சார்பையும் ஏத�
 கொண்ட ஒரு கணம் $A$; அது பின்வருவனவற்றை நிறைவேற்றுகிறது:
 	\begin{enumerate}
 		\item \ollabel{ded:proper} $o \notin \ran{f}$
-		\item \ollabel{ded:injection} $f$ ஓர் !!a{injection}
+		\item \ollabel{ded:injection} $f$ ஓர் !!{injection}
 		\item \ollabel{ded:closure} $A = \closureofunder{f}{o}$
 	\end{enumerate}
 \end{defn}
 
 % SEGMENT OLP-0051-S06
 $A = \closureofunder{f}{o}$ என்பதால், $A$ என்பது $o$ ஐ ஓர்
-!!a{element} ஆகக் கொண்ட மீச்சிறு $f$-மூடிய கணம் என நமது முந்தைய
+!!{element} ஆகக் கொண்ட மீச்சிறு $f$-மூடிய கணம் என நமது முந்தைய
 முடிவு கூறுகிறது.
 ஒரு டெடெகிண்ட் இயற்கணிதம் டெடெகிண்ட்-முடிவுறாதது என்பது தெளிவு;
 வரையறையின் \olref{ded:proper}, \olref{ded:injection} என்ற
 கூறுகளை மட்டும் பார்க்கவும்.
-ஆனால் எந்த டெடெகிண்ட்-முடிவுறாத கணத்தையும் ஒரு டெடெகிண்ட்
-இயற்கணிதமாக மாற்றலாம் என்பது மேலும் சுவையான உண்மை.
+மேலும் சுவையான உண்மை என்னவென்றால், எந்த டெடெகிண்ட்-முடிவுறாத
+கணத்திலிருந்தும் அதன் ஓர் உட்கணத்தை அடிப்படையாகக் கொண்டு ஒரு
+டெடெகிண்ட் இயற்கணிதத்தை அமைக்கலாம்.
 
 % SEGMENT OLP-0051-S07
 \begin{thm}\ollabel{thm:DedekindInfiniteAlgebra}
@@ -128,7 +131,8 @@ $D$ டெடெகிண்ட்-முடிவுறாததாக இர�
 $o  \in D \setminus \ran{g}$ என்ற ஓர் உறுப்பும் உள்ளன.
 இப்போது $A = \closureofunder{g}{o}$ என்க;
 \olref{closureproperties} இன்படி $A$ உள்ளது, $o \in A$.
-$f = \funrestrictionto{g}{A}$ என்க.
+$A$ ஆனது $g$-மூடப்பட்டதால், $g$ இன் கட்டுப்பாடு
+$f = \funrestrictionto{g}{A}$ என்பதை $f\colon A\to A$ எனக் கொள்ளலாம்.
 $A, f, o$ ஆகியவை ஒரு டெடெகிண்ட் இயற்கணிதத்தை அமைக்கின்றன
 எனக் காட்டுவோம்.
 
@@ -142,7 +146,10 @@ $g$ என்பது $D$ மீதான ஓர் உட்செலுத்
 
 \olref{ded:closure} ஐப் பொறுத்தவரை:
 \olref{closureproperties} இன்படி $A$ ஆனது $g$-மூடப்பட்டது;
-எனவே இன்னும் வலுவாக, $A$ ஆனது $f$-மூடப்பட்டது.
+$f$ மற்றும் $g$ ஆகியவை $A$ இல் ஒத்துப்போவதால்,
+$A$ இன் எந்த உட்கணமும் $f$-மூடப்பட்டிருக்கும்போது,
+அப்போதும் அப்போது மட்டுமே, அது $g$-மூடப்பட்டிருக்கும்.
+குறிப்பாக $A$ ஆனது $f$-மூடப்பட்டது.
 ஆகவே \olref{closureproperties} இன்படி
 $\closureofunder{f}{o} \subseteq A$.
 மேலும் $\closureofunder{f}{o}$ ஆனது $f$-மூடப்பட்டது;

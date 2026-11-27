@@ -16,7 +16,7 @@
 \begin{enumerate}
   \tagitem{prvFalse}{!!{falsity}க்கான கூற்று மாறிலி~$\lfalse$.}{}
   \tagitem{prvTrue}{!!{truth}க்கான கூற்று மாறிலி~$\ltrue$.}{}
-  \item !!{propositional variable}s இன் ஓர் !!{denumerable}s கணம்: $\Obj
+  \item !!{propositional variable}s இன் ஓர் !!{denumerable} கணம்: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item முன்மொழிவு இணைப்பிகள்: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (மறுப்பு)}{}%
@@ -74,8 +74,8 @@
   \begin{enumerate}
   \item $T$ என்பது காலப் புள்ளிகளாகப் பொருள்கொள்ளப்படும் காலியல்லாத கணம்.
   \item $\prec$ என்பது $T$ மீதான ஓர் ஈருறுப்புத் தொடர்பு.
-  \item ஒவ்வொரு !!{propositional variable}~$p$ க்கும் காலப் புள்ளிகளின்
-    ஒரு கணம் $V(p)$ ஐ மதிப்பளிக்கும் சார்பு $V$.
+  \item $V$ என்பது ஒவ்வொரு !!{propositional variable}~$p$ க்கும்
+    காலப் புள்ளிகளின் ஒரு கணம் $V(p)$ ஐ ஒதுக்கும் சார்பு.
   \end{enumerate}
   $t \prec t'$ ஆகும்போது, $t$ ஆனது~$t'$ ஐ \emph{முந்துகிறது} என்கிறோம்.
   $t \in V(p)$ ஆகும்போது, $p$ ஆனது~$t$ இல் \emph{மெய்} என்கிறோம்.
@@ -102,36 +102,38 @@
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[t]$ ஒருபோதும் மெய்யன்று}.}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[t]$ எப்போதும் மெய்}.}{}
-  \item $\mSat{M}{p}[t]$ எனில், எனில் மட்டுமே, $t \in V(p)$
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[t]$ எனில்,
-    எனில் மட்டுமே, $\mSat/{M}{!B}[t]$}.}{}
-  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[t]$ எனில்,
-    எனில் மட்டுமே, $\mSat{M}{!B}[t]$ மற்றும் $\mSat{M}{!C}[t]$}.}{}
-  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[t]$ எனில்,
-    எனில் மட்டுமே, $\mSat{M}{!B}[t]$ அல்லது $\mSat{M}{!C}[t]$} (அல்லது இரண்டும்).}{}
-  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[t]$ எனில்,
-    எனில் மட்டுமே, $\mSat/{M}{!B}[t]$ அல்லது $\mSat{M}{!C}[t]$}.}{}
-  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[t]$ எனில்,
-    எனில் மட்டுமே, $\mSat{M}{!B}[t]$, $\mSat{M}{!C}[t]$ இரண்டும் ஆகும்,
-    அல்லது $\mSat{M}{!B}[t]$ உம் $\mSat{M}{!C}[t]$ உம் இரண்டுமே ஆகாது}.}{}
+  \item $\mSat{M}{p}[t]$ அப்போதும் அப்போது மட்டுமே $t \in V(p)$
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
+    $\mSat/{M}{!B}[t]$}.}{}
+  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
+    $\mSat{M}{!B}[t]$ மற்றும் $\mSat{M}{!C}[t]$}.}{}
+  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
+    $\mSat{M}{!B}[t]$ அல்லது $\mSat{M}{!C}[t]$} (அல்லது இரண்டும்).}{}
+  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
+    $\mSat/{M}{!B}[t]$ அல்லது $\mSat{M}{!C}[t]$}.}{}
+  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
+    பின்வரும் இரு நிலைகளில் ஒன்று அமையும்.
+    $\mSat{M}{!B}[t]$, $\mSat{M}{!C}[t]$ ஆகிய இரண்டும் மெய், அல்லது
+    $\mSat{M}{!B}[t]$, $\mSat{M}{!C}[t]$ ஆகிய இரண்டுமே பொய்}.}{}
   \item\ollabel{defn:sub:mmodels-p}
-    \indcase{!A}{\Ptemp  !B}{$\mSat{M}{\indfrm}[t]$ எனில், எனில் மட்டுமே,
+    \indcase{!A}{\Ptemp  !B}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
     $t' \prec t$ ஆகும் ஏதோவொரு $t' \in T$ க்கு $\mSat{M}{!B}[t']$}
 \item\ollabel{defn:sub:mmodels-h}
-    \indcase{!A}{\Htemp  !B}{$\mSat{M}{\indfrm}[t]$ எனில், எனில் மட்டுமே,
+    \indcase{!A}{\Htemp  !B}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
     $t' \prec t$ ஆகும் ஒவ்வொரு $t' \in T$ க்கும் $\mSat{M}{!B}[t']$}
    \item\ollabel{defn:sub:mmodels-f}
-    \indcase{!A}{\Ftemp  !B}{$\mSat{M}{\indfrm}[t]$ எனில், எனில் மட்டுமே,
+    \indcase{!A}{\Ftemp  !B}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
     $t \prec t'$ ஆகும் ஏதோவொரு $t' \in T$ க்கு $\mSat{M}{!B}[t']$}
 \item\ollabel{defn:sub:mmodels-g}
-    \indcase{!A}{\Gtemp  !B}{$\mSat{M}{\indfrm}[t]$ எனில், எனில் மட்டுமே,
+    \indcase{!A}{\Gtemp  !B}{$\mSat{M}{\indfrm}[t]$ அப்போதும் அப்போது மட்டுமே
     $t \prec t'$ ஆகும் ஒவ்வொரு $t' \in T$ க்கும் $\mSat{M}{!B}[t']$}
   \end{enumerate}
 \end{defn}
 
+% SOURCE CORRECTION TA-REAUDIT-233: give the two dual expansions explicitly.
 பொருண்மையியலை அடிப்படையாகக் கொண்டு, $\Ptemp$,~$\Htemp$ ஆகிய செயற்குறிகள்
 ஒன்றுக்கொன்று இருமங்கள் என்பதையும், $\Ftemp$, $\Gtemp$ ஆகியவையும் அவ்வாறே
-என்பதையும் காணலாம். அதனால் $\Htemp  !A$ ஐ $\lnot \Ptemp \lnot !A$ என
-வரையறுக்கலாம்; $\Gtemp$,~$\Ftemp$ ஆகியவற்றுக்கும் இதேபோலச் செய்யலாம்.
+என்பதையும் காணலாம். அதனால் $\Htemp !A$ ஐ $\lnot \Ptemp \lnot !A$ என்றும்
+$\Gtemp !A$ ஐ $\lnot \Ftemp \lnot !A$ என்றும் வரையறுக்கலாம்.
 
 \end{document}

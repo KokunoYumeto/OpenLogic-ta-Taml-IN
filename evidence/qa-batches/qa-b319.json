@@ -4,14 +4,18 @@
     {
       "unit_id": "OLP-0659",
       "source_sha256": "d8400228f30064f5458fd30c09d10772bbc2ff3d7cea23e28c93664a6e3a6a83",
-      "translation_sha256": "68f5d42bc727aa8d3ff84080667843753cc51164b8f299a117eafb86594502f3",
+      "translation_sha256": "1306e6670df6614190f5fc2bce64a38e47b34c3a7cd29838dce576c6d70ed34d",
       "source_bytes": 5261,
-      "translation_bytes": 13527,
+      "translation_bytes": 13554,
       "source_coverage_complete": true,
       "segments": 6,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\[\\Axiom$\\Gamma\\fCenter\\Delta,!A$\\Axiom$!A,\\Gamma\\fCenter\\Delta$\\RightLabel{\\Cut}\\BinaryInf$\\Gamma\\fCenter\\Delta$\\DisplayProof\\]"
+      ],
+      "extra_math": [
+        "\\[\\Axiom$\\Gamma\\fCenter\\Delta,!A$\\Axiom$!A,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma\\fCenter\\Delta$\\DisplayProof\\]"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -24,17 +28,82 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-058",
+          "unit_id": "OLP-0659",
+          "kind": "translation-structural-rule-term-consistency",
+          "action": "Use தளர்த்தல் and சுருக்கல்.",
+          "source_issue_or_choice": "Introduction uses different weakening/contraction names.",
+          "chosen_treatment": "Use தளர்த்தல் and சுருக்கல்.",
+          "alternatives_considered": "Retain the false, abbreviated or inconsistent presentation.",
+          "rationale": "This follows the exact displayed structural-rule definitions.",
+          "precise_review_question": "Do the repaired side conditions and displayed contexts support the stated conclusion?",
+          "location_needle": "TA-REAUDIT-058",
+          "segment_id": "OLP-0659-S06",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/INTERPOLATION-MIDSEQUENT-REVIEW.md",
+          "reader_summary_ta": "தளர்த்தல், சுருக்கல் என்ற பதிப்பின் விதிப் பெயர்கள் பயன்படுத்தப்படுகின்றன."
+        },
+        {
+          "audit_id": "TA-REAUDIT-752",
+          "unit_id": "OLP-0659",
+          "segment_id": "OLP-0659-S06",
+          "kind": "source-mathematical-proof",
+          "action": "இரு முன்கோள்களிலும் ஒரே சூழல் வருவதால், இவ்விதி சூழலைப் பகிரும் வெட்டாகக் குறிக்கப்படுகிறது.",
+          "chosen_treatment": "இரு முன்கோள்களிலும் ஒரே சூழல் வருவதால், இவ்விதி சூழலைப் பகிரும் வெட்டாகக் குறிக்கப்படுகிறது.",
+          "source_issue_or_choice": "The displayed rule has the same antecedent and succedent contexts in both premises and keeps one copy of each in the conclusion. The diagram must therefore carry the context-sharing cut label, not the ordinary cut label that appears on both diagrams in the frozen source.",
+          "rationale": "The displayed rule has the same antecedent and succedent contexts in both premises and keeps one copy of each in the conclusion. The diagram must therefore carry the context-sharing cut label, not the ordinary cut label that appears on both diagrams in the frozen source.",
+          "reader_summary_ta": "இரு முன்கோள்களிலும் ஒரே சூழல் வருவதால், இவ்விதி சூழலைப் பகிரும் வெட்டாகக் குறிக்கப்படுகிறது.",
+          "reader_label_ta": "சூழலைப் பகிரும் வெட்டின் விதிக் குறி",
+          "reader_question_ta": "முடிவில் சூழல் ஒரு முறை மட்டும் வருவது எந்த வெட்டு விதியைக் காட்டுகிறது?",
+          "precise_review_question": "The displayed rule has the same antecedent and succedent contexts in both premises and keeps one copy of each in the conclusion. The diagram must therefore carry the context-sharing cut label, not the ordinary cut label that appears on both diagrams in the frozen source.",
+          "location_needle": "\\RightLabel{\\CutCS}",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/BETH-AND-CONTEXT-SHARING-CORRECTION-722.json",
+          "source_sha256": "d8400228f30064f5458fd30c09d10772bbc2ff3d7cea23e28c93664a6e3a6a83",
+          "before_translation_sha256": "9608115ce5c7dcf6d53751c104309dcde56e1e604c910b626f6eff8e8bc26b99",
+          "after_translation_sha256": "1306e6670df6614190f5fc2bce64a38e47b34c3a7cd29838dce576c6d70ed34d",
+          "expected_missing_math": [
+            "\\[\\Axiom$\\Gamma\\fCenter\\Delta,!A$\\Axiom$!A,\\Gamma\\fCenter\\Delta$\\RightLabel{\\Cut}\\BinaryInf$\\Gamma\\fCenter\\Delta$\\DisplayProof\\]"
+          ],
+          "expected_extra_math": [
+            "\\[\\Axiom$\\Gamma\\fCenter\\Delta,!A$\\Axiom$!A,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma\\fCenter\\Delta$\\DisplayProof\\]"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [
+            "\\Cut"
+          ],
+          "expected_extra_commands": [
+            "\\CutCS"
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Cut"
+      ],
+      "extra_commands": [
+        "\\CutCS"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -42,7 +111,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

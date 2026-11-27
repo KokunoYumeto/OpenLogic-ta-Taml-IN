@@ -11,13 +11,12 @@
 
 \olsection{மெய்மைத் துணைத்தேற்றம்}
 
-நியம மாதிரியில் நிறைவுறுதல் என்பதையும் பகாக் கணம்~$\Delta$ வின்
-!!{element}s ஆக உள்ள !!{formula}s எவை என்பதையும் பின்வரும் துணைத்தேற்றம்
-இணைக்கிறது.
+நியம மாதிரியின் உலகம்~$\sigma$ வில் நிறைவுறுதல் என்பதையும் அந்த
+உலகத்துக்குரிய பகாக் கணம்~$\Delta(\sigma)$ வின் !!{element}s ஆக உள்ள
+!!{formula}s எவை என்பதையும் பின்வரும் துணைத்தேற்றம் இணைக்கிறது.
 
 \begin{lem}\ollabel{lem:truth}
-  $\Delta$ பகாவானது எனில், $\mSat{M(\Delta)}{!A}[\sigma]$ எனில், எனில்
-  மட்டுமே, $\Delta(\sigma) \Proves !A$.
+  $\Delta$ பகாவானது எனில், $\mSat{M(\Delta)}{!A}[\sigma]$ அப்போதும் அப்போது மட்டுமே $\Delta(\sigma) \Proves !A$.
 \end{lem}
 
 \begin{proof}
@@ -26,35 +25,51 @@
     \item \indcase{!A}{\lfalse}{$\Delta(\sigma)$ பகாவானதால் அது
       முரணற்றது; ஆகவே $\Delta(\sigma) \Proves/ \indfrm$.
       வரையறையின்படி $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
-    \item \indcase{!A}{p}{$\mSat{{}}{}$ இன் வரையறையின்படி,
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$ எனில், எனில் மட்டுமே,
-      $\sigma \in V(p)$; அதாவது $\Delta(\sigma) \Proves \indfrm$.}
-    \item \indcase!{!A}{\lnot !B}{மறுப்பு நிபந்தனைவாக்கத்தால்
-      வரையறுக்கப்பட்ட சுருக்கம் என்பதால், இந்நேர்வு கீழுள்ள
-      நிபந்தனைவாக்க நேர்விலிருந்தும் பொருத்தமின்மை நேர்விலிருந்தும்
-      பின்தொடர்கிறது.}
+    \item \indcase{!A}{p}{மதிப்பளிப்பின் வரையறையின்படி,
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$ அப்போதும் அப்போது மட்டுமே
+      $\sigma\in V(p)$. இதன் பொருள் $p\in\Delta(\sigma)$. எடுகோள்
+      விதியாலும் பகாக் கணத்தின் வருவித்தல் மூடலாலும், இது
+      $\Delta(\sigma)\Proves\indfrm$ என்பதற்குச் சமம்.}
+    \item \indcase!{!A}{\lnot !B}{
+      $\Delta(\sigma)\Proves\lnot !B$ எனக் கொள்க. $R\sigma\tau$ ஆகும்
+      ஒவ்வொரு $\tau$ க்கும், $\Delta(\tau)$ இலிருந்தும் அந்த மறுப்பு
+      வருவிக்கப்படும். $\Delta(\tau)\Proves !B$ எனில், \MP{} மூலம்
+      $\Delta(\tau)\Proves\lfalse$. இது $\Delta(\tau)$ இன்
+      முரணின்மைக்கு முரண். தொகுமுறை எடுகோளின்படி, அத்தகைய எந்த
+      $\tau$ விலும் $!B$ மெய்யன்று. எனவே $\sigma$ வில் $\lnot !B$ மெய்.
+
+      மாறாக, $\Delta(\sigma)\Proves/\lnot !B$ எனக் கொள்க.
+      \olref[lin]{lem:axiomatic-deduction} இன்படி,
+      $\Delta(\sigma)\cup\{!B\}\Proves/\lfalse$.
+      $(!B,\lfalse)$ என்ற சோடிக்கான சுட்டெண் $n$ எனில்,
+      $\Delta(\sigma.n)$ இல் $!B$ உள்ளது. தொகுமுறை எடுகோளின்படி,
+      $\sigma.n$ இல் $!B$ மெய். $R\sigma(\sigma.n)$ என்பதால்,
+      $\sigma$ வில் $\lnot !B$ மெய்யன்று.}
       % SOURCE CORRECTION TA-IL-014: supply the omitted negation case.
     \item \indcase{!A}{!B \land
-      !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ எனில், எனில் மட்டுமே,
+      !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ அப்போதும் அப்போது மட்டுமே
       $\mSat{M(\Delta)}{!B}[\sigma]$ மற்றும்
       $\mSat{M(\Delta)}{!C}[\sigma]$. தொகுமுறை எடுகோளின்படி,
-      $\mSat{M(\Delta)}{!B}[\sigma]$ எனில், எனில் மட்டுமே,
+      $\mSat{M(\Delta)}{!B}[\sigma]$ அப்போதும் அப்போது மட்டுமே
       $\Delta(\sigma) \Proves !B$; $!C$ க்கும் இதேபோல். ஆனால்
       $\Delta(\sigma) \Proves !B$ மற்றும் $\Delta(\sigma) \Proves !C$
-      எனில், எனில் மட்டுமே, $\Delta(\sigma) \Proves \indfrm$.}
+      ஆகிய இரண்டும் பொருந்தும்போது, அப்போதும் அப்போது மட்டுமே,
+      $\Delta(\sigma) \Proves \indfrm$ பொருந்தும்.}
     \item \indcase{!A}{!B \lor
-      !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ எனில், எனில் மட்டுமே,
+      !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ அப்போதும் அப்போது மட்டுமே
       $\mSat{M(\Delta)}{!B}[\sigma]$ அல்லது
       $\mSat{M(\Delta)}{!C}[\sigma]$. தொகுமுறை எடுகோளின்படி, இது
       $\Delta(\sigma) \Proves !B$ அல்லது
-      $\Delta(\sigma) \Proves !C$ எனில், எனில் மட்டுமே, மெய்யாகும்.
-      இதுவும் $\Delta(\sigma) \Proves \indfrm$ எனில், எனில் மட்டுமே,
-      மெய்யாகும் என்று காட்ட வேண்டும். இடமிருந்து வலத் திசை தெளிவானது.
+      $\Delta(\sigma) \Proves !C$ என்ற நிபந்தனை பொருந்தும்போது,
+      அப்போதும் அப்போது மட்டுமே, மெய்யாகும்.
+      $\Delta(\sigma) \Proves \indfrm$ பொருந்தும்போது, அப்போதும் அப்போது
+      மட்டுமே, இதுவும் மெய்யாகும் என்று காட்ட வேண்டும். இடமிருந்து வலத் திசை தெளிவானது.
       வலமிருந்து இடத் திசை $\Delta(\sigma)$ பகாவானது என்பதால்
       பின்தொடர்கிறது.}
     \item \indcase{!A}{!B \lif !C}{முதலில், இடமிருந்து வலத் திசையின்
       மறுதலையை நிறுவுவோம். $\Delta(\sigma) \Proves/ !B \lif !C$ எனக்
-      கொள்க. அப்போது $\Delta(\sigma) \cup \{!B\} \Proves/ !C$ உம் மெய்.
+      கொள்க. \olref[lin]{lem:axiomatic-deduction} இன்படி,
+      $\Delta(\sigma) \cup \{!B\} \Proves/ !C$.
       ஏதோவொரு~$n$ க்கு $\tuple{!B, !C}$ ஆனது
       $\tuple{!B_n, !C_n}$ என்பதால், $\Delta(\sigma.n) =
       (\Delta(\sigma) \cup \{!B\})^*$; மேலும்
@@ -66,7 +81,8 @@
 
       இப்போது $\Delta(\sigma) \Proves !B \lif !C$ எனக் கொண்டு,
       $R\sigma\sigma'$ என்க. $\Delta(\sigma) \subseteq
-      \Delta(\sigma')$ என்பதால், $\Delta(\sigma') \Proves !B$ எனில்
+      \Delta(\sigma')$ என்பதால், $\Delta(\sigma') \Proves !B \lif !C$.
+      $\Delta(\sigma') \Proves !B$ எனில், \MP{} மூலம்
       $\Delta(\sigma') \Proves !C$. வேறு சொற்களில்,
       $R\sigma\sigma'$ ஆகும் ஒவ்வொரு~$\sigma'$ க்கும்
       $\Delta(\sigma') \Proves/ !B$ அல்லது

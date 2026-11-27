@@ -4,13 +4,16 @@
     {
       "unit_id": "OLP-0701",
       "source_sha256": "08233bea6d0d9dedcf1d7ed436524c5d36d87a89ba9ea28226f2caefe8c08023",
-      "translation_sha256": "92c9bb44523b6bc9ea5d17310bc2eee9c8cda95b15ebf0a4d9fb39ec0bdf6073",
+      "translation_sha256": "de88c4244044211bfeee00906a55527c623c4b6a6dc72770c8a2b50d620ee692",
       "source_bytes": 15397,
-      "translation_bytes": 25589,
+      "translation_bytes": 33181,
       "source_coverage_complete": true,
       "segments": 18,
       "math_multiset_parity": false,
       "missing_math": [
+        "$\\Proves_nS$",
+        "$\\Proves[n]S_i$",
+        "$\\Delta$",
         "$!A\\land!B,\\Gamma'\\Sequent\\Delta,!C$",
         "$!A\\land!B,\\Gamma',!D\\Sequent\\Delta$",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1$}\\Deduce$\\Gamma\\fCenter\\Delta,\\lforall[x][!B(x)],!B(a)$\\RightLabel{\\RightR{\\lexists}}\\UnaryInf$\\Gamma\\fCenter\\Delta,\\lforall[x][!B(x)],\\lforall[x][!B(x)]$\\DisplayProof\\]",
@@ -18,8 +21,21 @@
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$\\Gamma\\fCenter\\Delta,\\lexists[x][!B(x)],!B$\\RightLabel{\\RightR{\\lexists}}\\UnaryInf$\\Gamma\\fCenter\\Delta,\\lexists[x][!B(x)]$\\DisplayProof\\]"
       ],
       "extra_math": [
+        "$\\Proves[h]S$",
+        "$\\Proves[h]S_i$",
         "$!A,!B,\\Gamma'\\Sequent\\Delta,!C$",
         "$!A,!B,\\Gamma',!D\\Sequent\\Delta$",
+        "$c$",
+        "$c$",
+        "$c$",
+        "$c$",
+        "$c$",
+        "$c$",
+        "$d$",
+        "$d$",
+        "$d$",
+        "$!A(c)$",
+        "$!A(d)$",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1$}\\Deduce$\\Gamma\\fCenter\\Delta,\\lforall[x][!B(x)],!B(a)$\\RightLabel{\\RightR{\\lforall}}\\UnaryInf$\\Gamma\\fCenter\\Delta,\\lforall[x][!B(x)],\\lforall[x][!B(x)]$\\DisplayProof\\]",
         "$\\Gamma\\Sequent\\Delta,\\lexists[x][!B(x)],!B(t)$",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$\\Gamma\\fCenter\\Delta,\\lexists[x][!B(x)],!B(t)$\\RightLabel{\\RightR{\\lexists}}\\UnaryInf$\\Gamma\\fCenter\\Delta,\\lexists[x][!B(x)]$\\DisplayProof\\]"
@@ -74,22 +90,179 @@
           "rationale": "The immediately adjacent proof tree already derives the A,B-context premises. The G3c rule table gives RightR forall for a universal conclusion, and RightR exists requires the same instantiated witness B(t) in its premise. Removing (t) changes the formula and breaks that inference.",
           "precise_review_question": "Do the three bounded repairs make the induction outputs and quantifier rule applications match the unchanged G3c rule table while retaining all remaining proof judgments?",
           "location_needle": "\\RightLabel{\\RightR{\\lforall}}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-110",
+          "unit_id": "OLP-0701",
+          "segment_id": "OLP-0701-S01",
+          "kind": "inversion-height-and-eigenparameter-scope",
+          "action": "Separate height h from premise arity n; cover false-left bases, scope the inversion claim, and freshen internal eigenparameters before both substitutions. Correct consistent Tamil proof terminology.",
+          "source_issue_or_choice": "Separate height h from premise arity n; cover false-left bases, scope the inversion claim, and freshen internal eigenparameters before both substitutions. Correct consistent Tamil proof terminology.",
+          "chosen_treatment": "Separate height h from premise arity n; cover false-left bases, scope the inversion claim, and freshen internal eigenparameters before both substitutions. Correct consistent Tamil proof terminology.",
+          "alternatives_considered": "Retain overloaded height notation, incorrect G1c label, necessity overclaim, insufficient substitution freshness and exact dirty-count decrement.",
+          "rationale": "Full source/target and actual rule/grammar comparison establish these precise repairs. Valid historical formal corrections remain.",
+          "precise_review_question": "Do the displayed system, height bounds, closure conditions and freshening scopes establish exactly the stated bounded claim?",
+          "location_needle": "TA-REAUDIT-110",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "உயர வரம்பு h முன்கோள் எண்ணிக்கை n இலிருந்து பிரிக்கப்பட்டது; அபத்த தொடக்க நேர்வுகள், மீளாக்க வரம்பு, உள் தனிமாறிப் பெயர்மாற்றம் ஆகியவை தெளிவாக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-INVERSION-REVIEW.md",
+          "normalized_math_replacements": [
+            {
+              "from": "$\\Proves_nS$",
+              "to": "$\\Proves_hS$",
+              "count": 1
+            },
+            {
+              "from": "$\\Proves[n]S_i$",
+              "to": "$\\Proves[h]S_i$",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-767",
+          "unit_id": "OLP-0701",
+          "segment_id": "OLP-0701-S01",
+          "kind": "source-mathematical-proof",
+          "action": "முடிவுக்கும் முன்கோள்களுக்கும் ஒரே உயர வரம்புக் குறியீடு பயன்படுத்தப்படுகிறது.",
+          "chosen_treatment": "முடிவுக்கும் முன்கோள்களுக்கும் ஒரே உயர வரம்புக் குறியீடு பயன்படுத்தப்படுகிறது.",
+          "source_issue_or_choice": "Use the declared optional argument for the conclusion height bound, as for the premises. Retain both inversion and contraction cases and link the universal-quantifier induction explicitly to the regular-proof substitution convention.",
+          "rationale": "Use the declared optional argument for the conclusion height bound, as for the premises. Retain both inversion and contraction cases and link the universal-quantifier induction explicitly to the regular-proof substitution convention.",
+          "reader_summary_ta": "முடிவுக்கும் முன்கோள்களுக்கும் ஒரே உயர வரம்புக் குறியீடு பயன்படுத்தப்படுகிறது.",
+          "reader_label_ta": "முடிவுக்கும் முன்கோள்களுக்கும் ஒரே உயர வரம்புக் குறியீடு பயன்படுத்தப்படுகிறது",
+          "reader_question_ta": "முடிவின் உயர வரம்பும் முன்கோள்களின் வரம்பும் ஒரே குறியீட்டில் உள்ளனவா?",
+          "precise_review_question": "Use the declared optional argument for the conclusion height bound, as for the premises. Retain both inversion and contraction cases and link the universal-quantifier induction explicitly to the regular-proof substitution convention.",
+          "location_needle": "எந்த உயர வரம்பிற்கும் $\\Proves[h] S$ என்றால்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SEQUENT-INTRODUCTION-AND-INVERSION-CORRECTION-722.json",
+          "source_sha256": "08233bea6d0d9dedcf1d7ed436524c5d36d87a89ba9ea28226f2caefe8c08023",
+          "before_translation_sha256": "6ff4b0369703edeb718295e0aa9acaf535a92e0697b581cebf8ad81a3ddf8c2b",
+          "after_translation_sha256": "61360646b7b79b0674508542451d212c1a77ca01cdab271efa487d07bf670507",
+          "expected_missing_math": [
+            "$\\Proves_hS$"
+          ],
+          "expected_extra_math": [
+            "$\\Proves[h]S$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-775",
+          "unit_id": "OLP-0701",
+          "segment_id": "OLP-0701-S09",
+          "kind": "source-mathematical-proof",
+          "action": "கூற்றிணைப்பு விதிகளின் மீளாக்கத்திற்கு ஒரே உயரத் தொகுத்தறிதல் வாதம் பொருந்துகிறது. அளவையடை மீளாக்கத்தில் முதலில் நிறுவல் முழுவதிலும் வராத மாறிலியைத் தேர்ந்து, பின் ஒழுங்கான பதிலீட்டால் வேண்டிய மாறிலியைப் பெறுகிறோம்.",
+          "chosen_treatment": "கூற்றிணைப்பு விதிகளின் மீளாக்கத்திற்கு ஒரே உயரத் தொகுத்தறிதல் வாதம் பொருந்துகிறது. அளவையடை மீளாக்கத்தில் முதலில் நிறுவல் முழுவதிலும் வராத மாறிலியைத் தேர்ந்து, பின் ஒழுங்கான பதிலீட்டால் வேண்டிய மாறிலியைப் பெறுகிறோம்.",
+          "source_issue_or_choice": "Complete the propositional inversion proof with a uniform argument for the eight rule shapes. For the contextual universal-right induction, choose a parameter absent from the whole input derivation and its rule parameters. Freshness in the conclusion alone does not imply freshness in premises of intervening quantifier rules. After inversion, rename internal eigenconstants away from both names and apply regular substitution to obtain any constant fresh for the original end sequent. Leave the stated existential-left exercise in place.",
+          "rationale": "Complete the propositional inversion proof with a uniform argument for the eight rule shapes. For the contextual universal-right induction, choose a parameter absent from the whole input derivation and its rule parameters. Freshness in the conclusion alone does not imply freshness in premises of intervening quantifier rules. After inversion, rename internal eigenconstants away from both names and apply regular substitution to obtain any constant fresh for the original end sequent. Leave the stated existential-left exercise in place.",
+          "reader_summary_ta": "கூற்றிணைப்பு விதிகளின் மீளாக்கத்திற்கு ஒரே உயரத் தொகுத்தறிதல் வாதம் பொருந்துகிறது. அளவையடை மீளாக்கத்தில் முதலில் நிறுவல் முழுவதிலும் வராத மாறிலியைத் தேர்ந்து, பின் ஒழுங்கான பதிலீட்டால் வேண்டிய மாறிலியைப் பெறுகிறோம்.",
+          "reader_label_ta": "மீளாக்கமும் புதிய மாறிலியும்",
+          "reader_question_ta": "அளவையடை மீளாக்கத்தின் தொகுத்தறிதல் படியில் புதிய மாறிலியை எங்கிருந்து தேர்ந்தெடுக்கிறோம்?",
+          "precise_review_question": "Complete the propositional inversion proof with a uniform argument for the eight rule shapes. For the contextual universal-right induction, choose a parameter absent from the whole input derivation and its rule parameters. Freshness in the conclusion alone does not imply freshness in premises of intervening quantifier rules. After inversion, rename internal eigenconstants away from both names and apply regular substitution to obtain any constant fresh for the original end sequent. Leave the stated existential-left exercise in place.",
+          "location_needle": "அதன் எந்த விதி அளவுருவிலும் வராத",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/INVERSION-FRESHNESS-AND-RULE-COVERAGE-CORRECTION-722.json",
+          "source_sha256": "08233bea6d0d9dedcf1d7ed436524c5d36d87a89ba9ea28226f2caefe8c08023",
+          "before_translation_sha256": "61360646b7b79b0674508542451d212c1a77ca01cdab271efa487d07bf670507",
+          "after_translation_sha256": "4a327122face2d198737ec160dd080146277ced21b59399ef6e683730125eb3f",
+          "expected_missing_math": [
+            "$\\Delta$"
+          ],
+          "expected_extra_math": [
+            "$c$",
+            "$c$",
+            "$c$",
+            "$c$",
+            "$c$",
+            "$c$",
+            "$d$",
+            "$d$",
+            "$d$",
+            "$!A(c)$",
+            "$!A(d)$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [
+            "\\Delta"
+          ],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-777",
+          "unit_id": "OLP-0701",
+          "segment_id": "OLP-0701-S02",
+          "kind": "reader-layout-correction",
+          "action": "துணைத்தேற்றத்தின் தொடக்கமும் அதற்கான இணைப்பின் இலக்கும் ஒரே பக்கத்தில் அமைய வேண்டும்.",
+          "chosen_treatment": "துணைத்தேற்றத்தின் தொடக்கமும் அதற்கான இணைப்பின் இலக்கும் ஒரே பக்கத்தில் அமைய வேண்டும்.",
+          "source_issue_or_choice": "In the combined PDF built from archive d3533a3d, the labelled ntheorem counter is anchored at the foot of page 1098 while Lemma 73.19 starts on 1099. Eight verified internal references use that premature anchor. Reserve four lines before opening this lemma, using the reader's existing memoir needspace pattern so the label and heading can move together.",
+          "rationale": "In the combined PDF built from archive d3533a3d, the labelled ntheorem counter is anchored at the foot of page 1098 while Lemma 73.19 starts on 1099. Eight verified internal references use that premature anchor. Reserve four lines before opening this lemma, using the reader's existing memoir needspace pattern so the label and heading can move together.",
+          "reader_summary_ta": "துணைத்தேற்றத்தின் தொடக்கமும் அதற்கான இணைப்பின் இலக்கும் ஒரே பக்கத்தில் அமைய வேண்டும்.",
+          "reader_label_ta": "மீளாக்கத் துணைத்தேற்றத்தின் இணைப்பு",
+          "reader_question_ta": "துணைத்தேற்றத்துக்கான இணைப்பு அதன் தலைப்பு உள்ள பக்கத்திற்குச் செல்கிறதா?",
+          "precise_review_question": "In the combined PDF built from archive d3533a3d, the labelled ntheorem counter is anchored at the foot of page 1098 while Lemma 73.19 starts on 1099. Eight verified internal references use that premature anchor. Reserve four lines before opening this lemma, using the reader's existing memoir needspace pattern so the label and heading can move together.",
+          "location_needle": "\\begin{lem}\\ollabel{lem:G3c-invert}",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/INVERSION-LEMMA-PAGE-ANCHOR-CORRECTION-722.json",
+          "source_sha256": "08233bea6d0d9dedcf1d7ed436524c5d36d87a89ba9ea28226f2caefe8c08023",
+          "before_translation_sha256": "4a327122face2d198737ec160dd080146277ced21b59399ef6e683730125eb3f",
+          "after_translation_sha256": "de88c4244044211bfeee00906a55527c623c4b6a6dc72770c8a2b50d620ee692",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\needspace",
+            "\\baselineskip"
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
         "\\land",
         "\\land",
+        "\\Delta",
         "\\lexists"
       ],
       "extra_commands": [
+        "\\needspace",
+        "\\baselineskip",
         "\\lforall"
       ],
       "command_parity_or_audited_correction": true
@@ -99,7 +272,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -83,7 +83,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -102,7 +102,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -123,7 +123,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -145,7 +145,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -175,8 +175,8 @@ $\lor$ குறியும் $\lnot$ குறியும். இங்க�
 \end{prooftree}
 இப்போது \LeftR{\land}, \LeftR{\lor} ஆகியவற்றில் எதைப் பார்ப்பது என்ற தேர்வு
 உள்ளது. \LeftR{\land} விதியைப் பயன்படுத்தினால் என்ன நிகழ்கிறது என்று
-பார்ப்போம்: $!A, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்தோ
-$!B, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்தோ தொடங்கலாம்.
+பார்ப்போம்: $!A, \lnot !A \lor \lnot !B \Sequent \quad$ தொடரணியிலிருந்தோ
+$!B, \lnot !A \lor \lnot !B \Sequent \quad$ தொடரணியிலிருந்தோ தொடங்கலாம்.
 இந்த !!{derivation} $!A$, $!B$ ஆகியவற்றைப் பொறுத்தவரை சமச்சீராக இருப்பதால்,
 முந்தையதைத் தேர்ந்தெடுப்போம்:
 \begin{prooftree}
@@ -206,9 +206,10 @@ $!B, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
-வலது கிளையின் உச்சியை மேலும் குறைக்க இயலாது; கட்டமைப்பு அனுமானங்கள் வழியாகவும்
-அதை ஒரு தொடக்கத் தொடரணியாக மாற்ற இயலாது. ஆகவே இது சரியான பாதையல்ல. எனவே
-மேலே \LeftR{\land} விதியைப் பயன்படுத்தியது பிழை. அதற்கு முந்தைய நிலைக்குத்
+வலது கிளையின் உச்சியில் $!A \Sequent !B$ உள்ளது. $!A$ மெய்யாகவும்
+$!B$ பொய்யாகவும் இருக்கக்கூடும் என்பதால், இந்தத் தொடரணி பொதுவாகச்
+செல்லுபடியாகாது. ஆகவே மேலே எடுத்த \LeftR{\land} தேர்வைக் கொண்டு
+பொதுவான வடிவத்துக்கு நிறுவலை நிறைவுசெய்ய முடியாது. அதற்கு முந்தைய நிலைக்குத்
 திரும்பி, அதற்கு மாற்றாக \LeftR{\lor} விதியைச் செயல்படுத்தினால் கிடைப்பது:
 \begin{prooftree}
 \AxiomC{}
@@ -269,9 +270,9 @@ $!B, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்
 \UnaryInf$ \fCenter !A \lor \lnot !A$
 \end{prooftree}
 இவற்றில் எதுவும் தொடக்கத் தொடரணியில் முடிவதில்லை. !!a{sentence} ஒன்றின்
-இரண்டு படிகளை ஒன்றாக இணைக்கச் சுருக்கல் விதி உதவுகிறது என்பதை உணர்வதே உத்தி.
+இரண்டு நகல்களை ஒன்றாக இணைக்கச் சுருக்கல் விதி உதவுகிறது என்பதை உணர்வதே உத்தி.
 ஒரு நிறுவலைத் தேடும்போது, அதாவது அடியிலிருந்து உச்சிக்குச் செல்லும்போது,
-முன்கோளில் $!A \lor \lnot !A$ இன் ஒரு படியைத் தக்கவைக்கலாம்; எடுத்துக்காட்டாக,
+முன்கோளில் $!A \lor \lnot !A$ இன் ஒரு நகலைத் தக்கவைக்கலாம்; எடுத்துக்காட்டாக,
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ \fCenter !A \lor \lnot !A, !A$
@@ -328,6 +329,7 @@ $!B, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்
 \end{prob}
 
 % SEGMENT OLP-0075-S07
+\needspace{4\baselineskip}
 \begin{prob}
 பின்வரும் தொடரணிகளுக்கு !!{derivation}s தருக:
 \begin{enumerate}
@@ -340,6 +342,6 @@ $!B, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்
 \item $(!A \lif !B) \lif !A \Sequent !A$.
 \item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(இவை அனைத்திற்கும் $\RightR{\Contraction}$~விதி தேவை.)
+(இவற்றை நிறுவும்போது $\RightR{\Contraction}$~விதியைப் பயன்படுத்திப் பாருங்கள்.)
 \end{prob}
 \end{document}

@@ -25,8 +25,15 @@
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -37,16 +44,23 @@
     {
       "unit_id": "OLP-0005",
       "source_sha256": "232ff51f51e74fcfee836650f3c597b54bf10ba5363c648a0c05fe8222e4a865",
-      "translation_sha256": "6292339c2df9599e0cb82ecd1a7dfc761152e7175b5bd822a669cd8b929a9d10",
+      "translation_sha256": "8d10899ab2cd88b5c891a5e9abc77ea0b58ec9fec8b2878994bf3934bf5d9edf",
       "source_bytes": 3819,
-      "translation_bytes": 10094,
+      "translation_bytes": 10253,
       "source_coverage_complete": true,
       "segments": 10,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$x$",
+        "\\[\\{6\\}=\\Setabs{x}{x0\\leqx\\leq10}\\]",
+        "$0\\leqx\\leq10$"
+      ],
+      "extra_math": [
+        "\\[\\{6\\}=\\Setabs{x}{x0<x<10}\\]",
+        "$0<x<10$"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -55,17 +69,85 @@
         "logic",
         "open",
         "pred",
-        "section"
+        "rus",
+        "section",
+        "set",
+        "sfr"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-318",
+          "unit_id": "OLP-0005",
+          "segment_id": "OLP-0005-S08",
+          "kind": "extensionality-uniqueness-and-perfect-number-range",
+          "action": "பண்பால் குறிப்பிடப்படும் கணம் இருந்தால் அது தனித்தது. நிறைவெண் எடுத்துக்காட்டில் நேர்ம முழுக்களின் வரம்பு தெளிவாகிறது.",
+          "chosen_treatment": "பண்பால் குறிப்பிடப்படும் கணம் இருந்தால் அது தனித்தது. நிறைவெண் எடுத்துக்காட்டில் நேர்ம முழுக்களின் வரம்பு தெளிவாகிறது.",
+          "source_issue_or_choice": "Extensionality gives uniqueness conditional on existence. The perfect-number example mixes a strict upper bound in prose with a weak one in its display.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Extensionality gives uniqueness conditional on existence. The perfect-number example mixes a strict upper bound in prose with a weak one in its display.",
+          "reader_summary_ta": "பண்பால் குறிப்பிடப்படும் கணம் இருந்தால் அது தனித்தது. நிறைவெண் எடுத்துக்காட்டில் நேர்ம முழுக்களின் வரம்பு தெளிவாகிறது.",
+          "reader_label_ta": "உறுப்புசார் சமத்துவமும் கணத்தின் தனித்தன்மையும்",
+          "reader_question_ta": "ஒரு பண்புக்குரிய கணம் இருப்பதற்கும் தனித்திருப்பதற்கும் உள்ள வேறுபாடு தெளிவாக உள்ளதா?",
+          "precise_review_question": "ஒரு பண்புக்குரிய கணம் இருப்பதற்கும் தனித்திருப்பதற்கும் உள்ள வேறுபாடு தெளிவாக உள்ளதா?",
+          "location_needle": "அவற்றை மட்டுமே, உறுப்புகளாகக் கொண்ட கணம் இருந்தால்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/ELEMENTARY-SETS-REVIEW.json",
+          "source_sha256": "232ff51f51e74fcfee836650f3c597b54bf10ba5363c648a0c05fe8222e4a865",
+          "before_translation_sha256": "6292339c2df9599e0cb82ecd1a7dfc761152e7175b5bd822a669cd8b929a9d10",
+          "after_translation_sha256": "8d10899ab2cd88b5c891a5e9abc77ea0b58ec9fec8b2878994bf3934bf5d9edf",
+          "expected_missing_math": [
+            "$x$",
+            "\\[\\{6\\}=\\Setabs{x}{x0\\leqx\\leq10}\\]",
+            "$0\\leqx\\leq10$"
+          ],
+          "expected_extra_math": [
+            "\\[\\{6\\}=\\Setabs{x}{x0<x<10}\\]",
+            "$0<x<10$"
+          ],
+          "expected_missing_commands": [
+            "\\leq",
+            "\\leq",
+            "\\leq",
+            "\\leq"
+          ],
+          "expected_extra_commands": [
+            "\\olref"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [
+            "\\olref[sfr][set][rus]{sec}"
+          ]
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[sfr][set][rus]{sec}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\leq",
+        "\\leq",
+        "\\leq",
+        "\\leq"
+      ],
+      "extra_commands": [
+        "\\olref"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
@@ -93,8 +175,15 @@
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -107,7 +196,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

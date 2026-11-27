@@ -4,19 +4,34 @@
     {
       "unit_id": "OLP-0496",
       "source_sha256": "3fc69e5ddaa3c9273ab2fa9c4a9e5c7826c3044aa9945152d4f710f8cf62afd3",
-      "translation_sha256": "59095406804e3d9cab99230278717aa7395dbeeb1228179cff674fc028278acb",
+      "translation_sha256": "63dcb18d5796f9da3f50268eb71ebb19a28ea9875923ec09230c68a7eb6443a9",
       "source_bytes": 8383,
-      "translation_bytes": 13357,
+      "translation_bytes": 13526,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
-        "$!A_1\\land!A_1$"
+        "$!A_1\\land!A_1$",
+        "$!B_1$",
+        "$!B_1$",
+        "$!B_1$",
+        "$!B_n$",
+        "$!B_n$",
+        "$!B_n$",
+        "$f(M_1,\\dots,M_n)$",
+        "$f(M_1,\\dots,M_n)$",
+        "$M_1$",
+        "$M_n$",
+        "$!A\\lif(!A\\lif\\lfalse)\\lif\\lfalse$"
       ],
       "extra_math": [
-        "$!A_1\\land!A_2$"
+        "$\\FalseInt$",
+        "$!A_1\\land!A_2$",
+        "$e$",
+        "$e(f(M_1,\\dots,M_n))$",
+        "$!A\\lif((!A\\lif\\lfalse)\\lif\\lfalse)$"
       ],
-      "token_key_parity": true,
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -51,33 +66,149 @@
           "alternatives_considered": "Changing N_2 and every later A_2 to A_1, which would no longer explain the general elimination rules shown above.",
           "rationale": "The displayed rules and BHK pair clause concern two arbitrary conjuncts.",
           "precise_review_question": "Does the elimination explanation begin with the general conjunction A_1 and A_2?",
-          "location_needle": "SOURCE CORRECTION TA-IL-003"
+          "location_needle": "SOURCE CORRECTION TA-IL-003",
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-OPENING-REVIEW.json",
+          "reviewed_utc": "2026-11-12T15:37:10.467624+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-249",
+          "unit_id": "OLP-0496",
+          "segment_id": "OLP-0496-S01",
+          "kind": "joint-construction-and-falsity-elimination",
+          "action": "Use the assumptions jointly, explain falsity elimination by the empty map and group the conclusion explicitly.",
+          "source_issue_or_choice": "The construction input is described as a single assumption construction and the first proof conclusion lacks the stated grouping.",
+          "chosen_treatment": "Use the assumptions jointly, explain falsity elimination by the empty map and group the conclusion explicitly.",
+          "alternatives_considered": "Retain the inherited exposition. The installed treatment supplies the proof, qualification or exact notation recorded for this location.",
+          "rationale": "Use the assumptions jointly, explain falsity elimination by the empty map and group the conclusion explicitly.",
+          "reader_summary_ta": "இயல்பான வருவித்தல்",
+          "reader_label_ta": "இயல்பான வருவித்தல்",
+          "reader_question_ta": "பொருத்தமின்மையிலிருந்து ஆக்கத்தை எவ்வாறு பெறுவது?",
+          "precise_review_question": "பொருத்தமின்மையிலிருந்து ஆக்கத்தை எவ்வாறு பெறுவது?",
+          "location_needle": "ஆக்கங்களின் கணம் வெற்றுக் கணம்.",
+          "expected_missing_math": [
+            "$!B_1$",
+            "$!B_1$",
+            "$!B_1$",
+            "$!B_n$",
+            "$!B_n$",
+            "$!B_n$",
+            "$f(M_1,\\dots,M_n)$",
+            "$f(M_1,\\dots,M_n)$",
+            "$M_1$",
+            "$M_n$",
+            "$!A\\lif(!A\\lif\\lfalse)\\lif\\lfalse$"
+          ],
+          "expected_extra_math": [
+            "$\\FalseInt$",
+            "$e$",
+            "$e(f(M_1,\\dots,M_n))$",
+            "$!A\\lif((!A\\lif\\lfalse)\\lif\\lfalse)$"
+          ],
+          "expected_missing_commands": [
+            "\\dots",
+            "\\dots",
+            "\\dots",
+            "\\dots",
+            "\\dots",
+            "\\emph",
+            "\\emph"
+          ],
+          "expected_extra_commands": [
+            "\\FalseInt"
+          ],
+          "expected_missing_tokens": [
+            "derivation",
+            "undischarged"
+          ],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-OPENING-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "3fc69e5ddaa3c9273ab2fa9c4a9e5c7826c3044aa9945152d4f710f8cf62afd3",
+          "before_translation_sha256": "59095406804e3d9cab99230278717aa7395dbeeb1228179cff674fc028278acb",
+          "after_translation_sha256": "e9691ac708afab19daa9fe4c61ed76b03e95a01f2edad371710ce90ba8eb901d"
+        },
+        {
+          "audit_id": "TA-REAUDIT-973",
+          "unit_id": "OLP-0496",
+          "segment_id": "OLP-0496-S01",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "செவ்வியல் தருக்கத்தின் ஓர் !!{derivation} ஆகும்.",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "3fc69e5ddaa3c9273ab2fa9c4a9e5c7826c3044aa9945152d4f710f8cf62afd3",
+          "before_translation_sha256": "e9691ac708afab19daa9fe4c61ed76b03e95a01f2edad371710ce90ba8eb901d",
+          "after_translation_sha256": "63dcb18d5796f9da3f50268eb71ebb19a28ea9875923ec09230c68a7eb6443a9",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
         }
       ],
-      "missing_tokens": [],
+      "missing_tokens": [
+        "derivation",
+        "undischarged"
+      ],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\dots",
+        "\\dots",
+        "\\dots",
+        "\\dots",
+        "\\dots",
+        "\\emph",
+        "\\emph"
+      ],
+      "extra_commands": [
+        "\\FalseInt"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0497",
       "source_sha256": "52d798d7dafbabc8b9a386ee1ed6ec0fa3b565217a9f4013242300ab3a621827",
-      "translation_sha256": "b088881d7dccb979b028abdbe98afd02c895597b01d1e0b3bf9fab64ced04bae",
+      "translation_sha256": "e39d6a2d0ab09e37e8ce1550a54c4e0e37da44e83266cd3e4b32a5bca623d64e",
       "source_bytes": 2428,
-      "translation_bytes": 4682,
+      "translation_bytes": 5516,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "extra_math": [
+        "$\\Gamma$",
+        "$\\Gamma$",
+        "$\\Gamma$",
+        "$!A$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -91,17 +222,71 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
-      "missing_tokens": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-250",
+          "unit_id": "OLP-0497",
+          "segment_id": "OLP-0497-S01",
+          "kind": "axiomatic-classical-inclusion-proof",
+          "action": "Substitute classical derivations for the nine axiom schemata and preserve assumptions and modus ponens.",
+          "source_issue_or_choice": "The classical inclusion proof confuses classical theorems with primitive classical axioms.",
+          "chosen_treatment": "Substitute classical derivations for the nine axiom schemata and preserve assumptions and modus ponens.",
+          "alternatives_considered": "Retain the inherited exposition. The installed treatment supplies the proof, qualification or exact notation recorded for this location.",
+          "rationale": "Substitute classical derivations for the nine axiom schemata and preserve assumptions and modus ponens.",
+          "reader_summary_ta": "அடிகோள் முறை",
+          "reader_label_ta": "அடிகோள் முறை",
+          "reader_question_ta": "எடுகோள்களுடன் செவ்வியல் வருவித்தலை எவ்வாறு பெறுவது?",
+          "precise_review_question": "எடுகோள்களுடன் செவ்வியல் வருவித்தலை எவ்வாறு பெறுவது?",
+          "location_needle": "ஒன்பது உள்ளுணர்வுவாத அடிகோள் திட்டங்களும் செவ்வியல் மெய்மை",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Gamma$",
+            "$\\Gamma$",
+            "$\\Gamma$",
+            "$!A$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Gamma",
+            "\\Gamma",
+            "\\Gamma"
+          ],
+          "expected_missing_tokens": [
+            "derivation",
+            "derivation"
+          ],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-OPENING-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "52d798d7dafbabc8b9a386ee1ed6ec0fa3b565217a9f4013242300ab3a621827",
+          "before_translation_sha256": "b088881d7dccb979b028abdbe98afd02c895597b01d1e0b3bf9fab64ced04bae",
+          "after_translation_sha256": "e39d6a2d0ab09e37e8ce1550a54c4e0e37da44e83266cd3e4b32a5bca623d64e"
+        }
+      ],
+      "missing_tokens": [
+        "derivation",
+        "derivation"
+      ],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Gamma",
+        "\\Gamma",
+        "\\Gamma"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -109,7 +294,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

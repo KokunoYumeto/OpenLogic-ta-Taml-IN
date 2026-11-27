@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0601",
       "source_sha256": "e3fef82eff1e663d6b27e1e1c9007372cb3873a7a295eb3cac441e57927bbcf9",
-      "translation_sha256": "3b4edf53460dbde459ea9ee1499ede34475f18401d97ab07ac37163ae4e6eac0",
+      "translation_sha256": "96580149a98be27741c71d9b3f2990cb55f2dc8cdc847062642cd5f9fba06268",
       "source_bytes": 595,
-      "translation_bytes": 1441,
+      "translation_bytes": 244,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -14,7 +14,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -26,16 +26,65 @@
         "proofs"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-557",
+          "unit_id": "OLP-0601",
+          "segment_id": "OLP-0601-S01",
+          "kind": "reader-draft-instruction-removal",
+          "action": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "chosen_treatment": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "source_issue_or_choice": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "reader_summary_ta": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "reader_label_ta": "பாடப்பகுதியின் உள்ளடக்கம்",
+          "reader_question_ta": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "precise_review_question": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "location_needle": "\\olpart{mth}{முறைகள்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "e3fef82eff1e663d6b27e1e1c9007372cb3873a7a295eb3cac441e57927bbcf9",
+          "before_translation_sha256": "3b4edf53460dbde459ea9ee1499ede34475f18401d97ab07ac37163ae4e6eac0",
+          "after_translation_sha256": "96580149a98be27741c71d9b3f2990cb55f2dc8cdc847062642cd5f9fba06268",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
@@ -67,7 +116,11 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -78,9 +131,9 @@
     {
       "unit_id": "OLP-0603",
       "source_sha256": "ae06d0471d8f4c8565a11f9dbd7bb77513f837bb495032b6356cafbaa319ad83",
-      "translation_sha256": "0bd5f3cb31955780fe5cda848436d060f852a50f34e9ab8ec10330e1a668e46a",
+      "translation_sha256": "8fab6d31c654d96f853df0d1a1949ca65dd1654a135d407046a04faec2481462",
       "source_bytes": 3735,
-      "translation_bytes": 10103,
+      "translation_bytes": 10386,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": true,
@@ -100,12 +153,33 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-017",
+          "unit_id": "OLP-0603",
+          "kind": "editorial-natural-language-localization",
+          "action": "Describe natural-language proofs and explicitly distinguish English in the original from Tamil here.",
+          "source_issue_or_choice": "The frozen English edition describes its informal proofs as written in English. Literal reuse would describe this Tamil edition inaccurately.",
+          "chosen_treatment": "Describe natural-language proofs and explicitly distinguish English in the original from Tamil here.",
+          "alternatives_considered": "Retain the literal translation.",
+          "rationale": "This localizes the reader description while preserving the original language and the distinction from formal first-order proofs.",
+          "precise_review_question": "Does the Tamil reader now preserve the intended proof object, language and navigation?",
+          "location_needle": "EDITORIAL LOCALIZATION TA-REAUDIT-017",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -116,9 +190,9 @@
     {
       "unit_id": "OLP-0604",
       "source_sha256": "84908cb7ef78b1ec62e2ccc41376d5bc039c6e44e1855c386d7b112c69d5ce64",
-      "translation_sha256": "faec3b3da2a200f51dc085ee17e797f000bbc16885987761df63181150f19d01",
+      "translation_sha256": "f6cbdf3e329d6a4e90878af3ca2ef75c48be74827e1535d47d117ddb01700e5d",
       "source_bytes": 1448,
-      "translation_bytes": 3389,
+      "translation_bytes": 3686,
       "source_coverage_complete": true,
       "segments": 3,
       "math_multiset_parity": true,
@@ -136,12 +210,33 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-018",
+          "unit_id": "OLP-0604",
+          "kind": "editorial-source-navigation-repair",
+          "action": "Refer by subject to the inference-patterns section in both places.",
+          "source_issue_or_choice": "The two references to the next section point to proof patterns, but the chapter driver places Using Definitions between Starting a Proof and Inference Patterns.",
+          "chosen_treatment": "Refer by subject to the inference-patterns section in both places.",
+          "alternatives_considered": "Retain the literal translation.",
+          "rationale": "The actual frozen chapter import order verifies the navigation mismatch; no proof claim or chapter order changes.",
+          "precise_review_question": "Does the Tamil reader now preserve the intended proof object, language and navigation?",
+          "location_needle": "SOURCE NAVIGATION CORRECTION TA-REAUDIT-018",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -154,7 +249,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

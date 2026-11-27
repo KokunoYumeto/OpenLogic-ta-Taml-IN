@@ -4,15 +4,17 @@
     {
       "unit_id": "OLP-0116",
       "source_sha256": "23ad39fb3af69f934bb4410a53b692e1e589e5a12ecb757a219ee3e5dc4c6a56",
-      "translation_sha256": "2200028e3b7655c8044450f9520d088834bac9061d6371f1502faac0ab2c996a",
+      "translation_sha256": "6b19855ab2322034a1d357aaad063ae920d5c19cc6efe1d8ac710aafe35cb69f",
       "source_bytes": 5471,
-      "translation_bytes": 9801,
+      "translation_bytes": 10434,
       "source_coverage_complete": true,
       "segments": 8,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "extra_math": [
+        "$!D$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -25,9 +27,55 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-595",
+          "unit_id": "OLP-0116",
+          "segment_id": "OLP-0116-S07",
+          "kind": "axiomatic-example-proof-reindexing",
+          "action": "உட்கிடைச் சங்கிலியின் நிறுவல்களை இணைக்கும்போது வரிக்குறிப்புகள் புதிய எண்களுக்கு ஏற்ப மாற்றப்படுகின்றன.",
+          "chosen_treatment": "உட்கிடைச் சங்கிலியின் நிறுவல்களை இணைக்கும்போது வரிக்குறிப்புகள் புதிய எண்களுக்கு ஏற்ப மாற்றப்படுகின்றன.",
+          "source_issue_or_choice": "The initial strategy can work if D is a theorem. The general proof works without it. In the chain proof, renumber all references in concatenated and appended steps.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The initial strategy can work if D is a theorem. The general proof works without it. In the chain proof, renumber all references in concatenated and appended steps.",
+          "reader_summary_ta": "உட்கிடைச் சங்கிலியின் நிறுவல்களை இணைக்கும்போது வரிக்குறிப்புகள் புதிய எண்களுக்கு ஏற்ப மாற்றப்படுகின்றன.",
+          "reader_label_ta": "வருவித்தல்களின் இணைப்பு",
+          "reader_question_ta": "இரு வருவித்தல்களை இணைக்கும்போது எந்த வரிக்குறிப்புகளை மாற்ற வேண்டும்?",
+          "precise_review_question": "இரு வருவித்தல்களை இணைக்கும்போது எந்த வரிக்குறிப்புகளை மாற்ற வேண்டும்?",
+          "location_needle": "வருவித்தலின் உட்குறிப்புகளையும்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FIRST-ORDER-FINAL-DEPENDENCIES-REVIEW.json",
+          "source_sha256": "23ad39fb3af69f934bb4410a53b692e1e589e5a12ecb757a219ee3e5dc4c6a56",
+          "before_translation_sha256": "2200028e3b7655c8044450f9520d088834bac9061d6371f1502faac0ab2c996a",
+          "after_translation_sha256": "6b19855ab2322034a1d357aaad063ae920d5c19cc6efe1d8ac710aafe35cb69f",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$!D$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [
+            "derive"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [
+        "derive"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -38,14 +86,18 @@
     {
       "unit_id": "OLP-0117",
       "source_sha256": "f0e9a893cec5f94f8d48ae6e7ca2c46ad04726c98a03fa33487c9a5c263d0c10",
-      "translation_sha256": "a4d1d9535a4da55e56e2822816b413f254ac2d5d945cd983f5ae409d380c48e9",
+      "translation_sha256": "094b413c29cb5d8acfc5b2cdcc92550c19e4abe92118a02a38fb85c0f1a5b768",
       "source_bytes": 1491,
-      "translation_bytes": 2307,
+      "translation_bytes": 2952,
       "source_coverage_complete": true,
       "segments": 2,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$a$",
+        "$!A(x)$",
+        "$!B(y)$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -62,9 +114,53 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-431",
+          "unit_id": "OLP-0117",
+          "segment_id": "OLP-0117-S02",
+          "kind": "axiomatic-quantified-worked-proof",
+          "action": "ஒரே கருதுகோளிலிருந்து இரு நிகழ்வுகளையும் பெற்று அவற்றின் இணையலை அமைக்கிறோம்.",
+          "chosen_treatment": "ஒரே கருதுகோளிலிருந்து இரு நிகழ்வுகளையும் பெற்று அவற்றின் இணையலை அமைக்கிறோம்.",
+          "source_issue_or_choice": "Choose a genuinely fresh constant and justify how the two implications with the same antecedent give their conjunctive consequent by temporarily assuming that antecedent.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Choose a genuinely fresh constant and justify how the two implications with the same antecedent give their conjunctive consequent by temporarily assuming that antecedent.",
+          "reader_summary_ta": "ஒரே கருதுகோளிலிருந்து இரு நிகழ்வுகளையும் பெற்று அவற்றின் இணையலை அமைக்கிறோம்.",
+          "reader_label_ta": "அளவையிட்ட இணையலின் வருவித்தல்",
+          "reader_question_ta": "மோடஸ் போனென்ஸும் கழித்தல் தேற்றமும் எவ்வாறு பயன்படுகின்றன?",
+          "precise_review_question": "மோடஸ் போனென்ஸும் கழித்தல் தேற்றமும் எவ்வாறு பயன்படுகின்றன?",
+          "location_needle": "இடப்புற இணையலைக் கருதுகோளாகக் கொண்டு",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/AXIOMATIC-AND-LS-REVIEW.json",
+          "source_sha256": "f0e9a893cec5f94f8d48ae6e7ca2c46ad04726c98a03fa33487c9a5c263d0c10",
+          "before_translation_sha256": "a4d1d9535a4da55e56e2822816b413f254ac2d5d945cd983f5ae409d380c48e9",
+          "after_translation_sha256": "094b413c29cb5d8acfc5b2cdcc92550c19e4abe92118a02a38fb85c0f1a5b768",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$a$",
+            "$!A(x)$",
+            "$!B(y)$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -77,7 +173,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

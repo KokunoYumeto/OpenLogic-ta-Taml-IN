@@ -4,21 +4,23 @@
     {
       "unit_id": "OLP-0138",
       "source_sha256": "d3db70ccef0969cf026f4f67149b0cb6cde3a398935b6582f01e056b1904a41f",
-      "translation_sha256": "12f8455c5543c9010057236e3239c3826e8845236d6525829660cea00341c88a",
+      "translation_sha256": "8ae4a51441b50892834c3aace52f28fa0ad25128c03701fc24598b08fa6bd767",
       "source_bytes": 1601,
-      "translation_bytes": 3093,
+      "translation_bytes": 1874,
       "source_coverage_complete": true,
       "segments": 2,
-      "math_multiset_parity": true,
-      "missing_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\Struct{M}$",
+        "$\\pAssign{v}$"
+      ],
       "extra_math": [],
-      "token_key_parity": true,
+      "token_key_parity": false,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
-        "FOL",
         "and",
         "axiomatic",
         "beyond",
@@ -41,13 +43,81 @@
         "theories"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-447",
+          "unit_id": "OLP-0138",
+          "segment_id": "OLP-0138-S01",
+          "kind": "first-order-reader-introduction",
+          "action": "முதல்தர தொடரமைப்பு, பொருண்மையியல், வருவித்தல், நிறைவு ஆகியவை இப்பகுதியின் உள்ளடக்கம்.",
+          "chosen_treatment": "முதல்தர தொடரமைப்பு, பொருண்மையியல், வருவித்தல், நிறைவு ஆகியவை இப்பகுதியின் உள்ளடக்கம்.",
+          "source_issue_or_choice": "The inherited part heading is followed by a maintenance note describing old plans. Introduce the actual scope while keeping the chapter order and four configured systems.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The inherited part heading is followed by a maintenance note describing old plans. Introduce the actual scope while keeping the chapter order and four configured systems.",
+          "reader_summary_ta": "முதல்தர தொடரமைப்பு, பொருண்மையியல், வருவித்தல், நிறைவு ஆகியவை இப்பகுதியின் உள்ளடக்கம்.",
+          "reader_label_ta": "முதல்தர தருக்கத்தின் உள்ளடக்கம்",
+          "reader_question_ta": "பொருண்மை பின்விளைவுக்கும் வருவித்தலுக்கும் இடையே என்ன தொடர்பு?",
+          "precise_review_question": "பொருண்மை பின்விளைவுக்கும் வருவித்தலுக்கும் இடையே என்ன தொடர்பு?",
+          "location_needle": "முதல்தர மொழிகளின் சொற்களையும் வாய்பாடுகளையும்",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FOL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "d3db70ccef0969cf026f4f67149b0cb6cde3a398935b6582f01e056b1904a41f",
+          "before_translation_sha256": "12f8455c5543c9010057236e3239c3826e8845236d6525829660cea00341c88a",
+          "after_translation_sha256": "8ae4a51441b50892834c3aace52f28fa0ad25128c03701fc24598b08fa6bd767",
+          "expected_missing_math": [
+            "$\\Struct{M}$",
+            "$\\pAssign{v}$"
+          ],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\Struct",
+            "\\pAssign"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [
+            "structure",
+            "valuation"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [
+            "\\begin{explain}",
+            "\\end{explain}"
+          ],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        }
+      ],
+      "missing_tokens": [
+        "structure",
+        "valuation"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [
+        "\\begin{explain}",
+        "\\end{explain}"
+      ],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Struct",
+        "\\pAssign"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
@@ -75,8 +145,15 @@
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -87,9 +164,9 @@
     {
       "unit_id": "OLP-0140",
       "source_sha256": "04bfc243ce8ec9263cc7f805971d4193f93c9667a595a8bdae8a1cd1931ca4b2",
-      "translation_sha256": "c1c824e923345437bfe48c015526ec80e468574f24bc55ffd3adb9a2a66579dd",
+      "translation_sha256": "ca6563ce3a6662f764adb785101d63f19e200466b11fecc8fa4127918a0f85c3",
       "source_bytes": 4685,
-      "translation_bytes": 12213,
+      "translation_bytes": 12198,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": false,
@@ -184,10 +261,49 @@
           "rationale": "The paragraph explicitly compares derivability with semantic entailment for the same valid argument already identified above.",
           "precise_review_question": "Does the repair preserve the intended derivability-if-and-only-if-entailment claim with no scope change?",
           "location_needle": "SOURCE CORRECTION TA-INT-003"
+        },
+        {
+          "audit_id": "TA-REAUDIT-597",
+          "unit_id": "OLP-0140",
+          "segment_id": "OLP-0140-S02",
+          "kind": "contingency-terminology",
+          "action": "மெய்மையோ முரண்பாடோ அல்லாத நிலைக்கு நிச்சயமின்மை சார்ந்த சொல் பயன்படுகிறது.",
+          "chosen_treatment": "மெய்மையோ முரண்பாடோ அல்லாத நிலைக்கு நிச்சயமின்மை சார்ந்த சொல் பயன்படுகிறது.",
+          "source_issue_or_choice": "The source-locked Tamil mathematics textbook distinguishes contingency from tautology and contradiction with the term நிச்சயமின்மை.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The source-locked Tamil mathematics textbook distinguishes contingency from tautology and contradiction with the term நிச்சயமின்மை.",
+          "reader_summary_ta": "மெய்மையோ முரண்பாடோ அல்லாத நிலைக்கு நிச்சயமின்மை சார்ந்த சொல் பயன்படுகிறது.",
+          "reader_label_ta": "தருக்க நிச்சயமின்மை",
+          "reader_question_ta": "மெய்மமோ முரண்பாடோ அல்லாத கூற்றை எவ்வாறு குறிப்பிடுகிறோம்?",
+          "precise_review_question": "மெய்மமோ முரண்பாடோ அல்லாத கூற்றை எவ்வாறு குறிப்பிடுகிறோம்?",
+          "location_needle": "நிச்சயமற்றதா?",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FIRST-ORDER-FINAL-DEPENDENCIES-REVIEW.json",
+          "source_sha256": "04bfc243ce8ec9263cc7f805971d4193f93c9667a595a8bdae8a1cd1931ca4b2",
+          "before_translation_sha256": "c1c824e923345437bfe48c015526ec80e468574f24bc55ffd3adb9a2a66579dd",
+          "after_translation_sha256": "ca6563ce3a6662f764adb785101d63f19e200466b11fecc8fa4127918a0f85c3",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -200,7 +316,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

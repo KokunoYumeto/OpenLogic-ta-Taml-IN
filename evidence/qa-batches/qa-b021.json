@@ -4,17 +4,22 @@
     {
       "unit_id": "OLP-0038",
       "source_sha256": "9a9060e57403586c0f8a81353c1d9c81049869e486b4dc032fbf32542023ba8f",
-      "translation_sha256": "f30a4cf2bc1d7290f521a87037b7f248991c36a07aedfaa39c0efc305ac74fae",
+      "translation_sha256": "fc9d61c811f2fb812b11add0df3cfbddf3e22747782eb55cbe5aa549fb284502",
       "source_bytes": 4749,
-      "translation_bytes": 11005,
+      "translation_bytes": 11694,
       "source_coverage_complete": true,
       "segments": 12,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\Nat$",
+        "$n$",
+        "$n=0$",
+        "$n\\in\\Nat$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -27,14 +32,142 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-349",
+          "unit_id": "OLP-0038",
+          "segment_id": "OLP-0038-S02",
+          "kind": "bijective-enumeration-conventions",
+          "action": "மாற்று வரையறையில் வெற்றல்லாத கணம் இருபுறச் சார்பால் பட்டியலிடப்படுகிறது. பூச்சிய நீளமுள்ள தொடக்கத் துண்டு வெற்றுக் கணம்.",
+          "chosen_treatment": "மாற்று வரையறையில் வெற்றல்லாத கணம் இருபுறச் சார்பால் பட்டியலிடப்படுகிறது. பூச்சிய நீளமுள்ள தொடக்கத் துண்டு வெற்றுக் கணம்.",
+          "source_issue_or_choice": "Specify the zero-length segment and empty-set convention. Distinguish the image codomains of the parity examples. Define ceiling by its least-integer property.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Specify the zero-length segment and empty-set convention. Distinguish the image codomains of the parity examples. Define ceiling by its least-integer property.",
+          "reader_summary_ta": "மாற்று வரையறையில் வெற்றல்லாத கணம் இருபுறச் சார்பால் பட்டியலிடப்படுகிறது. பூச்சிய நீளமுள்ள தொடக்கத் துண்டு வெற்றுக் கணம்.",
+          "reader_label_ta": "வெற்றுத் துண்டும் இருபுறப் பட்டியலாக்கமும்",
+          "reader_question_ta": "மாற்று வரையறையில் வெற்றுக் கணம் எவ்வாறு கையாளப்படுகிறது?",
+          "precise_review_question": "மாற்று வரையறையில் வெற்றுக் கணம் எவ்வாறு கையாளப்படுகிறது?",
+          "location_needle": "வெற்றல்லாத கணம் $A$ இன் \\emph{பட்டியலாக்கம்}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SIZE-END-REVIEW.json",
+          "source_sha256": "9a9060e57403586c0f8a81353c1d9c81049869e486b4dc032fbf32542023ba8f",
+          "before_translation_sha256": "f30a4cf2bc1d7290f521a87037b7f248991c36a07aedfaa39c0efc305ac74fae",
+          "after_translation_sha256": "8f47cdb5525228ac13e1160cde1d0727b1ee8672153a78133e86bf3b89807e19",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Nat$",
+            "$n$",
+            "$n=0$",
+            "$n\\in\\Nat$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Nat",
+            "\\Nat",
+            "\\in"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        },
+        {
+          "audit_id": "TA-REAUDIT-516",
+          "unit_id": "OLP-0038",
+          "segment_id": "OLP-0038-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olsection{பட்டியலாக்கங்களும் \\usetoken{S}{enumerable} கணங்களும்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "9a9060e57403586c0f8a81353c1d9c81049869e486b4dc032fbf32542023ba8f",
+          "before_translation_sha256": "8f47cdb5525228ac13e1160cde1d0727b1ee8672153a78133e86bf3b89807e19",
+          "after_translation_sha256": "0243984d2d2e51b92b4a56b6e1913977acfb2d928e552cb4f3e0bd8b3a34397e",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-900",
+          "unit_id": "OLP-0038",
+          "segment_id": "OLP-0038-S10",
+          "kind": "signed-integer-domain-terminology",
+          "action": "மேல்முழுச் சார்பின் மதிப்பு, உள்ளீட்டுக்குக் குறையாத மிகச்சிறிய முழுவாகும்.",
+          "chosen_treatment": "மேல்முழுச் சார்பின் மதிப்பு, உள்ளீட்டுக்குக் குறையாத மிகச்சிறிய முழுவாகும்.",
+          "source_issue_or_choice": "Use the established term முழுக்கள் for signed integers in the definition of ceiling. The current wording முழு எண்கள் can denote the nonnegative whole numbers in the school terminology source. The same paragraph already uses முழுக்கள் for the set Int, which is the relevant range for all real inputs.",
+          "rationale": "Use the established term முழுக்கள் for signed integers in the definition of ceiling. The current wording முழு எண்கள் can denote the nonnegative whole numbers in the school terminology source. The same paragraph already uses முழுக்கள் for the set Int, which is the relevant range for all real inputs.",
+          "reader_summary_ta": "மேல்முழுச் சார்பின் மதிப்பு, உள்ளீட்டுக்குக் குறையாத மிகச்சிறிய முழுவாகும்.",
+          "reader_label_ta": "மேல்முழுச் சார்பின் மதிப்பு",
+          "reader_question_ta": "எதிர்ம உள்ளீட்டின் மேல்முழு எந்தக் கணத்திலிருந்து தேர்ந்தெடுக்கப்படுகிறது?",
+          "precise_review_question": "Use the established term முழுக்கள் for signed integers in the definition of ceiling. The current wording முழு எண்கள் can denote the nonnegative whole numbers in the school terminology source. The same paragraph already uses முழுக்கள் for the set Int, which is the relevant range for all real inputs.",
+          "location_needle": "$x$ க்குக் குறையாத முழுக்களில்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/CARDINAL-AND-CEILING-READER-CORRECTION-722.json",
+          "source_sha256": "9a9060e57403586c0f8a81353c1d9c81049869e486b4dc032fbf32542023ba8f",
+          "before_translation_sha256": "0243984d2d2e51b92b4a56b6e1913977acfb2d928e552cb4f3e0bd8b3a34397e",
+          "after_translation_sha256": "fc9d61c811f2fb812b11add0df3cfbddf3e22747782eb55cbe5aa549fb284502",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\Nat",
+        "\\Nat",
+        "\\in"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -42,7 +175,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

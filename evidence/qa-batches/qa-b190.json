@@ -4,14 +4,22 @@
     {
       "unit_id": "OLP-0431",
       "source_sha256": "c320ad89ad9b3c091d61aceebf38dc3626e52bcf4d66d23cf7c356646090393d",
-      "translation_sha256": "19515b6ad677022c498c90ccea4fa39084cf9515db7ee45eedf19439cb42287c",
+      "translation_sha256": "aa25f7f3adc42ede48f0687de8fbdb366b9364a17acf52e0e05b6c0a6cc254f3",
       "source_bytes": 6447,
-      "translation_bytes": 7636,
+      "translation_bytes": 7739,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B))))$",
+        "$\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B)))$",
+        "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B))))\\lif{}$"
+      ],
+      "extra_math": [
+        "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B)))$",
+        "$\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B))$",
+        "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B)))\\lif{}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -27,9 +35,55 @@
         "syn"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-201",
+          "unit_id": "OLP-0431",
+          "segment_id": "OLP-0431-S01",
+          "kind": "K-conjunction-proof-three-extra-parentheses",
+          "action": "Remove exactly those three extra delimiters, preserving all ten numbered lines, their references, every other proof and all feature-sensitive branches.",
+          "source_issue_or_choice": "The third K derivation contains one unmatched closing parenthesis in each of lines6,8,9; the generic result literals did not detect them.",
+          "chosen_treatment": "Remove exactly those three extra delimiters, preserving all ten numbered lines, their references, every other proof and all feature-sensitive branches.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "The original parser rejects exactly lines6,8,9. All ten repaired formulas parse. Tautology lines1,6,9 pass4,16,8 independent Boolean cases; lines3,5 match K; line2 is necessitation of1; modus ponens4,7,8,10 matches the cited formula pairs.",
+          "reader_summary_ta": "இரு இன்றியமையாக்கப்பட்ட கூற்றுகளிலிருந்து அவற்றின் இணைப்பின் இன்றியமையாக்கலை நிறுவும் காட்சியில் மூன்று கூடுதல் வல அடைப்புக்குறிகள் நீக்கப்பட்டன. வரிகளும் அனுமான மேற்கோள்களும் மாறவில்லை.",
+          "reader_label_ta": "இணைப்புக்கான K நிறுவலின் அடைப்புக்குறிகள்",
+          "reader_question_ta": "காட்சி வாய்பாடுகளின் அடைப்புக்குறிகள் சமனாக இருந்து, ஒவ்வொரு அனுமானமும் மேற்கோள் காட்டிய முந்தைய வரிகளோடு பொருந்துகிறதா?",
+          "precise_review_question": "காட்சி வாய்பாடுகளின் அடைப்புக்குறிகள் சமனாக இருந்து, ஒவ்வொரு அனுமானமும் மேற்கோள் காட்டிய முந்தைய வரிகளோடு பொருந்துகிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-201",
+          "expected_missing_math": [
+            "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B))))$",
+            "$\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B)))$",
+            "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B))))\\lif{}$"
+          ],
+          "expected_extra_math": [
+            "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B)))$",
+            "$\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B))$",
+            "$(\\Box!A\\lif(\\Box!B\\lif\\Box(!A\\land!B)))\\lif{}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-AXIOM-OPENING-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "c320ad89ad9b3c091d61aceebf38dc3626e52bcf4d66d23cf7c356646090393d",
+          "before_translation_sha256": "19515b6ad677022c498c90ccea4fa39084cf9515db7ee45eedf19439cb42287c",
+          "after_translation_sha256": "aa25f7f3adc42ede48f0687de8fbdb366b9364a17acf52e0e05b6c0a6cc254f3"
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -42,7 +96,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

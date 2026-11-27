@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0663",
       "source_sha256": "782f91d07d6f92f5ae9cea347d3d04f6a84c140008cbe9381d125c63d352ddb9",
-      "translation_sha256": "312b0d355a24bfb1b2e3a724c23b8a82133411f53e8e43369ff1d64f5d055bb0",
+      "translation_sha256": "68cedd242f204c8e9019c94455f3e933647a4fc694ef6a534f22377c825835bf",
       "source_bytes": 5294,
-      "translation_bytes": 12909,
+      "translation_bytes": 14110,
       "source_coverage_complete": true,
       "segments": 8,
       "math_multiset_parity": false,
@@ -14,6 +14,10 @@
         "$\\Gamma\\Entails!B$"
       ],
       "extra_math": [
+        "$\\ltrue$",
+        "$\\lfalse\\lif\\lfalse$",
+        "$!A\\liff!B$",
+        "$(!A\\lif!B)\\land(!B\\lif!A)$",
         "$\\Gamma\\Entails!A\\lif!B$"
       ],
       "token_key_parity": true,
@@ -52,19 +56,83 @@
           "rationale": "Conditional introduction assumes A to derive B; discharging A yields A implies B. Both displayed natural-deduction trees in this section confirm the intended consequent.",
           "precise_review_question": "Does the corrected box description match Jaśkowski-style conditional introduction, and does the repaired entailment express exactly the discharge rule?",
           "location_needle": "$\\Gamma \\Entails !A \\lif !B$"
+        },
+        {
+          "audit_id": "TA-REAUDIT-067",
+          "unit_id": "OLP-0663",
+          "kind": "translation-proper-name-consistency",
+          "action": "Use கென்ட்சன் consistently with OLP-0624.",
+          "source_issue_or_choice": "Gentzen has a different Tamil spelling than the freshly reviewed biography.",
+          "chosen_treatment": "Use கென்ட்சன் consistently with OLP-0624.",
+          "alternatives_considered": "Retain the duplicated title, incomplete context operation or label-capture ambiguity.",
+          "rationale": "Internal edition consistency; no independent native full-name attestation is claimed.",
+          "precise_review_question": "Do substitution, remaining open assumptions and discharge labels support the stated end context?",
+          "location_needle": "TA-REAUDIT-067",
+          "segment_id": "OLP-0663-S02",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/NATURAL-GRAFTING-REVIEW.md",
+          "reader_summary_ta": "கென்ட்சனின் பெயர், பதிப்பின் வாழ்க்கை வரலாற்றிலுள்ள எழுத்துப்பெயர்ப்புடன் ஒரேபடியாக்கப்பட்டது."
+        },
+        {
+          "audit_id": "TA-REAUDIT-115",
+          "unit_id": "OLP-0663",
+          "segment_id": "OLP-0663-S01",
+          "kind": "natural-deduction-input-expansion",
+          "action": "Apply the same connective representation to natural deduction; no separate truth, iff or equality rules are claimed supplied.",
+          "source_issue_or_choice": "Apply the same connective representation to natural deduction; no separate truth, iff or equality rules are claimed supplied.",
+          "chosen_treatment": "Apply the same connective representation to natural deduction; no separate truth, iff or equality rules are claimed supplied.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-115",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\ltrue$",
+            "$\\lfalse\\lif\\lfalse$",
+            "$!A\\liff!B$",
+            "$(!A\\lif!B)\\land(!B\\lif!A)$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\ltrue",
+            "\\lfalse",
+            "\\lfalse",
+            "\\lif",
+            "\\lif",
+            "\\lif",
+            "\\liff",
+            "\\land"
+          ],
+          "reader_summary_ta": "இயற்கை வருவித்தலிலும் அதே விரிக்கப்பட்ட நிறுவல் மொழியும் உயரம் மற்றும் துணைவாய்பாட்டு வரம்பும் கூறப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [],
       "extra_commands": [
-        "\\lif"
+        "\\ltrue",
+        "\\lfalse",
+        "\\lfalse",
+        "\\lif",
+        "\\lif",
+        "\\lif",
+        "\\lif",
+        "\\liff",
+        "\\land"
       ],
       "command_parity_or_audited_correction": true
     }
@@ -73,7 +141,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

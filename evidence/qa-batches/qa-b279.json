@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0606",
       "source_sha256": "dec51f23018334023107ecfaa7a2f31fdf964b2b0cb7aebaeeb4e1688ed6dd31",
-      "translation_sha256": "a9d5e362afafd63bb56f92fd096aa6bafa63fc8f046eb405e84721da955824ba",
+      "translation_sha256": "0dbd4d55d0a23ab1d768b271b823c450585a3aa4ca3afa92592c4f6327a147ad",
       "source_bytes": 17286,
-      "translation_bytes": 39865,
+      "translation_bytes": 40147,
       "source_coverage_complete": true,
       "segments": 16,
       "math_multiset_parity": false,
@@ -14,6 +14,9 @@
         "$x\\neq\\emptyset$"
       ],
       "extra_math": [
+        "$x$",
+        "$x$",
+        "$x$",
         "$A\\neq\\emptyset$"
       ],
       "token_key_parity": true,
@@ -55,13 +58,67 @@
           "rationale": "The desired inference is A neq emptyset iff there exists x in A; the source's x neq emptyset statement is false for arbitrary elements and does not follow from the displayed negation of set equality.",
           "precise_review_question": "Does the unpacked existential claim conclude A is nonempty exactly when an element of A exists?",
           "location_needle": "SOURCE CORRECTION TA-MTH-002"
+        },
+        {
+          "audit_id": "TA-REAUDIT-019",
+          "unit_id": "OLP-0606",
+          "kind": "translation-membership-statement-as-element",
+          "action": "Name x as the arbitrary element and separately state the membership assumption.",
+          "source_issue_or_choice": "The Tamil sentence describes the statement x in A as an arbitrary element of A.",
+          "chosen_treatment": "Name x as the arbitrary element and separately state the membership assumption.",
+          "alternatives_considered": "Retain the literal translation.",
+          "rationale": "An element is an object; membership is the proposition assumed in the universal conditional proof.",
+          "precise_review_question": "Does the Tamil reader now preserve the intended proof object, language and navigation?",
+          "location_needle": "TRANSLATION CORRECTION TA-REAUDIT-019",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$x$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-723",
+          "unit_id": "OLP-0606",
+          "segment_id": "OLP-0606-S07",
+          "kind": "translation-equivalence",
+          "action": "ஒருவழி நிபந்தனையையும் இருவழி நிபந்தனையையும் தெளிவாக வேறுபடுத்துகிறது.",
+          "chosen_treatment": "ஒருவழி நிபந்தனையையும் இருவழி நிபந்தனையையும் தெளிவாக வேறுபடுத்துகிறது.",
+          "source_issue_or_choice": "Correct the conditional paraphrases and seven malformed biconditional expressions in the explanation, the union example and the nonempty-set proof.",
+          "rationale": "Correct the conditional paraphrases and seven malformed biconditional expressions in the explanation, the union example and the nonempty-set proof.",
+          "reader_summary_ta": "ஒருவழி நிபந்தனையையும் இருவழி நிபந்தனையையும் தெளிவாக வேறுபடுத்துகிறது.",
+          "reader_label_ta": "நிபந்தனையின் திசைகள்",
+          "reader_question_ta": "எடுகோளும் முடிவும் எந்தத் திசையில் இணைக்கப்படுகின்றன?",
+          "precise_review_question": "Correct the conditional paraphrases and seven malformed biconditional expressions in the explanation, the union example and the nonempty-set proof.",
+          "location_needle": "“$q$ மெய்யாக இருந்தால் மட்டுமே $p$ மெய்”,",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/PROOF-METHODS-AND-QUOTATION-CORRECTIONS-722.json",
+          "source_sha256": "dec51f23018334023107ecfaa7a2f31fdf964b2b0cb7aebaeeb4e1688ed6dd31",
+          "before_translation_sha256": "097f4ddead9a6edf2b3943a0b6afe4db8c0a82efff84ad38d83e8472e7133d09",
+          "after_translation_sha256": "0dbd4d55d0a23ab1d768b271b823c450585a3aa4ca3afa92592c4f6327a147ad",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$x$",
+            "$x$"
+          ],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -74,7 +131,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

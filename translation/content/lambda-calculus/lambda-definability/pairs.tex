@@ -12,7 +12,9 @@
 
 \begin{defn}
 $M$, $N$ ஆகியவற்றின் ஜோடி ($\tuple{M,N}$ என எழுதப்படும்) பின்வருமாறு
-வரையறுக்கப்படுகிறது:
+வரையறுக்கப்படுகிறது; இங்கு $f \notin \FV{M} \cup \FV{N}$ ஆக
+அமையுமாறு பிணைப்பு மாறியைத் தேர்கிறோம்:
+% SOURCE CORRECTION TA-REAUDIT-193: choose the pair selector binder fresh for both components and state natural truncated subtraction.
 \[
 \tuple{M,N} \ident \lambd[f][fMN].
 \]
@@ -37,7 +39,7 @@ $M$, $N$ ஆகியவற்றின் ஜோடி ($\tuple{M,N}$ என �
   விளக்குக.
 \end{prob}
 
-இப்போது ஜோடிகளைக் கொண்டு முன்னிச் சார்பை !!{lambda define} செய்யலாம்:
+இப்போது ஜோடிகளைக் கொண்டு முன்னிச் சார்பை !!{lambda define}[potential]:
 \[
   \fn{Pred} \ident \lambd[n][\fn{Fst}(n (\lambd[p][\tuple{\fn{Snd}\, {p}, \fn{Succ}(\fn{Snd}\, {p})}]) \tuple{\num 0, \num 0})]
 \]
@@ -50,7 +52,8 @@ $\tuple{\num 0,\num 0}$; இல்லையெனில்
 $\tuple{\num{n-1}, \num n}$. பின்னர் $\fn{Pred}$ அந்த விளைவின் முதல்
 கூறைத் திருப்பித்தருகிறது.
 
-$a$ மீது $\fn{Pred}$ ஐ $b$ முறை செயல்படுத்துவதால் கழித்தலை வரையறுக்கலாம்:
+$a$ மீது $\fn{Pred}$ ஐ $b$ முறை செயல்படுத்துவதால் இயல் எண்களுக்கான
+வெட்டுப்பட்ட கழித்தலை வரையறுக்கலாம்; அதன் மதிப்பு $\max(a-b,0)$:
 \[
 \fn{Sub} \ident \lambd[ab][b \fn{Pred}\, a].
 \]

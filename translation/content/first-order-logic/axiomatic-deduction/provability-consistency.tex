@@ -48,7 +48,9 @@ $\Gamma \Proves !A$ என்பது, அப்போதும் அப்ப
 $\Gamma \cup \{\lnot !A\} \Proves \lfalse$.
 
 இப்போது $\Gamma \cup \{\lnot !A\}$ முரணுடையது என்க; அதாவது, $\Gamma
-\cup \{\lnot !A\} \Proves \lfalse$. கழித்தல் தேற்றத்தால் $\Gamma
+\cup \{\lnot !A\} \Proves \lfalse$.
+\iftag{FOL}{\olref[ddq]{thm:deduction-thm-q}}{\olref[ded]{thm:deduction-thm}}
+படி $\Gamma
 \Proves \lnot !A \lif \lfalse$. \olref[prp]{ax:lfalse2} படி $\Gamma
 \Proves (\lnot !A \lif \lfalse) \lif \lnot\lnot !A$; ஆகவே
 \olref[ded]{prop:mp} படி $\Gamma \Proves \lnot\lnot !A$. $\Gamma \Proves
@@ -81,18 +83,28 @@ $\Gamma \Proves \lnot !A$ என்பது, அப்போதும் அப
 \end{prop}
 
 \begin{proof}
-பயிற்சி.
+இரண்டு விரிவாக்கங்களும் முரணுடையவை என்க.
+$\Gamma \cup \{!A\} \Proves \lfalse$ என்பதால்,
+\iftag{FOL}{\olref[ddq]{thm:deduction-thm-q}}{\olref[ded]{thm:deduction-thm}}
+படி $\Gamma \Proves !A \lif \lfalse$. \olref[prp]{ax:lfalse2}
+என்ற அடிகோளுடன் மோடஸ் போனென்ஸைப் பயன்படுத்தினால்
+$\Gamma \Proves \lnot !A$ கிடைக்கிறது.
+$\Gamma \cup \{\lnot !A\}$ உம் முரணுடையது என்பதால்
+\olref{prop:prov-incons} படி $\Gamma \Proves !A$.
+\olref[prp]{ax:lnot2} இல் இறுதி வாய்பாடாக $\lfalse$ ஐ வைத்து
+மோடஸ் போனென்ஸை இருமுறை பயன்படுத்தினால் $\Gamma \Proves \lfalse$.
+எனவே $\Gamma$ முரணுடையது.
 \end{proof}
 
 \tagprob{FOL}
 \begin{prob}
-  \olref[fol][axd][prv]{prop:provability-exhaustive} ஐ நிறுவுக.
+  \olref[fol][axd][prv]{prop:provability-exhaustive} இன் நிறுவலை, முரணின்மைக்கான முந்தைய முன்மொழிவைப் பயன்படுத்தி மீண்டும் எழுதுக.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-  \olref[pl][axd][prv]{prop:provability-exhaustive} ஐ நிறுவுக.
+  \olref[pl][axd][prv]{prop:provability-exhaustive} இன் நிறுவலை, முரணின்மைக்கான முந்தைய முன்மொழிவைப் பயன்படுத்தி மீண்டும் எழுதுக.
 \end{prob}
 \tagendprob
 

@@ -4,14 +4,20 @@
     {
       "unit_id": "OLP-0457",
       "source_sha256": "f6f07c518a0df3bdcff427979834a918256085715f1353b5b35cc6dafe75d1b1",
-      "translation_sha256": "b831fe02b387dbe05acbe124f8c8059d68b1160ec9f2e8132747f49692b864c8",
+      "translation_sha256": "55abd40712ae7b90dc45c5df4d04d2c2dce75d63ec5303d4382e5dbbb78b30cf",
       "source_bytes": 1420,
-      "translation_bytes": 3524,
+      "translation_bytes": 3589,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$p_1$",
+        "$p_1$"
+      ],
+      "extra_math": [
+        "$p_0$",
+        "$p_0$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -44,11 +50,57 @@
           "alternatives_considered": "Searching unrestricted finite models; adding a separate universal-frame test without naming the resulting search class.",
           "rationale": "S5 is complete for universal frames and has the finite-model property there, so dovetailing proofs with finite universal countermodels is sound and terminating.",
           "precise_review_question": "Does the corrected procedure enumerate exactly the finite universal models relevant to S5?",
-          "location_needle": "SOURCE CORRECTION TA-NML-034"
+          "location_needle": "SOURCE CORRECTION TA-NML-034",
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:32:14.789754+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-215",
+          "unit_id": "OLP-0457",
+          "segment_id": "OLP-0457-S01",
+          "kind": "S5-decision-alphabet-includes-zero-index",
+          "action": "Include p_0 in both finite-alphabet occurrences while retaining the parallel proof and finite universal model searches.",
+          "source_issue_or_choice": "The declared p_1 through p_k alphabet excludes an input containing p_0, which is a valid atom of the governing syntax.",
+          "chosen_treatment": "Include p_0 in both finite-alphabet occurrences while retaining the parallel proof and finite universal model searches.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "Any formula uses finitely many indices. Choose k at least their maximum (or0 when none occur). For n worlds the n(k+1) truth bits still give finitely many valuations.",
+          "reader_summary_ta": "தீர்மானச் செயல்முறையின் முடிவுறு மாறிப் பட்டியல் பூச்சியச் சுட்டெண்ணையும் உள்ளடக்குகிறது.",
+          "reader_label_ta": "பூச்சியச் சுட்டெண் கொண்ட மாறி",
+          "reader_question_ta": "தீர்மானச் செயல்முறை பூச்சியச் சுட்டெண்ணுள்ள உள்ளீட்டையும் ஏற்கிறதா?",
+          "precise_review_question": "தீர்மானச் செயல்முறை பூச்சியச் சுட்டெண்ணுள்ள உள்ளீட்டையும் ஏற்கிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-215",
+          "expected_missing_math": [
+            "$p_1$",
+            "$p_1$"
+          ],
+          "expected_extra_math": [
+            "$p_0$",
+            "$p_0$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "f6f07c518a0df3bdcff427979834a918256085715f1353b5b35cc6dafe75d1b1",
+          "before_translation_sha256": "b831fe02b387dbe05acbe124f8c8059d68b1160ec9f2e8132747f49692b864c8",
+          "after_translation_sha256": "55abd40712ae7b90dc45c5df4d04d2c2dce75d63ec5303d4382e5dbbb78b30cf"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -59,13 +111,17 @@
     {
       "unit_id": "OLP-0458",
       "source_sha256": "6b103381a08ffabe6a5add8967f9ea83fa5dfb97ec349cd817f372fd752cdc0b",
-      "translation_sha256": "fa94c9960661007133c9dbc5cc81a97e19137f2c202f964862e845ddec0633bb",
+      "translation_sha256": "1501b72b99226090533e8f29e7af82c711684f582f277959ff3cb64e9840013b",
       "source_bytes": 5661,
-      "translation_bytes": 10446,
+      "translation_bytes": 10546,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$C_1(u,v)$",
+        "$C_1(u,v)$",
+        "$C_2(u,v)$"
+      ],
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -84,9 +140,51 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-216",
+          "unit_id": "OLP-0458",
+          "segment_id": "OLP-0458-S01",
+          "kind": "strengthened-filtration-relation-needs-inherited-edges",
+          "action": "State the theorem condition and relation inclusion, allowing equality. Preserve the entire table, conditional theorem and assigned proofs.",
+          "source_issue_or_choice": "The introduction asserts C1 and C2 always define a different filtration, but the theorem correctly requires symmetry for the filtration claim.",
+          "chosen_treatment": "State the theorem condition and relation inclusion, allowing equality. Preserve the entire table, conditional theorem and assigned proofs.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "Let u access only v, v be a dead end, and p true only at v. With Gamma={p,Box p}, C1(u,v) holds while C2(u,v) fails because Box p holds at v and p fails at u. The construction then drops an inherited edge.",
+          "reader_summary_ta": "கூடுதல் நிபந்தனை விதித்த தொடர்பு மூல மாதிரி சமச்சீராக இருக்கும்போது வடிகட்டலாகிறது. இரு தொடர்புகளும் சமமாகவும் இருக்கலாம்.",
+          "reader_label_ta": "மரபுவந்த அணுகுறவு அம்புகள்",
+          "reader_question_ta": "வடிகட்டல் என்ற முடிவிற்கு மூல மாதிரியின் சமச்சீர் பண்பு கூறப்பட்டுள்ளதா?",
+          "precise_review_question": "வடிகட்டல் என்ற முடிவிற்கு மூல மாதிரியின் சமச்சீர் பண்பு கூறப்பட்டுள்ளதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-216",
+          "expected_missing_math": [
+            "$C_1(u,v)$",
+            "$C_1(u,v)$",
+            "$C_2(u,v)$"
+          ],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "6b103381a08ffabe6a5add8967f9ea83fa5dfb97ec349cd817f372fd752cdc0b",
+          "before_translation_sha256": "fa94c9960661007133c9dbc5cc81a97e19137f2c202f964862e845ddec0633bb",
+          "after_translation_sha256": "1501b72b99226090533e8f29e7af82c711684f582f277959ff3cb64e9840013b"
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -97,9 +195,9 @@
     {
       "unit_id": "OLP-0459",
       "source_sha256": "904eebe3b14b5f58fcac9db524e0546c9cdd6f1a07b00f1ef097fba80b0664db",
-      "translation_sha256": "f5e43772da7ab47653101a418021902327a1382f4d070b5f6a32fe17c6432f65",
+      "translation_sha256": "17f54de8898e628247936013db10b039591e5d759b92b9bae393627037bb7124",
       "source_bytes": 5222,
-      "translation_bytes": 9003,
+      "translation_bytes": 9197,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -175,7 +273,10 @@
           "alternatives_considered": "Retaining raw worlds that are not generally members of W*; changing the adjacent diagram back to raw worlds.",
           "rationale": "A filtration has equivalence classes as worlds, and the contradiction uses truth of Box p and falsity of p at those filtered nodes.",
           "precise_review_question": "Are every added-arrow endpoint and both truth-evaluation points expressed as classes in the filtered model?",
-          "location_needle": "SOURCE CORRECTION TA-NML-035"
+          "location_needle": "SOURCE CORRECTION TA-NML-035",
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:32:14.789754+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-036",
@@ -191,16 +292,62 @@
           "alternatives_considered": "Renumbering and moving the entire proof bodies; leaving every proof number attached to a different theorem claim.",
           "rationale": "Only the item order is defective; the set of three conclusions and all proof content remain unchanged.",
           "precise_review_question": "Do theorem items 1, 2 and 3 now correspond respectively to the transitivity proof, Ax5 exercise and AxB exercise?",
-          "location_needle": "SOURCE CORRECTION TA-NML-036"
+          "location_needle": "SOURCE CORRECTION TA-NML-036",
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:32:14.789754+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-217",
+          "unit_id": "OLP-0459",
+          "segment_id": "OLP-0459-S01",
+          "kind": "serial-euclidean-obstruction-missing-loop-and-closure-scope",
+          "action": "Add the w2 loop in both diagrams and state the sufficient nonempty closure scope. Retain all five original truth annotations, the quotient obstruction,035/036 and the exercises.",
+          "source_issue_or_choice": "The top diagram labels a serial Euclidean model but w2 has no outgoing edge. The lower diagram must inherit any repaired edge. Modal closure is sufficient, and only nonempty modally closed sets must be infinite.",
+          "chosen_treatment": "Add the w2 loop in both diagrams and state the sufficient nonempty closure scope. Retain all five original truth annotations, the quotient obstruction,035/036 and the exercises.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "The original R fails seriality at w2. Its self-loop at a p-world preserves every Box p annotation and makes the upper relation serial and Euclidean. Every Euclidean extension of the quotient needs [w2] to access [w5], contradicting Box p at [w2].",
+          "reader_summary_ta": "தொடருறவு மாதிரிக்கும் அதன் வடிகட்டலுக்கும் இரண்டாம் உலகின் தற்சுட்டு அம்பு உள்ளது. யூக்ளிடிய வடிகட்டலுக்கான தடையும் காக்கப்படுகிறது.",
+          "reader_label_ta": "தொடருறவு மாதிரியின் இரண்டாம் உலகு",
+          "reader_question_ta": "இரண்டாம் உலகின் அம்பு மூல மாதிரியிலும் வடிகட்டலிலும் உள்ளதா?",
+          "precise_review_question": "இரண்டாம் உலகின் அம்பு மூல மாதிரியிலும் வடிகட்டலிலும் உள்ளதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-217",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\draw",
+            "\\draw"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "904eebe3b14b5f58fcac9db524e0546c9cdd6f1a07b00f1ef097fba80b0664db",
+          "before_translation_sha256": "f5e43772da7ab47653101a418021902327a1382f4d070b5f6a32fe17c6432f65",
+          "after_translation_sha256": "17f54de8898e628247936013db10b039591e5d759b92b9bae393627037bb7124"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\draw",
+        "\\draw"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -208,7 +355,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

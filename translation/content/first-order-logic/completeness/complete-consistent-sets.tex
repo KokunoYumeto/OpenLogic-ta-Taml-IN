@@ -47,7 +47,7 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 \iftag{FOL}{!!{predicate}s இன் பொருள்விளக்கம்}{கூற்று மாறிகளுக்கு ஒதுக்கப்படும்
 மெய்மதிப்பு} $\Gamma^*$ விலுள்ள \iftag{FOL}{அணு !!{sentence}s}{!!{propositional variable}s}
 எவை என்பதன்படி வரையறுக்கப்படும் ஒரு
-\iftag{FOL}{!!a{structure}}{!!a{valuation}} ஐக் கட்டமைக்கலாம். இந்த
+\iftag{FOL}{!!{structure}}{!!{valuation}} ஐக் கட்டமைக்கலாம். இந்த
 \iftag{FOL}{!!{structure}}{!!{valuation}} ஆனது~$\Gamma^*$ விலுள்ள எல்லா
 !!{sentence}s ஐயும் (ஆகவே~$\Gamma$ விலுள்ள அனைத்தையும்) மெய்யாக்கும் என்று
 பின்னர் காட்டலாம். இதை நிறுவ, $\lnot !A \in \Gamma^*$ அப்போதும் அப்போது
@@ -66,7 +66,8 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 % SEGMENT OLP-0129-S06
 \begin{prop}
 \ollabel{prop:ccs}
-$\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றதாகவும் உள்ளது என்க. அப்போது:
+$\Gamma$ என்பது !!{complete} ஆகவும் முரணற்றதாகவும் உள்ள வாக்கியக் கணம் என்க.
+கீழே வரும் $!A$, $!B$ ஆகியவை வாக்கியங்கள். அப்போது:
 \begin{enumerate}
 \item \ollabel{prop:ccs-prov-in} $\Gamma \Proves !A$ எனில்,
   $!A \in \Gamma$.
@@ -79,6 +80,10 @@ $\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றத�
 
 \tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$ அப்போதும்
   அப்போது மட்டுமே $!A \notin \Gamma$ அல்லது $!B \in \Gamma$.}{}
+
+\tagitem{prvIff}{\ollabel{prop:ccs-iff}
+$!A \liff !B \in \Gamma$ அப்போதும் அப்போது மட்டுமே $!A$, $!B$
+இரண்டும் $\Gamma$ வில் உள்ளன அல்லது இரண்டுமே $\Gamma$ வில் இல்லை.}{}
 \end{enumerate}
 \end{prop}
 
@@ -218,6 +223,28 @@ $\Gamma \Proves !A \lif !B$. மீண்டும் \olref{prop:ccs-prov-in} �
     prfAX/{pl:axd:ppr:prop:provability-lif}}},
 $\Gamma \Proves !A \lif !B$. \olref{prop:ccs-prov-in} படி,
 $!A \lif !B \in \Gamma$.}}
+
+\tagitem{prvIff}{%
+$!D$ என்பது $(!A \lif !B) \land (!B \lif !A)$ என்க. பின்வரும்
+மேற்கோளின்படி,
+\iftag{FOL}{%
+  \tagrefs{prfSC/{fol:seq:ppr:prop:provability-liff},
+    prfND/{fol:ntd:ppr:prop:provability-liff},
+    prfAX/{fol:axd:ppr:prop:provability-liff},
+    prfTab/{fol:tab:ppr:prop:provability-liff}}}{%
+  \tagrefs{prfSC/{pl:seq:ppr:prop:provability-liff},
+    prfND/{pl:ntd:ppr:prop:provability-liff},
+    prfAX/{pl:axd:ppr:prop:provability-liff},
+    prfTab/{pl:tab:ppr:prop:provability-liff}}},
+$!A \liff !B$ இலிருந்து $!D$ ஐயும், $!D$ இலிருந்து $!A \liff !B$
+ஐயும் வருவிக்கலாம். ஆகவே \olref{prop:ccs-prov-in} படி, ஒன்று
+$\Gamma$ வில் உள்ளபோதும் அப்போது மட்டுமே மற்றதும் $\Gamma$ வில் உள்ளது.
+இணையல், நிபந்தனை ஆகியவற்றுக்கான முந்தைய உருப்படிகளின்படி,
+$!D \in \Gamma$ அப்போதும் அப்போது மட்டுமே
+($!A \notin \Gamma$ அல்லது $!B \in \Gamma$) மற்றும்
+($!B \notin \Gamma$ அல்லது $!A \in \Gamma$) இரண்டும் பொருந்தும்.
+அதாவது $!A$, $!B$ இரண்டும் $\Gamma$ வில் உள்ளன அல்லது இரண்டுமே
+$\Gamma$ வில் இல்லை.}{}
 \end{enumerate}
 \end{proof}
 

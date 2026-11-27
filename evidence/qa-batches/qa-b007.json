@@ -4,14 +4,23 @@
     {
       "unit_id": "OLP-0022",
       "source_sha256": "4d30902b7c66720afabb8b079294106a685aefba0dc02ca10d9921bb554db0ac",
-      "translation_sha256": "8a495041a746bd59b05a33903966e9a091e19fb9ffcb76b540ff2dadbcc1dcbc",
+      "translation_sha256": "e92e06048e9116fe24ae1366a85704bdc432ea04c768bcbe3e9a5132871ea3d7",
       "source_bytes": 3894,
-      "translation_bytes": 9084,
+      "translation_bytes": 9310,
       "source_coverage_complete": true,
       "segments": 9,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\Setabs{f(x)\\inB}{x\\inA}$"
+      ],
+      "extra_math": [
+        "$\\Setabs{f(x)}{x\\inA}$",
+        "$y\\in\\Nat$",
+        "$2y\\in\\Nat$",
+        "$f(2y)=y$",
+        "$1\\ne2$",
+        "$f(1)=f(2)=1$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -25,14 +34,74 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-335",
+          "unit_id": "OLP-0022",
+          "segment_id": "OLP-0022-S03",
+          "kind": "range-set-builder-and-surjection",
+          "action": "வீச்சகத்தின் உறுப்புகள் உள்ளீடுகளின் மதிப்புகள். ஒவ்வோர் இயல் எண்ணுக்கும் அதன் இருமடங்கு முன்பிம்பம். ஒன்று, இரண்டு ஆகிய இரு உள்ளீடுகளுக்கும் ஒரே மதிப்பு.",
+          "chosen_treatment": "வீச்சகத்தின் உறுப்புகள் உள்ளீடுகளின் மதிப்புகள். ஒவ்வோர் இயல் எண்ணுக்கும் அதன் இருமடங்கு முன்பிம்பம். ஒன்று, இரண்டு ஆகிய இரு உள்ளீடுகளுக்கும் ஒரே மதிப்பு.",
+          "source_issue_or_choice": "The range comprehension needs an element expression. The parity example has a direct preimage for every output and a simple collision.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The range comprehension needs an element expression. The parity example has a direct preimage for every output and a simple collision.",
+          "reader_summary_ta": "வீச்சகத்தின் உறுப்புகள் உள்ளீடுகளின் மதிப்புகள். ஒவ்வோர் இயல் எண்ணுக்கும் அதன் இருமடங்கு முன்பிம்பம். ஒன்று, இரண்டு ஆகிய இரு உள்ளீடுகளுக்கும் ஒரே மதிப்பு.",
+          "reader_label_ta": "வீச்சகமும் முன்பிம்பமும்",
+          "reader_question_ta": "எந்த உள்ளீடு கொடுக்கப்பட்ட இயல் எண்ணை வெளியீடாகத் தருகிறது?",
+          "precise_review_question": "எந்த உள்ளீடு கொடுக்கப்பட்ட இயல் எண்ணை வெளியீடாகத் தருகிறது?",
+          "location_needle": "$\\ran{f}$ என்பது $\\Setabs{f(x)}{x \\in A}$",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FUNCTIONS-REVIEW.json",
+          "source_sha256": "4d30902b7c66720afabb8b079294106a685aefba0dc02ca10d9921bb554db0ac",
+          "before_translation_sha256": "8a495041a746bd59b05a33903966e9a091e19fb9ffcb76b540ff2dadbcc1dcbc",
+          "after_translation_sha256": "e92e06048e9116fe24ae1366a85704bdc432ea04c768bcbe3e9a5132871ea3d7",
+          "expected_missing_math": [
+            "$\\Setabs{f(x)\\inB}{x\\inA}$"
+          ],
+          "expected_extra_math": [
+            "$\\Setabs{f(x)}{x\\inA}$",
+            "$y\\in\\Nat$",
+            "$2y\\in\\Nat$",
+            "$f(2y)=y$",
+            "$1\\ne2$",
+            "$f(1)=f(2)=1$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\in",
+            "\\Nat",
+            "\\Nat",
+            "\\ne"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\in",
+        "\\Nat",
+        "\\Nat",
+        "\\ne"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -40,7 +109,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

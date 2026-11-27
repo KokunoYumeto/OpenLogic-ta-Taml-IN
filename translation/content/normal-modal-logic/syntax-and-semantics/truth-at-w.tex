@@ -20,31 +20,34 @@
 பயன்படுத்தும் வழக்கமான விளக்கத்துடன் இது ஒன்றுகிறது.
 
 \begin{defn}\ollabel{defn:mmodels}
-  $\mModel M$ இல் $w$-இல் !!a{formula}~$!A$ இன் \emph{மெய்மை},
-  குறியீட்டில் $\mSat{M}{!A}[w]$, பின்வருமாறு தொகுத்தறிந்து
-  வரையறுக்கப்படுகிறது:
+  $\mModel M$ என்ற மாதிரியில் $w$ என்னும் உலகில்
+  !!a{formula}~$!A$ இன் \emph{மெய்மை}, குறியீட்டில் $\mSat{M}{!A}[w]$,
+  பின்வருமாறு தொகுத்தறிந்து
+  வரையறுக்கப்படுகிறது. $\Box$, $\Diamond$ ஆகியவற்றில் ஏதேனும் ஒன்று
+  வரையறுக்கப்பட்ட செயலியாக இருந்தால், அதன் சுருக்கத்திலிருந்து அதற்குரிய
+  மெய்மை நிபந்தனை கிடைக்கும். அவ்விரு செயலிகளின் மெய்மை நிபந்தனைகளும்
+  கீழே கொடுக்கப்பட்டுள்ளன:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ ஒருபோதும் மெய்யன்று.}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[w]$ எப்போதும் மெய்.}}{}
-  \item $\mSat{M}{p}[w]$ எனில், எனில் மட்டுமே, $w \in V(p)$.
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ எனில்,
-    எனில் மட்டுமே, $\mSat/{M}{!B}[w]$}.}{}
+  \item $\mSat{M}{p}[w]$ அப்போதும் அப்போது மட்டுமே $w \in V(p)$.
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ அப்போதும் அப்போது மட்டுமே $\mSat/{M}{!B}[w]$}.}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$
-    எனில், எனில் மட்டுமே, $\mSat{M}{!B}[w]$ மற்றும் $\mSat{M}{!C}[w]$}.}{}
+    அப்போதும் அப்போது மட்டுமே $\mSat{M}{!B}[w]$ மற்றும் $\mSat{M}{!C}[w]$}.}{}
   \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$
-    எனில், எனில் மட்டுமே, $\mSat{M}{!B}[w]$ அல்லது $\mSat{M}{!C}[w]$}
+    அப்போதும் அப்போது மட்டுமே $\mSat{M}{!B}[w]$ அல்லது $\mSat{M}{!C}[w]$}
     (அல்லது இரண்டுமே).}{}
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$
-    எனில், எனில் மட்டுமே, $\mSat/{M}{!B}[w]$ அல்லது $\mSat{M}{!C}[w]$}.}{}
+    அப்போதும் அப்போது மட்டுமே $\mSat/{M}{!B}[w]$ அல்லது $\mSat{M}{!C}[w]$}.}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$
-    எனில், எனில் மட்டுமே, $\mSat{M}{!B}[w]$, $\mSat{M}{!C}[w]$ ஆகிய
+    அப்போதும் அப்போது மட்டுமே $\mSat{M}{!B}[w]$, $\mSat{M}{!C}[w]$ ஆகிய
     இரண்டும் மெய் அல்லது
     $\mSat{M}{!B}[w]$, $\mSat{M}{!C}[w]$ ஆகிய இரண்டுமே மெய்யல்ல}.}{}
   \item\ollabel{defn:sub:mmodels-box}
-    \indcase{!A}{\Box !B}{$\mSat{M}{\indfrm}[w]$ எனில், எனில் மட்டுமே,
+    \indcase{!A}{\Box !B}{$\mSat{M}{\indfrm}[w]$ அப்போதும் அப்போது மட்டுமே
     $Rww'$ ஆகும் எல்லா $w' \in W$ க்கும் $\mSat{M}{!B}[w']$.}
   \item\ollabel{defn:sub:mmodels-diamond}
-    \indcase{!A}{\Diamond !B}{$\mSat{M}{\indfrm}[w]$ எனில், எனில் மட்டுமே,
+    \indcase{!A}{\Diamond !B}{$\mSat{M}{\indfrm}[w]$ அப்போதும் அப்போது மட்டுமே
     $Rww'$ ஆகும் குறைந்தது ஒரு $w' \in W$ க்கு $\mSat{M}{!B}[w']$.}
   \end{enumerate}
 \end{defn}
@@ -79,39 +82,38 @@ $\mSat/{M}{\Diamond !A}[w]$.
 \begin{tagblock}{prvDiamond}
 \begin{prop}\ollabel{prop:dual}
   \begin{enumerate}
-  \item $\mSat{M}{\Box !A}[w]$ எனில், எனில் மட்டுமே,
+  \item $\mSat{M}{\Box !A}[w]$ அப்போதும் அப்போது மட்டுமே
     $\mSat{M}{\lnot\Diamond\lnot !A}[w]$.
-  \item $\mSat{M}{\Diamond !A}[w]$ எனில், எனில் மட்டுமே,
+  \item $\mSat{M}{\Diamond !A}[w]$ அப்போதும் அப்போது மட்டுமே
     $\mSat{M}{\lnot\Box\lnot !A}[w]$.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-    \item $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ எனில், எனில் மட்டுமே,
+    \item $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே
     $\mSat/{M}{\Diamond\lnot !A}[w]$; இது $\mSat{M}{}[w]$ இன்
-    வரையறையால் கிடைக்கும். $\mSat{M}{\Diamond\lnot !A}[w]$ எனில், எனில்
-    மட்டுமே, $Rww'$ ஆகும் ஏதோ ஒரு $w'$ க்கு $\mSat{M}{\lnot !A}[w']$.
-    எனவே $\mSat/{M}{\Diamond\lnot !A}[w]$ எனில், எனில் மட்டுமே, $Rww'$
+    வரையறையால் கிடைக்கும். $\mSat{M}{\Diamond\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே $Rww'$ ஆகும் ஏதோ ஒரு $w'$ க்கு $\mSat{M}{\lnot !A}[w']$.
+    எனவே $\mSat/{M}{\Diamond\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே $Rww'$
     ஆகும் எல்லா $w'$ க்கும் $\mSat/{M}{\lnot !A}[w']$. மேலும்,
-    $\mSat/{M}{\lnot !A}[w']$ எனில், எனில் மட்டுமே,
+    $\mSat/{M}{\lnot !A}[w']$ அப்போதும் அப்போது மட்டுமே
     $\mSat{M}{!A}[w']$. இவற்றைச் சேர்த்தால்,
-    $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ எனில், எனில் மட்டுமே, $Rww'$
+    $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே $Rww'$
     ஆகும் எல்லா $w'$ க்கும் $\mSat{M}{!A}[w']$. $\mSat{M}{}[w]$ இன்
-    வரையறையால் மீண்டும், இந்நிலை எனில், எனில் மட்டுமே,
+    வரையறையால் மீண்டும், இந்நிலை அப்போதும் அப்போது மட்டுமே
     $\mSat{M}{\Box !A}[w]$.
     % SOURCE CORRECTION TA-NML-005: restore the world argument on the negated box-satisfaction formula.
     \item \iftag{probDiamond}{பயிற்சி.}{$\mSat{M}{\lnot\Box\lnot !A}[w]$
-      எனில், எனில் மட்டுமே, $\mSat/{M}{\Box\lnot !A}[w]$.
-      $\mSat{M}{\Box\lnot !A}[w]$ எனில், எனில் மட்டுமே, $Rww'$ ஆகும்
+      அப்போதும் அப்போது மட்டுமே $\mSat/{M}{\Box\lnot !A}[w]$.
+      $\mSat{M}{\Box\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே $Rww'$ ஆகும்
       எல்லா $w'$ க்கும் $\mSat{M}{\lnot !A}[w']$. எனவே,
-      $\mSat/{M}{\Box\lnot !A}[w]$ எனில், எனில் மட்டுமே, $Rww'$ ஆகும்
+      $\mSat/{M}{\Box\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே $Rww'$ ஆகும்
       ஏதோ ஒரு $w'$ க்கு $\mSat/{M}{\lnot !A}[w']$. மேலும்
-      $\mSat/{M}{\lnot !A}[w']$ எனில், எனில் மட்டுமே,
+      $\mSat/{M}{\lnot !A}[w']$ அப்போதும் அப்போது மட்டுமே
       $\mSat{M}{!A}[w']$. இவற்றைச் சேர்த்தால்,
-      $\mSat{M}{\lnot\Box\lnot !A}[w]$ எனில், எனில் மட்டுமே, $Rww'$ ஆகும்
+      $\mSat{M}{\lnot\Box\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே $Rww'$ ஆகும்
       ஏதோ ஒரு~$w'$ க்கு $\mSat{M}{!A}[w']$. $\mSat{M}{}[w]$ இன்
-      வரையறையால் மீண்டும், இந்நிலை எனில், எனில் மட்டுமே,
+      வரையறையால் மீண்டும், இந்நிலை அப்போதும் அப்போது மட்டுமே
       $\mSat{M}{\Diamond !A}[w]$.}
   \end{enumerate}
 \end{proof}
@@ -125,19 +127,19 @@ $\mSat/{M}{\Diamond !A}[w]$.
   $\mModel{M} = \tuple{W, R, V}$ ஒரு மாதிரியாக இருக்கட்டும்; மேலும் $w_1,
   w_2 \in W$ பின்வருமாறு இருப்பதாகக் கொள்க:
   \begin{enumerate}
-  \item $w_1 \in V(p)$ எனில், எனில் மட்டுமே, $w_2 \in V(p)$ (ஒவ்வொரு
+  \item $w_1 \in V(p)$ அப்போதும் அப்போது மட்டுமே $w_2 \in V(p)$ (ஒவ்வொரு
     !!{propositional variable} $p$ க்கும்); மேலும்
-  \item எல்லா $w \in W$ க்கும்: $Rw_1w$ எனில், எனில் மட்டுமே, $Rw_2w$.
+  \item எல்லா $w \in W$ க்கும்: $Rw_1w$ அப்போதும் அப்போது மட்டுமே $Rw_2w$.
   \end{enumerate}
   !!{formula}s மீது தொகுத்தறிதலைப் பயன்படுத்தி, எல்லா !!{formula}s $!A$
-  க்கும் $\mSat{M}{!A}[w_1]$ எனில், எனில் மட்டுமே,
+  க்கும் $\mSat{M}{!A}[w_1]$ அப்போதும் அப்போது மட்டுமே
   $\mSat{M}{!A}[w_2]$ என்று
   காட்டுக.
 \end{prob}
 
 \begin{probtag}{prvDiamond}
   $\mModel{M} = \tuple{W, R, V}$ ஆகட்டும். $\mSat{M}{\lnot\Diamond !A}[w]$
-  எனில், எனில் மட்டுமே, $\mSat{M}{\Box\lnot!A}[w]$ என்று காட்டுக.
+  அப்போதும் அப்போது மட்டுமே $\mSat{M}{\Box\lnot!A}[w]$ என்று காட்டுக.
 \end{probtag}
 
 \end{document}

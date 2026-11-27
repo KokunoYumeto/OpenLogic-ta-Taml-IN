@@ -4,14 +4,20 @@
     {
       "unit_id": "OLP-0526",
       "source_sha256": "17178d12f5c6ec82fbe5143286b95f4e2cce3b97117cde0884304e39333892c8",
-      "translation_sha256": "1745f228783097031a74a7e23f0cbc489d94e89d9a508f9e42fbe746d64dc4a0",
+      "translation_sha256": "0ee883a3df748eadc5d3d6906420e28b2e30a3e26dca7021089caa0be572c079",
       "source_bytes": 2648,
-      "translation_bytes": 5174,
+      "translation_bytes": 5781,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$x\\new$",
+        "$O_x=\\{\\{x\\}\\}$",
+        "$p$",
+        "$q$",
+        "$S'$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -50,27 +56,74 @@
           "alternatives_considered": "Changing the antecedent to the conclusion that the match lights, which would no longer illustrate antecedent strengthening.",
           "rationale": "The formal pattern is p implies r versus (p and q) implies r, where p is striking and q is being in outer space.",
           "precise_review_question": "Is striking, rather than lighting, the action strengthened by the outer-space condition?",
-          "location_needle": "SOURCE CORRECTION TA-CF-006"
+          "location_needle": "SOURCE CORRECTION TA-CF-006",
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "reviewed_utc": "2026-11-12T16:16:16.797658+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-273",
+          "unit_id": "OLP-0526",
+          "segment_id": "OLP-0526-S01",
+          "kind": "strengthening-countermodel-unique-admitting-sphere",
+          "action": "Identify the only admitting sphere for the strengthened antecedent, complete the model at other centers and clarify the vacuum in the natural example.",
+          "source_issue_or_choice": "Failure at one admitting sphere alone does not rule out a successful smaller witness.",
+          "chosen_treatment": "Identify the only admitting sphere for the strengthened antecedent, complete the model at other centers and clarify the vacuum in the natural example.",
+          "alternatives_considered": "Retain the inherited exposition. The installed treatment supplies the proof, qualification or exact notation recorded for this location.",
+          "rationale": "Identify the only admitting sphere for the strengthened antecedent, complete the model at other centers and clarify the vacuum in the natural example.",
+          "reader_summary_ta": "முன்னிலையை வலுப்படுத்துதல்",
+          "reader_label_ta": "முன்னிலையை வலுப்படுத்துதல்",
+          "reader_question_ta": "வலுப்படுத்திய முன்னிலையை எந்தக் கோளம் ஏற்கிறது?",
+          "precise_review_question": "வலுப்படுத்திய முன்னிலையை எந்தக் கோளம் ஏற்கிறது?",
+          "location_needle": "$(p\\land q)$-ஐ ஏற்கும் ஒரே கோளம்",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$x\\new$",
+            "$O_x=\\{\\{x\\}\\}$",
+            "$p$",
+            "$q$",
+            "$S'$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\ne"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "17178d12f5c6ec82fbe5143286b95f4e2cce3b97117cde0884304e39333892c8",
+          "before_translation_sha256": "1745f228783097031a74a7e23f0cbc489d94e89d9a508f9e42fbe746d64dc4a0",
+          "after_translation_sha256": "0ee883a3df748eadc5d3d6906420e28b2e30a3e26dca7021089caa0be572c079"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\ne"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0527",
       "source_sha256": "e5b649b07980ba0ec35bc7b18cfa27c1b9bf28553363ab8a10736c3cc182ee0a",
-      "translation_sha256": "0d1ee1161e0a2aade9d82d79bd64644a95216e980411a9548ed4f01fc7bcd26f",
+      "translation_sha256": "9dab97633408747758609c946757b5330c070cacd36fb85a9e1eba070b8ff078",
       "source_bytes": 3602,
-      "translation_bytes": 8625,
+      "translation_bytes": 10032,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -78,10 +131,18 @@
         "$\\mSat/{M}{q\\lifr}$"
       ],
       "extra_math": [
-        "$\\mSat{M}{q\\lifr}$"
+        "$x\\new$",
+        "$O_x=\\{\\{x\\}\\}$",
+        "$p$",
+        "$p$",
+        "$q$",
+        "$\\mSat{M}{q\\lifr}$",
+        "$\\mSat/{M}{p\\cifr}[w]$",
+        "$p\\cifq$",
+        "$q\\cifr$"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -110,7 +171,10 @@
           "alternatives_considered": "Representing the duplicated auxiliary as meaningful content.",
           "rationale": "The intended English phrase is uniquely ‘would have been a traitor.’",
           "precise_review_question": "Are both quoted traitor clauses grammatically complete?",
-          "location_needle": "SOURCE CORRECTION TA-CF-007"
+          "location_needle": "SOURCE CORRECTION TA-CF-007",
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "reviewed_utc": "2026-11-12T16:16:16.797658+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-CF-008",
@@ -133,27 +197,132 @@
           "alternatives_considered": "Keeping the negation slash, which would destroy the second premise of the counterexample.",
           "rationale": "At w1 both q and r are true, and at w q is false, so q material-implies r is true throughout the sphere.",
           "precise_review_question": "Is q material-implies r satisfied throughout S-prime?",
-          "location_needle": "SOURCE CORRECTION TA-CF-008"
+          "location_needle": "SOURCE CORRECTION TA-CF-008",
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "reviewed_utc": "2026-11-12T16:16:16.797658+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-274",
+          "unit_id": "OLP-0527",
+          "segment_id": "OLP-0527-S01",
+          "kind": "transitivity-countermodel-and-remoteness-condition",
+          "action": "Give the exact falsity conclusion and complete the model, preserve the hypothetical example and add the witness-sphere comparison to the final exercise.",
+          "source_issue_or_choice": "The worked example leaves the false conclusion implicit, the historical explanation mixes birth and later Soviet life, and the final exercise does not specify what relative remoteness means.",
+          "chosen_treatment": "Give the exact falsity conclusion and complete the model, preserve the hypothetical example and add the witness-sphere comparison to the final exercise.",
+          "alternatives_considered": "Retain the inherited exposition. The installed treatment supplies the proof, qualification or exact notation recorded for this location.",
+          "rationale": "Give the exact falsity conclusion and complete the model, preserve the hypothetical example and add the witness-sphere comparison to the final exercise.",
+          "reader_summary_ta": "கடப்புத்தன்மைக்கான எதிர்மாதிரி",
+          "reader_label_ta": "கடப்புத்தன்மைக்கான எதிர்மாதிரி",
+          "reader_question_ta": "முன்னிலைகளின் நெருக்கம் சமமானபோது எந்தச் சான்றுக் கோளத்தைப் பயன்படுத்தலாம்?",
+          "precise_review_question": "முன்னிலைகளின் நெருக்கம் சமமானபோது எந்தச் சான்றுக் கோளத்தைப் பயன்படுத்தலாம்?",
+          "location_needle": "முன்னிலைகளின் நெருக்கத்தை ஒப்பிட",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$x\\new$",
+            "$O_x=\\{\\{x\\}\\}$",
+            "$p$",
+            "$p$",
+            "$q$",
+            "$\\mSat/{M}{p\\cifr}[w]$",
+            "$p\\cifq$",
+            "$q\\cifr$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\cite",
+            "\\cif",
+            "\\cif",
+            "\\cif",
+            "\\ne",
+            "\\mSat"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "e5b649b07980ba0ec35bc7b18cfa27c1b9bf28553363ab8a10736c3cc182ee0a",
+          "before_translation_sha256": "0d1ee1161e0a2aade9d82d79bd64644a95216e980411a9548ed4f01fc7bcd26f",
+          "after_translation_sha256": "eab240a256456964b89eac44bd245550bd7b7ddd57af216b369ed028841af35a",
+          "superseded_citation_identifier": {
+            "prior": "\\cite{Stalnaker1968}",
+            "current": "\\citep{Stalnaker1968Tamil}",
+            "review_receipt": "sol6-reaudit/SET-THEORY-AND-CITATIONS-REVIEW.json"
+          }
+        },
+        {
+          "audit_id": "TA-REAUDIT-292",
+          "unit_id": "OLP-0527",
+          "segment_id": "OLP-0527-S01",
+          "kind": "stalnaker-example-citation",
+          "action": "ஹூவர் எடுத்துக்காட்டுக்கான மேற்கோள் வாக்கியத்திற்குள் இடைவெளியுடன் தரப்பட்டுள்ளது.",
+          "chosen_treatment": "ஹூவர் எடுத்துக்காட்டுக்கான மேற்கோள் வாக்கியத்திற்குள் இடைவெளியுடன் தரப்பட்டுள்ளது.",
+          "source_issue_or_choice": "The inline citation in the Hoover example is unspaced. It should point to the complete edition bibliography record.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The inline citation in the Hoover example is unspaced. It should point to the complete edition bibliography record.",
+          "reader_summary_ta": "ஹூவர் எடுத்துக்காட்டுக்கான மேற்கோள் வாக்கியத்திற்குள் இடைவெளியுடன் தரப்பட்டுள்ளது.",
+          "reader_label_ta": "ஹூவர் எடுத்துக்காட்டின் மேற்கோள்",
+          "reader_question_ta": "எடுத்துக்காட்டின் மூலத்தை மேற்கோளிலிருந்து அடையாளம் காண முடியுமா?",
+          "precise_review_question": "எடுத்துக்காட்டின் மூலத்தை மேற்கோளிலிருந்து அடையாளம் காண முடியுமா?",
+          "location_needle": "\\citep{Stalnaker1968Tamil}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SET-THEORY-AND-CITATIONS-REVIEW.json",
+          "source_sha256": "e5b649b07980ba0ec35bc7b18cfa27c1b9bf28553363ab8a10736c3cc182ee0a",
+          "before_translation_sha256": "eab240a256456964b89eac44bd245550bd7b7ddd57af216b369ed028841af35a",
+          "after_translation_sha256": "9dab97633408747758609c946757b5330c070cacd36fb85a9e1eba070b8ff078",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\cite"
+          ],
+          "expected_extra_commands": [
+            "\\citep"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [
+            "\\citep{Stalnaker1968Tamil}"
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\citep{Stalnaker1968Tamil}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\citep",
+        "\\cif",
+        "\\cif",
+        "\\cif",
+        "\\ne",
+        "\\mSat"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0528",
       "source_sha256": "bf3efbdee2ef7ffb044355a15128b37a9632a2c2a3fe3337d38c42644ab9a2bc",
-      "translation_sha256": "82b0274fbd30bf4c699331945a8606ebb834596d4c202e6ba9e45580a5792c22",
+      "translation_sha256": "f1cdf8498069c536485b5c4c5bf7a05180956b900789d18009f9c383e3409e1c",
       "source_bytes": 2345,
-      "translation_bytes": 4909,
+      "translation_bytes": 5789,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -164,8 +333,11 @@
       ],
       "extra_math": [
         "$O_w=\\{\\{w\\},\\{w,w_1\\},\\{w,w_1,w_2\\}\\}$",
+        "$x\\new$",
+        "$O_x=\\{\\{x\\}\\}$",
         "$\\mSat{M_1}{p\\cifq}[w]$",
-        "$\\mSat/{M_1}{\\lnotq\\lif\\lnotp}[w_2]$"
+        "$\\mSat/{M_1}{\\lnotq\\lif\\lnotp}[w_2]$",
+        "$\\mSat/{M_1}{\\lnotq\\cif\\lnotp}[w]$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -198,7 +370,10 @@
           "alternatives_considered": "Treating a nonfunctional copied comment as the authoritative section identity.",
           "rationale": "Every functional locator identifies the contraposition section.",
           "precise_review_question": "Does the metadata comment name contraposition?",
-          "location_needle": "SOURCE CORRECTION TA-CF-009"
+          "location_needle": "SOURCE CORRECTION TA-CF-009",
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "reviewed_utc": "2026-11-12T16:16:16.797658+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-CF-010",
@@ -221,7 +396,10 @@
           "alternatives_considered": "Treating O as a constant sphere system contrary to the chapter definition.",
           "rationale": "All neighboring examples specify O_w when only the evaluation world's sphere system is given.",
           "precise_review_question": "Is the displayed set assigned to O_w?",
-          "location_needle": "SOURCE CORRECTION TA-CF-010"
+          "location_needle": "SOURCE CORRECTION TA-CF-010",
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "reviewed_utc": "2026-11-12T16:16:16.797658+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-CF-011",
@@ -249,19 +427,72 @@
           "alternatives_considered": "Renaming the introduced model to M, which would alter the explicit model label rather than repair its later references.",
           "rationale": "Both claims evaluate the model just constructed and diagrammed.",
           "precise_review_question": "Do both satisfaction statements refer to M_1?",
-          "location_needle": "SOURCE CORRECTION TA-CF-011"
+          "location_needle": "SOURCE CORRECTION TA-CF-011",
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "reviewed_utc": "2026-11-12T16:16:16.797658+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-275",
+          "unit_id": "OLP-0528",
+          "segment_id": "OLP-0528-S01",
+          "kind": "contraposition-admission-and-vacuity",
+          "action": "Distinguish the admitted and vacuous cases, identify the only admitting sphere and state the falsity conclusion in the same model.",
+          "source_issue_or_choice": "The natural example omits its admission assumption and the worked countermodel leaves the false contraposed conditional implicit.",
+          "chosen_treatment": "Distinguish the admitted and vacuous cases, identify the only admitting sphere and state the falsity conclusion in the same model.",
+          "alternatives_considered": "Retain the inherited exposition. The installed treatment supplies the proof, qualification or exact notation recorded for this location.",
+          "rationale": "Distinguish the admitted and vacuous cases, identify the only admitting sphere and state the falsity conclusion in the same model.",
+          "reader_summary_ta": "எதிர்மறைநேர்மாற்றுக்கான எதிர்மாதிரி",
+          "reader_label_ta": "எதிர்மறைநேர்மாற்றுக்கான எதிர்மாதிரி",
+          "reader_question_ta": "கோதே உயிரோடு இருக்கும் உலகமே கோளங்களில் இல்லையெனில் என்ன கிடைக்கும்?",
+          "precise_review_question": "கோதே உயிரோடு இருக்கும் உலகமே கோளங்களில் இல்லையெனில் என்ன கிடைக்கும்?",
+          "location_needle": "$\\lnot q$-ஐ ஏற்கும் ஒரே கோளம்",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$x\\new$",
+            "$O_x=\\{\\{x\\}\\}$",
+            "$\\mSat/{M_1}{\\lnotq\\cif\\lnotp}[w]$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\cif",
+            "\\lnot",
+            "\\lnot",
+            "\\ne",
+            "\\mSat"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/COUNTERFACTUALS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "bf3efbdee2ef7ffb044355a15128b37a9632a2c2a3fe3337d38c42644ab9a2bc",
+          "before_translation_sha256": "82b0274fbd30bf4c699331945a8606ebb834596d4c202e6ba9e45580a5792c22",
+          "after_translation_sha256": "f1cdf8498069c536485b5c4c5bf7a05180956b900789d18009f9c383e3409e1c"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\cif",
+        "\\lnot",
+        "\\lnot",
+        "\\ne",
+        "\\mSat"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -269,7 +500,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

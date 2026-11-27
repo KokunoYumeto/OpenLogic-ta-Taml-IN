@@ -32,8 +32,9 @@ $\Lang L$ க்கான ஒரு !!{structure} என்றும் கொ�
 \end{defn}
 
 \begin{defn}[மூடப்பட்ட !!{structure}]
-ஒரு !!{structure} \emph{மூடப்பட்டது} எனில், பொருட்களத்தின் ஒவ்வொரு
-உறுப்பும் ஏதேனும் ஒரு மூடிய சொல்லின் !!{value} ஆகும்.
+பொருட்களத்தின் ஒவ்வொரு உறுப்பும் ஏதேனும் ஒரு மூடிய சொல்லின்
+!!{value} ஆக இருந்தால், அப்போதும் அப்போது மட்டுமே, அந்த
+!!{structure} \emph{மூடப்பட்டது} எனப்படும்.
 \end{defn}
 
 \begin{ex}
@@ -54,7 +55,7 @@ $\Assign{+}{M}(2,3)$ ஆனது~$5$ க்கு செல்கிறது; 
 $\times(\Obj{two}, + (\Obj{three},\Obj{zero}))$ (அல்லது இடைச்செருகல்
 குறியீட்டில், $\Obj{two} \times (\Obj{three} + \Obj{zero})$) இன் !!{value}
 \begin{multline*}
-\Value{\times(\Obj{two}, +(\Obj{three},\Obj{zero}))}{M} =\\
+\Value{\times(\Obj{two}, +(\Obj{three},\Obj{zero}))}{M}\\
 \begin{aligned}
 & =\Assign{\times}{M}(\Value{\Obj{two}}{M}, \Value{+(\Obj{three}, \Obj{zero})}{M})\\
 & = \Assign{\times}{M}(\Value{\Obj{two}}{M}, \Assign{+}{M}(\Value{\Obj{three}}{M},
@@ -69,7 +70,7 @@ $\times(\Obj{two}, + (\Obj{three},\Obj{zero}))$ (அல்லது இடைச
 \end{ex}
 
 \begin{prob}
-கணிதத்தின் நிலையான மாதிரியான $\Struct N$ மூடப்பட்டதா? விளக்குக.
+எண்கணிதத்தின் நிலையான மாதிரியான $\Struct N$ மூடப்பட்டதா? விளக்குக.
 \end{prob}
 
 \end{document}

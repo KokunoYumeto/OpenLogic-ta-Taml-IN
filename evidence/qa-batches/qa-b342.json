@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0684",
       "source_sha256": "593c823ad413a4db7c58f783d612a3fb14cc8fbaa790c50c26d0f7709b6a8d14",
-      "translation_sha256": "f50460add6a4ad14a2922e2fcaf46be451d7870cebb49de65d1ebcc1fc243559",
+      "translation_sha256": "07ccf0742f995527cd74e1de89a041c3d7c61f7a086a8f7890cb479746bda1b7",
       "source_bytes": 8583,
-      "translation_bytes": 17792,
+      "translation_bytes": 24420,
       "source_coverage_complete": true,
       "segments": 8,
       "math_multiset_parity": false,
@@ -14,10 +14,11 @@
         "$\\sFmla{\\True}{!A},\\sFmla{\\True}{!B},\\sFmla{\\False}{!C},\\sFmla{\\True}{!D}$"
       ],
       "extra_math": [
-        "$\\sFmla{\\True}{!A},\\sFmla{\\True}{!B},\\sFmla{\\False}{!C},\\sFmla{\\False}{!D}$"
+        "$\\sFmla{\\True}{!A},\\sFmla{\\True}{!B},\\sFmla{\\False}{!C},\\sFmla{\\False}{!D}$",
+        "$!A$"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -26,11 +27,13 @@
         "close",
         "cpl",
         "include",
+        "inv",
         "just",
         "logic",
         "move",
         "open",
-        "section"
+        "section",
+        "seq"
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [
@@ -59,13 +62,147 @@
           "rationale": "A sequent countermodel satisfies every antecedent and falsifies every succedent, so D must be False. The imported Tc rules only expand composite formulas; the next paragraph expressly exempts True-universal and False-existential from checkoff. An open branch supplies a countermodel rather than an axiom-closed G3c proof. The displayed four-branch tableau and translated proof tree already match the intended closed derivation.",
           "precise_review_question": "Does the corrected False D start identify exactly the countermodel condition, and are all stage and G3c statements scoped to rule-applicable formulas and closed tableaux?",
           "location_needle": "\\sFmla{\\False}{!D}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-093",
+          "unit_id": "OLP-0684",
+          "segment_id": "OLP-0684-S04",
+          "kind": "signed-bottom-closure-and-natural-deduction-terminology",
+          "action": "Close a true-bottom branch and describe its corresponding falsity axiom; correct natural-deduction/classical terminology.",
+          "source_issue_or_choice": "True bottom is unsatisfiable without an opposite signed occurrence; the prior closure clause omitted this case.",
+          "chosen_treatment": "Close a true-bottom branch and describe its corresponding falsity axiom; correct natural-deduction/classical terminology.",
+          "alternatives_considered": "Retain the inherited omitted case or unqualified termination/model claim.",
+          "rationale": "The branch definitions, ground-term model and displayed rule side conditions require these exact invariant and saturation conditions.",
+          "precise_review_question": "Do the stated branch, constant-set and saturation conditions actually support the claimed proof or countermodel without a total-decision claim?",
+          "location_needle": "TA-REAUDIT-093",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PROOF-SEARCH-REVIEW.md",
+          "reader_summary_ta": "அபத்தம் மெய் எனக் குறியிடப்பட்ட கிளை மூடியதாகவும் அதன் தொடரணி அபத்த அடிகோளாகவும் கொள்ளப்பட்டது. இயற்கை வருவித்தல், செவ்வியல் என்ற பொருள்களும் சீராக்கப்பட்டன."
+        },
+        {
+          "audit_id": "TA-REAUDIT-094",
+          "unit_id": "OLP-0684",
+          "segment_id": "OLP-0684-S06",
+          "kind": "tableau-quantifier-saturation-and-term-exhaustion",
+          "action": "Expand only open leaves, separate persistent quantifier scheduling, skip exhausted instantiations, require full saturation on finite open branches and retain a nonempty ground domain.",
+          "source_issue_or_choice": "Checkmarks on ordinary formulas alone do not establish a countermodel when persistent quantifier instances are missing.",
+          "chosen_treatment": "Expand only open leaves, separate persistent quantifier scheduling, skip exhausted instantiations, require full saturation on finite open branches and retain a nonempty ground domain.",
+          "alternatives_considered": "Retain the inherited omitted case or unqualified termination/model claim.",
+          "rationale": "The branch definitions, ground-term model and displayed rule side conditions require these exact invariant and saturation conditions.",
+          "precise_review_question": "Do the stated branch, constant-set and saturation conditions actually support the claimed proof or countermodel without a total-decision claim?",
+          "location_needle": "TA-REAUDIT-094",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PROOF-SEARCH-REVIEW.md",
+          "reader_summary_ta": "மூடப்படாத கிளைகளின் அளவையடைப் பதிலீடுகள் தனியாக நடத்தப்படுகின்றன. பயன்படுத்தப்படாத சொல் இல்லாத படி தவிர்க்கப்படுகிறது; முடிவுள்ள திறந்த கிளைக்கு முழுப் பதிலீட்டு நிறைவு தேவை. பொருட்களம் வெற்றாகாத மரபும் கூறப்பட்டது."
+        },
+        {
+          "audit_id": "TA-REAUDIT-119",
+          "unit_id": "OLP-0684",
+          "segment_id": "OLP-0684-S01",
+          "kind": "expansion-before-tableau-signs",
+          "action": "Expand truth and iff before tableau signs and interpret closure/subformula claims on that core language.",
+          "source_issue_or_choice": "Expand truth and iff before tableau signs and interpret closure/subformula claims on that core language.",
+          "chosen_treatment": "Expand truth and iff before tableau signs and interpret closure/subformula claims on that core language.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-119",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "அட்டவணை மரக் குறிகளுக்கு முன் விரிவாக்கம் செய்யப்படுவதும் மூடல் விரிக்கப்பட்ட வாய்பாடுகளுக்குரியது என்பதும் கூறப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-739",
+          "unit_id": "OLP-0684",
+          "segment_id": "OLP-0684-S08",
+          "kind": "source-mathematical-proof",
+          "action": "மூடிய கிளைகளின் அடையாளத் தொடரணிகள் நிறுவப்பட்டு, கிளைச் சூழலில் மீளும் முதன்மை வாய்பாடுகள் சுருக்கப்படுகின்றன.",
+          "chosen_treatment": "மூடிய கிளைகளின் அடையாளத் தொடரணிகள் நிறுவப்பட்டு, கிளைச் சூழலில் மீளும் முதன்மை வாய்பாடுகள் சுருக்கப்படுகின்றன.",
+          "source_issue_or_choice": "Convert a closed tableau with its accumulated signed occurrences into G3c. Use atomic or derived identity at closed leaves and left falsity when applicable. Retain the principal as context in nonretaining rules and contract the duplicate in their conclusions, preserving both branching and eigenvariable conditions.",
+          "rationale": "Convert a closed tableau with its accumulated signed occurrences into G3c. Use atomic or derived identity at closed leaves and left falsity when applicable. Retain the principal as context in nonretaining rules and contract the duplicate in their conclusions, preserving both branching and eigenvariable conditions.",
+          "reader_summary_ta": "மூடிய கிளைகளின் அடையாளத் தொடரணிகள் நிறுவப்பட்டு, கிளைச் சூழலில் மீளும் முதன்மை வாய்பாடுகள் சுருக்கப்படுகின்றன.",
+          "reader_label_ta": "மூடிய அட்டவணை மரமும் தொடரணி நிறுவலும்",
+          "reader_question_ta": "மூடிய கிளையில் இரு குறிகளுடனும் வரும் வாய்பாடு அணுவாக இல்லாவிட்டால் தொடரணி நிறுவலை எவ்வாறு தொடங்குகிறோம்?",
+          "precise_review_question": "Convert a closed tableau with its accumulated signed occurrences into G3c. Use atomic or derived identity at closed leaves and left falsity when applicable. Retain the principal as context in nonretaining rules and contract the duplicate in their conclusions, preserving both branching and eigenvariable conditions.",
+          "location_needle": "ஒவ்வொரு கிளையின் தொடரணியிலும் அதுவரை தோன்றிய மெய்க்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TABLEAU-TO-G3C-CONVERSION-CORRECTION-722.json",
+          "source_sha256": "593c823ad413a4db7c58f783d612a3fb14cc8fbaa790c50c26d0f7709b6a8d14",
+          "before_translation_sha256": "583e0ba6be084767d628f41707272d69fdcb1c9db3a0737f7091866b8bcb9d7e",
+          "after_translation_sha256": "e144b28a4136a5fd5c998b77ba1323fa4cdc428db60d874543d77d3552261bef",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$!A$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\olref[seq][inv]{prop:G3c-cont-adm}",
+            "\\olref[seq][ex]{prop:G3c-axioms}"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Log",
+            "\\olref",
+            "\\olref"
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-995",
+          "unit_id": "OLP-0684",
+          "segment_id": "OLP-0684-S03",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "குறிகள், ஒரு !!{formula} முறையே தொடரணியின் இடப்புறத்திலா",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "593c823ad413a4db7c58f783d612a3fb14cc8fbaa790c50c26d0f7709b6a8d14",
+          "before_translation_sha256": "e144b28a4136a5fd5c998b77ba1323fa4cdc428db60d874543d77d3552261bef",
+          "after_translation_sha256": "07ccf0742f995527cd74e1de89a041c3d7c61f7a086a8f7890cb479746bda1b7",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[seq][inv]{prop:G3c-cont-adm}",
+        "\\olref[seq][ex]{prop:G3c-axioms}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
@@ -73,7 +210,10 @@
         "\\True"
       ],
       "extra_commands": [
-        "\\False"
+        "\\False",
+        "\\Log",
+        "\\olref",
+        "\\olref"
       ],
       "command_parity_or_audited_correction": true
     }
@@ -82,7 +222,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

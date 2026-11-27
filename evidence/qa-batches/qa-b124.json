@@ -4,14 +4,19 @@
     {
       "unit_id": "OLP-0231",
       "source_sha256": "284d55b8904baa230dce3fb9f00c04412d17988b67682157a0da65bdce8bd348",
-      "translation_sha256": "f657fc69fb3aa64f8f55d3ac646411004f92f848514acc36f515a6391ba06629",
+      "translation_sha256": "245e91950c8b03359746eb6a594c0b3dc935a776c4879640d8b2592dd6c36a81",
       "source_bytes": 3978,
-      "translation_bytes": 9667,
+      "translation_bytes": 9720,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$5$"
+      ],
+      "extra_math": [
+        "$s$",
+        "$U(s)=0$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -24,9 +29,54 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-620",
+          "unit_id": "OLP-0231",
+          "segment_id": "OLP-0231-S01",
+          "kind": "normal-form-unary-and-program-padding",
+          "action": "ஓரிடப் பகுதிச் சார்பின் நிறைவுற்ற கணக்கீட்டுப் பதிவைத் தேடி அதன் வெளியீட்டைப் படிக்கலாம்.",
+          "chosen_treatment": "ஓரிடப் பகுதிச் சார்பின் நிறைவுற்ற கணக்கீட்டுப் பதிவைத் தேடி அதன் வெளியீட்டைப் படிக்கலாம்.",
+          "source_issue_or_choice": "The theorem is unary. State the divergence case, total extension of U to nonrecord inputs, and that padding produces a distinct program code for each number of preliminary steps in the chosen effective indexing. This avoids implying that surjectivity or arbitrary numbering gives infinitely many indices.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The theorem is unary. State the divergence case, total extension of U to nonrecord inputs, and that padding produces a distinct program code for each number of preliminary steps in the chosen effective indexing. This avoids implying that surjectivity or arbitrary numbering gives infinitely many indices.",
+          "reader_summary_ta": "ஓரிடப் பகுதிச் சார்பின் நிறைவுற்ற கணக்கீட்டுப் பதிவைத் தேடி அதன் வெளியீட்டைப் படிக்கலாம்.",
+          "reader_label_ta": "இயல்புவடிவத் தேற்றம்",
+          "reader_question_ta": "நிறைவுற்ற கணக்கீட்டுப் பதிவு இல்லாவிட்டால் தேடல் என்ன ஆகும்?",
+          "precise_review_question": "நிறைவுற்ற கணக்கீட்டுப் பதிவு இல்லாவிட்டால் தேடல் என்ன ஆகும்?",
+          "location_needle": "ஓரிடப் பகுதியாகக் கணிக்கத்தக்க சார்பு எனில்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-THEORY-OPENING-REVIEW.json",
+          "source_sha256": "284d55b8904baa230dce3fb9f00c04412d17988b67682157a0da65bdce8bd348",
+          "before_translation_sha256": "f657fc69fb3aa64f8f55d3ac646411004f92f848514acc36f515a6391ba06629",
+          "after_translation_sha256": "245e91950c8b03359746eb6a594c0b3dc935a776c4879640d8b2592dd6c36a81",
+          "expected_missing_math": [
+            "$5$"
+          ],
+          "expected_extra_math": [
+            "$s$",
+            "$U(s)=0$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -39,7 +89,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

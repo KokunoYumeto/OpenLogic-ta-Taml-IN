@@ -4,14 +4,16 @@
     {
       "unit_id": "OLP-0448",
       "source_sha256": "067d811b2d64251f4f2365320e942a4e47341e8925b45f84de5571d735b5fa2a",
-      "translation_sha256": "8bdd5701cd235ca99fc6ca8cb9d39a01202cd9fb28aaef836a874e025dadb8e5",
+      "translation_sha256": "3bf26ea140984fab0ad589a5b1fed79fedd8ae371159e9645718a63e4c2de556",
       "source_bytes": 2375,
-      "translation_bytes": 4756,
+      "translation_bytes": 5110,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\Sigma$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -26,14 +28,88 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-209",
+          "unit_id": "OLP-0448",
+          "segment_id": "OLP-0448-S01",
+          "kind": "determining-canonical-model-consistency-scope",
+          "action": "State the consistent-normal-logic premise in the determination theorem, preserving both implications and K-completeness.",
+          "source_issue_or_choice": "Determination by a canonical model requires the nonempty model defined for consistent Sigma; inconsistent normal logics have no nonempty determining model.",
+          "chosen_treatment": "State the consistent-normal-logic premise in the determination theorem, preserving both implications and K-completeness.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "The preceding repaired construction supplies a nonempty model exactly in the consistent case. An inconsistent logic proves false, which is globally false in every nonempty model, so no such model could determine it.",
+          "reader_summary_ta": "நியம மாதிரியால் தீர்மானிக்கும் தேற்றத்தில் முரணற்ற இயல்பான தருக்கம் என்ற தேவையான வரம்பு வெளிப்படையாகக் கூறப்பட்டது.",
+          "reader_label_ta": "தீர்மானிப்புத் தேற்றத்தின் முரணற்ற வரம்பு",
+          "reader_question_ta": "காலியல்லாத நியம மாதிரியால் தீர்மானிக்கும் கூற்று முரணற்ற தருக்கத்திற்கே கூறப்பட்டுள்ளதா?",
+          "precise_review_question": "காலியல்லாத நியம மாதிரியால் தீர்மானிக்கும் கூற்று முரணற்ற தருக்கத்திற்கே கூறப்பட்டுள்ளதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-209",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Sigma$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Sigma"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-COMPLETENESS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "067d811b2d64251f4f2365320e942a4e47341e8925b45f84de5571d735b5fa2a",
+          "before_translation_sha256": "8bdd5701cd235ca99fc6ca8cb9d39a01202cd9fb28aaef836a874e025dadb8e5",
+          "after_translation_sha256": "0c36477090e1b807fa8023626b5fba526ca51aa0e2f70da508c88fdc94d6b4ed"
+        },
+        {
+          "audit_id": "TA-REAUDIT-845",
+          "unit_id": "OLP-0448",
+          "segment_id": "OLP-0448-S01",
+          "kind": "translation-biconditional-wording",
+          "action": "ஒவ்வொரு வாய்பாட்டுக்கும் மாதிரியில் மெய்மையும் வருவித்தலும் சமமாக இருந்தால், அந்த மாதிரி தருக்கத்தைத் தீர்மானிக்கிறது.",
+          "chosen_treatment": "ஒவ்வொரு வாய்பாட்டுக்கும் மாதிரியில் மெய்மையும் வருவித்தலும் சமமாக இருந்தால், அந்த மாதிரி தருக்கத்தைத் தீர்மானிக்கிறது.",
+          "source_issue_or_choice": "Determination requires equivalence of global truth and derivability for every formula. The canonical model theorem retains the consistent normal logic hypothesis.",
+          "rationale": "Determination requires equivalence of global truth and derivability for every formula. The canonical model theorem retains the consistent normal logic hypothesis.",
+          "reader_summary_ta": "ஒவ்வொரு வாய்பாட்டுக்கும் மாதிரியில் மெய்மையும் வருவித்தலும் சமமாக இருந்தால், அந்த மாதிரி தருக்கத்தைத் தீர்மானிக்கிறது.",
+          "reader_label_ta": "நியம மாதிரியின் தீர்மானித்தல்",
+          "reader_question_ta": "ஒவ்வொரு வாய்பாட்டுக்கும் இரு திசைகளும், தேற்றத்தில் முரணின்மை எடுகோளும் உள்ளனவா?",
+          "precise_review_question": "Determination requires equivalence of global truth and derivability for every formula. The canonical model theorem retains the consistent normal logic hypothesis.",
+          "location_needle": "$\\mSat{M^\\Sigma}{!A}$ அப்போதும் அப்போது மட்டுமே $\\Sigma \\Proves !A$.",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/NORMAL-MODAL-EQUIVALENCE-CORRECTIONS-722.json",
+          "source_sha256": "067d811b2d64251f4f2365320e942a4e47341e8925b45f84de5571d735b5fa2a",
+          "before_translation_sha256": "0c36477090e1b807fa8023626b5fba526ca51aa0e2f70da508c88fdc94d6b4ed",
+          "after_translation_sha256": "3bf26ea140984fab0ad589a5b1fed79fedd8ae371159e9645718a63e4c2de556",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Sigma"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -41,7 +117,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

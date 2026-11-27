@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0436",
       "source_sha256": "ff44b1e495e2dca06b0c6e7fed1c5dab9971288a8c3bef061f00f7f025f61d17",
-      "translation_sha256": "80d67e5b40e23116907c209786f7fcdf0591e534836c19becdbe137123d46737",
+      "translation_sha256": "d619dad02bbb4712c4997a6471b35bd2ccbc82d6ff2ae87b89f694a209bad455",
       "source_bytes": 2494,
-      "translation_bytes": 5355,
+      "translation_bytes": 5487,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -28,9 +28,46 @@
         "val"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-746",
+          "unit_id": "OLP-0436",
+          "segment_id": "OLP-0436-S01",
+          "kind": "source-mathematical-proof",
+          "action": "நிறுவலின் கடைசி வரி அடிப்படை வாய்ப்புநிலை அடிக்கோளின் நிகழ்வாக இருந்தாலும், அடிப்படைப் படியின் வாதம் பொருந்தும்.",
+          "chosen_treatment": "நிறுவலின் கடைசி வரி அடிப்படை வாய்ப்புநிலை அடிக்கோளின் நிகழ்வாக இருந்தாலும், அடிப்படைப் படியின் வாதம் பொருந்தும்.",
+          "source_issue_or_choice": "The soundness induction step repeats the base-case argument for tautological and added axiom instances but omits the built-in modal axioms. These are permitted at any derivation line. Include the built-in axiom instances in the same base-case argument, including duality when primitive Diamond is enabled.",
+          "rationale": "The soundness induction step repeats the base-case argument for tautological and added axiom instances but omits the built-in modal axioms. These are permitted at any derivation line. Include the built-in axiom instances in the same base-case argument, including duality when primitive Diamond is enabled.",
+          "reader_summary_ta": "நிறுவலின் கடைசி வரி அடிப்படை வாய்ப்புநிலை அடிக்கோளின் நிகழ்வாக இருந்தாலும், அடிப்படைப் படியின் வாதம் பொருந்தும்.",
+          "reader_label_ta": "சரித்தன்மை நிறுவலில் அடிக்கோள் நிகழ்வுகள்",
+          "reader_question_ta": "அடிப்படை அடிக்கோளின் நிகழ்வு ஒரு நீண்ட நிறுவலின் கடைசி வரியாக வந்தால், அதன் செல்லுபடித்தன்மை எவ்வாறு பின்வருகிறது?",
+          "precise_review_question": "The soundness induction step repeats the base-case argument for tautological and added axiom instances but omits the built-in modal axioms. These are permitted at any derivation line. Include the built-in axiom instances in the same base-case argument, including duality when primitive Diamond is enabled.",
+          "location_needle": "அடிப்படை வாய்ப்புநிலை அடிக்கோளின்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-AND-PREMISE-CORRECTIONS-722.json",
+          "source_sha256": "ff44b1e495e2dca06b0c6e7fed1c5dab9971288a8c3bef061f00f7f025f61d17",
+          "before_translation_sha256": "80d67e5b40e23116907c209786f7fcdf0591e534836c19becdbe137123d46737",
+          "after_translation_sha256": "d619dad02bbb4712c4997a6471b35bd2ccbc82d6ff2ae87b89f694a209bad455",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -41,9 +78,9 @@
     {
       "unit_id": "OLP-0437",
       "source_sha256": "5242bad1abef085ce60944f529370410d12a911fbe55fa1047a29fca3c7b214b",
-      "translation_sha256": "ff1214867724d943c986a62acbe914c37acf3a5444c6a0126eadc7920f3c8656",
+      "translation_sha256": "cb869f99ccbdaca976cd0bec2a70ed9415f6e7298e838e73fe5b9389500b141c",
       "source_bytes": 5642,
-      "translation_bytes": 9447,
+      "translation_bytes": 9614,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -114,12 +151,44 @@
           "expected_extra_commands": [
             "\\Ax"
           ],
-          "source_issue_or_choice": "The cited result states that KT derives the D axiom schema, but this proof changes its object to a logic-system macro.",
+          "source_issue_or_choice": "The source styles the named D/4/5 axiom with the Log macro where this edition uses Ax. Log only changes typography; its use does not establish a semantically different modal system or an invalid source theorem.",
           "chosen_treatment": "தமிழ் உட்கண நிறுவலில் மேற்கோள் காட்டப்பட்ட அதே அடிகோள் திட்டவடிவம்~$\\Ax{D}$ ஐப் பயன்படுத்துகிறது.",
           "alternatives_considered": "Treating a modal system as the object of the formula-derivability relation; altering the cited result.",
-          "rationale": "Deriving the D schema is exactly what lets every KD theorem be reproduced in KT.",
+          "rationale": "Retain consistent explicit axiom labels. The separation proofs and cited formulas identify the intended named axioms; the old claim of a different calculus object is not verified.",
           "precise_review_question": "Does the corrected premise derive the D axiom schema rather than a system named D?",
-          "location_needle": "SOURCE CORRECTION TA-NML-019"
+          "location_needle": "SOURCE CORRECTION TA-NML-019",
+          "classification_before_soundness_consistency_reaudit": {
+            "audit_id": "TA-NML-019",
+            "unit_id": "OLP-0437",
+            "kind": "D-axiom-proof-uses-system-macro",
+            "action": "Changed the cited derivability premise from a modal system named D to the D axiom schema.",
+            "normalized_math_replacements": [
+              {
+                "from": "\\Log{KT}\\Proves\\Log{D}",
+                "to": "\\Log{KT}\\Proves\\Ax{D}",
+                "count": 1
+              }
+            ],
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [
+              "\\Log"
+            ],
+            "expected_extra_commands": [
+              "\\Ax"
+            ],
+            "source_issue_or_choice": "The cited result states that KT derives the D axiom schema, but this proof changes its object to a logic-system macro.",
+            "chosen_treatment": "தமிழ் உட்கண நிறுவலில் மேற்கோள் காட்டப்பட்ட அதே அடிகோள் திட்டவடிவம்~$\\Ax{D}$ ஐப் பயன்படுத்துகிறது.",
+            "alternatives_considered": "Treating a modal system as the object of the formula-derivability relation; altering the cited result.",
+            "rationale": "Deriving the D schema is exactly what lets every KD theorem be reproduced in KT.",
+            "precise_review_question": "Does the corrected premise derive the D axiom schema rather than a system named D?",
+            "location_needle": "SOURCE CORRECTION TA-NML-019"
+          },
+          "source_error_verified": false,
+          "editorial_choice": true,
+          "review_status": "Valid earlier repair retained after complete comparison",
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-CONSISTENCY-REVIEW.json",
+          "reviewed_utc": "2026-11-05T16:39:45.556524+00:00"
         },
         {
           "audit_id": "TA-NML-020",
@@ -148,12 +217,51 @@
             "\\Ax",
             "\\Ax"
           ],
-          "source_issue_or_choice": "The proof supplies countermodels to instances of Ax4 and Ax5, whereas the theorem statement applies formula non-derivability notation to Log4 and Log5.",
+          "source_issue_or_choice": "The source styles the named D/4/5 axiom with the Log macro where this edition uses Ax. Log only changes typography; its use does not establish a semantically different modal system or an invalid source theorem.",
           "chosen_treatment": "தமிழ் தேற்றத்தில் வருவிக்கப்படாத பொருள்களை~$\\Ax{4}$, $\\Ax{5}$ என்ற அடிகோள் திட்டவடிவங்களாக எழுதுகிறது.",
           "alternatives_considered": "Keeping logic systems as arguments of formula derivability; changing the proof into a claim about unnamed systems.",
-          "rationale": "The following two satisfaction failures directly refute the displayed axiom instances and thereby their schemata.",
+          "rationale": "Retain consistent explicit axiom labels. The separation proofs and cited formulas identify the intended named axioms; the old claim of a different calculus object is not verified.",
           "precise_review_question": "Does the theorem now state non-derivability of Ax4 and Ax5, matching its countermodels?",
-          "location_needle": "SOURCE CORRECTION TA-NML-020"
+          "location_needle": "SOURCE CORRECTION TA-NML-020",
+          "classification_before_soundness_consistency_reaudit": {
+            "audit_id": "TA-NML-020",
+            "unit_id": "OLP-0437",
+            "kind": "non-derivability-theorem-uses-system-macros-for-axioms",
+            "action": "Changed the two theorem conclusions from systems named 4 and 5 to axiom schemata 4 and 5.",
+            "normalized_math_replacements": [
+              {
+                "from": "\\Log{KTB}\\Proves/\\Log{4}",
+                "to": "\\Log{KTB}\\Proves/\\Ax{4}",
+                "count": 1
+              },
+              {
+                "from": "\\Log{KTB}\\Proves/\\Log{5}",
+                "to": "\\Log{KTB}\\Proves/\\Ax{5}",
+                "count": 1
+              }
+            ],
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [
+              "\\Log",
+              "\\Log"
+            ],
+            "expected_extra_commands": [
+              "\\Ax",
+              "\\Ax"
+            ],
+            "source_issue_or_choice": "The proof supplies countermodels to instances of Ax4 and Ax5, whereas the theorem statement applies formula non-derivability notation to Log4 and Log5.",
+            "chosen_treatment": "தமிழ் தேற்றத்தில் வருவிக்கப்படாத பொருள்களை~$\\Ax{4}$, $\\Ax{5}$ என்ற அடிகோள் திட்டவடிவங்களாக எழுதுகிறது.",
+            "alternatives_considered": "Keeping logic systems as arguments of formula derivability; changing the proof into a claim about unnamed systems.",
+            "rationale": "The following two satisfaction failures directly refute the displayed axiom instances and thereby their schemata.",
+            "precise_review_question": "Does the theorem now state non-derivability of Ax4 and Ax5, matching its countermodels?",
+            "location_needle": "SOURCE CORRECTION TA-NML-020"
+          },
+          "source_error_verified": false,
+          "editorial_choice": true,
+          "review_status": "Valid earlier repair retained after complete comparison",
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-CONSISTENCY-REVIEW.json",
+          "reviewed_utc": "2026-11-05T16:39:45.556524+00:00"
         },
         {
           "audit_id": "TA-NML-021",
@@ -175,16 +283,86 @@
           "expected_extra_commands": [
             "\\lif"
           ],
-          "source_issue_or_choice": "The theorem and every other instance of Ax4 use the object-language connective lif, but this one countermodel display alone uses to.",
+          "source_issue_or_choice": "The source uses a generic arrow at one conditional occurrence and lif elsewhere. The translation retains the configurable object-language macro consistently.",
           "chosen_treatment": "தமிழ் எதிர்மாதிரி வாய்பாட்டிலும்~$\\lif$ என்ற அதே பொருள்மொழி இணைப்பியைப் பயன்படுத்துகிறது.",
           "alternatives_considered": "Leaving a different arrow command in the same axiom schema; changing all Ax4 displays to the generic arrow.",
-          "rationale": "The satisfaction claim must evaluate an instance of the formally defined Ax4 schema.",
+          "rationale": "Macro consistency is retained as an editorial notation choice. A different TeX arrow command alone does not establish a false source formula or theorem.",
           "precise_review_question": "Is the falsified formula now exactly an Ax4 instance using the established conditional?",
-          "location_needle": "SOURCE CORRECTION TA-NML-021"
+          "location_needle": "SOURCE CORRECTION TA-NML-021",
+          "classification_before_soundness_consistency_reaudit": {
+            "audit_id": "TA-NML-021",
+            "unit_id": "OLP-0437",
+            "kind": "Ax4-countermodel-uses-wrong-conditional-command",
+            "action": "Changed the Ax4 counterexample from the generic arrow command to the chapter's object-language conditional.",
+            "normalized_math_replacements": [
+              {
+                "from": "\\Boxp\\to\\Box\\Boxp",
+                "to": "\\Boxp\\lif\\Box\\Boxp",
+                "count": 1
+              }
+            ],
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [
+              "\\to"
+            ],
+            "expected_extra_commands": [
+              "\\lif"
+            ],
+            "source_issue_or_choice": "The theorem and every other instance of Ax4 use the object-language connective lif, but this one countermodel display alone uses to.",
+            "chosen_treatment": "தமிழ் எதிர்மாதிரி வாய்பாட்டிலும்~$\\lif$ என்ற அதே பொருள்மொழி இணைப்பியைப் பயன்படுத்துகிறது.",
+            "alternatives_considered": "Leaving a different arrow command in the same axiom schema; changing all Ax4 displays to the generic arrow.",
+            "rationale": "The satisfaction claim must evaluate an instance of the formally defined Ax4 schema.",
+            "precise_review_question": "Is the falsified formula now exactly an Ax4 instance using the established conditional?",
+            "location_needle": "SOURCE CORRECTION TA-NML-021"
+          },
+          "source_error_verified": false,
+          "editorial_choice": true,
+          "review_status": "Valid earlier repair retained after complete comparison",
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-CONSISTENCY-REVIEW.json",
+          "reviewed_utc": "2026-11-05T16:39:45.556524+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-203",
+          "unit_id": "OLP-0437",
+          "segment_id": "OLP-0437-S01",
+          "kind": "translation-final-separation-exercise-transitive-not-serial",
+          "action": "Use the established transitive-relation term in the final exercise, preserving its two non-derivability claims and leaving the exercise unsolved.",
+          "source_issue_or_choice": "The English exercise requires one reflexive transitive model, but the inherited Tamil asks for a reflexive serial model. Seriality is not transitivity.",
+          "chosen_treatment": "Use the established transitive-relation term in the final exercise, preserving its two non-derivability claims and leaving the exercise unsolved.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "TA-T025 fixes transitive as கடப்பு, while TA-T054 explicitly distinguishes seriality from transitivity. The actual displayed three-world reflexive symmetric frame is serial but not transitive, directly separating the two relation conditions. All three displayed countermodels and184 finite axiom/world controls remain unchanged.",
+          "reader_summary_ta": "இறுதிப் பயிற்சியில் மூலத்தின் தற்சுட்டு மற்றும் கடப்புப் பண்புகளுக்குப் பதிலாகத் தொடர் பண்பு வந்திருந்தது. கடப்புப் பண்பு மீட்டமைக்கப்பட்டது; பயிற்சியின் இரு வருவிக்கப்படாமைக் கூற்றுகளும் காக்கப்பட்டன.",
+          "reader_label_ta": "பிரிக்கும் மாதிரியின் கடப்புப் பண்பு",
+          "reader_question_ta": "இறுதிப் பயிற்சி தொடர் பண்புக்குப் பதிலாக மூலத்தின் கடப்புப் பண்பைக் கோருகிறதா?",
+          "precise_review_question": "இறுதிப் பயிற்சி தொடர் பண்புக்குப் பதிலாக மூலத்தின் கடப்புப் பண்பைக் கோருகிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-203",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-CONSISTENCY-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "5242bad1abef085ce60944f529370410d12a911fbe55fa1047a29fca3c7b214b",
+          "before_translation_sha256": "ff1214867724d943c986a62acbe914c37acf3a5444c6a0126eadc7920f3c8656",
+          "after_translation_sha256": "cb869f99ccbdaca976cd0bec2a70ed9415f6e7298e838e73fe5b9389500b141c",
+          "translation_error_verified": true
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
@@ -205,9 +383,9 @@
     {
       "unit_id": "OLP-0438",
       "source_sha256": "de08bf7a3bc7b183438d82d4678a9fc80a4b8efbb072cb25c0e49d10d296f540",
-      "translation_sha256": "8c3ba1c8f4f8af0fb1b9e212dbc0ca3e925a147f27d92deb1d12aa00505a1685",
+      "translation_sha256": "486a5487c9ef9d7e541917a904015c43a574d7ed8e4a6e49428d4c7090fcde6a",
       "source_bytes": 802,
-      "translation_bytes": 1439,
+      "translation_bytes": 1827,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -227,9 +405,46 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-747",
+          "unit_id": "OLP-0438",
+          "segment_id": "OLP-0438-S01",
+          "kind": "source-mathematical-definition",
+          "action": "முன்கோள்களைத் தேர்ந்தெடுக்காத நேர்வில், முடிவு வாய்பாட்டை முறைமையில் நேரடியாக நிறுவினால் போதும்.",
+          "chosen_treatment": "முன்கோள்களைத் தேர்ந்தெடுக்காத நேர்வில், முடிவு வாய்பாட்டை முறைமையில் நேரடியாக நிறுவினால் போதும்.",
+          "source_issue_or_choice": "State the empty finite premise case of derivability explicitly. For n=0 the iterated conditional is A itself, so ordinary theoremhood implies derivability from any premise set and derivability from the empty set is exactly theoremhood.",
+          "rationale": "State the empty finite premise case of derivability explicitly. For n=0 the iterated conditional is A itself, so ordinary theoremhood implies derivability from any premise set and derivability from the empty set is exactly theoremhood.",
+          "reader_summary_ta": "முன்கோள்களைத் தேர்ந்தெடுக்காத நேர்வில், முடிவு வாய்பாட்டை முறைமையில் நேரடியாக நிறுவினால் போதும்.",
+          "reader_label_ta": "முன்கோளில்லா வருவித்தல்",
+          "reader_question_ta": "வெற்றுக் கணத்திலிருந்து வருவிக்கத்தக்க வாய்பாடுகள் எவை?",
+          "precise_review_question": "State the empty finite premise case of derivability explicitly. For n=0 the iterated conditional is A itself, so ordinary theoremhood implies derivability from any premise set and derivability from the empty set is exactly theoremhood.",
+          "location_needle": "வெற்றுத் தொடரையும் தேர்ந்தெடுக்கலாம்.",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-AND-PREMISE-CORRECTIONS-722.json",
+          "source_sha256": "de08bf7a3bc7b183438d82d4678a9fc80a4b8efbb072cb25c0e49d10d296f540",
+          "before_translation_sha256": "8c3ba1c8f4f8af0fb1b9e212dbc0ca3e925a147f27d92deb1d12aa00505a1685",
+          "after_translation_sha256": "486a5487c9ef9d7e541917a904015c43a574d7ed8e4a6e49428d4c7090fcde6a",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -276,12 +491,35 @@
           "expected_extra_commands": [
             "\\emph"
           ],
-          "source_issue_or_choice": "A percent sign after the item label comments out both the intended emphasized 'Rule T' heading and the word 'If', leaving the list item without its named property or conditional introduction.",
+          "source_issue_or_choice": "The source comments out the visible Rule T heading and If, while retaining the full premises and then-conclusion. Tamil makes that intended conditional presentation explicit.",
           "chosen_treatment": "தமிழ் உருப்படியில்~\\emph{விதி T} என்ற தலைப்பை வெளிப்படுத்தி, முன்னுறுப்புகளை நிபந்தனை வாக்கியமாக எழுதுகிறது.",
           "alternatives_considered": "Preserving the accidental hidden heading and malformed prose; deleting the corresponding rule from the property list.",
-          "rationale": "The following paragraph cites this item as a named rule, and its displayed premises and conclusion plainly form a conditional claim.",
+          "rationale": "The visible heading and Tamil conditional syntax clarify an already stated conditional property; no missing mathematical hypothesis or false theorem is established.",
           "precise_review_question": "Does the corrected fifth item visibly state Rule T as a conditional derivability property?",
-          "location_needle": "SOURCE CORRECTION TA-NML-022"
+          "location_needle": "SOURCE CORRECTION TA-NML-022",
+          "classification_before_soundness_consistency_reaudit": {
+            "audit_id": "TA-NML-022",
+            "unit_id": "OLP-0439",
+            "kind": "rule-T-label-and-condition-commented-out",
+            "action": "Restored the visible emphasized Rule T label and expressed the omitted conditional relation in the translated item.",
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [],
+            "expected_extra_commands": [
+              "\\emph"
+            ],
+            "source_issue_or_choice": "A percent sign after the item label comments out both the intended emphasized 'Rule T' heading and the word 'If', leaving the list item without its named property or conditional introduction.",
+            "chosen_treatment": "தமிழ் உருப்படியில்~\\emph{விதி T} என்ற தலைப்பை வெளிப்படுத்தி, முன்னுறுப்புகளை நிபந்தனை வாக்கியமாக எழுதுகிறது.",
+            "alternatives_considered": "Preserving the accidental hidden heading and malformed prose; deleting the corresponding rule from the property list.",
+            "rationale": "The following paragraph cites this item as a named rule, and its displayed premises and conclusion plainly form a conditional claim.",
+            "precise_review_question": "Does the corrected fifth item visibly state Rule T as a conditional derivability property?",
+            "location_needle": "SOURCE CORRECTION TA-NML-022"
+          },
+          "source_error_verified": false,
+          "editorial_choice": true,
+          "review_status": "Valid earlier repair retained after complete comparison",
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-CONSISTENCY-REVIEW.json",
+          "reviewed_utc": "2026-11-05T16:39:45.556524+00:00"
         },
         {
           "audit_id": "TA-NML-023",
@@ -303,16 +541,55 @@
           "expected_extra_commands": [
             "\\lif"
           ],
-          "source_issue_or_choice": "The nested object-language conditional uses lif at every later level, but the outermost connective alone uses the generic arrow command.",
+          "source_issue_or_choice": "The source uses a generic arrow at one conditional occurrence and lif elsewhere. The translation retains the configurable object-language macro consistently.",
           "chosen_treatment": "தமிழ் மெய்ம நிகழ்வின் வெளிப்புறத்திலும் உட்புறங்களிலும்~$\\lif$ ஐ ஒரேபடியாகப் பயன்படுத்துகிறது.",
           "alternatives_considered": "Retaining mixed connective commands in one recursively nested formula; replacing every inner connective with the generic arrow.",
-          "rationale": "Rule T relies on one nested formula built from the formally defined object-language conditional.",
+          "rationale": "Macro consistency is retained as an editorial notation choice. A different TeX arrow command alone does not establish a false source formula or theorem.",
           "precise_review_question": "Does the corrected Rule T tautology use lif at every conditional level?",
-          "location_needle": "SOURCE CORRECTION TA-NML-023"
+          "location_needle": "SOURCE CORRECTION TA-NML-023",
+          "classification_before_soundness_consistency_reaudit": {
+            "audit_id": "TA-NML-023",
+            "unit_id": "OLP-0439",
+            "kind": "rule-T-tautology-uses-wrong-first-conditional-command",
+            "action": "Changed the first connective in the Rule T tautological instance to the chapter's object-language conditional.",
+            "normalized_math_replacements": [
+              {
+                "from": "!A_1\\to(!A_2\\lif",
+                "to": "!A_1\\lif(!A_2\\lif",
+                "count": 1
+              }
+            ],
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [
+              "\\to"
+            ],
+            "expected_extra_commands": [
+              "\\lif"
+            ],
+            "source_issue_or_choice": "The nested object-language conditional uses lif at every later level, but the outermost connective alone uses the generic arrow command.",
+            "chosen_treatment": "தமிழ் மெய்ம நிகழ்வின் வெளிப்புறத்திலும் உட்புறங்களிலும்~$\\lif$ ஐ ஒரேபடியாகப் பயன்படுத்துகிறது.",
+            "alternatives_considered": "Retaining mixed connective commands in one recursively nested formula; replacing every inner connective with the generic arrow.",
+            "rationale": "Rule T relies on one nested formula built from the formally defined object-language conditional.",
+            "precise_review_question": "Does the corrected Rule T tautology use lif at every conditional level?",
+            "location_needle": "SOURCE CORRECTION TA-NML-023"
+          },
+          "source_error_verified": false,
+          "editorial_choice": true,
+          "review_status": "Valid earlier repair retained after complete comparison",
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-CONSISTENCY-REVIEW.json",
+          "reviewed_utc": "2026-11-05T16:39:45.556524+00:00"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
@@ -328,9 +605,9 @@
     {
       "unit_id": "OLP-0440",
       "source_sha256": "410cd2532bf8c2ba318f476f6e9192064021f16e0a42aa297015bb41851e889b",
-      "translation_sha256": "2b8f7bb119a8effeccbda420b1d8e8ceaf28132e29e7b87b5888436f6face682",
+      "translation_sha256": "4dc79ca852c09157de2744e30fc6f51d386fb868b240ed11cb4c2ac2506f8921",
       "source_bytes": 2493,
-      "translation_bytes": 4878,
+      "translation_bytes": 4977,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -341,7 +618,7 @@
         "$\\Gamma\\Proves[\\Sigma]!A\\lif\\lfalse$"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -374,20 +651,123 @@
           "expected_extra_commands": [
             "\\lif"
           ],
-          "source_issue_or_choice": "The paired deduction-theorem conclusion and the tautological instance immediately below use lif, but the first conclusion alone uses the generic arrow command.",
+          "source_issue_or_choice": "The source uses a generic arrow at one conditional occurrence and lif elsewhere. The translation retains the configurable object-language macro consistently.",
           "chosen_treatment": "தமிழ் இரு கழித்தல்-தேற்ற முடிவுகளிலும்~$\\lif$ என்ற அதே பொருள்மொழி இணைப்பியைப் பயன்படுத்துகிறது.",
           "alternatives_considered": "Leaving one of the paired conclusions in a different notation; changing the paired conclusion and tautological instance to the generic arrow.",
-          "rationale": "Both assumptions are discharged by the same deduction theorem and feed the same object-language tautology.",
+          "rationale": "Macro consistency is retained as an editorial notation choice. A different TeX arrow command alone does not establish a false source formula or theorem.",
           "precise_review_question": "Do both deduction-theorem conclusions now use the conditional required by the following tautology?",
-          "location_needle": "SOURCE CORRECTION TA-NML-024"
+          "location_needle": "SOURCE CORRECTION TA-NML-024",
+          "classification_before_soundness_consistency_reaudit": {
+            "audit_id": "TA-NML-024",
+            "unit_id": "OLP-0440",
+            "kind": "consistency-proof-uses-wrong-conditional-command",
+            "action": "Changed the first deduction-theorem conclusion to the chapter's object-language conditional.",
+            "normalized_math_replacements": [
+              {
+                "from": "!A\\to\\lfalse",
+                "to": "!A\\lif\\lfalse",
+                "count": 1
+              }
+            ],
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [
+              "\\to"
+            ],
+            "expected_extra_commands": [
+              "\\lif"
+            ],
+            "source_issue_or_choice": "The paired deduction-theorem conclusion and the tautological instance immediately below use lif, but the first conclusion alone uses the generic arrow command.",
+            "chosen_treatment": "தமிழ் இரு கழித்தல்-தேற்ற முடிவுகளிலும்~$\\lif$ என்ற அதே பொருள்மொழி இணைப்பியைப் பயன்படுத்துகிறது.",
+            "alternatives_considered": "Leaving one of the paired conclusions in a different notation; changing the paired conclusion and tautological instance to the generic arrow.",
+            "rationale": "Both assumptions are discharged by the same deduction theorem and feed the same object-language tautology.",
+            "precise_review_question": "Do both deduction-theorem conclusions now use the conditional required by the following tautology?",
+            "location_needle": "SOURCE CORRECTION TA-NML-024"
+          },
+          "source_error_verified": false,
+          "editorial_choice": true,
+          "review_status": "Valid earlier repair retained after complete comparison",
+          "review_receipt": "sol6-reaudit/MODAL-SOUNDNESS-CONSISTENCY-REVIEW.json",
+          "reviewed_utc": "2026-11-05T16:39:45.556524+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-696",
+          "unit_id": "OLP-0440",
+          "segment_id": "OLP-0440-S01",
+          "kind": "modal-consistency-definition-justification",
+          "action": "இரண்டு விரிவாக்கங்களிலிருந்தும் பொய்மையை வருவிக்கலாம் என்பது முரணின்மையின் வரையறையிலிருந்து கிடைக்கிறது.",
+          "chosen_treatment": "இரண்டு விரிவாக்கங்களிலிருந்தும் பொய்மையை வருவிக்கலாம் என்பது முரணின்மையின் வரையறையிலிருந்து கிடைக்கிறது.",
+          "source_issue_or_choice": "Failure of consistency in each extended premise set directly means derivability of falsity from that set. The inherited citation points to the separate equivalence about adjoining the negation of a derivable formula. Replace the reference with the definition actually used.",
+          "rationale": "Failure of consistency in each extended premise set directly means derivability of falsity from that set. The inherited citation points to the separate equivalence about adjoining the negation of a derivable formula. Replace the reference with the definition actually used.",
+          "alternatives_considered": "Use the definition of consistency at the inference and retain the other numbered result.",
+          "reader_summary_ta": "இரண்டு விரிவாக்கங்களிலிருந்தும் பொய்மையை வருவிக்கலாம் என்பது முரணின்மையின் வரையறையிலிருந்து கிடைக்கிறது.",
+          "reader_label_ta": "முரணின்மையின் வரையறை",
+          "reader_question_ta": "பொய்மை வருவிக்கப்படுவதை நேரடியாகத் தரும் வரையறை எது?",
+          "precise_review_question": "பொய்மை வருவிக்கப்படுவதை நேரடியாகத் தரும் வரையறை எது?",
+          "location_needle": "அப்போது முரணின்மையின் வரையறையின்படி,",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-CONSISTENCY-DEFINITION-CORRECTION-722.json",
+          "source_sha256": "410cd2532bf8c2ba318f476f6e9192064021f16e0a42aa297015bb41851e889b",
+          "before_translation_sha256": "2b8f7bb119a8effeccbda420b1d8e8ceaf28132e29e7b87b5888436f6face682",
+          "after_translation_sha256": "476b5a2d0fc6796b9ce4270c441257eaecb1ee126c7a95149cbf1ffd9ce2c1a8",
+          "expected_missing_commands": [
+            "\\olref"
+          ],
+          "identifier_replacements": [
+            {
+              "from": "\\olref{prop:consistencyfacts-b}",
+              "to": "",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-843",
+          "unit_id": "OLP-0440",
+          "segment_id": "OLP-0440-S01",
+          "kind": "translation-biconditional-wording",
+          "action": "அந்த முறைமையில் பொய்மையை வருவிக்க இயலாமையும் கணம் முரணற்றிருப்பதும் சமம்.",
+          "chosen_treatment": "அந்த முறைமையில் பொய்மையை வருவிக்க இயலாமையும் கணம் முரணற்றிருப்பதும் சமம்.",
+          "source_issue_or_choice": "Relative consistency is exactly non-derivability of falsity from the assumptions in the specified system.",
+          "rationale": "Relative consistency is exactly non-derivability of falsity from the assumptions in the specified system.",
+          "reader_summary_ta": "அந்த முறைமையில் பொய்மையை வருவிக்க இயலாமையும் கணம் முரணற்றிருப்பதும் சமம்.",
+          "reader_label_ta": "சார்பான முரணின்மை",
+          "reader_question_ta": "பொய்மையை வருவிக்க இயலாமை இருதிசையிலும் முரணின்மையை வரையறுக்கிறதா?",
+          "precise_review_question": "Relative consistency is exactly non-derivability of falsity from the assumptions in the specified system.",
+          "location_needle": "$\\Gamma \\Proves/[\\Sigma] \\lfalse$ பொருந்தும்போது, அப்போதும் அப்போது மட்டுமே, ஒரு கணம்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/NORMAL-MODAL-EQUIVALENCE-CORRECTIONS-722.json",
+          "source_sha256": "410cd2532bf8c2ba318f476f6e9192064021f16e0a42aa297015bb41851e889b",
+          "before_translation_sha256": "476b5a2d0fc6796b9ce4270c441257eaecb1ee126c7a95149cbf1ffd9ce2c1a8",
+          "after_translation_sha256": "4dc79ca852c09157de2744e30fc6f51d386fb868b240ed11cb4c2ac2506f8921",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
+        "\\olref",
         "\\to"
       ],
       "extra_commands": [
@@ -400,7 +780,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -4,14 +4,19 @@
     {
       "unit_id": "OLP-0680",
       "source_sha256": "c85fedf2ffa728c646c91417c475aa796de5d2d32b09c487475a721b2290ae7f",
-      "translation_sha256": "2b6fd2fff4d14313174f68649865718b9dbf67b2a46163a45db9e98ba925f2ea",
+      "translation_sha256": "bfbb3810bc61f6c3f07fb6863375e8139834e3df9b6965c5bf7a44c11d2e346e",
       "source_bytes": 6502,
-      "translation_bytes": 16511,
+      "translation_bytes": 19238,
       "source_coverage_complete": true,
       "segments": 8,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\ltrue$",
+        "$\\lfalse\\lif\\lfalse$",
+        "$!A\\liff!B$",
+        "$(!A\\lif!B)\\land(!B\\lif!A)$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -26,17 +31,83 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-091",
+          "unit_id": "OLP-0680",
+          "segment_id": "OLP-0680-S08",
+          "kind": "structural-terminology-and-semidecision-scope",
+          "action": "Use contraction/structural-rule terminology consistently and distinguish an infinite failed search from finite-time failure detection.",
+          "source_issue_or_choice": "The completeness argument does not give termination on every unprovable input.",
+          "chosen_treatment": "Use contraction/structural-rule terminology consistently and distinguish an infinite failed search from finite-time failure detection.",
+          "alternatives_considered": "Retain the inherited omitted case or unqualified termination/model claim.",
+          "rationale": "The branch definitions, ground-term model and displayed rule side conditions require these exact invariant and saturation conditions.",
+          "precise_review_question": "Do the stated branch, constant-set and saturation conditions actually support the claimed proof or countermodel without a total-decision claim?",
+          "location_needle": "TA-REAUDIT-091",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PROOF-SEARCH-REVIEW.md",
+          "reader_summary_ta": "சுருக்கல், கட்டமைப்பு விதி என்ற சொல்லாட்சி சீராக்கப்பட்டது. முடிவற்ற இயக்கத்தின் எதிர்மாதிரி வாதம் எல்லா நேர்வுகளிலும் முடிவுறுதலைத் தருவதாகக் கூறப்படவில்லை."
+        },
+        {
+          "audit_id": "TA-REAUDIT-116",
+          "unit_id": "OLP-0680",
+          "segment_id": "OLP-0680-S01",
+          "kind": "proof-search-language-scope",
+          "action": "Define expanded equality-free inputs and truth-preserving transfer of a failure countermodel to the original input.",
+          "source_issue_or_choice": "Define expanded equality-free inputs and truth-preserving transfer of a failure countermodel to the original input.",
+          "chosen_treatment": "Define expanded equality-free inputs and truth-preserving transfer of a failure countermodel to the original input.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-116",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\ltrue$",
+            "$\\lfalse\\lif\\lfalse$",
+            "$!A\\liff!B$",
+            "$(!A\\lif!B)\\land(!B\\lif!A)$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\ltrue",
+            "\\lfalse",
+            "\\lfalse",
+            "\\lif",
+            "\\lif",
+            "\\lif",
+            "\\liff",
+            "\\land"
+          ],
+          "reader_summary_ta": "தேடலின் விரிக்கப்பட்ட உள்ளீடும் சமத்துவமற்ற மொழி வரம்பும் அசல் உள்ளீட்டுக்கான எதிர்மாதிரிப் பரிமாற்றமும் கூறப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\ltrue",
+        "\\lfalse",
+        "\\lfalse",
+        "\\lif",
+        "\\lif",
+        "\\lif",
+        "\\liff",
+        "\\land"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -44,7 +115,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

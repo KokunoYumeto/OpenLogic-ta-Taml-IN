@@ -82,15 +82,15 @@ $\pi$ என்பது $\Log{LK}$ இல் !!a{derivation} எனில், $
   தொடக்கத் தொடரணியின் கோடல் எண் $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$ ஆக இருக்கும். $\LeftR{\land}$ இன் முடிவுரையில்
   முடியும் !!{derivation} இன் கோடல் எண் $p_1 =
-    \tuple{1, p_0, \Gn{!A \land !B \Sequent !A}, 9}$ ஆக இருக்கும்
+    \tuple{1, p_0, \Gn{(!A \land !B) \Sequent !A}, 9}$ ஆக இருக்கும்
   ($\LeftR{\land}$ க்கு ஒரு முன்கோள் இருப்பதால் $1$; முடிவுரை
-  $!A \land !B \Sequent !A$ இன் கோடல் எண்; மேலும் $\LeftR{\land}$ ஐக்
+  $(!A \land !B) \Sequent !A$ இன் கோடல் எண்; மேலும் $\LeftR{\land}$ ஐக்
   குறியீடாக்கும் எண் $9$). அப்போது முழு !!{derivation} இன் கோடல் எண்
-  $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A)}, 14}$; அதாவது,
+  $\tuple{1, p_1, \Gn{\Sequent ((!A \land !B) \lif !A)}, 14}$; அதாவது,
   % SOURCE CORRECTION TA-INC-002: initial-sequent Gödel number has no stray parenthesis.
   \[
-  \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A}}, \Gn{!A \land !B \Sequent !A}, 9},
-    \Gn{\Sequent (!A \land !B) \lif !A}, 14}.
+  \tuple{1,\tuple{1,\tuple{0,\Gn{!A \Sequent !A}},\Gn{(!A \land !B) \Sequent !A},9},
+    \Gn{\Sequent ((!A \land !B) \lif !A)}, 14}.
   \]
 \end{ex}
 
@@ -104,12 +104,13 @@ $\pi$ என்பது $\Log{LK}$ இல் !!a{derivation} எனில், $
 $\fn{EndSequent}(p) = (p)_{(p)_0+1}$ அதன் இறுதித் தொடரணியின் கோடல் எண்ணையும்,
 $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதியின் குறியீட்டையும் தரும்.
 \[
-  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
+  s=\tuple{(s)_0,(s)_1} \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
 \]
-என்பதால் வரையறுக்கப்படும் $\fn{Sequent}(s)$ என்ற பண்பு~$s$ க்குப்
+என்ற நிபந்தனையோடு, $(s)_0$ மற்றும் $(s)_1$ இரண்டும்
+செல்லத்தக்க தொடர்க் குறியீடுகளாக இருக்க வேண்டும். இவ்வாறு
+வரையறுக்கப்படும் $\fn{Sequent}(s)$ என்ற பண்பு~$s$ க்குப்
 பொருந்துவது, !!{sentence}s கொண்ட ஒரு தொடரணியின் கோடல் எண்ணாக~$s$
-இருந்தால், அப்போதும் அப்போது மட்டுமே.
-பொருந்தும். சில செயற்பாடுகள் மிகக் கடினமானவை. அவற்றை எவ்வாறு செய்வது
+இருந்தால், அப்போதும் அப்போது மட்டுமே பொருந்தும். சில செயற்பாடுகள் மிகக் கடினமானவை. அவற்றை எவ்வாறு செய்வது
 என்பதையாவது வரைவாகக் காட்டுவோம். “$\Gamma$ இலிருந்து~$!A$ ஐ வருவிக்கும்
 !!a{derivation}~$\pi$” என்ற தொடர்பு, $\pi$ மற்றும்~$!A$ இன் கோடல் எண்களின்
 முதன்மை மீள்வரையறைத் தொடர்பு என்று காட்டுவதே இலக்கு.
@@ -123,7 +124,7 @@ $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதிய�
 
 \begin{proof}
   ஏதாவது !!a{sentence}~$!A$ க்கு $\Gamma \Sequent \Delta$ என்பது
-  $!A \Sequent !A$ ஆக இருந்தாலோ, ஏதாவது சொல்~$t$ க்கு
+  $!A \Sequent !A$ ஆக இருந்தாலோ, ஏதாவது மூடிய சொல்~$t$ க்கு
   $\Gamma \Sequent \Delta$ என்பது $\emptyset \Sequent \eq[t][t]$ ஆக
   இருந்தாலோ, $\Gamma \Sequent \Delta$ ஒரு தொடக்கத் தொடரணி. கோடல் எண்களின்
   அடிப்படையில், பின்வருவது பொருந்தினால், அப்போதும் அப்போது மட்டுமே
@@ -132,7 +133,7 @@ $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதிய�
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{Term}(t) & \land
+  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
   s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
   \end{align*}
 
@@ -196,7 +197,7 @@ $\pi_1$ இன் இறுதித் தொடரணி $\Gamma \Sequent \Del
 பொருந்தினால், அப்போதும் அப்போது மட்டுமே
 $\fn{FollowsBy}_{\RightR\lexists}(p)$ பொருந்தும்:
 \begin{align*}
-  & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
+  & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p+\Gn{\Obj c_0}}{\quad}}}}}\\
   & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
@@ -207,7 +208,8 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ பொருந்தும்:
     g,
     d \concat \tuple{\fn{Subst}(a, t, x)}
   } \land {}\\
-  & \qquad (p)_0 = 1 \land \fn{LastRule}(p) = 18.
+  & \qquad \fn{Frm}(a) \land \fn{Var}(x) \land \fn{ClTerm}(t)
+    \land (p)_0 = 1 \land \fn{LastRule}(p) = 18.
 \end{align*}
 அடுத்து, $\fn{Correct}(p)$ ஐப் பின்வருமாறு வரையறுக்கிறோம்:
 % SOURCE CORRECTION TA-INC-003: use the already defined InitSeq predicate.
@@ -216,10 +218,15 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ பொருந்தும்:
   [(\fn{LastRule}(p) = 1 \land
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
-  (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
+  p=\tuple{0,\fn{EndSequent}(p)} \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
 முதல் வரி, $p$ இன் இறுதித் தொடரணி உண்மையில் !!{sentence}s கொண்ட ஒரு
-தொடரணியே என்பதை உறுதிசெய்கிறது. $p$ ஒரு தொடக்கத் தொடரணி மட்டுமே ஆகும்
+தொடரணியே என்பதை உறுதிசெய்கிறது. ஒவ்வொரு விதிச் சோதனையிலும்
+குறியீடு உரிய உறுப்புகளைக் கொண்ட செல்லத்தக்க தொடராக இருக்க
+வேண்டும்; அனுமானக் குறியீட்டின் நீளம் $(p)_0+3$.
+$!A$ இல் $x$ கட்டற்று வராவிட்டால், மூடிய சொல் $t$ க்கான
+சாட்சியாக $\Obj c_0$ ஐப் பயன்படுத்தலாம்.
+$p$ ஒரு தொடக்கத் தொடரணி மட்டுமே ஆகும்
 நேர்வைக் கடைசி வரி கையாளுகிறது.
 \end{proof}
 

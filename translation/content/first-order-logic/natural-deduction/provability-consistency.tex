@@ -38,8 +38,9 @@ $\Gamma \cup \{!A\}$ இலிருந்து~$\lfalse$ இன் !!{derivati
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-புதிய !!{derivation}[loc] எடுகோள்~$!A$ ஆனது !!{discharged}; ஆகவே இது
-$\Gamma$ இலிருந்து !!a{derivation}.
+$\delta_2$ இல் திறந்திருந்த $!A$ எடுகோள் நிகழ்வுகள் அங்கு
+விடுவிக்கப்படுகின்றன. எஞ்சும் திறந்த எடுகோள்கள் அனைத்தும்
+$\Gamma$ வில் உள்ளன. ஆகவே இது $\Gamma$ இலிருந்து !!a{derivation}.
 \end{proof}
 
 % SEGMENT OLP-0092-S02
@@ -71,7 +72,6 @@ $\Gamma$ விலிருந்து மட்டும்~$!A$ இன் !!a
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
   \RightLabel{$\delta_1$}
   \DeduceC{$\lfalse$}
-  \RightLabel{\FalseCl}
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A$}
 \end{prooftree}

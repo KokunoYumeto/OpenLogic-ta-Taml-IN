@@ -132,4 +132,33 @@
   \end{enumerate}
 \end{proof}
 
+
+\iftag{prvTrue}{%
+\begin{prop}
+\ollabel{prop:provability-ltrue}
+$\Proves \ltrue$.
+\end{prop}
+\begin{proof}
+எடுகோள் எதுவும் இல்லாமல் \Intro{\ltrue} விதியைப் பயன்படுத்துகிறோம்.
+\end{proof}
+}{}
+
+\iftag{prvIff}{%
+\begin{prop}
+\ollabel{prop:provability-liff}
+\begin{enumerate}
+\item $!A \liff !B \Proves (!A \lif !B) \land (!B \lif !A)$.
+\item $(!A \lif !B) \land (!B \lif !A) \Proves !A \liff !B$.
+\end{enumerate}
+\end{prop}
+\begin{proof}
+\begin{enumerate}
+\item இரு \Elim{\liff} அனுமானங்கள் இரு நிபந்தனை வாக்கியங்களையும்
+  தருகின்றன. அவற்றிலிருந்து \Intro{\land} விதியால் இணையலைப் பெறுகிறோம்.
+\item இரு \Elim{\land} அனுமானங்கள் இரு நிபந்தனை வாக்கியங்களையும்
+  தருகின்றன. அவற்றிலிருந்து \Intro{\liff} விதியால் இருநிபந்தனையைப் பெறுகிறோம்.
+\end{enumerate}
+\end{proof}
+}{}
+
 \end{document}

@@ -4,17 +4,38 @@
     {
       "unit_id": "OLP-0596",
       "source_sha256": "9ca7bb6570d323e7caebb910c975827a9411c1bbe2b4dabd6d41f9ebe2f04fa4",
-      "translation_sha256": "8e31500eb515cba5a146df6fcb03518b467e970224ed986e86710c0ac9f1f541",
+      "translation_sha256": "1726f8c21d33ae64f398be98e5043ff05ddc4e9b3f2ee79515468cb59f063d64",
       "source_bytes": 3686,
-      "translation_bytes": 9561,
+      "translation_bytes": 9842,
       "source_coverage_complete": true,
       "segments": 6,
       "math_multiset_parity": false,
       "missing_math": [
-        "$\\delta\\leq\\alpha$"
+        "$f(x)=$<$x$",
+        "\\begin{align*}g(0)&=f(A)\\\\g(\\alpha)&=\\begin{cases}&A=\\funimage{g}{\\alpha}\\\\f(A\\setminus\\funimage{g}{\\alpha})&\\\\\\end{cases}\\end{align*}",
+        "$A=\\funimage{g}{\\alpha}$",
+        "$\\delta\\leq\\alpha$",
+        "$g$",
+        "$A=g[\\alpha]$",
+        "$\\cardless{\\alpha}{\\Pow{A}\\setminus\\{\\emptyset\\}}$",
+        "$\\ran{g}=A$"
       ],
       "extra_math": [
-        "$\\alpha\\leq\\delta$"
+        "$A$",
+        "$A$",
+        "$A$",
+        "$A$",
+        "$f(x)=$x$$<$$",
+        "$\\alpha$",
+        "$\\alpha$",
+        "$\\alpha$",
+        "$\\funimage{g}{\\alpha}$",
+        "\\begin{align*}g(0)&=f(A)\\\\g(\\alpha)&=\\begin{cases}A&A\\subseteq\\funimage{g}{\\alpha}\\\\f(A\\setminus\\funimage{g}{\\alpha})&\\\\\\end{cases}\\end{align*}",
+        "$A\\subseteq\\funimage{g}{\\alpha}$",
+        "$\\alpha\\leq\\delta$",
+        "$\\cardle{\\alpha}{A}$",
+        "$A\\subseteqg[\\alpha]$",
+        "$g[\\alpha]=A$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -92,18 +113,129 @@
           "rationale": "Before the first exhausted stage alpha, recursion chooses new elements of A; the restriction g|alpha is an injective surjection onto A and transports the ordinal well-order.",
           "precise_review_question": "Does the final bijection refer precisely to the restriction before the first exhausted stage?",
           "location_needle": "SOURCE CORRECTION TA-STH-044"
+        },
+        {
+          "audit_id": "TA-REAUDIT-014",
+          "unit_id": "OLP-0596",
+          "kind": "translation-least-element-possessor-order",
+          "action": "Place x inside the Tamil prose before its least-member description.",
+          "source_issue_or_choice": "Tamil placed x after the least-member phrase as if multiplying it.",
+          "chosen_treatment": "Place x inside the Tamil prose before its least-member description.",
+          "alternatives_considered": "Keep the source wording with its implicit conventions; state the exact scope or missing case explicitly.",
+          "rationale": "The intended choice value is the least member of x, not a product.",
+          "precise_review_question": "Does the displayed Tamil text say the least member of x?",
+          "location_needle": "TRANSLATION CLARIFICATION TA-REAUDIT-014",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "normalized_math_replacements": [
+            {
+              "from": "$f(x)=$<$x$",
+              "to": "$f(x)=$x$$<$$",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-706",
+          "unit_id": "OLP-0596",
+          "segment_id": "OLP-0596-S03",
+          "kind": "hartogs-and-choice-proof",
+          "action": "தேர்வு செய்ய உறுப்புகள் எஞ்சியிருக்கும்வரை புதிய உறுப்பை எடுக்கிறோம். எஞ்சியவை இல்லாதபோது நிரப்பு மதிப்பைப் பயன்படுத்துகிறோம். ஹார்டாக்ஸ் துணைத்தேற்றத்தால், நிறுத்துமுன் கிடைக்கும் கட்டுப்படுத்தல் கணத்தை முழுமையாக வரிசைப்படுத்துகிறது.",
+          "chosen_treatment": "தேர்வு செய்ய உறுப்புகள் எஞ்சியிருக்கும்வரை புதிய உறுப்பை எடுக்கிறோம். எஞ்சியவை இல்லாதபோது நிரப்பு மதிப்பைப் பயன்படுத்துகிறோம். ஹார்டாக்ஸ் துணைத்தேற்றத்தால், நிறுத்துமுன் கிடைக்கும் கட்டுப்படுத்தல் கணத்தை முழுமையாக வரிசைப்படுத்துகிறது.",
+          "source_issue_or_choice": "Use a total recursion whose default persists once the earlier values contain A. A stage with no remaining choices must not evaluate f on the empty set. The bounded restrictions before exhaustion inject into A itself, which is the set to which Hartogs is applied. The first exhaustive restriction maps onto A.",
+          "rationale": "Use a total recursion whose default persists once the earlier values contain A. A stage with no remaining choices must not evaluate f on the empty set. The bounded restrictions before exhaustion inject into A itself, which is the set to which Hartogs is applied. The first exhaustive restriction maps onto A.",
+          "alternatives_considered": "Keep the original proof strategy, with the carrier and bounded restrictions explicit.",
+          "reader_summary_ta": "தேர்வு செய்ய உறுப்புகள் எஞ்சியிருக்கும்வரை புதிய உறுப்பை எடுக்கிறோம். எஞ்சியவை இல்லாதபோது நிரப்பு மதிப்பைப் பயன்படுத்துகிறோம். ஹார்டாக்ஸ் துணைத்தேற்றத்தால், நிறுத்துமுன் கிடைக்கும் கட்டுப்படுத்தல் கணத்தை முழுமையாக வரிசைப்படுத்துகிறது.",
+          "reader_label_ta": "தேர்வு மீள்வரையறையின் நிறுத்தம்",
+          "reader_question_ta": "நிறுத்துமுன் கிடைக்கும் கட்டுப்படுத்தல் ஏன் முழுக் கணத்தையும் அடைகிறது?",
+          "precise_review_question": "நிறுத்துமுன் கிடைக்கும் கட்டுப்படுத்தல் ஏன் முழுக் கணத்தையும் அடைகிறது?",
+          "location_needle": "முடிவிலிக்கடந்த மீள்வரையறையால் பின்வரும் விதியை அமைப்போம்.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/HARTOGS-CHOICE-CORRECTIONS-722.json",
+          "source_sha256": "9ca7bb6570d323e7caebb910c975827a9411c1bbe2b4dabd6d41f9ebe2f04fa4",
+          "before_translation_sha256": "feb26a2ba80b679ac6690e237c248040de3fba4550dc5b64eba15a4e374f433a",
+          "after_translation_sha256": "1726f8c21d33ae64f398be98e5043ff05ddc4e9b3f2ee79515468cb59f063d64",
+          "expected_missing_math": [
+            "\\begin{align*}g(0)&=f(A)\\\\g(\\alpha)&=\\begin{cases}&A=\\funimage{g}{\\alpha}\\\\f(A\\setminus\\funimage{g}{\\alpha})&\\\\\\end{cases}\\end{align*}",
+            "$A=\\funimage{g}{\\alpha}$",
+            "$g$",
+            "$A=g[\\alpha]$",
+            "$\\cardless{\\alpha}{\\Pow{A}\\setminus\\{\\emptyset\\}}$",
+            "$\\ran{g}=A$"
+          ],
+          "expected_extra_math": [
+            "$A$",
+            "$A$",
+            "$A$",
+            "$A$",
+            "$\\alpha$",
+            "$\\alpha$",
+            "$\\alpha$",
+            "$\\funimage{g}{\\alpha}$",
+            "\\begin{align*}g(0)&=f(A)\\\\g(\\alpha)&=\\begin{cases}A&A\\subseteq\\funimage{g}{\\alpha}\\\\f(A\\setminus\\funimage{g}{\\alpha})&\\\\\\end{cases}\\end{align*}",
+            "$A\\subseteq\\funimage{g}{\\alpha}$",
+            "$\\cardle{\\alpha}{A}$",
+            "$A\\subseteqg[\\alpha]$",
+            "$g[\\alpha]=A$"
+          ],
+          "expected_missing_commands": [
+            "\\emph",
+            "\\setminus",
+            "\\emptyset",
+            "\\Pow",
+            "\\cardless",
+            "\\ran"
+          ],
+          "expected_extra_commands": [
+            "\\alpha",
+            "\\alpha",
+            "\\alpha",
+            "\\alpha",
+            "\\alpha",
+            "\\funimage",
+            "\\subseteq",
+            "\\subseteq",
+            "\\subseteq",
+            "\\cardle"
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\emph",
+        "\\setminus",
+        "\\emptyset",
+        "\\Pow",
+        "\\cardless",
+        "\\ran"
+      ],
+      "extra_commands": [
+        "\\alpha",
+        "\\alpha",
+        "\\alpha",
+        "\\alpha",
+        "\\alpha",
+        "\\funimage",
+        "\\subseteq",
+        "\\subseteq",
+        "\\subseteq",
+        "\\cardle"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -111,7 +243,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

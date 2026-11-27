@@ -4,14 +4,17 @@
     {
       "unit_id": "OLP-0598",
       "source_sha256": "4ad40cf83f5d5fe896183b2bdeb7c9cb2d3879aeb4b1bb4192607241e95c4ed8",
-      "translation_sha256": "9e8fe6169d6c7cde40888e8bdb4d5858eab7db7766689ed00f419de42cbde827",
+      "translation_sha256": "625ae6d5ae78d054be7bc774963cf0fed07e0e840de26921f3de57c8683b242f",
       "source_bytes": 2735,
-      "translation_bytes": 6456,
+      "translation_bytes": 7039,
       "source_coverage_complete": true,
       "segments": 3,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$C$",
+        "$\\bigcupA$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -28,17 +31,45 @@
         "story"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-010",
+          "unit_id": "OLP-0598",
+          "kind": "choice-set-range-extra-elements",
+          "action": "Remove members outside the union before identifying the set with the range of a choice function.",
+          "source_issue_or_choice": "The definition permits a choice set to contain irrelevant members outside the union, so it need not itself be the range.",
+          "chosen_treatment": "Remove members outside the union before identifying the set with the range of a choice function.",
+          "alternatives_considered": "Keep the source wording with its implicit conventions; state the exact scope or missing case explicitly.",
+          "rationale": "For disjoint nonempty members of A, each intersection supplies exactly one value; the range is C intersect union A.",
+          "precise_review_question": "Does the converse account for irrelevant extra members?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-010",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$C$",
+            "$\\bigcupA$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\bigcup"
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\bigcup"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -46,7 +77,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -4,19 +4,22 @@
     {
       "unit_id": "OLP-0698",
       "source_sha256": "b23007a09bbf7b4b8390943539aab59ee00277b3af8450b5d07142eaf9d1af10",
-      "translation_sha256": "381b77d9df74eaa3ac11be20c73a1b222788125b659fc6cd0fbb2ab529daddaf",
+      "translation_sha256": "a39795dfe11994eafa600d5f073a25315b9c20ad73b0ce95a118f1d46059d8d8",
       "source_bytes": 9990,
-      "translation_bytes": 19760,
+      "translation_bytes": 22507,
       "source_coverage_complete": true,
       "segments": 9,
       "math_multiset_parity": false,
       "missing_math": [
         "\\[\\Axiom$!A,!B,\\Gamma\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\land}_1$}\\UnaryInf$!A\\land!B,!B,\\Gamma\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\land}_2$}\\UnaryInf$!A\\land!B,!A\\land!B,\\Gamma\\fCenter\\Delta$\\RightLabel{\\LeftR{\\Contraction}}\\UnaryInf$!A\\land!B\\Gamma\\fCenter\\Delta$\\DisplayProof\\]",
-        "$\\Gamma\\fCenter\\Delta,!A\\liff!B$"
+        "$\\Gamma\\fCenter\\Delta,!A\\liff!B$",
+        "$\\Proves_mS$"
       ],
       "extra_math": [
         "\\[\\Axiom$!A,!B,\\Gamma\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\land}_1$}\\UnaryInf$!A\\land!B,!B,\\Gamma\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\land}_2$}\\UnaryInf$!A\\land!B,!A\\land!B,\\Gamma\\fCenter\\Delta$\\RightLabel{\\LeftR{\\Contraction}}\\UnaryInf$!A\\land!B,\\Gamma\\fCenter\\Delta$\\DisplayProof\\]",
-        "$!A\\liff!B,\\Gamma\\fCenter\\Delta$"
+        "$S$",
+        "$!A\\liff!B,\\Gamma\\fCenter\\Delta$",
+        "$m$"
       ],
       "token_key_parity": false,
       "identifier_parity": true,
@@ -56,6 +59,64 @@
           "rationale": "The simulated G3c conjunction-left conclusion and both G1c intermediate contexts require a comma before Gamma. For left iff, if A and B have equal truth values, the two premises cover both-true and both-false cases; the corresponding conclusion has A iff B on the antecedent. The original right-side conclusion fails for A true and B false, when the second premise is true while the conclusion can be false. Gamma entails Delta,A is syntactically a sequent, not one formula.",
           "precise_review_question": "Do the comma, left-iff conclusion and end-sequent wording repair only these three source slips while preserving the stated G1c/G3c admissibility and height arguments?",
           "location_needle": "\\BinaryInf$!A \\liff !B, \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "audit_id": "TA-REAUDIT-107",
+          "unit_id": "OLP-0698",
+          "segment_id": "OLP-0698-S01",
+          "kind": "weakening-eigenparameter-and-both-axiom-scope",
+          "action": "Freshen eigenparameters before adding a formula; cover identity and left-bottom axiom cases; disclose unshown induction cases and correct premise/intuitive wording.",
+          "source_issue_or_choice": "Freshen eigenparameters before adding a formula; cover identity and left-bottom axiom cases; disclose unshown induction cases and correct premise/intuitive wording.",
+          "chosen_treatment": "Freshen eigenparameters before adding a formula; cover identity and left-bottom axiom cases; disclose unshown induction cases and correct premise/intuitive wording.",
+          "alternatives_considered": "Retain missing eigenparameter/base cases, the literal G1i restriction-only claim, unqualified necessity and inconsistent vocabulary.",
+          "rationale": "Full source/target plus actual macro and source rule-table comparison establishes the stated repair; historical valid formal changes remain.",
+          "precise_review_question": "Do the current wording, axiom cases and rule-context restrictions support exactly the stated claim?",
+          "location_needle": "TA-REAUDIT-107",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "புதிய வாய்பாட்டுக்கு முன் தனிமாறிப் பெயர்மாற்றமும் இரு அடிக்கோள் நேர்வுகளும் சேர்க்கப்பட்டன; முன்கோள் மற்றும் நேரடி விளக்கச் சொல்லாட்சி திருத்தப்பட்டது.",
+          "review_receipt": "sol6-reaudit/SEQUENT-FOUNDATIONS-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-764",
+          "unit_id": "OLP-0698",
+          "segment_id": "OLP-0698-S06",
+          "kind": "source-mathematical-proof",
+          "action": "உயரம் பேணும் அனுமதிக்கத்தன்மையில் முடிவின் நிறுவல் உயரம் முன்கோள்களின் அதிகபட்ச உயரத்தை மீறாது. இடமும் வலமும் தளர்த்தும் வாதம் எல்லா விதிகளுக்கும் பொருந்துகிறது.",
+          "chosen_treatment": "உயரம் பேணும் அனுமதிக்கத்தன்மையில் முடிவின் நிறுவல் உயரம் முன்கோள்களின் அதிகபட்ச உயரத்தை மீறாது. இடமும் வலமும் தளர்த்தும் வாதம் எல்லா விதிகளுக்கும் பொருந்துகிறது.",
+          "source_issue_or_choice": "The worked biconditional direction already places its principal formula on the antecedent. Repair the remaining inconsistency between the formal height-preserving admissibility definition and its explanation: the conclusion must have a proof of height at most m. Complete the weakening induction uniformly over G3c rules using shared contexts and fresh eigenconstants.",
+          "rationale": "The worked biconditional direction already places its principal formula on the antecedent. Repair the remaining inconsistency between the formal height-preserving admissibility definition and its explanation: the conclusion must have a proof of height at most m. Complete the weakening induction uniformly over G3c rules using shared contexts and fresh eigenconstants.",
+          "reader_summary_ta": "உயரம் பேணும் அனுமதிக்கத்தன்மையில் முடிவின் நிறுவல் உயரம் முன்கோள்களின் அதிகபட்ச உயரத்தை மீறாது. இடமும் வலமும் தளர்த்தும் வாதம் எல்லா விதிகளுக்கும் பொருந்துகிறது.",
+          "reader_label_ta": "உயரம் பேணும் தளர்த்தல்",
+          "reader_question_ta": "முடிவின் உயர வரம்பும் தனிமாறி நிபந்தனையும் எல்லா தளர்த்தல் நேர்வுகளுக்கும் கூறப்பட்டுள்ளனவா?",
+          "precise_review_question": "The worked biconditional direction already places its principal formula on the antecedent. Repair the remaining inconsistency between the formal height-preserving admissibility definition and its explanation: the conclusion must have a proof of height at most m. Complete the weakening induction uniformly over G3c rules using shared contexts and fresh eigenconstants.",
+          "location_needle": "$m$ ஐ மீறாத உயரமுள்ள நிறுவல் இருந்தால்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/PRESERVATION-AND-WEAKENING-CORRECTION-722.json",
+          "source_sha256": "b23007a09bbf7b4b8390943539aab59ee00277b3af8450b5d07142eaf9d1af10",
+          "before_translation_sha256": "24b183a075640729b23edc73ca2574874c2280bdf520e537c60eb2b6042b5fe3",
+          "after_translation_sha256": "a39795dfe11994eafa600d5f073a25315b9c20ad73b0ce95a118f1d46059d8d8",
+          "expected_missing_math": [
+            "$\\Proves_mS$"
+          ],
+          "expected_extra_math": [
+            "$S$",
+            "$m$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [
+            "\\Proves"
+          ],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [
@@ -64,11 +125,17 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Proves"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     }
@@ -77,7 +144,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

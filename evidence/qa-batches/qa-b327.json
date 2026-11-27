@@ -4,14 +4,22 @@
     {
       "unit_id": "OLP-0667",
       "source_sha256": "5ab9f486ec46f049b02af8cd9da4c08ce15664b45f1fe54fdf3d0a4d7600f1fa",
-      "translation_sha256": "20a6bd1f4438b0dd041f5bf5012626dd3942cf6992ec4e4e1b302627166baac5",
+      "translation_sha256": "07eeb58fd457e8f0034d500a155db6ca7787856159e5587e4a533bc9320a29b9",
       "source_bytes": 2881,
-      "translation_bytes": 3531,
+      "translation_bytes": 3457,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\Intro{\\forall}$",
+        "$\\Elim{\\exists}$"
+      ],
+      "extra_math": [
+        "$t$",
+        "$\\Intro{\\lforall}$",
+        "$\\Elim{\\lexists}$",
+        "$\\Elim{\\lexists}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -28,30 +36,136 @@
         {
           "audit_id": "TA-PT-019",
           "unit_id": "OLP-0667",
-          "kind": "N2-existential-elimination-major-premise-freshness",
-          "action": "Require the eigenconstant to be absent from both the conclusion sequent and the existential major premise's end formula.",
+          "kind": "optional-inherited-eigenvariable-caption-restatement",
+          "action": "Restore the abbreviated source caption; retain the extra restriction as an optional clarification outside the body.",
           "expected_missing_math": [],
           "expected_extra_math": [],
           "expected_missing_commands": [],
           "expected_extra_commands": [],
-          "source_issue_or_choice": "The N2 caption repeats absence from the conclusion sequent but omits absence from the existential major premise formula. This permits an unsound application when A(x) contains the same constant a outside the replaced variable.",
-          "chosen_treatment": "The Tamil caption retains the conclusion-sequent condition and adds that, in existential elimination, a must also be absent from the major premise's end formula.",
-          "alternatives_considered": "Translate the repeated source condition literally, or silently alter a displayed rule instead of stating the missing side condition.",
-          "rationale": "With A(x)=R(x,a), Gamma_1 asserting forall y exists x R(x,y), and Gamma_2 asserting forall y not R(y,y), the printed restriction permits existential elimination to derive arbitrary C from a satisfiable two-element irreflexive serial relation. Excluding a from the major premise formula blocks this counterexample and matches the adjacent N1 and first-order quantifier explanations.",
-          "precise_review_question": "Does N2 existential elimination require a to be absent from the major premise formula as well as the conclusion sequent?",
-          "location_needle": "இரண்டாவதில், இருப்பளவை முதன்முன்கோளின்"
+          "source_issue_or_choice": "The caption abbreviates an inherited condition: sequents.tex explicitly transfers N1 rules, and rules-proofs.tex already excludes the eigenconstant from the matrix. No missing condition in the source calculus is established.",
+          "chosen_treatment": "The Tamil body restores the source-faithful abbreviated caption. The previously added matrix restriction is retained only as an optional caption-restatement proposal in this record.",
+          "alternatives_considered": "Keep the extra caption sentence as a clearly labelled optional improvement. It is not implemented in the current source-faithful body.",
+          "rationale": "The two-world off-diagonal countermodel is valid only against a weakened caption-only rule. Its matrix contains the eigenconstant and violates the inherited N1 condition, so it does not refute the book calculus. The earlier required-source-fix classification is withdrawn.",
+          "precise_review_question": "Would repeating the inherited matrix restriction in the caption improve clarity without changing the governing calculus?",
+          "location_needle": "விதிகள் தனிமாறி நிபந்தனையை நிறைவேற்ற வேண்டும்:",
+          "historical_location_needle": "இரண்டாவதில், இருப்பளவை முதன்முன்கோளின்",
+          "classification_before_n2_context_reaudit": {
+            "audit_id": "TA-PT-019",
+            "unit_id": "OLP-0667",
+            "kind": "N2-existential-elimination-major-premise-freshness",
+            "action": "Require the eigenconstant to be absent from both the conclusion sequent and the existential major premise's end formula.",
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [],
+            "expected_extra_commands": [],
+            "source_issue_or_choice": "The N2 caption repeats absence from the conclusion sequent but omits absence from the existential major premise formula. This permits an unsound application when A(x) contains the same constant a outside the replaced variable.",
+            "chosen_treatment": "The Tamil caption retains the conclusion-sequent condition and adds that, in existential elimination, a must also be absent from the major premise's end formula.",
+            "alternatives_considered": "Translate the repeated source condition literally, or silently alter a displayed rule instead of stating the missing side condition.",
+            "rationale": "With A(x)=R(x,a), Gamma_1 asserting forall y exists x R(x,y), and Gamma_2 asserting forall y not R(y,y), the printed restriction permits existential elimination to derive arbitrary C from a satisfiable two-element irreflexive serial relation. Excluding a from the major premise formula blocks this counterexample and matches the adjacent N1 and first-order quantifier explanations.",
+            "precise_review_question": "Does N2 existential elimination require a to be absent from the major premise formula as well as the conclusion sequent?",
+            "location_needle": "இரண்டாவதில், இருப்பு அளவையடை",
+            "historical_location_needle": "இரண்டாவதில், இருப்பளவை முதன்முன்கோளின்"
+          },
+          "historical_location_needle_before_restoration": "இரண்டாவதில், இருப்பு அளவையடை",
+          "source_error_verified": false,
+          "optional_suggestion": true,
+          "editorial_choice": true,
+          "implemented_in_current_translation": false,
+          "body_restored_to_source_caption": true,
+          "proposed_caption_addition_ta": "இரண்டாவதில், இருப்பு அளவையடை\nமுதன்முன்கோளின் இறுதி வாய்பாட்டிலும் இடம்பெறக்கூடாது.",
+          "proposal_disposition": "Suggested clarification retained outside body; separate authorization required for any upstream proposal.",
+          "review_receipt": "sol6-reaudit/N2-CAPTION-RESTORATION.json",
+          "reader_label_ta": "மரபாகப் பெறப்பட்ட தனிமாறி நிபந்தனையின் விருப்ப விளக்கம்",
+          "reader_summary_ta": "மூலத்தின் முந்தைய விதி இருப்பு அளவையடை வாய்பாட்டிலும் தனிமாறி இடம்பெறக்கூடாது என்று ஏற்கெனவே கூறுகிறது. குறுகிய N2 அட்டவணை விளக்கம் மீட்டமைக்கப்பட்டது; கூடுதல் வாக்கியம் விருப்பத் தெளிவாக்கமாக மட்டும் பதிவில் காக்கப்படுகிறது.",
+          "reader_question_ta": "முந்தைய விதியில் ஏற்கெனவே உள்ள நிபந்தனையை அட்டவணை விளக்கத்தில் மீண்டும் கூறுவது வாசிப்பை எளிதாக்குமா?",
+          "source_sha256": "5ab9f486ec46f049b02af8cd9da4c08ce15664b45f1fe54fdf3d0a4d7600f1fa",
+          "before_translation_sha256": "5b1e3024d8686aa10cf69f498fee19b5cb02612e5508a515ad683f9d22d4e1fb",
+          "after_translation_sha256": "35bec388571ed50eacf9cab116f9d41d2aa2710086696c99d8e06d7ff405a142"
+        },
+        {
+          "audit_id": "TA-REAUDIT-073",
+          "unit_id": "OLP-0667",
+          "kind": "source-closed-term-scope-and-caption-clarification",
+          "action": "Make the chapter closed-term convention explicit; align caption vocabulary where applicable.",
+          "source_issue_or_choice": "The substitution lemma and table captions do not restate the closed-term convention from the quantifier rule explanation.",
+          "chosen_treatment": "State that the substituting term contains no variables; retain all displayed rule formulas and existing eigenvariable corrections.",
+          "alternatives_considered": "Leave the convention implicit or assert an unsupported extension to variable-containing terms.",
+          "rationale": "Frozen rules-proofs.tex defines the existential witness as a closed term, and N1/N2 correspond under that convention.",
+          "precise_review_question": "Do the lemma and table side conditions explicitly preserve the chapter quantifier-rule convention?",
+          "location_needle": "TA-REAUDIT-073",
+          "segment_id": "OLP-0667-S01",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$t$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/NATURAL-QUANTIFIER-REVIEW.md",
+          "reader_summary_ta": "இந்த அத்தியாயத்தின் அளவையடை விதிகளில் பயன்படுத்தப்படும் சொல் மாறிகள் இல்லாத மூடிய சொல் என்பது வெளிப்படையாகக் கூறப்படுகிறது."
+        },
+        {
+          "audit_id": "TA-REAUDIT-754",
+          "unit_id": "OLP-0667",
+          "segment_id": "OLP-0667-S01",
+          "kind": "source-mathematical-proof",
+          "action": "இருத்தல் நீக்கலில் தனிமாறி முடிவுத் தொடரணியிலும் முதன்முன்கோளின் இருத்தல் வாய்பாட்டிலும் வராது.",
+          "chosen_treatment": "இருத்தல் நீக்கலில் தனிமாறி முடிவுத் தொடரணியிலும் முதன்முன்கோளின் இருத்தல் வாய்பாட்டிலும் வராது.",
+          "source_issue_or_choice": "Restore the previously audited N2 existential-elimination condition after a later caption edit dropped it. The eigenconstant a must be absent from the conclusion sequent and from the major existential formula. Conclusion freshness alone allows the unsound inference with A(x)=R(x,a), a serial irreflexive relation, and falsity as the conclusion. Keep the closed-term convention, context labelling, and every rule tree.",
+          "rationale": "Restore the previously audited N2 existential-elimination condition after a later caption edit dropped it. The eigenconstant a must be absent from the conclusion sequent and from the major existential formula. Conclusion freshness alone allows the unsound inference with A(x)=R(x,a), a serial irreflexive relation, and falsity as the conclusion. Keep the closed-term convention, context labelling, and every rule tree.",
+          "reader_summary_ta": "இருத்தல் நீக்கலில் தனிமாறி முடிவுத் தொடரணியிலும் முதன்முன்கோளின் இருத்தல் வாய்பாட்டிலும் வராது.",
+          "reader_label_ta": "இருத்தல் நீக்கலின் தனிமாறி",
+          "reader_question_ta": "இருத்தல் நீக்கலில் முடிவுத் தொடரணியுடன் சேர்த்து எந்த முன்கோளிலும் தனிமாறி வராமல் இருக்க வேண்டும்?",
+          "precise_review_question": "Restore the previously audited N2 existential-elimination condition after a later caption edit dropped it. The eigenconstant a must be absent from the conclusion sequent and from the major existential formula. Conclusion freshness alone allows the unsound inference with A(x)=R(x,a), a serial irreflexive relation, and falsity as the conclusion. Keep the closed-term convention, context labelling, and every rule tree.",
+          "location_needle": "இருத்தல் வாய்பாட்டிலும் இடம்பெறக்கூடாது.",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/N2-MAJOR-PREMISE-FRESHNESS-CORRECTION-722.json",
+          "source_sha256": "5ab9f486ec46f049b02af8cd9da4c08ce15664b45f1fe54fdf3d0a4d7600f1fa",
+          "before_translation_sha256": "35bec388571ed50eacf9cab116f9d41d2aa2710086696c99d8e06d7ff405a142",
+          "after_translation_sha256": "07eeb58fd457e8f0034d500a155db6ca7787856159e5587e4a533bc9320a29b9",
+          "expected_missing_math": [
+            "$\\Intro{\\forall}$",
+            "$\\Elim{\\exists}$"
+          ],
+          "expected_extra_math": [
+            "$\\Intro{\\lforall}$",
+            "$\\Elim{\\lexists}$",
+            "$\\Elim{\\lexists}$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [
+            "\\Intro",
+            "\\forall",
+            "\\exists"
+          ],
+          "expected_extra_commands": [
+            "\\lexists"
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Intro",
+        "\\forall",
+        "\\exists"
+      ],
+      "extra_commands": [
+        "\\lexists"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -59,7 +173,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

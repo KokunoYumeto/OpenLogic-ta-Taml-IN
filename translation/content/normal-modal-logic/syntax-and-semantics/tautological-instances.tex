@@ -25,21 +25,21 @@
 \end{explain}
 
 \begin{defn}
-  $p_1$, \dots,~$p_n$ என்ற !!{propositional variable}s ஐக் கொண்ட ஒரு
-  வாய்ப்புநிலையற்ற மெய்மம்~$!A$ உம், $!D_1$, \dots,~$!D_n$ என்ற
-  !!{formula}s உம் இருந்து, $!B \ident
-  \SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ எனில்,
-  எனில் மட்டுமே, வாய்ப்புநிலை !!{formula}~$!B$ ஒரு \emph{மெய்ம நிகழ்வு}.
+  பின்வரும் நிபந்தனை நிறைவுறும்போதும் அப்போது மட்டுமே, வாய்ப்புநிலை
+  !!{formula}~$!B$ ஒரு \emph{மெய்ம நிகழ்வு}. $p_1$, \dots,~$p_n$ என்ற
+  !!{propositional variable}s ஐக் கொண்ட ஒரு வாய்ப்புநிலையற்ற மெய்மம்~$!A$ உம்,
+  $!D_1$, \dots,~$!D_n$ என்ற !!{formula}s உம் இருந்து, $!B \ident
+  \SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ அமைகிறது.
 \end{defn}
 
 \begin{lem}\ollabel{lem:valid-taut}
   $!A$ என்பது $p_1$, \dots, $p_n$ என்ற !!{propositional variable}s ஐக்
   கொண்ட ஒரு வாய்ப்புநிலையற்ற !!{formula} என்க; மேலும் $!D_1$, \dots,
-  $!D_n$ ஆகியவை வாய்ப்புநிலை !!{formula}s ஆகட்டும். எந்த
-  மதிப்பளிப்பு $\pAssign{v}$, மாதிரி $\mModel{M} = \tuple{W, R, V}$,
-  $w \in W$ ஆகியவற்றுக்கும், $\pAssign{v}(p_i) = \True$ எனில், எனில்
-  மட்டுமே, $\mSat{M}{!D_i}[w]$ எனில், $\pSat{v}{!A}$ எனில், எனில்
-  மட்டுமே,
+  $!D_n$ ஆகியவை வாய்ப்புநிலை !!{formula}s ஆகட்டும். மதிப்பளிப்பு
+  $\pAssign{v}$, மாதிரி $\mModel{M} = \tuple{W, R, V}$, உலகம் $w \in W$
+  ஆகியவற்றைக் கொள்க. ஒவ்வொரு $i$ க்கும் $\pAssign{v}(p_i) = \True$
+  அப்போதும் அப்போது மட்டுமே $\mSat{M}{!D_i}[w]$ என்று கொள்க.
+  அப்போது $\pSat{v}{!A}$ அப்போதும் அப்போது மட்டுமே
   $\mSat{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
       \subst{!D_n}{p_n}}}[w]$.
 \end{lem}
@@ -48,7 +48,7 @@
   $!A$ மீது தொகுத்தறிதலால்.
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\pSat/{v}{\lfalse}$
-      மற்றும் $\mSat/{M}{\lfalse}[w]$ ஆகிய இரண்டுமே மெய்யன்று.}}{}
+      மற்றும் $\mSat/{M}{\lfalse}[w]$ ஆகிய இரண்டும் மெய்.}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\pSat{v}{\ltrue}$
       மற்றும் $\mSat{M}{\ltrue}[w]$ ஆகிய இரண்டுமே மெய்.}}{}
   \item \indcase{!A}{p_i}{%
@@ -153,11 +153,11 @@
 \end{prop}
 
 \begin{proof}
-  மறுதலையாக நிறுவுவோம். ஏதோ ஒரு மாதிரி $\mModel{M}$ மற்றும் உலகம்~$w$
+  பதிலீட்டு நிகழ்வு செல்லுபடியாகாதபோது மூல வாய்பாடு மெய்மம் ஆகாது என்பதைக் காட்டுவோம். ஏதோ ஒரு மாதிரி $\mModel{M}$ மற்றும் உலகம்~$w$
   ஆகியவற்றுக்கு
   $\mSat/{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
   \subst{!D_n}{p_n}}}[w]$ ஆகுமாறு $!A$ இருப்பதாகக் கொள்க.
-  $\pAssign{v}(p_i) = \True$ எனில், எனில் மட்டுமே,
+  ஒவ்வொரு $i$ க்கும் $\pAssign{v}(p_i) = \True$ அப்போதும் அப்போது மட்டுமே
   $\mSat{M}{!D_i}[w]$ ஆகுமாறு மதிப்பளிப்பு $\pAssign{v}$ ஐ வரையறுக்க
   (மேலும் $q \notin \{p_1, \dots, p_n \}$ க்கு $\pAssign{v}$ ஏதேனும்
   மதிப்புகளை அளிக்கிறது). அப்போது \olref{lem:valid-taut} இன்படி

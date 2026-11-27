@@ -4,14 +4,18 @@
     {
       "unit_id": "OLP-0705",
       "source_sha256": "b16548e594dc5a0a414c919e26078d474488c3186487c7cbdce170fb23035b7b",
-      "translation_sha256": "6a52040593872550089ff34972ffe1e78a694fb7c06cb3742d254cdd694fac4f",
+      "translation_sha256": "71ece5f81c9b25a18cad41cbda4e620261c2179bd34d4f9cdb8f7bef0e502709",
       "source_bytes": 3151,
-      "translation_bytes": 3787,
+      "translation_bytes": 4199,
       "source_coverage_complete": true,
       "segments": 3,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\lfalse,\\Gamma\\Sequent\\Delta$"
+      ],
+      "extra_math": [
+        "$\\lfalse\\Sequent\\$"
+      ],
       "token_key_parity": true,
       "identifier_parity": false,
       "environment_parity": true,
@@ -49,17 +53,82 @@
           "rationale": "A unique table label is needed for an unambiguous future reference. The G1i filename and caption, absent right contraction, empty-or-single-formula succedent and restricted right weakening all identify the intended system without changing any mathematics.",
           "precise_review_question": "Does tab:G1i identify only the intuitionistic table while the classical table retains tab:G1c and every G1i rule judgment stays unchanged?",
           "location_needle": "\\ollabel{tab:G1i}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-121",
+          "unit_id": "OLP-0705",
+          "segment_id": "OLP-0705-S01",
+          "kind": "table-core-language-and-retained-formal-repairs",
+          "action": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "source_issue_or_choice": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "chosen_treatment": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-121",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "அட்டவணையின் விரிக்கப்பட்ட மொழியும் சமத்துவ விதியின்மையும் குறிக்கப்பட்டன; செல்லுபடியான முந்தைய விதி மற்றும் சிட்டைத் திருத்தங்கள் தக்கவைக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-769",
+          "unit_id": "OLP-0705",
+          "segment_id": "OLP-0705-S03",
+          "kind": "source-mathematical-proof",
+          "action": "குறைந்தபட்ச முறைமை பெற நீக்கப்படும் இட அபத்த அடிக்கோள் அட்டவணையுடன் பொருந்துகிறது.",
+          "chosen_treatment": "குறைந்தபட்ச முறைமை பெற நீக்கப்படும் இட அபத்த அடிக்கோள் அட்டவணையுடன் பொருந்துகிறது.",
+          "source_issue_or_choice": "The table's only falsity axiom is bottom on the left with empty succedent. Define G1m by removing that displayed axiom and right weakening, consistently with the context-free G1i table.",
+          "rationale": "The table's only falsity axiom is bottom on the left with empty succedent. Define G1m by removing that displayed axiom and right weakening, consistently with the context-free G1i table.",
+          "reader_summary_ta": "குறைந்தபட்ச முறைமை பெற நீக்கப்படும் இட அபத்த அடிக்கோள் அட்டவணையுடன் பொருந்துகிறது.",
+          "reader_label_ta": "குறைந்தபட்ச முறைமை பெற நீக்கப்படும் இட அபத்த அடிக்கோள் அட்டவணையுடன் பொருந்துகிறது",
+          "reader_question_ta": "குறைந்தபட்ச முறைமையின் வரையறை அட்டவணையின் அபத்த அடிக்கோளையே குறிப்பிடுகிறதா?",
+          "precise_review_question": "The table's only falsity axiom is bottom on the left with empty succedent. Define G1m by removing that displayed axiom and right weakening, consistently with the context-free G1i table.",
+          "location_needle": "$\\lfalse \\Sequent \\ $ என்ற அடிக்கோளும்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/IDENTITY-FRESHNESS-AND-MINIMAL-LOGIC-CORRECTION-722.json",
+          "source_sha256": "b16548e594dc5a0a414c919e26078d474488c3186487c7cbdce170fb23035b7b",
+          "before_translation_sha256": "eb2974b01dba843c9255e2c0eec3277fe84c4b7f8339095bfa5667a6f273365f",
+          "after_translation_sha256": "71ece5f81c9b25a18cad41cbda4e620261c2179bd34d4f9cdb8f7bef0e502709",
+          "expected_missing_math": [
+            "$\\lfalse,\\Gamma\\Sequent\\Delta$"
+          ],
+          "expected_extra_math": [
+            "$\\lfalse\\Sequent\\$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [
+            "\\Gamma",
+            "\\Delta"
+          ],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Gamma",
+        "\\Delta"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     }
@@ -68,7 +137,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

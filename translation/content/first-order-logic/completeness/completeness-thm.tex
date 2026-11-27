@@ -32,15 +32,17 @@ $\Gamma' \supseteq \Gamma$ ஆக இருக்கும் செறிவு
 $\Gamma^* \supseteq \iftag{FOL}{\Gamma'}{\Gamma}$ ஆகவும் முரணற்றதாகவும்
 !!{complete} ஆகவும் இருக்கும் கணம் ஒன்று உள்ளது.
 \iftag{FOL}{
-  $\Gamma' \subseteq \Gamma^*$ என்பதால், ஒவ்வொரு !!{formula}~$!A(x)$ க்கும்
-  பின்வரும் வடிவிலான !!a{sentence} ஐ~$\Gamma^*$ கொண்டுள்ளது:
+  $\Gamma' \subseteq \Gamma^*$ என்பதால், $x$ ஐத் தவிர வேறு கட்டுறா
+  மாறி இல்லாத ஒவ்வொரு !!{formula}~$!A(x)$ க்கும், ஏதோ ஒரு மாறிலி $c$
+  உடன் பின்வரும் வடிவிலான !!a{sentence} ஐ~$\Gamma^*$ கொண்டுள்ளது:
   \iftag{prvEx}
         {$\lexists[x][!A(x)] \lif !A(c)$}
         {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c)$}.
   ஆகவே~$\Gamma^*$ செறிவுற்றது. $\Gamma$ ஆனது~$\eq$ ஐக் கொண்டிருக்கவில்லை
   எனில்,}{அப்போது} \olref[mod]{lem:truth} படி,
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போதும் அப்போது
-மட்டுமே $!A \in \Gamma^*$. குறிப்பாக, எல்லா $!A \in \Gamma$ களுக்கும்
+மட்டுமே $!A \in \Gamma^*$\iftag{FOL}{ என்பது சமனியம் இல்லாத ஒவ்வொரு வாக்கியத்துக்கும்
+பொருந்துகிறது}{}. குறிப்பாக, எல்லா $!A \in \Gamma$ களுக்கும்
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ என்பது இதிலிருந்து
 கிடைக்கிறது; ஆகவே~$\Gamma$ நிறைவுசெய்யத்தக்கது.\iftag{FOL}{
   $\Gamma$ ஆனது~$\eq$ ஐக் கொண்டிருந்தால், \olref[ide]{lem:truth} படி எல்லா
@@ -48,13 +50,15 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ என்பது இ�
   அப்போது மட்டுமே $!A \in \Gamma^*$. குறிப்பாக, எல்லா $!A \in \Gamma$
   களுக்கும் $\Sat{\equivclass{M}{\approx}}{!A}$; ஆகவே~$\Gamma$
   நிறைவுசெய்யத்தக்கது.}{}
+\iftag{FOL}{இரு நேர்வுகளிலும், சேர்க்கப்பட்ட மாறிலிகளைத் தவிர்த்து
+மூல மொழியின் குறிகளுக்கான விளக்கங்களை மட்டும் வைத்துக்கொண்டாலும் $\Gamma$ நிறைவுறுகிறது.}{}
 \end{proof}
 
 % SEGMENT OLP-0134-S04
 \begin{cor}[நிறைவு தேற்றம், இரண்டாம் வடிவம்]
 \ollabel{cor:completeness}
-எல்லா~$\Gamma$ களுக்கும் !!{sentence}s~$!A$ க்கும்: $\Gamma \Entails !A$
-எனில் $\Gamma \Proves !A$.
+$\Gamma$ என்பது வாக்கியங்களின் கணம் என்க. ஒவ்வொரு !!{sentence}~$!A$ க்கும்,
+$\Gamma \Entails !A$ எனில் $\Gamma \Proves !A$.
 \end{cor}
 
 % SEGMENT OLP-0134-S05

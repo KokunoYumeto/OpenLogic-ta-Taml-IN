@@ -4,20 +4,28 @@
     {
       "unit_id": "OLP-0532",
       "source_sha256": "c468df1becf253ceb2c82540f2ec7e5112fa07bf649119e120184b4593f23b7d",
-      "translation_sha256": "e34e620ca80aea8b57e72f84b1371190e2d989ccbe63ae08446471d3d12301d3",
+      "translation_sha256": "60dde9027fccd4ff4c8852a1815ee0b91c742568a503c7e8bd1931e1c54452a3",
       "source_bytes": 3092,
-      "translation_bytes": 8222,
+      "translation_bytes": 8782,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$a$",
+        "$a$",
+        "$z$",
+        "$Raa\\liff\\lnotRaa$",
+        "$\\lnotRaa$",
+        "$Raa$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "Raa",
         "Rzx",
         "blv",
         "include",
@@ -29,32 +37,87 @@
         "sfr"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-277",
+          "unit_id": "OLP-0532",
+          "segment_id": "OLP-0532-S01",
+          "kind": "russell-logical-diagonal",
+          "action": "முன்வைக்கப்பட்ட சான்றையே அனைத்தளவையில் பதிலிடுகையில், ஒரு கூற்று தன் மறுப்புக்குச் சமானமாகிறது. நாயின் இனமும் தெளிவாக்கப்பட்டுள்ளது.",
+          "chosen_treatment": "முன்வைக்கப்பட்ட சான்றையே அனைத்தளவையில் பதிலிடுகையில், ஒரு கூற்று தன் மறுப்புக்குச் சமானமாகிறது. நாயின் இனமும் தெளிவாக்கப்பட்டுள்ளது.",
+          "source_issue_or_choice": "The first-order scheme needs a derivation independent of extensionality. The second analogy specifies pugs.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The first-order scheme needs a derivation independent of extensionality. The second analogy specifies pugs.",
+          "reader_summary_ta": "முன்வைக்கப்பட்ட சான்றையே அனைத்தளவையில் பதிலிடுகையில், ஒரு கூற்று தன் மறுப்புக்குச் சமானமாகிறது. நாயின் இனமும் தெளிவாக்கப்பட்டுள்ளது.",
+          "reader_label_ta": "ரஸ்ஸலின் தருக்க முரண்",
+          "reader_question_ta": "முன்வைக்கப்பட்ட சான்றைப் பதிலிட்டால் எந்த முரண் கிடைக்கிறது?",
+          "precise_review_question": "முன்வைக்கப்பட்ட சான்றைப் பதிலிட்டால் எந்த முரண் கிடைக்கிறது?",
+          "location_needle": "அத்தகைய சான்று $a$",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SET-THEORY-AND-CITATIONS-REVIEW.json",
+          "source_sha256": "c468df1becf253ceb2c82540f2ec7e5112fa07bf649119e120184b4593f23b7d",
+          "before_translation_sha256": "e34e620ca80aea8b57e72f84b1371190e2d989ccbe63ae08446471d3d12301d3",
+          "after_translation_sha256": "60dde9027fccd4ff4c8852a1815ee0b91c742568a503c7e8bd1931e1c54452a3",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$a$",
+            "$a$",
+            "$z$",
+            "$Raa\\liff\\lnotRaa$",
+            "$\\lnotRaa$",
+            "$Raa$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\lnot",
+            "\\lnot",
+            "\\liff"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\lnot",
+        "\\lnot",
+        "\\liff"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0533",
       "source_sha256": "c5cedcd2a3116e12338c7eb16e4704c2b9bb1eb6c93d9754585dbe8ba45912aa",
-      "translation_sha256": "d226a18487b2d8fa19fc8df80bc9a801a3d01bc651b7d351941198b7ddc60fdd",
+      "translation_sha256": "79ca24a1c7c86a3aea2e748033c371f6de466676f5f57d16bdd92e28bc0c8fb7",
       "source_bytes": 5441,
-      "translation_bytes": 14357,
+      "translation_bytes": 15267,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$^\\prime$",
+        "$^{\\prime}$"
+      ],
       "extra_math": [],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -100,31 +163,120 @@
           "rationale": "Whitehead and Russell explicitly name and endorse the quoted restriction, and the next construction follows that restriction.",
           "precise_review_question": "Does predicative comprehension follow from accepting the vicious-circle principle?",
           "location_needle": "SOURCE CORRECTION TA-STH-002"
+        },
+        {
+          "audit_id": "TA-REAUDIT-278",
+          "unit_id": "OLP-0533",
+          "segment_id": "OLP-0533-S01",
+          "kind": "typed-comprehension",
+          "action": "கீழ்வகைப் பொருள்களிலிருந்து அடுத்த வகைக் கணம் உருவாகிறது. ஒரே வகையைச் சேர்ந்த இரு இடங்களைக் கொண்ட தன்னுறுப்பாதல் இம்முறையில் அமைவதில்லை.",
+          "chosen_treatment": "கீழ்வகைப் பொருள்களிலிருந்து அடுத்த வகைக் கணம் உருவாகிறது. ஒரே வகையைச் சேர்ந்த இரு இடங்களைக் கொண்ட தன்னுறுப்பாதல் இம்முறையில் அமைவதில்லை.",
+          "source_issue_or_choice": "The informal argument asserts unrestricted consistency and leaves the typing of membership implicit.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The informal argument asserts unrestricted consistency and leaves the typing of membership implicit.",
+          "reader_summary_ta": "கீழ்வகைப் பொருள்களிலிருந்து அடுத்த வகைக் கணம் உருவாகிறது. ஒரே வகையைச் சேர்ந்த இரு இடங்களைக் கொண்ட தன்னுறுப்பாதல் இம்முறையில் அமைவதில்லை.",
+          "reader_label_ta": "வகைகளும் உறுப்பாதலும்",
+          "reader_question_ta": "எந்த வகையைச் சேர்ந்த பொருள் எந்த வகைக் கணத்தின் உறுப்பாக முடியும்?",
+          "precise_review_question": "எந்த வகையைச் சேர்ந்த பொருள் எந்த வகைக் கணத்தின் உறுப்பாக முடியும்?",
+          "location_needle": "இந்த வகைமுறையில் உறுப்பாதலின் முதல் இடத்தில்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SET-THEORY-AND-CITATIONS-REVIEW.json",
+          "source_sha256": "c5cedcd2a3116e12338c7eb16e4704c2b9bb1eb6c93d9754585dbe8ba45912aa",
+          "before_translation_sha256": "d226a18487b2d8fa19fc8df80bc9a801a3d01bc651b7d351941198b7ddc60fdd",
+          "after_translation_sha256": "a15cbd6a59476587f279c19b6f6121e7613bec73500bb398c8e5ed202a4132a8",
+          "expected_missing_math": [
+            "$^\\prime$",
+            "$^{\\prime}$"
+          ],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\prime",
+            "\\prime"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-791",
+          "unit_id": "OLP-0533",
+          "segment_id": "OLP-0533-S01",
+          "kind": "bibliographic-correction",
+          "action": "வைட்ஹெட்–ரஸ்ஸல் மேற்கோளுக்குப் பக்கங்கள் 39–40, ராம்சே மேற்கோளுக்கு 1926 ஆம் ஆண்டும் பக்கம் 368 உம் தரப்பட்டுள்ளன.",
+          "chosen_treatment": "வைட்ஹெட்–ரஸ்ஸல் மேற்கோளுக்குப் பக்கங்கள் 39–40, ராம்சே மேற்கோளுக்கு 1926 ஆம் ஆண்டும் பக்கம் 368 உம் தரப்பட்டுள்ளன.",
+          "source_issue_or_choice": "The first quotation starts on printed p. 39 and resumes after the ellipsis on printed p. 40 of the 1910 first edition of Principia Mathematica, volume I. The second appears on printed p. 368 of Ramsey's The Foundations of Mathematics. The journal dates publication to 1926 and receipt to 1925. The Tamil text preserves both excerpts and the previous repairs to the chapter's mathematical prose.",
+          "rationale": "The first quotation starts on printed p. 39 and resumes after the ellipsis on printed p. 40 of the 1910 first edition of Principia Mathematica, volume I. The second appears on printed p. 368 of Ramsey's The Foundations of Mathematics. The journal dates publication to 1926 and receipt to 1925. The Tamil text preserves both excerpts and the previous repairs to the chapter's mathematical prose.",
+          "reader_summary_ta": "வைட்ஹெட்–ரஸ்ஸல் மேற்கோளுக்குப் பக்கங்கள் 39–40, ராம்சே மேற்கோளுக்கு 1926 ஆம் ஆண்டும் பக்கம் 368 உம் தரப்பட்டுள்ளன.",
+          "reader_label_ta": "முன்கணிப்பற்ற வரையறைகள் பற்றிய மேற்கோள்கள்",
+          "reader_question_ta": "தீய-வட்டக் கொள்கையும் ராம்சேயின் எடுத்துக்காட்டும் எந்தப் பக்கங்களில் உள்ளன?",
+          "precise_review_question": "Where do the original editions print the two quoted passages?",
+          "location_needle": "\\citep[pp.~39--40]{WhiteheadRussell1910}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/PREDICATIVITY-CITATION-CORRECTIONS-722.json",
+          "source_sha256": "c5cedcd2a3116e12338c7eb16e4704c2b9bb1eb6c93d9754585dbe8ba45912aa",
+          "before_translation_sha256": "a15cbd6a59476587f279c19b6f6121e7613bec73500bb398c8e5ed202a4132a8",
+          "after_translation_sha256": "79ca24a1c7c86a3aea2e748033c371f6de466676f5f57d16bdd92e28bc0c8fb7",
+          "identifier_replacements": [
+            {
+              "from": "\\citep[p.~37]{WhiteheadRussell1910}",
+              "to": "\\citep[pp.~39--40]{WhiteheadRussell1910}",
+              "count": 1
+            },
+            {
+              "from": "\\citeauthor{Ramsey1925}",
+              "to": "\\citeauthor{Ramsey1926Foundations}",
+              "count": 1
+            },
+            {
+              "from": "\\citep{Ramsey1925}",
+              "to": "\\citep[p.~368]{Ramsey1926Foundations}",
+              "count": 1
+            }
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\prime",
+        "\\prime"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0534",
       "source_sha256": "86099ec03bf39142ceb2d76826a796a91731caa5eae0cd35d74b6c1a7fe2f798",
-      "translation_sha256": "374537fc6d59f26cfbd62dbdcf4e70460e83f682046fe018b3c19484a89c34b2",
+      "translation_sha256": "8271450279cd32cd3a53816cc7df789189751e659a2af323c5074b68de13f34f",
       "source_bytes": 5055,
-      "translation_bytes": 12734,
+      "translation_bytes": 12795,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$S$",
+        "$2^4$",
+        "$R_S$",
+        "$R_S\\inR_S\\liffR_S\\notinR_S$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -144,17 +296,73 @@
         "style"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-279",
+          "unit_id": "OLP-0534",
+          "segment_id": "OLP-0534-S01",
+          "kind": "iterative-stage-diagonal",
+          "action": "மூன்றாம் படிநிலையின் பன்னிரண்டு புதிய கணங்கள் கணக்கிடப்படுகின்றன. படிநிலைக்குள் வரையறுக்கப்பட்ட ரஸ்ஸல் தொகுப்பு முந்திய படிநிலையில் கிடைக்காது.",
+          "chosen_treatment": "மூன்றாம் படிநிலையின் பன்னிரண்டு புதிய கணங்கள் கணக்கிடப்படுகின்றன. படிநிலைக்குள் வரையறுக்கப்பட்ட ரஸ்ஸல் தொகுப்பு முந்திய படிநிலையில் கிடைக்காது.",
+          "source_issue_or_choice": "The stage argument rules out the unrestricted Russell collection. It does not establish consistency for an arbitrary theory motivated by the hierarchy.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The stage argument rules out the unrestricted Russell collection. It does not establish consistency for an arbitrary theory motivated by the hierarchy.",
+          "reader_summary_ta": "மூன்றாம் படிநிலையின் பன்னிரண்டு புதிய கணங்கள் கணக்கிடப்படுகின்றன. படிநிலைக்குள் வரையறுக்கப்பட்ட ரஸ்ஸல் தொகுப்பு முந்திய படிநிலையில் கிடைக்காது.",
+          "reader_label_ta": "படிநிலைக் கணக்கும் ரஸ்ஸல் வாதமும்",
+          "reader_question_ta": "மூன்றாம் படிநிலையில் பன்னிரண்டு புதிய கணங்கள் ஏன் கிடைக்கின்றன?",
+          "precise_review_question": "மூன்றாம் படிநிலையில் பன்னிரண்டு புதிய கணங்கள் ஏன் கிடைக்கின்றன?",
+          "location_needle": "அவற்றிலிருந்து $2^4$ வெவ்வேறு தொகுப்புகள்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SET-THEORY-AND-CITATIONS-REVIEW.json",
+          "source_sha256": "86099ec03bf39142ceb2d76826a796a91731caa5eae0cd35d74b6c1a7fe2f798",
+          "before_translation_sha256": "374537fc6d59f26cfbd62dbdcf4e70460e83f682046fe018b3c19484a89c34b2",
+          "after_translation_sha256": "8271450279cd32cd3a53816cc7df789189751e659a2af323c5074b68de13f34f",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$S$",
+            "$2^4$",
+            "$R_S$",
+            "$R_S\\inR_S\\liffR_S\\notinR_S$"
+          ],
+          "expected_missing_commands": [
+            "\\emph",
+            "\\emph"
+          ],
+          "expected_extra_commands": [
+            "\\notin",
+            "\\in",
+            "\\liff"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\emph",
+        "\\emph"
+      ],
+      "extra_commands": [
+        "\\notin",
+        "\\in",
+        "\\liff"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -162,7 +370,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -29,6 +29,7 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
@@ -43,9 +44,9 @@
     {
       "unit_id": "OLP-0720",
       "source_sha256": "8a374d68ba657b45cce83c420e6d6863cdf452d54bbb6d7c10f068f669bbc3cb",
-      "translation_sha256": "0b6ccd73855b62bf8aecade1078d78b84df3b598c463b93863947d6778cf9f4c",
+      "translation_sha256": "c1f613800311ed956f5f2ccd47e943aa46116c43bcee2d7abeb56735d90286d8",
       "source_bytes": 968,
-      "translation_bytes": 2177,
+      "translation_bytes": 1014,
       "source_coverage_complete": true,
       "segments": 2,
       "math_multiset_parity": true,
@@ -53,7 +54,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -69,28 +70,74 @@
         "tex"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-562",
+          "unit_id": "OLP-0720",
+          "segment_id": "OLP-0720-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olpart{sfr}{கணங்கள், தொடர்புகள், சார்புகள்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "8a374d68ba657b45cce83c420e6d6863cdf452d54bbb6d7c10f068f669bbc3cb",
+          "before_translation_sha256": "0b6ccd73855b62bf8aecade1078d78b84df3b598c463b93863947d6778cf9f4c",
+          "after_translation_sha256": "c1f613800311ed956f5f2ccd47e943aa46116c43bcee2d7abeb56735d90286d8",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
-      "missing_environments": [],
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0721",
       "source_sha256": "8f93670032cba429dab9426b50df980a5525413e67bd736f67153da40f7d2475",
-      "translation_sha256": "944a2320276e4fc7cadfe8660e196f999a4a763588fa4a6b0af551b17dd6df9c",
+      "translation_sha256": "5e18f5b637c7b61a762606cf03f7a82ab98982eae1a1f4b9899e4de22fa873fc",
       "source_bytes": 4223,
-      "translation_bytes": 9988,
+      "translation_bytes": 9857,
       "source_coverage_complete": true,
       "segments": 9,
       "math_multiset_parity": true,
@@ -98,7 +145,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -136,29 +183,74 @@
           "rationale": "The actual frozen directory and its matching absorption proof settle the intended path. This changes only the editorial path spelling, not the proof, stable sfr:set:prf identifier, formulas or import graph.",
           "precise_review_question": "Does the corrected editorial path reach the actual replacement proof material while the orphan section remains separately translated?",
           "location_needle": "\\verb|content/methods/proofs|"
+        },
+        {
+          "audit_id": "TA-REAUDIT-563",
+          "unit_id": "OLP-0721",
+          "segment_id": "OLP-0721-S01",
+          "kind": "reader-editorial-content",
+          "action": "நிறுவல் முறைகள் பற்றிய விரிவான அத்தியாயத்தின் மூல அடைவு தரப்பட்டுள்ளது.",
+          "chosen_treatment": "நிறுவல் முறைகள் பற்றிய விரிவான அத்தியாயத்தின் மூல அடைவு தரப்பட்டுள்ளது.",
+          "source_issue_or_choice": "Preserve the exact path to the broader chapter on proof methods and the existing scope correction.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Preserve the exact path to the broader chapter on proof methods and the existing scope correction.",
+          "reader_summary_ta": "நிறுவல் முறைகள் பற்றிய விரிவான அத்தியாயத்தின் மூல அடைவு தரப்பட்டுள்ளது.",
+          "reader_label_ta": "நிறுவல் முறைகளின் மூலம்",
+          "reader_question_ta": "நிறுவல் முறைகளின் விரிவான அத்தியாயத்தின் மூலத்தை எங்கு காணலாம்?",
+          "precise_review_question": "நிறுவல் முறைகளின் விரிவான அத்தியாயத்தின் மூலத்தை எங்கு காணலாம்?",
+          "location_needle": "நிறுவல் முறைகளைப் பற்றிய விரிவான அத்தியாயத்தின்",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "8f93670032cba429dab9426b50df980a5525413e67bd736f67153da40f7d2475",
+          "before_translation_sha256": "944a2320276e4fc7cadfe8660e196f999a4a763588fa4a6b0af551b17dd6df9c",
+          "after_translation_sha256": "5e18f5b637c7b61a762606cf03f7a82ab98982eae1a1f4b9899e4de22fa873fc",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
-      "missing_environments": [],
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0722",
       "source_sha256": "1b755d63c0edd2bf25f5f07187bf39da92895ff846a16a59d579227124ef116b",
-      "translation_sha256": "26c74a88d9c075fc7c1cd00a436331be60056857bb4af8557c66dd991b32921e",
+      "translation_sha256": "3e9b8e3129d4ae779adf7aa76758eade3ca0dbf8c5f469e23b158da7847217d6",
       "source_bytes": 850,
-      "translation_bytes": 1574,
+      "translation_bytes": 1176,
       "source_coverage_complete": true,
       "segments": 2,
       "math_multiset_parity": true,
@@ -166,7 +258,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -179,19 +271,65 @@
         "size"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-564",
+          "unit_id": "OLP-0722",
+          "segment_id": "OLP-0722-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olchapter{sfr}{siz}{கணங்களின் அளவு}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "1b755d63c0edd2bf25f5f07187bf39da92895ff846a16a59d579227124ef116b",
+          "before_translation_sha256": "26c74a88d9c075fc7c1cd00a436331be60056857bb4af8557c66dd991b32921e",
+          "after_translation_sha256": "3e9b8e3129d4ae779adf7aa76758eade3ca0dbf8c5f469e23b158da7847217d6",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
-      "missing_environments": [],
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     }
@@ -200,7 +338,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -37,19 +37,18 @@
   \emph{$\mModel{M}$ இல் $w$ இல் $!A$ மெய்யாக இருப்பது} என்ற கருத்தை,
   $\mSat{M}{!A}[w]$, பின்வருமாறு தொகுமுறையில் வரையறுக்கிறோம்:
   \begin{enumerate}
-  \item \indcase{!A}{p}{$\mSat{M}{\indfrm}[w]$ எனில், எனில் மட்டுமே,
+  \item \indcase{!A}{p}{$\mSat{M}{\indfrm}[w]$ அப்போதும் அப்போது மட்டுமே
     $w \in V(p)$.}
   \item \indcase{!A}{\lfalse}{$\mSat{M}{\indfrm}[w]$ அல்ல}.
   \item \indcase{!A}{\lnot !B}{$Rww'$ ஆகும் எந்த $w'$ க்கும்
-    $\mSat{M}{!B}[w']$ அல்ல எனில், எனில் மட்டுமே,
-    $\mSat{M}{\indfrm}[w]$}.
-  \item \indcase{!A}{!B \land !C}{$\mSat{M}{\indfrm}[w]$ எனில், எனில்
-    மட்டுமே, $\mSat{M}{!B}[w]$ மற்றும் $\mSat{M}{!C}[w]$}.
-  \item \indcase{!A}{!B \lor !C}{$\mSat{M}{\indfrm}[w]$ எனில், எனில்
-    மட்டுமே, $\mSat{M}{!B}[w]$ அல்லது $\mSat{M}{!C}[w]$ (அல்லது இரண்டும்)}.
+    $\mSat{M}{!B}[w']$ பொருந்தாதபோது, அப்போதும் அப்போது மட்டுமே,
+    $\mSat{M}{\indfrm}[w]$ பொருந்தும்}.
+  \item \indcase{!A}{!B \land !C}{$\mSat{M}{\indfrm}[w]$ அப்போதும் அப்போது மட்டுமே $\mSat{M}{!B}[w]$ மற்றும் $\mSat{M}{!C}[w]$}.
+  \item \indcase{!A}{!B \lor !C}{$\mSat{M}{\indfrm}[w]$ அப்போதும் அப்போது மட்டுமே $\mSat{M}{!B}[w]$ அல்லது $\mSat{M}{!C}[w]$ (அல்லது இரண்டும்)}.
   \item \indcase{!A}{!B \lif !C}{$Rww'$ ஆகும் ஒவ்வொரு $w'$ க்கும்
     $\mSat{M}{!B}[w']$ அல்ல அல்லது $\mSat{M}{!C}[w']$ (அல்லது இரண்டும்)
-    எனில், எனில் மட்டுமே, $\mSat{M}{\indfrm}[w]$}.
+    என்ற நிபந்தனை பொருந்தும்போது, அப்போதும் அப்போது மட்டுமே,
+    $\mSat{M}{\indfrm}[w]$ பொருந்தும்}.
   \end{enumerate}
   $\mSat{M}{!A}[w]$ அல்ல எனில் $\mSat/{M}{!A}[w]$ என எழுதுகிறோம். $\Gamma$
   என்பது !!{formula}s இன் கணம் எனில், எல்லா $!B \in \Gamma$ க்கும்
@@ -58,7 +57,7 @@
 
 \begin{prob}
   \olref[int][sem][rel]{defn:true-at-w} இன்படி,
-  $\mSat{M}{\lnot !A}[w]$ எனில், எனில் மட்டுமே,
+  $\mSat{M}{\lnot !A}[w]$ அப்போதும் அப்போது மட்டுமே
   $\mSat{M}{!A \lif \lfalse}[w]$ என்று காட்டுக.
 \end{prob}
 

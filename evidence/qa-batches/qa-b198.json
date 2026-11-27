@@ -25,8 +25,15 @@
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -37,17 +44,23 @@
     {
       "unit_id": "OLP-0451",
       "source_sha256": "faffee0613cc37515af229a202fed584e49ea182600e77c96d722654492eb01a",
-      "translation_sha256": "7cdb873bf69cd1b6790acf557e7882407458bf7726abd27fd99b2c0b3b832783",
+      "translation_sha256": "ab90db176adeb1f5ed59464aeb58c9663eb57060dbb5e14ff4f78fb4af28bc3c",
       "source_bytes": 7256,
-      "translation_bytes": 19843,
+      "translation_bytes": 19923,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
-        "$\\mSat{M}{\\Box!B}[v]$"
+        "$\\mModel{M}$",
+        "$\\mSat{M}{\\Box!B}[v]$",
+        "$[w]\\inV^*$"
       ],
       "extra_math": [
-        "$\\mSat{M}{!B}[v]$"
+        "$!A$",
+        "$!A$",
+        "$R=W\\timesW$",
+        "$\\mSat{M}{!B}[v]$",
+        "$[w]\\inV^*(p)$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -78,7 +91,10 @@
           "alternatives_considered": "Leaving the parenthetical sentence visibly unclosed.",
           "rationale": "The missing mark is ordinary punctuation and the next paragraph begins a new argument.",
           "precise_review_question": "Does the added closing parenthesis terminate only the accessibility-relation count?",
-          "location_needle": "SOURCE CORRECTION TA-NML-030"
+          "location_needle": "SOURCE CORRECTION TA-NML-030",
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:32:14.789754+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-031",
@@ -100,31 +116,88 @@
           "alternatives_considered": "Retaining the circular existential clause; treating the relation as empty, which would make the later induction step inapplicable.",
           "rationale": "For universal accessibility, Box B at any world is equivalent to B at every world; this is exactly the premise used later to transfer truth between all classes and representatives.",
           "precise_review_question": "Does the corrected toy clause state universal accessibility and evaluate unboxed B at every world?",
-          "location_needle": "SOURCE CORRECTION TA-NML-031"
+          "location_needle": "SOURCE CORRECTION TA-NML-031",
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:32:14.789754+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-211",
+          "unit_id": "OLP-0451",
+          "segment_id": "OLP-0451-S01",
+          "kind": "filtration-intro-effective-bound-universal-model-and-finite-signatures",
+          "action": "State those scopes and restore V*(p), retaining030/031 and the original quotient argument.",
+          "source_issue_or_choice": "The search requires a computable bound. The toy Box clause assumes universal access, the finite quotient needs only variables in A, and one atomic step omits the argument p of V*. Classes need not all be infinite.",
+          "chosen_treatment": "State those scopes and restore V*(p), retaining030/031 and the original quotient argument.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "On W=N with p true only at0, agreement on p yields one singleton class and one infinite class. Distinct p_i true only at i can give infinitely many signatures over all variables. Restriction to the finite variable set of A bounds signatures, and universal R gives the displayed Box clause.",
+          "reader_summary_ta": "முடிவுறு எதிர்மாதிரித் தேடலின் கணிக்கத்தக்க எல்லை, அனைத்துறவு நேர்வு, பொருத்தமான மாறிகள் ஆகியவை வெளிப்படையாக உள்ளன.",
+          "reader_label_ta": "வடிகட்டலின் அளவும் மெய்மை நிபந்தனையும்",
+          "reader_question_ta": "முடிவுறு எண்ணிக்கையிலான மாறிகளும் கணிக்கத்தக்க மேலெல்லையும் பயன்படுத்தப்படுகின்றனவா?",
+          "precise_review_question": "முடிவுறு எண்ணிக்கையிலான மாறிகளும் கணிக்கத்தக்க மேலெல்லையும் பயன்படுத்தப்படுகின்றனவா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-211",
+          "expected_missing_math": [
+            "$\\mModel{M}$",
+            "$[w]\\inV^*$"
+          ],
+          "expected_extra_math": [
+            "$!A$",
+            "$!A$",
+            "$R=W\\timesW$",
+            "$[w]\\inV^*(p)$"
+          ],
+          "expected_missing_commands": [
+            "\\mModel"
+          ],
+          "expected_extra_commands": [
+            "\\times"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "faffee0613cc37515af229a202fed584e49ea182600e77c96d722654492eb01a",
+          "before_translation_sha256": "7cdb873bf69cd1b6790acf557e7882407458bf7726abd27fd99b2c0b3b832783",
+          "after_translation_sha256": "ab90db176adeb1f5ed59464aeb58c9663eb57060dbb5e14ff4f78fb4af28bc3c"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
+        "\\mModel",
         "\\Box"
       ],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\times"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0452",
       "source_sha256": "52ddd6bc925f0da353223ff038b1cb59be4a633ef8b8a8ec885d48fb99fcced8",
-      "translation_sha256": "6c517456e9b2f25e2464f37e499452904960d4237948b7729722290895b5a4ec",
+      "translation_sha256": "cc8080cd8f04e108070fa826f655ce7a1092a07cb0edcf701f2c52890eaaa003",
       "source_bytes": 2958,
-      "translation_bytes": 7176,
+      "translation_bytes": 7385,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\Gamma$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -137,14 +210,59 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-212",
+          "unit_id": "OLP-0452",
+          "segment_id": "OLP-0452-S01",
+          "kind": "filtration-closure-member-quantification-and-local-truth",
+          "action": "Specify every member and its subformulas. Express FMP at worlds of models in the same class, as in the formal definition in0456.",
+          "source_issue_or_choice": "The Tamil closure definition does not explicitly bind the formula to Gamma or quantify every member. The preliminary FMP description should distinguish truth at a world from global truth of a model.",
+          "chosen_treatment": "Specify every member and its subformulas. Express FMP at worlds of models in the same class, as in the formal definition in0456.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "A set containing p and (p and q), but omitting q, has a member p with all subformulas present and is still not subformula-closed. The precise universal clause excludes it. FMP preserves point satisfiability or countermodel existence.",
+          "reader_summary_ta": "துணைவாய்பாட்டு மூடல் கணத்தின் ஒவ்வோர் உறுப்பிற்கும் கூறப்படுகிறது. முடிவுறு மாதிரிப் பண்பில் மெய்மை ஓர் உலகில் மதிப்பிடப்படுகிறது.",
+          "reader_label_ta": "துணைவாய்பாட்டு மூடலின் உறுப்புகள்",
+          "reader_question_ta": "கணத்தில் உள்ள எல்லா வாய்பாடுகளின் துணைவாய்பாடுகளும் அதே கணத்தில் உள்ளனவா?",
+          "precise_review_question": "கணத்தில் உள்ள எல்லா வாய்பாடுகளின் துணைவாய்பாடுகளும் அதே கணத்தில் உள்ளனவா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-212",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Gamma$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Gamma"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "52ddd6bc925f0da353223ff038b1cb59be4a633ef8b8a8ec885d48fb99fcced8",
+          "before_translation_sha256": "6c517456e9b2f25e2464f37e499452904960d4237948b7729722290895b5a4ec",
+          "after_translation_sha256": "cc8080cd8f04e108070fa826f655ce7a1092a07cb0edcf701f2c52890eaaa003",
+          "translation_scope_clarification": true
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Gamma"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -152,7 +270,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

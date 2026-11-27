@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0645",
       "source_sha256": "4b014ef7f3ec0676ec6c57d276e0747b7afd44bfe295b74e4091e12a4726d186",
-      "translation_sha256": "a378bf53bd76cc2760151e8a96f14ce8d19cb70d00689ae781150bcc98ae6b4f",
+      "translation_sha256": "f48c9940d608c01807915e6f8749850930beaebdd53bef08bceb8d83cad3bec9",
       "source_bytes": 3578,
-      "translation_bytes": 9518,
+      "translation_bytes": 10323,
       "source_coverage_complete": true,
       "segments": 4,
       "math_multiset_parity": true,
@@ -24,12 +24,34 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-040",
+          "unit_id": "OLP-0645",
+          "kind": "translation-semantic-definition-clarity",
+          "action": "Make the defining iff conditions for validity, entailment and satisfiability explicit and describe function interpretations with their respective arities.",
+          "source_issue_or_choice": "The earlier Tamil conditional order described consequences of the named properties instead of clearly introducing their defining conditions; function interpretation wording could suggest only unary functions.",
+          "chosen_treatment": "Explicit defining conditions, arity-aware function prose, unchanged notation and token keys.",
+          "alternatives_considered": "Retain the ambiguous conditional wording.",
+          "rationale": "The source paragraph introduces semantic definitions; their conditions and the arities of language symbols should be clear in Tamil.",
+          "precise_review_question": "Do the Tamil definitions now give exactly the intended universal or existential satisfaction condition?",
+          "location_needle": "TRANSLATION CORRECTION TA-REAUDIT-040",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/FIRST-ORDER-FOUNDATIONS-REVIEW.md"
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -42,7 +64,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

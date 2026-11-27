@@ -50,7 +50,13 @@
     \item $!A, !B \Sequent !A \land !B$ தொடரணியின் !!a{derivation} இதோ:
     \begin{prooftree}
       \Axiom$!A \fCenter !A$
+      \RightLabel{\LeftR{\Weakening}}
+      \UnaryInf$!B, !A \fCenter !A$
+      \RightLabel{\LeftR{\Exchange}}
+      \UnaryInf$!A, !B \fCenter !A$
       \Axiom$!B \fCenter !B$
+      \RightLabel{\LeftR{\Weakening}}
+      \UnaryInf$!A, !B \fCenter !B$
       \RightLabel{\RightR{\land}}
       \BinaryInf$!A, !B \fCenter !A \land !B$
     \end{prooftree}
@@ -138,5 +144,36 @@
       \end{prooftree}
   \end{enumerate}
 \end{proof}
+
+\iftag{prvIff}{%
+\begin{prop}
+\ollabel{prop:provability-liff}
+$!A \liff !B \Proves (!A \lif !B) \land (!B \lif !A)$ மற்றும்
+$(!A \lif !B) \land (!B \lif !A) \Proves !A \liff !B$.
+\end{prop}
+
+\begin{proof}
+$!D$ என்பது $(!A \lif !B) \land (!B \lif !A)$ என்க.
+முதல் திசைக்கு, $!B \Sequent !B$, $!A \Sequent !A$ ஆகிய தொடக்கத்
+தொடரணிகளில் இடத் தளர்த்தலையும் இடமாற்றத்தையும் பயன்படுத்தி முறையே
+$!A, !A, !B \Sequent !B$, $!B, !A, !B \Sequent !A$ பெறுகிறோம்.
+\RightR{\lif} விதியால் இரு நிபந்தனைகளையும் வலப்புறத்தில் பெற்று,
+\RightR{\land} விதியால் $!A, !B \Sequent !D$ கிடைக்கிறது.
+அதே தொடக்கத் தொடரணிகளில் வலத் தளர்த்தலையும் இடமாற்றத்தையும்
+பயன்படுத்தி $!A \Sequent !A, !B, !B$, $!B \Sequent !A, !B, !A$
+பெறுகிறோம். \RightR{\lif} விதியை இரண்டுக்கும் பயன்படுத்தி,
+\RightR{\land} விதியால் $\Sequent !A, !B, !D$ பெறுகிறோம்.
+வல இடமாற்றத்தால் $\Sequent !D, !A, !B$ கிடைக்கிறது.
+இதை $!A, !B \Sequent !D$ உடன் \LeftR{\liff} விதியில் பயன்படுத்தினால்
+$!A \liff !B \Sequent !D$ கிடைக்கிறது.
+
+மறுதிசைக்கு, தொடக்கத் தொடரணிகளில் \LeftR{\lif} விதியைப் பயன்படுத்தி
+$!A \lif !B, !A \Sequent !B$, $!B \lif !A, !B \Sequent !A$
+பெறுகிறோம். முறையே முதல், இரண்டாம் இணையுறுப்புக்கு
+\LeftR{\land} விதியைப் பயன்படுத்தினால் $!D, !A \Sequent !B$,
+$!D, !B \Sequent !A$ கிடைக்கின்றன. இட இடமாற்றத்திற்குப் பின்
+\RightR{\liff} விதியால் $!D \Sequent !A \liff !B$ பெறுகிறோம்.
+\end{proof}
+}{}
 
 \end{document}

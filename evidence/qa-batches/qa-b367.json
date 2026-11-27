@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0711",
       "source_sha256": "ef1231f53bdbfff4b0cab8f4a96223632447f783e6cb85ac9e774dceba28b699",
-      "translation_sha256": "9bc6dd096ee5dacca38bda26348aa147c5e41847f21ba2d093dba953e63347d0",
+      "translation_sha256": "d7fa13c6c882885a6b976d80e9464384cde6e5dc4339c870aaf54302c47d5168",
       "source_bytes": 7851,
-      "translation_bytes": 15119,
+      "translation_bytes": 15117,
       "source_coverage_complete": true,
       "segments": 10,
       "math_multiset_parity": false,
@@ -54,12 +54,32 @@
           "rationale": "Multiset permutation may change order on the left but cannot turn a right-side E into D. The source's own recursion gives the two-leaf derivation height one and the final left-conjunction step height two, so the sharp bound is justified without changing the proof tree. The prose clarification avoids a competing node-count convention.",
           "precise_review_question": "Does the example now compare only D-succedent sequents under left multiset permutation, and does the unchanged tree have height exactly two under the stated recursion?",
           "location_needle": "\\Log{G3c} \\Proves[2]"
+        },
+        {
+          "audit_id": "TA-REAUDIT-127",
+          "unit_id": "OLP-0711",
+          "segment_id": "OLP-0711-S01",
+          "kind": "consistent-premise-inflections",
+          "action": "Use the established premise terminology throughout; preserve the corrected multiset identity example and exact height-two editorial bound.",
+          "source_issue_or_choice": "Use the established premise terminology throughout; preserve the corrected multiset identity example and exact height-two editorial bound.",
+          "chosen_treatment": "Use the established premise terminology throughout; preserve the corrected multiset identity example and exact height-two editorial bound.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-127",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "முன்கோள் சொல்லின் வடிவங்கள் சீராக்கப்பட்டன; சரியான பன்மைக் கண எடுத்துக்காட்டும் கூர்மையான உயர வரம்பும் தக்கவைக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
@@ -76,7 +96,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

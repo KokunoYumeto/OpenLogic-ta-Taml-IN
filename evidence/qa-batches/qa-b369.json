@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0713",
       "source_sha256": "9ae0e40622effab9a067226754c58eeac00c1e21b1ac899c9e2acdebbd12d92c",
-      "translation_sha256": "6fb039d818220f91413ff26396803275130cb39404167bf203842b45d39af5bf",
+      "translation_sha256": "97eceff3a58f61c4b70f517e05b086b99392f667dcc871acb12cc76aef461be9",
       "source_bytes": 3744,
-      "translation_bytes": 8262,
+      "translation_bytes": 8205,
       "source_coverage_complete": true,
       "segments": 6,
       "math_multiset_parity": false,
@@ -59,12 +59,32 @@
           "rationale": "G3c's table requires atomic C for identity axioms, while prop:G3c-axioms supplies derivability for arbitrary A. G1c's one-formula left-conjunction/right-disjunction and unretained quantified rules differ from G3c's corresponding rules. Weakening in G3c and contraction in G1c bridge those exact premise differences. The double comma has no sequent meaning and contradicts the immediately preceding and following right contexts.",
           "precise_review_question": "Do both translations now use their own direction's established weakening/contraction arguments, does the base case distinguish G3c axiom from provable identity, and is the right-disjunction display changed only by the duplicate-comma removal?",
           "location_needle": "\\olref[adm]{prop:weak-G3c-adm}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-128",
+          "unit_id": "OLP-0713",
+          "segment_id": "OLP-0713-S01",
+          "kind": "soundness-and-structural-rule-wording",
+          "action": "Correct soundness terminology and align premise, weakening, contraction and quantifier names with the reviewed tables; retain both formal translation repairs.",
+          "source_issue_or_choice": "Correct soundness terminology and align premise, weakening, contraction and quantifier names with the reviewed tables; retain both formal translation repairs.",
+          "chosen_treatment": "Correct soundness terminology and align premise, weakening, contraction and quantifier names with the reviewed tables; retain both formal translation repairs.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-128",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "சரித்தன்மை, நிறைவு, முன்கோள், தளர்த்தல், சுருக்கல், அளவையடை சொல்லாட்சிகள் சீராக்கப்பட்டன; இருதிசை மாற்று நிறுவல்கள் தக்கவைக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
@@ -81,7 +101,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

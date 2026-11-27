@@ -4,14 +4,16 @@ from pathlib import Path
 import hashlib
 import json
 import re
-import subprocess
+import argparse
+from datetime import datetime, timezone
 
 
-REPO = Path(__file__).resolve().parents[1]
-STATE = Path(r"C:\interlanguage-task-state\openlogic-ta-Taml-IN")
-ASSET = REPO / "release" / "openlogic-ta-Taml-IN-set-theory-stages-ranks-7-units.tex"
-RECEIPT = STATE / "SET-THEORY-SPINE-TEX-SOURCE.json"
-QA_PATH = STATE / "SET-THEORY-SPINE-TEX-SOURCE-QA.json"
+parser=argparse.ArgumentParser(description='Verify current editable subset identities; no inherited Git, PDF or native approval.')
+parser.add_argument('--repo',type=Path,default=Path(__file__).resolve().parents[1]);parser.add_argument('--state',type=Path);parser.add_argument('--receipt',type=Path)
+args=parser.parse_args();REPO=args.repo.resolve();STATE=(args.state or REPO/'build').resolve();STATE.mkdir(parents=True,exist_ok=True)
+(STATE/'SPINE-TEX-CURRENT-QA-LAUNCH.json').write_text(json.dumps({'started_utc':datetime.now(timezone.utc).isoformat(),'critical':True,'memory_cap':None,'scope':'Exact current subset/support/master bindings and embedded input completeness only; no Git, TeX or publication.'},indent=2)+'\n',encoding='utf-8')
+RECEIPT = args.receipt or STATE / "SET-THEORY-SPINE-TEX-SOURCE-CURRENT.json"
+QA_PATH = STATE / "SET-THEORY-SPINE-TEX-SOURCE-CURRENT-QA.json"
 
 
 def sha256(data: bytes) -> str:
@@ -19,6 +21,11 @@ def sha256(data: bytes) -> str:
 
 
 receipt = json.loads(RECEIPT.read_text(encoding="utf-8"))
+receipt_sha=sha256(RECEIPT.read_bytes())
+assert receipt['schema']=='openlogic-tamil-spine-tex-source/2' and receipt['mode']=='current-source-only'
+for name,digest in receipt['input_bindings'].items():
+    p=(REPO/name).resolve();assert p.is_relative_to(REPO) and p.is_file() and sha256(p.read_bytes())==digest,name
+ASSET=Path(receipt['asset']['path']).resolve()
 artifact = ASSET.read_bytes()
 text = artifact.decode("utf-8")
 assert len(artifact) == receipt["asset"]["bytes"]
@@ -41,9 +48,7 @@ assert {row["unit_id"] for row in rows} == {
 }
 for row in rows:
     name = f"olt-spine-unit-{row['unit_id']}.tex"
-    committed = subprocess.check_output(
-        ["git", "show", f"{receipt['source_commit']}:{row['source_path']}"], cwd=REPO
-    )
+    committed = (REPO/row['source_path']).read_bytes()
     assert blocks[name] == committed, row["unit_id"]
     assert sha256(committed) == row["translation_sha256"]
 
@@ -79,9 +84,7 @@ replacements = {
 }
 assert len(receipt["support_files"]) == len(required_embedded) == 14
 for row in receipt["support_files"]:
-    source = subprocess.check_output(
-        ["git", "show", f"{receipt['source_commit']}:{row['source_path']}"], cwd=REPO
-    )
+    source = (REPO/row['source_path']).read_bytes()
     assert sha256(source) == row["source_sha256"]
     expected = source
     if row["source_path"].endswith(".sty"):
@@ -104,10 +107,7 @@ assert "pdftitle={திறந்த தருக்கவியல் — ப�
 assert "GPT-5.6 Sol" in executable
 assert b"c:\\users" not in artifact.lower()
 
-master = subprocess.check_output(
-    ["git", "show", f"{receipt['source_commit']}:{receipt['reader_master']['source_path']}"],
-    cwd=REPO,
-)
+master = (REPO/receipt['reader_master']['source_path']).read_bytes()
 assert sha256(master) == receipt["reader_master"]["source_sha256"]
 assert sha256(executable.encode("utf-8")) == receipt["reader_master"]["assembled_executable_sha256"]
 pdf = REPO / receipt["reader_pdf"]["path"]
@@ -115,14 +115,17 @@ assert pdf.stat().st_size == receipt["reader_pdf"]["bytes"]
 assert sha256(pdf.read_bytes()) == receipt["reader_pdf"]["sha256"]
 
 qa = {
-    "schema": "openlogic-tamil-spine-tex-source-qa/1",
+    "schema": "openlogic-tamil-spine-tex-source-qa/2",
     "result": "pass",
-    "source_commit": receipt["source_commit"],
+    "mode": "current-source-only",
+    "historical_commit_replayed":False,
+    "release_ready":False,
+    "compiled_reader_equivalence_verified":False,
     "asset": receipt["asset"],
     "scope": {
         "counted_reader_units": len(rows),
         "exact_translation_blobs_verified": len(rows),
-        "unaccepted_drafts_included": 0,
+        "extra_units_outside_declared_subset": 0,
     },
     "embedded": {
         "filecontents_blocks": len(blocks),
@@ -133,15 +136,17 @@ qa = {
     "checks": {
         "asset_identity": True,
         "reader_unit_inventory": True,
-        "translation_payloads_match_source_commit": True,
+        "translation_payloads_match_current_inputs": True,
         "project_local_input_completeness": True,
-        "support_payloads_match_source_commit_or_declared_path_rewrites": True,
+        "support_payloads_match_current_inputs_or_declared_path_rewrites": True,
         "reader_master_identity": True,
         "accepted_pdf_identity_and_preservation": True,
-        "unaccepted_drafts_absent": True,
+        "extra_units_absent": True,
         "personal_path_absent": True,
     },
 }
+for name,digest in receipt['input_bindings'].items():assert sha256((REPO/name).read_bytes())==digest,('Input changed during QA',name)
+assert sha256(RECEIPT.read_bytes())==receipt_sha,'Assembly receipt changed during QA'
 QA_PATH.write_text(
     json.dumps(qa, ensure_ascii=False, indent=2) + "\n",
     encoding="utf-8",

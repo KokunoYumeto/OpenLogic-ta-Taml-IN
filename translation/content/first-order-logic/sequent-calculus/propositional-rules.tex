@@ -86,4 +86,22 @@
 \DisplayProof
 \end{defish}
 
+\iftag{prvIff}{%
+\subsection{$\liff$ க்கான விதிகள்}
+
+\begin{defish}
+\Axiom$!A, !B, \Gamma \fCenter \Delta$
+\Axiom$\Gamma \fCenter \Delta, !A, !B$
+\RightLabel{\LeftR{\liff}}
+\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
+\DisplayProof
+\par\medskip\noindent
+\Axiom$!A, \Gamma \fCenter \Delta, !B$
+\Axiom$!B, \Gamma \fCenter \Delta, !A$
+\RightLabel{\RightR{\liff}}
+\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
+\DisplayProof
+\end{defish}
+}{}
+
 \end{document}

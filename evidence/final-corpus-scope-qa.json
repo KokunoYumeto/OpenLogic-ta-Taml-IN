@@ -1,6 +1,6 @@
 {
-  "schema": "openlogic-tamil-final-corpus-scope/1",
-  "checked_utc": "2026-09-28T01:54:23.621769+00:00",
+  "schema": "openlogic-tamil-final-corpus-scope/2",
+  "checked_utc": "2026-09-30T20:55:38.675577+00:00",
   "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
   "manifest_sha256": "5a6fef5c16c15a5b2f90f874c268512cfd6ed2e846bdfa850a67304a4c05a155",
   "seed_archive_bytes": 1806644,
@@ -18,7 +18,8 @@
     "all frozen IDs exactly once",
     "source and target hashes match current QA",
     "each source byte belongs to exactly one aligned segment",
-    "every target segment has consulted canon",
+    "each current translated segment hash matches its exact raw UTF-8 slice",
+    "each segment records canon IDs and source hashes matching the passage registry",
     "no omitted or extra content TeX files",
     "ordinary import graph equals the 642-unit frozen graph",
     "80 remaining source units accounted for separately"
@@ -473,6 +474,7 @@
   "release_ready": false,
   "limitations": [
     "This establishes exact structural source coverage, not complete-reader rendering or the absence of residual English in all visible prose.",
+    "Recorded canon IDs and registry hashes do not prove actual passage consultation, lexical attestation, or human approval; those require separate evidence.",
     "Source-authored proof-template ellipses and formal/code/bibliographic exceptions still require final corpus classification.",
     "Final terminology, full reader build, shaping/copy-search, all-page visual QA, EPUB and anonymous publication checks remain."
   ]

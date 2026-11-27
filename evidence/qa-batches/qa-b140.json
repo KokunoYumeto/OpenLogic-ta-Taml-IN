@@ -4,15 +4,23 @@
     {
       "unit_id": "OLP-0270",
       "source_sha256": "9b07ae3b7dc8802daae69390c7c6ca17b1550a0c99b8d38a16732406b28a58c5",
-      "translation_sha256": "29516bfedd34b4bb08185fff5dc6c94f59ff152e183bba50e2cb17550e9f4c9a",
+      "translation_sha256": "b67ea8fe0d864a0a72a0ab33cf6d22ffb9677faffc7525c73a63171e5ec24ec4",
       "source_bytes": 8046,
-      "translation_bytes": 16962,
+      "translation_bytes": 17327,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x,y)))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)))\\end{align*}"
+      ],
+      "extra_math": [
+        "$k=0$",
+        "$\\ObjS_\\TMendtape(\\num{0},\\num{0})$",
+        "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x',y)))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)))\\end{align*}",
+        "$X=\\emptyset$",
+        "$\\,\\lnot((\\Obj0<\\Obj0)\\lif(\\Obj0<\\Obj0))\\,$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -28,14 +36,94 @@
         "und"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-654",
+          "unit_id": "OLP-0270",
+          "segment_id": "OLP-0270-S01",
+          "kind": "left-transition-frame-and-empty-cases",
+          "action": "இடப்புற நகர்வில் எழுதப்பட்ட கட்டத்தின் குறி மட்டும் மாறலாம்.",
+          "chosen_treatment": "இடப்புற நகர்வில் எழுதப்பட்ட கட்டத்தின் குறி மட்டும் மாறலாம்.",
+          "source_issue_or_choice": "The frame condition protects all cells other than the written cell x-prime for left moves. Specify the zero-length input and empty disjunction. Distinguish a formula with free variables from a sentence.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The frame condition protects all cells other than the written cell x-prime for left moves. Specify the zero-length input and empty disjunction. Distinguish a formula with free variables from a sentence.",
+          "reader_summary_ta": "இடப்புற நகர்வில் எழுதப்பட்ட கட்டத்தின் குறி மட்டும் மாறலாம்.",
+          "reader_label_ta": "இடப்புற நகர்வும் நாடாக் குறிகளும்",
+          "reader_question_ta": "இடப்புறம் நகரும் கட்டளை எந்தக் கட்டத்தில் எழுதுகிறது?",
+          "precise_review_question": "இடப்புறம் நகரும் கட்டளை எந்தக் கட்டத்தில் எழுதுகிறது?",
+          "location_needle": "!A(x', y))) \\land {}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TURING-LOGIC-REDUCTION-REVIEW-691.json",
+          "source_sha256": "9b07ae3b7dc8802daae69390c7c6ca17b1550a0c99b8d38a16732406b28a58c5",
+          "before_translation_sha256": "29516bfedd34b4bb08185fff5dc6c94f59ff152e183bba50e2cb17550e9f4c9a",
+          "after_translation_sha256": "b67ea8fe0d864a0a72a0ab33cf6d22ffb9677faffc7525c73a63171e5ec24ec4",
+          "expected_missing_math": [
+            "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x,y)))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)))\\end{align*}"
+          ],
+          "expected_extra_math": [
+            "$k=0$",
+            "$\\ObjS_\\TMendtape(\\num{0},\\num{0})$",
+            "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x',y)))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)))\\end{align*}",
+            "$X=\\emptyset$",
+            "$\\,\\lnot((\\Obj0<\\Obj0)\\lif(\\Obj0<\\Obj0))\\,$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Obj",
+            "\\Obj",
+            "\\Obj",
+            "\\Obj",
+            "\\Obj",
+            "\\num",
+            "\\num",
+            "\\lif",
+            "\\TMendtape",
+            "\\emptyset",
+            "\\lnot"
+          ],
+          "expected_missing_tokens": [
+            "sentence"
+          ],
+          "expected_extra_tokens": [
+            "formula"
+          ],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [
+        "sentence"
+      ],
+      "extra_tokens": [
+        "formula"
+      ],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Obj",
+        "\\Obj",
+        "\\Obj",
+        "\\Obj",
+        "\\Obj",
+        "\\num",
+        "\\num",
+        "\\lif",
+        "\\TMendtape",
+        "\\emptyset",
+        "\\lnot"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -43,7 +131,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

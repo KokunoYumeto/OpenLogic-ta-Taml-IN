@@ -1,3 +1,350 @@
+% Preserve the glyphs and expose their Unicode text when copying mathematics.
+\ifXeTeX
+% Use raw marked content around the math glyphs in the PDF text stream.
+\newcommand{\TAPdfMathText}[2]{%
+  \special{pdf:code /Span << /ActualText <FEFF#1> >> BDC}%
+  #2%
+  \special{pdf:code EMC}%
+}
+
+\let\TAOriginalNotin\notin
+\let\TAOriginalNeq\neq
+\let\TAOriginalNsubseteq\nsubseteq
+\renewcommand{\notin}{\mathrel{\TAPdfMathText{2209}{\TAOriginalNotin}}}
+\renewcommand{\neq}{\mathrel{\TAPdfMathText{2260}{\TAOriginalNeq}}}
+\renewcommand{\nsubseteq}{\mathrel{\TAPdfMathText{2288}{\TAOriginalNsubseteq}}}
+\begin{filecontents*}[overwrite]{openlogic-cmsy-resource.cmap}
+%!PS-Adobe-3.0 Resource-CMap
+%%BeginResource: CMap (OpenLogic-CMSY-UCS)
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /OpenLogic-CMSY-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+100 beginbfchar
+<00> <2212>
+<01> <00B7>
+<02> <00D7>
+<03> <2217>
+<04> <00F7>
+<05> <22C4>
+<06> <00B1>
+<07> <2213>
+<08> <2295>
+<09> <2296>
+<0A> <2297>
+<0B> <2298>
+<0C> <2299>
+<0D> <20DD>
+<0E> <25E6>
+<0F> <2022>
+<10> <224D>
+<11> <2261>
+<12> <2286>
+<13> <2287>
+<14> <2264>
+<15> <2265>
+<16> <2AAF>
+<17> <2AB0>
+<18> <223C>
+<19> <2248>
+<1A> <2282>
+<1B> <2283>
+<1C> <226A>
+<1D> <226B>
+<1E> <227A>
+<1F> <227B>
+<20> <2190>
+<21> <2192>
+<22> <2191>
+<23> <2193>
+<24> <2194>
+<25> <2197>
+<26> <2198>
+<27> <2243>
+<28> <21D0>
+<29> <21D2>
+<2A> <21D1>
+<2B> <21D3>
+<2C> <21D4>
+<2D> <2196>
+<2E> <2199>
+<2F> <221D>
+<30> <2032>
+<31> <221E>
+<32> <2208>
+<33> <220B>
+<34> <25B3>
+<35> <25BD>
+<36> <0338>
+<38> <2200>
+<39> <2203>
+<3A> <00AC>
+<3B> <2205>
+<3C> <211C>
+<3D> <2111>
+<3E> <22A4>
+<3F> <22A5>
+<40> <2135>
+<41> <0041>
+<42> <0042>
+<43> <0043>
+<44> <0044>
+<45> <0045>
+<46> <0046>
+<47> <0047>
+<48> <0048>
+<49> <0049>
+<4A> <004A>
+<4B> <004B>
+<4C> <004C>
+<4D> <004D>
+<4E> <004E>
+<4F> <004F>
+<50> <0050>
+<51> <0051>
+<52> <0052>
+<53> <0053>
+<54> <0054>
+<55> <0055>
+<56> <0056>
+<57> <0057>
+<58> <0058>
+<59> <0059>
+<5A> <005A>
+<5B> <222A>
+<5C> <2229>
+<5D> <228E>
+<5E> <2227>
+<5F> <2228>
+<60> <22A2>
+<61> <22A3>
+<62> <230A>
+<63> <230B>
+<64> <2308>
+endbfchar
+63 beginbfchar
+<65> <2309>
+<66> <007B>
+<67> <007D>
+<68> <27E8>
+<69> <27E9>
+<6A> <007C>
+<6B> <2225>
+<6C> <2195>
+<6D> <21D5>
+<6E> <005C>
+<6F> <2240>
+<70> <221A>
+<71> <2A3F>
+<72> <2207>
+<73> <222B>
+<74> <2294>
+<75> <2293>
+<76> <2291>
+<77> <2292>
+<78> <00A7>
+<79> <2020>
+<7A> <2021>
+<7B> <00B6>
+<7C> <2663>
+<7D> <2666>
+<7E> <2665>
+<7F> <2660>
+<80> <2190>
+<A0> <0020>
+<A1> <2212>
+<A2> <00B7>
+<A3> <00D7>
+<A4> <2217>
+<A5> <00F7>
+<A6> <22C4>
+<A7> <00B1>
+<A8> <2213>
+<A9> <2295>
+<AA> <2296>
+<AD> <2297>
+<AE> <2298>
+<AF> <2299>
+<B0> <20DD>
+<B1> <25E6>
+<B2> <2022>
+<B3> <224D>
+<B4> <2261>
+<B5> <2286>
+<B6> <2287>
+<B7> <2264>
+<B8> <2265>
+<B9> <2AAF>
+<BA> <2AB0>
+<BB> <223C>
+<BC> <2248>
+<BD> <2282>
+<BE> <2283>
+<BF> <226A>
+<C0> <226B>
+<C1> <227A>
+<C2> <227B>
+<C3> <2190>
+<C4> <2660>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+%%EndResource
+%%EOF
+\end{filecontents*}
+\begin{filecontents*}[overwrite]{openlogic-cmex10-resource.cmap}
+%!PS-Adobe-3.0 Resource-CMap
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /CMEX10-OpenLogic-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+34 beginbfchar
+<1A> <007B>
+<00> <0028>
+<01> <0029>
+<06> <2308>
+<07> <2309>
+<12> <0028>
+<13> <0029>
+<1B> <007D>
+<28> <007B>
+<29> <007D>
+<38> <200B>
+<39> <200B>
+<3A> <200B>
+<3B> <200B>
+<3C> <007B>
+<3D> <007D>
+<3E> <200B>
+<50> <2211>
+<51> <220F>
+<53> <22C3>
+<54> <22C2>
+<56> <22C0>
+<57> <22C1>
+<58> <2211>
+<59> <220F>
+<5B> <22C3>
+<5C> <22C2>
+<5E> <22C0>
+<5F> <22C1>
+<65> <0303>
+<66> <0303>
+<6E> <007B>
+<6F> <007D>
+<71> <221A>
+endbfchar
+26 beginbfchar
+<30> <F8EB>
+<31> <F8F6>
+<32> <F8EE>
+<33> <F8F9>
+<34> <F8F0>
+<35> <F8FB>
+<36> <F8EF>
+<37> <F8FA>
+<3F> <F8E6>
+<40> <F8ED>
+<41> <F8F8>
+<42> <F8EC>
+<43> <F8F7>
+<9F> <221A>
+<A0> <0020>
+<D0> <0393>
+<D1> <2206>
+<D2> <0398>
+<D3> <039B>
+<D4> <039E>
+<D5> <03A0>
+<D6> <03A3>
+<D7> <03A5>
+<D8> <03A6>
+<D9> <03A8>
+<DA> <2126>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+\end{filecontents*}
+\begin{filecontents*}[overwrite]{openlogic-stmary10-resource.cmap}
+%!PS-Adobe-3.0 Resource-CMap
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /stmary10-OpenLogic-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+2 beginbfchar
+<2D> <21940332>
+<34> <29C0>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+\end{filecontents*}
+\begin{filecontents*}[overwrite]{openlogic-txsyc-resource.cmap}
+%!PS-Adobe-3.0 Resource-CMap
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /txsyc-OpenLogic-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+2 beginbfchar
+<4A> <297D>
+<80> <25A12192>
+endbfchar
+4 beginbfchar
+<09> <2225>
+<35> <2247>
+<7E> <27E6>
+<7F> <27E7>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+\end{filecontents*}
+\AtBeginDvi{%
+\special{pdf:mapline cmsy5 none cmsy5.pfb -u openlogic-cmsy-resource.cmap}
+\special{pdf:mapline cmsy6 none cmsy6.pfb -u openlogic-cmsy-resource.cmap}
+\special{pdf:mapline cmsy7 none cmsy7.pfb -u openlogic-cmsy-resource.cmap}
+\special{pdf:mapline cmsy8 none cmsy8.pfb -u openlogic-cmsy-resource.cmap}
+\special{pdf:mapline cmsy9 none cmsy9.pfb -u openlogic-cmsy-resource.cmap}
+\special{pdf:mapline cmsy10 none cmsy10.pfb -u openlogic-cmsy-resource.cmap}
+\special{pdf:mapline cmex10 none cmex10.pfb -u openlogic-cmex10-resource.cmap}
+\special{pdf:mapline stmary10 none stmary10.pfb -u openlogic-stmary10-resource.cmap}
+\special{pdf:mapline txsyc none txsyc.pfb -u openlogic-txsyc-resource.cmap}
+}
+
+% These TeX arrows use more than one drawn glyph.
+\let\TAOriginalMapsto\mapsto
+\let\TAOriginalLongmapsto\longmapsto
+\let\TAOriginalPartialArrow\pto
+\renewcommand{\mapsto}{\mathrel{\TAPdfMathText{21A6}{\TAOriginalMapsto}}}
+\renewcommand{\longmapsto}{\mathrel{\TAPdfMathText{27FC}{\TAOriginalLongmapsto}}}
+\renewcommand{\pto}{\mathrel{\TAPdfMathText{21F8}{\TAOriginalPartialArrow}}}
+\else
 % Preserve extraction of composite negated relation glyphs without changing source formulas.
 \usepackage{accsupp}
 \let\TAOriginalNotin\notin
@@ -6,3 +353,4 @@
 \renewcommand{\notin}{\mathrel{\BeginAccSupp{method=hex,unicode,ActualText=2209}\TAOriginalNotin\EndAccSupp{}}}
 \renewcommand{\neq}{\mathrel{\BeginAccSupp{method=hex,unicode,ActualText=2260}\TAOriginalNeq\EndAccSupp{}}}
 \renewcommand{\nsubseteq}{\mathrel{\BeginAccSupp{method=hex,unicode,ActualText=2288}\TAOriginalNsubseteq\EndAccSupp{}}}
+\fi

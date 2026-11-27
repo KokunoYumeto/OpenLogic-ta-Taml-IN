@@ -4,14 +4,18 @@
     {
       "unit_id": "OLP-0224",
       "source_sha256": "a30626b08ef610b2da04defc5b41f53ff48c62da6a30587a048278625d5f318d",
-      "translation_sha256": "8875adc7cd476a806357f0e21b538bd4aca5de11c07badb64928bced5a61b84d",
+      "translation_sha256": "fc0128b2df9b78fa97f54b106b0d183938be605e7faa48a7ad2a0ce9b45904b2",
       "source_bytes": 5328,
-      "translation_bytes": 13130,
+      "translation_bytes": 13857,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$x$",
+        "$f_x(y)$",
+        "$h$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -24,9 +28,53 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-616",
+          "unit_id": "OLP-0224",
+          "segment_id": "OLP-0224-S01",
+          "kind": "diagonalization-and-strict-composition",
+          "action": "அனைத்து ஓரிட முழுக் கணிக்கத்தக்க சார்புகளின் பட்டியலுக்கு முழுக் கணிக்கத்தக்க மதிப்பீட்டுச் சார்பு அமையாது.",
+          "chosen_treatment": "அனைத்து ஓரிட முழுக் கணிக்கத்தக்க சார்புகளின் பட்டியலுக்கு முழுக் கணிக்கத்தக்க மதிப்பீட்டுச் சார்பு அமையாது.",
+          "source_issue_or_choice": "State the diagonal obstruction as absence of an enumeration of all total computable unary functions with a total computable evaluator. Make explicit that h takes the inner results as one tuple and that relation minimization can diverge. Preserve the strict partiality convention and tagged Turing-machine passage.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "State the diagonal obstruction as absence of an enumeration of all total computable unary functions with a total computable evaluator. Make explicit that h takes the inner results as one tuple and that relation minimization can diverge. Preserve the strict partiality convention and tagged Turing-machine passage.",
+          "reader_summary_ta": "அனைத்து ஓரிட முழுக் கணிக்கத்தக்க சார்புகளின் பட்டியலுக்கு முழுக் கணிக்கத்தக்க மதிப்பீட்டுச் சார்பு அமையாது.",
+          "reader_label_ta": "பகுதிச் சார்புகளும் மூலைவிட்ட வாதமும்",
+          "reader_question_ta": "பகுதிச் சார்புகளின் சேர்ப்பு எந்த நிபந்தனைகளில் வரையறுக்கப்படுகிறது?",
+          "precise_review_question": "பகுதிச் சார்புகளின் சேர்ப்பு எந்த நிபந்தனைகளில் வரையறுக்கப்படுகிறது?",
+          "location_needle": "இருவிட மதிப்பீட்டுச் சார்பு",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-RECURSION-FINAL-REVIEW.json",
+          "source_sha256": "a30626b08ef610b2da04defc5b41f53ff48c62da6a30587a048278625d5f318d",
+          "before_translation_sha256": "8875adc7cd476a806357f0e21b538bd4aca5de11c07badb64928bced5a61b84d",
+          "after_translation_sha256": "fc0128b2df9b78fa97f54b106b0d183938be605e7faa48a7ad2a0ce9b45904b2",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$x$",
+            "$f_x(y)$",
+            "$h$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -39,7 +87,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

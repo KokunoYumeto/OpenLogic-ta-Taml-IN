@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0151",
       "source_sha256": "12389cc260a1209a3b4db95aa795df350026c94576bb0e62653229438ada136d",
-      "translation_sha256": "08e76645f83e1bb2fae2c6dafaca008b3c73b333c5beb18a211968ae3d79e5b0",
+      "translation_sha256": "597da97aeeb140f3d08cf780e85d125a06332647eb3748ecae51272beee786ef",
       "source_bytes": 6720,
-      "translation_bytes": 13273,
+      "translation_bytes": 13762,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -38,6 +38,8 @@
         "notprvAll",
         "notprvEx",
         "open",
+        "prvAll",
+        "prvEx",
         "prvFalse",
         "prvIff",
         "prvTrue",
@@ -47,14 +49,60 @@
         "verum"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-449",
+          "unit_id": "OLP-0151",
+          "segment_id": "OLP-0151-S01",
+          "kind": "logical-signature-and-countability",
+          "action": "நிலையான முதல்தர மொழியின் குறிகள் எண்ணிடத்தக்கவை.",
+          "chosen_treatment": "நிலையான முதல்தர மொழியின் குறிகள் எண்ணிடத்தக்கவை.",
+          "source_issue_or_choice": "Distinguish propositional connectives and quantifiers. Preserve the finite-arity signature and state its countability from the arity-indexed stock.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Distinguish propositional connectives and quantifiers. Preserve the finite-arity signature and state its countability from the arity-indexed stock.",
+          "reader_summary_ta": "நிலையான முதல்தர மொழியின் குறிகள் எண்ணிடத்தக்கவை.",
+          "reader_label_ta": "முதல்தர மொழியின் குறிகள்",
+          "reader_question_ta": "இட எண்ணின் அடிப்படையில் குறிகள் ஏன் எண்ணிடத்தக்கவை?",
+          "precise_review_question": "இட எண்ணின் அடிப்படையில் குறிகள் ஏன் எண்ணிடத்தக்கவை?",
+          "location_needle": "இயல் எண் என்பதால், நிலையான மொழியின்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FOL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "12389cc260a1209a3b4db95aa795df350026c94576bb0e62653229438ada136d",
+          "before_translation_sha256": "08e76645f83e1bb2fae2c6dafaca008b3c73b333c5beb18a211968ae3d79e5b0",
+          "after_translation_sha256": "597da97aeeb140f3d08cf780e85d125a06332647eb3748ecae51272beee786ef",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\startycommalist",
+            "\\tagitem"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\startycommalist",
+        "\\tagitem"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -62,7 +110,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -41,7 +41,9 @@
 \begin{defn}[சொல் மாதிரி]
 \ollabel{defn:termmodel}
 $\Gamma^*$ ஆனது~$\Lang L$ என்ற மொழியிலுள்ள !!{sentence}s கொண்ட !!a{complete},
-முரணற்ற, செறிவுற்ற கணம் என்க. $\Gamma^*$ இன் \emph{சொல்
+முரணற்ற, செறிவுற்ற கணம் என்க. $\Lang L$ இல் குறைந்தது ஒரு மூடிய
+சொல் இருக்கட்டும். ஹென்கின் விரிவாக்கத்தில் சேர்க்கப்பட்ட மாறிலிகளே
+இதற்குப் போதும். $\Gamma^*$ இன் \emph{சொல்
   மாதிரி}~$\Struct M(\Gamma^*)$ என்பது பின்வருமாறு வரையறுக்கப்படும்
 !!{structure} ஆகும்:
 \begin{enumerate}
@@ -84,10 +86,11 @@ $\Value{t}{M(\Gamma^*)} = t$ என்பது உண்மையிலேய�
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel} $\Struct M(\Gamma^*)$ ஆனது
-\olref{defn:termmodel} இன் சொல் மாதிரி எனில், $\Value{t}{M(\Gamma^*)} = t$.
+\olref{defn:termmodel} இன் சொல் மாதிரி எனில், ஒவ்வொரு மூடிய
+சொல்~$t$ க்கும் $\Value{t}{M(\Gamma^*)} = t$.
 \end{lem}
 \begin{proof}
- நிறுவல்~$t$ மீது தொகுத்தறிதலால் அமைகிறது. $t$ ஓர் !!a{constant} ஆகும்
+ நிறுவல்~$t$ மீது தொகுத்தறிதலால் அமைகிறது. $t$ ஓர் !!{constant} ஆகும்
  அடிப்படை நிலை, சொல் மாதிரியின் வரையறையிலிருந்து நேரடியாகக் கிடைக்கிறது.
  தொகுத்தறிதல் படிக்கு, $t_1, \ldots, t_n$ என்பவை
  $\Value{t_i}{M(\Gamma^*)} = t_i$ ஆக இருக்கும் மூடிய சொற்கள் என்றும், $f$
@@ -123,6 +126,7 @@ $\Value{t}{M(\Gamma^*)} = t$ என்பது உண்மையிலேய�
 \begin{prop}
 \ollabel{prop:quant-termmodel}
 $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல் மாதிரி என்க.
+$!A(x)$ இல் $x$ ஐத் தவிர வேறு கட்டுறா மாறி எதுவும் இல்லை என்க.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ அப்போதும் அப்போது
   மட்டுமே, குறைந்தது ஒரு மூடிய சொல்~$t$ க்கு
@@ -155,9 +159,9 @@ $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல்
     மாறி ஒதுக்கீடு $s$ க்கும் $\Sat{M(\Gamma^*)}{!A(x)}[s]$ என்பது அப்போதும்
     அப்போது மட்டுமே $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$.
     $\Domain{M(\Gamma^*)}$ ஆனது~$\Lang{L}$ இன் மூடிய சொற்களைக் கொண்டிருப்பதை
-    நினைவுகூர்க. ஆகவே ஒவ்வொரு மூடிய சொல்~$t$ க்கும் $s(x) = t$ என்பது
-    அத்தகைய ஒரு மாறி ஒதுக்கீடு; எந்த மாறி ஒதுக்கீட்டுக்கும் $s(x)$ என்பது
-    ஏதோ ஒரு மூடிய சொல்~$t$. \olref[fol][syn][ext]{prop:ext-formulas} படி,
+    நினைவுகூர்க. ஆகவே ஒவ்வொரு மூடிய சொல்~$t$ க்கும் $s(x) = t$
+    ஆகுமாறு ஒரு மாறி ஒதுக்கீடு~$s$ உண்டு. எந்த மாறி ஒதுக்கீடு~$s$
+    க்கும் $s(x)$ என்பது ஏதோ ஒரு மூடிய சொல்~$t$. \olref[fol][syn][ext]{prop:ext-formulas} படி,
     $s(x) = t$ எனில், $\Sat{M(\Gamma^*)}{!A(x)}[s]$ அப்போதும் அப்போது
     மட்டுமே $\Sat{M(\Gamma^*)}{!A(t)}[s]$. $!A(t)$ ஒரு வாக்கியம் என்பதால்,
     \olref[fol][syn][ass]{prop:sentence-sat-true} படி,
@@ -176,15 +180,18 @@ $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல்
 
 % SEGMENT OLP-0132-S09
 \begin{lem}[மெய்மை துணைத்தேற்றம்]
-\ollabel{lem:truth} \iftag{FOL}{$!A$ ஆனது~$\eq$ ஐக் கொண்டிருக்கவில்லை என்க.
-அப்போது}{}
+\ollabel{lem:truth} \iftag{FOL}{$!A$ என்பது $\eq$ ஐக் கொண்டிராத
+ஒரு வாக்கியம் என்க. அப்போது}{$!A$ எந்தக் கூற்று வாய்பாடாகவும் இருக்கலாம்.
+அப்போது}
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போதும் அப்போது
 மட்டுமே $!A \in \Gamma^*$.
 \end{lem}
 
 % SEGMENT OLP-0132-S10
 \begin{proof}
-இரு திசைகளையும் ஒரே நேரத்தில், $!A$ மீது தொகுத்தறிதலால் நிறுவுகிறோம்.
+$!A$ இல் உள்ள தருக்க இணைப்பிகள், அளவையடைகள் ஆகியவற்றின்
+மொத்த எண்ணிக்கையின் மீது தொகுத்தறிதலால் இரு திசைகளையும் நிறுவுகிறோம்.
+\iftag{FOL}{மூடிய சொல்லைப் பதிலிடுவது இந்த எண்ணிக்கையை மாற்றுவதில்லை.}{}
 \begin{enumerate}
 \tagitem{prvFalse}{\indcase{!A}{\lfalse}
   {$\iftag{FOL}{\Sat/{M(\Gamma^*)}{\lfalse}}{\pSat/{v(\Gamma^*)}{\lfalse}}$
@@ -259,16 +266,26 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
     கருதுகோளின்படி). \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} படி,
     அப்போதும் அப்போது மட்டுமே $(!B \lif !C) \in \Gamma^*$.}}}{}
 
+\tagitem{prvIff}{%
+  \indcase{!A}{!B \liff !C}
+    {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$
+    அப்போதும் அப்போது மட்டுமே $!B$, $!C$ இரண்டும் மெய் அல்லது
+    இரண்டுமே பொய் (நிறைவுறுத்தலின் வரையறையால்). $!B$, $!C$
+    ஆகியவற்றுக்கான தொகுத்தறிதல் கருதுகோளின்படி, இது அவை இரண்டும்
+    $\Gamma^*$ இல் உள்ளன அல்லது இரண்டுமே அதில் இல்லை என்பதற்குச்
+    சமம். \olref[ccs]{prop:ccs-iff} படி, அப்போதும் அப்போது மட்டுமே
+    $(!B \liff !C) \in \Gamma^*$.}}{}
+
 % SEGMENT OLP-0132-S15
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ அப்போதும்
-      அப்போது மட்டுமே எல்லா சொற்கள்~$t$ க்கும்
+      அப்போது மட்டுமே எல்லா மூடிய சொற்கள்~$t$ க்கும்
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel}).
       தொகுத்தறிதல் கருதுகோளின்படி, அப்போதும் அப்போது மட்டுமே எல்லா
-      சொற்கள்~$t$ க்கும் $!B(t) \in \Gamma^*$; மேலும்
+      மூடிய சொற்கள்~$t$ க்கும் $!B(t) \in \Gamma^*$; மேலும்
       \olref[hen]{prop:saturated-instances} படி, அப்போதும் அப்போது மட்டுமே
       % SOURCE CORRECTION TA-COM-002: retain the quantified induction formula B consistently.
       $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
@@ -277,10 +294,10 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ அப்போதும்
-      அப்போது மட்டுமே குறைந்தது ஒரு சொல்~$t$ க்கு
+      அப்போது மட்டுமே குறைந்தது ஒரு மூடிய சொல்~$t$ க்கு
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel}).
       தொகுத்தறிதல் கருதுகோளின்படி, அப்போதும் அப்போது மட்டுமே குறைந்தது ஒரு
-      சொல்~$t$ க்கு $!B(t) \in \Gamma^*$. மேலும்
+      மூடிய சொல்~$t$ க்கு $!B(t) \in \Gamma^*$. மேலும்
       \olref[hen]{prop:saturated-instances} படி, அப்போதும் அப்போது மட்டுமே
       $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
 }{}

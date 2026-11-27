@@ -4,14 +4,19 @@
     {
       "unit_id": "OLP-0381",
       "source_sha256": "a74678e3cced4a3650d799dae58d106964e63ddd9fd71b739a51531ef73325f0",
-      "translation_sha256": "da554c0fe6b567045e5bc8254462ee718fd43058502d0250184a4574da28838b",
+      "translation_sha256": "f29764614e6106526baed081bdb822286208b63e8a2e87c98ce067b2e4dfb4e6",
       "source_bytes": 1832,
-      "translation_bytes": 4632,
+      "translation_bytes": 4946,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$F(Gx)$",
+        "$\\lambd[y][y]$"
+      ],
+      "extra_math": [
+        "$\\lambd[u][\\lambd[x][\\lambd[y][y]]]$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -24,6 +29,8 @@
         "lambda",
         "logic",
         "open",
+        "passive",
+        "relative",
         "section"
       ],
       "visual_review_complete": false,
@@ -42,29 +49,117 @@
           "alternatives_considered": "Preserving broken number agreement and the fragment; treating the fragment as a new mathematical condition.",
           "rationale": "The surrounding paragraph unambiguously contrasts the two function classes and equates undefined g(x) with absence of a normal form for Gx.",
           "precise_review_question": "Does the repaired prose preserve exactly the regularity distinction and undefined-value interpretation?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-046"
+          "location_needle": "SOURCE CORRECTION TA-LAM-046",
+          "review_receipt": "sol6-reaudit/LAMBDA-PARTIAL-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T11:28:24.324135+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-177",
+          "unit_id": "OLP-0381",
+          "segment_id": "OLP-0381-S01",
+          "kind": "invalid-numeric-counterexample-and-total-composition-scope",
+          "action": "Add an outer discard binder to realize the unary total zero function, return Church0 in the erasure example, and state the total-function scope of the raw composition formula. Preserve the full forward theorem explicitly recorded without proof.",
+          "source_issue_or_choice": "The claimed numeric outer realizer is Church0 itself: one argument gives identity, which is a normal form but not a Church numeral. It cannot define any numeric partial function under the stated beta-normal-form convention.",
+          "chosen_treatment": "Add an outer discard binder to realize the unary total zero function, return Church0 in the erasure example, and state the total-function scope of the raw composition formula. Preserve the full forward theorem explicitly recorded without proof.",
+          "alternatives_considered": "Leave the incorrect unrestricted inference or weaken the general partial-function statement. Neither is adopted.",
+          "rationale": "Exact beta reduction on five numeral inputs distinguishes the original identity result from every Church numeral; the corrected outer term returns Church0 even when its inner argument has no normal form.",
+          "reader_summary_ta": "எடுத்துக்காட்டின் வெளிச் சொல் ஒருமாறி முழுப் பூச்சியச் சார்பை உண்மையில் வரையறுக்குமாறு திருத்தப்பட்டது. வரையறுக்கப்படாத உள் கணக்கீடு அழிந்தாலும் சர்ச் பூச்சிய எண்ணுரு கிடைக்கிறது; நேரடிச் சேர்ப்பின் கூற்று முழுச் சார்புகளுக்குள் வரையறுக்கப்பட்டது. நிறுவலின்றிப் பதிவான பொதுத் தேற்றம் அப்படியே காக்கப்பட்டது.",
+          "reader_label_ta": "பகுதிச் சேர்ப்பின் எண்ணுரு எதிரெடுத்துக்காட்டு",
+          "reader_question_ta": "வெளிச் சொல் உண்மையில் ஒரு எண்ணியல் சார்பை வரையறுத்தும் வரையறுக்கப்படாத உள் கணக்கீட்டை அழிக்கிறதா?",
+          "precise_review_question": "வெளிச் சொல் உண்மையில் ஒரு எண்ணியல் சார்பை வரையறுத்தும் வரையறுக்கப்படாத உள் கணக்கீட்டை அழிக்கிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-177",
+          "expected_missing_math": [
+            "$F(Gx)$",
+            "$\\lambd[y][y]$"
+          ],
+          "expected_extra_math": [
+            "$\\lambd[u][\\lambd[x][\\lambd[y][y]]]$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\lambd",
+            "\\lambd"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/LAMBDA-PARTIAL-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "a74678e3cced4a3650d799dae58d106964e63ddd9fd71b739a51531ef73325f0",
+          "before_translation_sha256": "da554c0fe6b567045e5bc8254462ee718fd43058502d0250184a4574da28838b",
+          "after_translation_sha256": "6067e958bda78be546c8979a2064b07252ad2c5da63b16630c8c89a7b5fba4b7"
+        },
+        {
+          "audit_id": "TA-REAUDIT-894",
+          "unit_id": "OLP-0381",
+          "segment_id": "OLP-0381-S01",
+          "kind": "tamil-token-inflection",
+          "action": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "chosen_treatment": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "source_issue_or_choice": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "rationale": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "reader_summary_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "reader_label_ta": "லாம்டா-வரையறுத்தல்",
+          "reader_question_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினைவடிவம் வாக்கியத்துக்குப் பொருந்துகிறதா?",
+          "precise_review_question": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "location_needle": "!!{lambda define}[passive] இருந்தால்",
+          "alternatives_considered": "Use the existing Tamil headword with an explicit inflection when the sentence requires a relative, infinitive, potential or passive form.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "primary_evidence": "Frozen OpenLogic source and exact Tamil token definition in translation/tamil-config.sty.",
+          "review_receipt": "sol6-reaudit/LAMBDA-DEFINE-INFLECTION-CORRECTIONS-722.json",
+          "source_sha256": "a74678e3cced4a3650d799dae58d106964e63ddd9fd71b739a51531ef73325f0",
+          "before_translation_sha256": "6067e958bda78be546c8979a2064b07252ad2c5da63b16630c8c89a7b5fba4b7",
+          "after_translation_sha256": "f29764614e6106526baed081bdb822286208b63e8a2e87c98ce067b2e4dfb4e6",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\lambd",
+        "\\lambd"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0382",
       "source_sha256": "ff6f9c3dbe4c11e42b9528b74afa11ecc68978c3c76211000b8e8f279ad1db07",
-      "translation_sha256": "1191369ce2f62291046c747392422f84b6e7a8e4eb865602b4560b417789db25",
+      "translation_sha256": "f3d6549f8b05b4e1ebe1ba4e73dbfab13d6a4ae76dac348ece2d003f0ad2a7da",
       "source_bytes": 1967,
-      "translation_bytes": 4575,
+      "translation_bytes": 8578,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\Gn{F}$"
+      ],
+      "extra_math": [
+        "$\\beta$",
+        "$\\fn{fromChurch}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -77,6 +172,7 @@
         "lambda",
         "logic",
         "open",
+        "relative",
         "section"
       ],
       "visual_review_complete": false,
@@ -95,16 +191,104 @@
           "alternatives_considered": "Preserving the spelling and agreement errors; construing only one of the two named functions as the subject.",
           "rationale": "The prime-power coding supplies the systematic assignment, and toChurch and fromChurch are explicitly two separate functions.",
           "precise_review_question": "Does the Tamil proof keep both directions of the Church-code conversion distinct while describing the Gödel coding systematically?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-047"
+          "location_needle": "SOURCE CORRECTION TA-LAM-047",
+          "review_receipt": "sol6-reaudit/LAMBDA-PARTIAL-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T11:28:24.324135+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-178",
+          "unit_id": "OLP-0382",
+          "segment_id": "OLP-0382-S01",
+          "kind": "proof-sketch-normalization-and-code-convention-clarification",
+          "action": "Explain breadth-first enumeration of all finite beta-reduction paths and the root normal-form check; describe capture avoidance, bound-variable-insensitive Church decoding and application construction from coded symbol sequences. Retain the theorem and explicit proof-sketch limit.",
+          "source_issue_or_choice": "The sketch leaves its normalizing search, capture-avoiding variable convention and alpha-invariant numeral decoding implicit. Append is valid shorthand for coded sequence concatenation, but needs explicit fully parenthesized application construction.",
+          "chosen_treatment": "Explain breadth-first enumeration of all finite beta-reduction paths and the root normal-form check; describe capture avoidance, bound-variable-insensitive Church decoding and application construction from coded symbol sequences. Retain the theorem and explicit proof-sketch limit.",
+          "alternatives_considered": "Leave the coding and search conventions implicit, or misclassify sequence append as literal numeric concatenation. The clarification makes the intended sketch explicit without declaring a categorical source error.",
+          "rationale": "Every beta step has finitely many redex choices. Any existing normal form occurs at finite path depth; without a normal form search continues. Bounded controls distinguish an erasing normalizing path from an infinite alternative and preserve Omega self-loops. Four small prime-power sequence fixtures check application-code round trips.",
+          "reader_summary_ta": "நிறுவல் வரைகோட்டில் குறைப்புப் பாதைகள் நீள வரிசையில் தேடப்படுவது, பிடிப்பு தவிர்க்கப்படுவது, பிணைப்பு மாறிகளின் பெயர்மாற்றத்தையும் ஏற்று சர்ச் எண்ணுருக்கள் வாசிக்கப்படுவது விளக்கப்பட்டது. பயன்பாட்டுக் குறி சொற்களின் குறித்தொடர்களையும் அடைப்புக்குறிகளையும் கொண்டு கட்டமைக்கப்படுகிறது; முழு எண்கணித நிறுவல் வழங்கப்பட்டதாகக் கூறப்படவில்லை.",
+          "reader_label_ta": "இயல்பாக்கத் தேடலும் சர்ச் எண்ணுருக் குறியாக்கமும்",
+          "reader_question_ta": "இயல்புவடிவம் இருந்தால் தேடல் அதைக் கண்டுபிடித்து, பிணைப்பு மாறிகளின் பெயர்களைப் பொருட்படுத்தாமல் சரியான எண்ணுருவை வாசிக்கிறதா?",
+          "precise_review_question": "இயல்புவடிவம் இருந்தால் தேடல் அதைக் கண்டுபிடித்து, பிணைப்பு மாறிகளின் பெயர்களைப் பொருட்படுத்தாமல் சரியான எண்ணுருவை வாசிக்கிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-178",
+          "expected_missing_math": [
+            "$\\Gn{F}$"
+          ],
+          "expected_extra_math": [
+            "$\\beta$",
+            "$\\fn{fromChurch}$"
+          ],
+          "expected_missing_commands": [
+            "\\Gn"
+          ],
+          "expected_extra_commands": [
+            "\\fn",
+            "\\beta"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/LAMBDA-PARTIAL-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "ff6f9c3dbe4c11e42b9528b74afa11ecc68978c3c76211000b8e8f279ad1db07",
+          "before_translation_sha256": "1191369ce2f62291046c747392422f84b6e7a8e4eb865602b4560b417789db25",
+          "after_translation_sha256": "8e50ac80ca0aa84bf3290588adcf5e9426deab834974aa936f2ac591f635cf8c",
+          "formal_complete_arithmetization_proof": false
+        },
+        {
+          "audit_id": "TA-REAUDIT-895",
+          "unit_id": "OLP-0382",
+          "segment_id": "OLP-0382-S01",
+          "kind": "tamil-token-inflection",
+          "action": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "chosen_treatment": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "source_issue_or_choice": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "rationale": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "reader_summary_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "reader_label_ta": "லாம்டா-வரையறுத்தல்",
+          "reader_question_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினைவடிவம் வாக்கியத்துக்குப் பொருந்துகிறதா?",
+          "precise_review_question": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "location_needle": "!!{lambda define}[relative] ஒரு",
+          "alternatives_considered": "Use the existing Tamil headword with an explicit inflection when the sentence requires a relative, infinitive, potential or passive form.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "primary_evidence": "Frozen OpenLogic source and exact Tamil token definition in translation/tamil-config.sty.",
+          "review_receipt": "sol6-reaudit/LAMBDA-DEFINE-INFLECTION-CORRECTIONS-722.json",
+          "source_sha256": "ff6f9c3dbe4c11e42b9528b74afa11ecc68978c3c76211000b8e8f279ad1db07",
+          "before_translation_sha256": "8e50ac80ca0aa84bf3290588adcf5e9426deab834974aa936f2ac591f635cf8c",
+          "after_translation_sha256": "f3d6549f8b05b4e1ebe1ba4e73dbfab13d6a4ae76dac348ece2d003f0ad2a7da",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Gn"
+      ],
+      "extra_commands": [
+        "\\fn",
+        "\\beta"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -112,7 +296,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -16,7 +16,7 @@ $\Sigma$ வாய்ப்புநிலை !!{formula}s கொண்ட ஒ�
 கொள்கைகள் என்று எண்ணிக்கொள்க. ஒவ்வொரு $!A_i \in \Gamma$ ஆக இருக்கும்
 நிலையில், $\Sigma$ இலிருந்து $!A_1 \lif (!A_2 \lif \cdots
 (!A_n \lif \lfalse)\dots)$ இன் !!{derivation} எதுவும் இல்லையெனில்,
-அதாவது $\Gamma \Proves/[\Sigma] \lfalse$ எனில், எனில் மட்டுமே,
+அதாவது $\Gamma \Proves/[\Sigma] \lfalse$ பொருந்தும்போது, அப்போதும் அப்போது மட்டுமே,
 ஒரு கணம்~$\Gamma$ ஆனது~$\Sigma$-முரணற்றது. ஒவ்வோர் உலகமும் ஒரு சிறப்பு
 வகையான $\Sigma$-முரணற்ற கணமாக எடுத்துக்கொள்ளப்படும் ஒரு “நியம” மாதிரியைக்
 கட்டமைப்போம்: அது $\Sigma$-முரணற்றதாக மட்டும் இல்லாமல், ஒவ்வொரு
@@ -106,7 +106,12 @@ $\Sigma$ வாய்ப்புநிலை !!{formula}s கொண்ட ஒ�
       $\lnot!A \in \Gamma$, $\lnot !B \in \Gamma$. அப்போது
       $\lnot !A \lif (\lnot !B \lif \lnot (!A \lor !B))$ ஒரு மெய்ம
       நிகழ்வு என்பதால் $\lnot(!A \lor !B) \in \Gamma$. இது~$\Gamma$
-      ஆனது~$\Sigma$-முரணுடையது என்று பொருள்படும்; இது ஒரு முரண்பாடு.}}{}
+      ஆனது~$\Sigma$-முரணுடையது என்று பொருள்படும்; இது ஒரு முரண்பாடு.
+      % SOURCE CORRECTION TA-REAUDIT-204: complete the disjunction converse and the biconditional both-absent case.
+      மறுதிசையில், $!A\in\Gamma$ எனில் $!A\lif(!A\lor!B)$ என்ற
+      மெய்ம நிகழ்வாலும் வருவித்தல் மூடுதலாலும் $!A\lor!B\in\Gamma$.
+      $!B\in\Gamma$ எனிலும் $!B\lif(!A\lor!B)$ ஐப் பயன்படுத்தி
+      அதே முடிவைப் பெறுகிறோம்.}}{}
 
   \tagitem{prvIf}{\iftag{probIf}{பயிற்சி.}{$!A \lif !B \in \Gamma$,
       $!A \in \Gamma$ என்க; அப்போது $\Gamma \Proves[\Sigma] !B$;
@@ -134,7 +139,12 @@ $\Sigma$ வாய்ப்புநிலை !!{formula}s கொண்ட ஒ�
       (!A \lif \lnot !B)$ ஒரு மெய்ம நிகழ்வு என்பதால்,
       $!A \in \Gamma$ எனில் $\lnot !B \in \Gamma$; $\Gamma$ ஆனது
       $\Sigma$-முரணற்றது என்பதால், $!B \notin \Gamma$. அதேபோல்,
-      $!B \in \Gamma$ எனில் $!A \notin \Gamma$. ஆகவே
+      $!B \in \Gamma$ எனில் $!A \notin \Gamma$.
+      இரண்டும் இல்லாத நேர்வையும் விலக்க வேண்டும். அதற்காக,
+      $\lnot(!A\liff!B)\lif(\lnot!A\lif!B)$ என்ற மெய்ம நிகழ்வைப்
+      பயன்படுத்துகிறோம். $!A\notin\Gamma$ எனில் நிறைவால்
+      $\lnot!A\in\Gamma$; எனவே வருவித்தல் மூடுதலால் $!B\in\Gamma$.
+      ஆகவே இரண்டும் இல்லாமல் இருக்க முடியாது. இதனால்
       $!A \in \Gamma$, $!B \in \Gamma$ இரண்டும் அல்ல; மேலும்
       $!A \notin \Gamma$, $!B \notin \Gamma$ இரண்டும் அல்ல.}}{}
   \end{enumerate}

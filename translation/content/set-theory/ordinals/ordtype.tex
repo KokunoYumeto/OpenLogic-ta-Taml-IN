@@ -20,29 +20,42 @@ $\tuple{A, <}$ ஒரு நன்கு வரிசைப்படுத்த
 பொருட்டு, $\tuple{A, <}$ \emph{எந்த} வரிசையெண்ணுக்கும் ஓரினமானதல்ல
 எனக் கொள்வோம். முதலில் ``$\tuple{A, <}$ ஐ இயன்றவரை சிறிதாக்குவோம்.''
 விரிவாக: ஏதோ ஒரு தகு தொடக்கத் துண்டு $\tuple{A_a, <_a}$ எந்த
-வரிசையெண்ணுக்கும் ஓரினமானதல்ல எனில், அப்பண்பைக் கொண்ட ஒரு மீச்சிறு
-$a \in A$ உண்டு; அப்போது $B = A_a$, $\mathord{\lessdot} =
+வரிசையெண்ணுக்கும் ஓரினமானதல்ல எனில், பிரிப்பால் அப்பண்பைக் கொண்ட
+வெட்டுப் புள்ளிகளின் வெற்றற்ற கணம் கிடைக்கிறது. அதன் மீச்சிறு உறுப்பு
+$a \in A$ ஆகட்டும்; அப்போது $B = A_a$, $\mathord{\lessdot} =
 \mathord{<_a}$ என்க. அவ்வாறில்லையெனில், $B = A$, $\mathord{\lessdot} =
 \mathord{<}$ என்க.
 
 வரையறையின்படி, $B$ இன் ஒவ்வொரு தகு தொடக்கத் துண்டும் ஏதோ ஒரு
 வரிசையெண்ணுக்கு ஓரினமானது; மேலே கண்டபடி அந்த வரிசையெண் ஒரே ஒன்றுதான்.
-எனவே மாற்றீட்டின்படி, பின்வரும் கணம் இருக்கிறது; அது ஒரு சார்பும் ஆகும்:
+ஒவ்வொரு $b\in B$ க்கும் அதற்குரிய ஒரே வரிசையெண்ணை $\beta_b$ என்க.
+$b$ க்கு $\tuple{\beta_b,b}$ ஐ ஒதுக்கும் விதிக்கு மாற்றீட்டைப்
+பயன்படுத்தினால் பின்வரும் கணம் கிடைக்கும்:
 \[
 	f = \Setabs{\tuple{\beta, b}}{b \in B\text{ மற்றும் }\ordeq{\beta}{\tuple{B_b, \lessdot_b}}}
 \]
 முரணை நிறைவுசெய்ய, ஏதோ ஒரு வரிசையெண் $\alpha$ க்கு $f$ ஆனது
 $\alpha \to B$ என்ற ஓரினச்சார்பு என்று காட்டுவோம்.
 
-$\ran{f} = B$ என்பது தெளிவு. மேலும் \olref[iso]{lemordsegments}
-இன்படி, $f$ வரிசையைப் பேணுகிறது; அதாவது $\gamma \in \beta$ எனில்,
-எனில் மட்டுமே, $f(\gamma) \lessdot f(\beta)$. $\dom{f}$ ஒரு
-வரிசையெண் என்று காட்ட, \olref[basic]{corordtransitiveord} இன்படி
-$\dom{f}$ கடப்புப் பண்புடையது என்று காட்டினால் போதும். எனவே
-$\beta \in \dom{f}$ ஐ நிலைப்படுத்துங்கள்; அதாவது, ஏதோ ஒரு $b$ க்கு
-$\ordeq{\beta}{\tuple{B_b, \lessdot_b}}$. $\gamma \in \beta$ எனில்,
-\olref[iso]{wellordinitialsegment} இன்படி $\gamma \in \dom{f}$;
-பொதுமைப்படுத்தினால், $\beta \subseteq \dom{f}$.
+$\ran{f}=B$. $b_1\lessdot b_2$ எனில், $\beta_{b_2}$ இலிருந்து
+$B_{b_2}$ க்கான ஓரினச்சார்பில் $b_1$ இன் முன்பிம்பம் $\gamma$
+என்க. $\beta_{b_2}$ இல் $\gamma$ க்கு முந்திய துண்டு $\gamma$ வே.
+ஓரினச்சார்பை அதற்குக் கட்டுப்படுத்தினால் $B_{b_1}$ கிடைக்கிறது.
+ஆகவே தனித்தன்மையால் $\beta_{b_1}=\gamma\in\beta_{b_2}$.
+இது \olref[iso]{lemordsegments} இன் தொடக்கத் துண்டு வாதமே.
+எனவே $b\mapsto\beta_b$ வரிசையைப் பேணுகிறது. வரிசைகள் ஒப்பிடத்தக்கவை
+என்பதால் அது ஒன்றுக்கொன்றானது; வரிசையை எதிர்த்திசையிலும்
+தீர்மானிக்கிறது. அதன் நேர்மாறான $f$ என்பது $\dom{f}$ இலிருந்து
+$B$ க்கான ஓரினச்சார்பு.
+
+$\dom{f}$ ஒரு வரிசையெண் என்று காட்ட, \olref[basic]{corordtransitiveord}
+இன்படி அது கடப்புப் பண்புடையது என்று காட்டினால் போதும். ஏதேனும்
+$\beta \in \dom{f}$ க்கு, $b=f(\beta)$ என்க. $\beta$ இலிருந்து
+$B_b$ க்கான ஓரினச்சார்பில் $\gamma\in\beta$ இன் பிம்பம் $b'$ எனில்,
+\olref[iso]{wellordinitialsegment} இன்படி $\gamma$ ஆனது $B_{b'}$
+க்கு ஓரினமானது. ஆகவே $\gamma=\beta_{b'}\in\dom{f}$. எனவே
+$\dom{f}$ ஒரு வரிசையெண்; $B$ அதற்கு ஓரினமானது. இது $B$ ஐத்
+தேர்ந்தெடுத்ததற்கு முரணானது.
 \end{proof}
 
 \olref[vn]{sec} முதலே நாம் வழங்க விரும்பிய பின்வரும் வரையறையை இந்த
@@ -60,8 +73,8 @@ $\ordtype{A, <}$ என்பது $\ordeq{\tuple{A, < }}{\alpha}$ ஆக அ�
 $\tuple{A, <}$ மற்றும் $\tuple{B, \lessdot}$ நன்கு வரிசைப்படுத்தல்கள்
 எனில்:
 \begin{align*}
-	\ordtype{A, <} = \ordtype{B, \lessdot}&\text{ எனில், எனில் மட்டுமே, }\ordeq{\tuple{A, <}}{\tuple{B, \lessdot}}\\
-	\ordtype{A, <} \in \ordtype{B, \lessdot}&\text{ எனில், எனில் மட்டுமே, }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஓர் }b \in B
+	\ordtype{A, <} = \ordtype{B, \lessdot}&\text{ அப்போதும் அப்போது மட்டுமே }\ordeq{\tuple{A, <}}{\tuple{B, \lessdot}}\\
+	\ordtype{A, <} \in \ordtype{B, \lessdot}&\text{ அப்போதும் அப்போது மட்டுமே }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஓர் }b \in B
 \end{align*}
 \end{cor}
 
@@ -70,15 +83,18 @@ $\tuple{A, <}$ மற்றும் $\tuple{B, \lessdot}$ நன்கு வ�
 நிறுவ, $\ordtype{A, <} = \alpha$, $\ordtype{B, \lessdot} = \beta$
 என்க; மேலும் $f \colon \beta \to B$ நமது ஓரினச்சார்பாகட்டும்.
 % SOURCE CORRECTION TA-STH-013: the isomorphism's codomain is the carrier B, not the ordered pair <B, lessdot>.
-அப்போது:
-\begin{align*}
-	\alpha \in \beta&\text{ எனில், எனில் மட்டுமே, }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ ஓர் ஓரினச்சார்பு}\\
-	&\text{ எனில், எனில் மட்டுமே, }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
-	&\text{ எனில், எனில் மட்டுமே, }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஒரு $b \in B$ க்கு}
-\end{align*}
-இது \olref[iso]{ordisounique},
+$\alpha\in\beta$ எனில், $\funrestrictionto{f}{\alpha}$ ஆனது
+$\alpha$ விலிருந்து $B_{f(\alpha)}$ க்கான ஓரினச்சார்பு. ஆகவே
+$\tuple{A,<}$ அந்தத் தொடக்கத் துண்டுக்கு ஓரினமானது. மறுதிசையில்,
+$\tuple{A,<}$ ஆனது $B_b$ க்கு ஓரினமானது என்க. $b$ இன் முன்பிம்பம்
+$\gamma=f^{-1}(b)\in\beta$. $f$ இன் கட்டுப்படுத்தலால் $\gamma$
+ஆனது $B_b$ க்கு ஓரினமானது. ஆகவே $\alpha$ மற்றும் $\gamma$
+ஓரினமான வரிசையெண்கள்; எனவே $\alpha=\gamma\in\beta$.
+இவ்வாதத்தில் பயன்படுத்திய ஓரினச்சார்புகளின் தனித்தன்மை,
+தொடக்கத் துண்டுக் கட்டுப்படுத்தல், சிறிய வரிசையெண்களின் பண்பு
+ஆகியவற்றுக்கு முறையே \olref[iso]{ordisounique},
 \olref[iso]{wellordinitialsegment},
-\olref[basic]{ordissetofsmallerord} ஆகியவற்றிலிருந்து பின்வருகிறது.
+\olref[basic]{ordissetofsmallerord} ஐப் பார்க்கவும்.
 \end{proof}
 
 \end{document}

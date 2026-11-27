@@ -4,15 +4,37 @@
     {
       "unit_id": "OLP-0273",
       "source_sha256": "bd1a1c362c23d954d78610dbb7dcde85e7a3aff378b80eb51607c26cd718e802",
-      "translation_sha256": "672ba2573b8868c402a18e764fd35eb619a0b7771ba6415e6dd258de63e10303",
+      "translation_sha256": "0987589bc8adab668df1cbe2913b222c7660fb72317cc8f0e7dfbc8d6a602f5a",
       "source_bytes": 10991,
-      "translation_bytes": 22708,
+      "translation_bytes": 24554,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$w$",
+        "$!T(M,w)\\land!E(M,w)$",
+        "$\\delta(q_0,\\TMblank)=\\tuple{q,\\TMblank,\\TMstay}$",
+        "$\\Assign{\\prime}{M''}(0)=\\Assign{\\prime}{M'}(1)=1$",
+        "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x,y)))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)\\land!B(y')))\\end{align*}",
+        "$n=\\max(k,\\len{w})$",
+        "$\\Sat{M'}{!T'(M,w)\\landE(M,w)}$",
+        "$\\Sat{M'}{!T(M,w)\\landE(M,w)}$"
+      ],
+      "extra_math": [
+        "$n=1+\\max(k+1,\\len{w})$",
+        "$n=1+\\max(k+1,\\len{w})$",
+        "$\\delta(q_0,\\TMblank)=\\tuple{q_0,\\TMblank,\\TMstay}$",
+        "$\\Assign{\\prime}{M''}(0)=\\Assign{\\prime}{M''}(1)=1$",
+        "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x',y)\\land!B(y')))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)\\land!B(y')))\\end{align*}",
+        "$!B(\\num{0})$",
+        "$!T'(M,w)\\land!E(M,w)$",
+        "$n$",
+        "$n<n$",
+        "$!B$",
+        "$!B$",
+        "$\\Sat{M'}{!T'(M,w)\\land!E(M,w)}$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -39,14 +61,154 @@
         "ver"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-657",
+          "unit_id": "OLP-0273",
+          "segment_id": "OLP-0273-S01",
+          "kind": "finite-model-time-distinction-and-tape-bound",
+          "action": "முடிவுறு மாதிரியின் எல்லை பயன்படுத்தப்பட்ட நேரங்களையும் கட்டங்களையும் கடந்துள்ளது.",
+          "chosen_treatment": "முடிவுறு மாதிரியின் எல்லை பயன்படுத்தப்பட்ட நேரங்களையும் கட்டங்களையும் கடந்துள்ளது.",
+          "source_issue_or_choice": "Add the missing time distinctness condition to the interior left step, use a cap above all reached times and tape cells, and correct the finite countermodel and derivation-system scope.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Add the missing time distinctness condition to the interior left step, use a cap above all reached times and tape cells, and correct the finite countermodel and derivation-system scope.",
+          "reader_summary_ta": "முடிவுறு மாதிரியின் எல்லை பயன்படுத்தப்பட்ட நேரங்களையும் கட்டங்களையும் கடந்துள்ளது.",
+          "reader_label_ta": "முடிவுறு மாதிரியின் எல்லை",
+          "reader_question_ta": "இடப்புற நகர்வுக்குப் பிறகும் அடுத்த நேரத்தை ஏன் வேறுபடுத்த வேண்டும்?",
+          "precise_review_question": "இடப்புற நகர்வுக்குப் பிறகும் அடுத்த நேரத்தை ஏன் வேறுபடுத்த வேண்டும்?",
+          "location_needle": "!A(x', y) \\land !B(y'))) \\land {}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TURING-LOGIC-REDUCTION-REVIEW-691.json",
+          "source_sha256": "bd1a1c362c23d954d78610dbb7dcde85e7a3aff378b80eb51607c26cd718e802",
+          "before_translation_sha256": "672ba2573b8868c402a18e764fd35eb619a0b7771ba6415e6dd258de63e10303",
+          "after_translation_sha256": "76034fde7b27730b153934651d77c9a59aa96a356a5e96f52f2ccc1819d2a1c3",
+          "expected_missing_math": [
+            "$w$",
+            "$!T(M,w)\\land!E(M,w)$",
+            "$\\delta(q_0,\\TMblank)=\\tuple{q,\\TMblank,\\TMstay}$",
+            "$\\Assign{\\prime}{M''}(0)=\\Assign{\\prime}{M'}(1)=1$",
+            "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x,y)))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)\\land!B(y')))\\end{align*}",
+            "$n=\\max(k,\\len{w})$",
+            "$\\Sat{M'}{!T'(M,w)\\landE(M,w)}$",
+            "$\\Sat{M'}{!T(M,w)\\landE(M,w)}$"
+          ],
+          "expected_extra_math": [
+            "$n=1+\\max(k+1,\\len{w})$",
+            "$n=1+\\max(k+1,\\len{w})$",
+            "$\\delta(q_0,\\TMblank)=\\tuple{q_0,\\TMblank,\\TMstay}$",
+            "$\\Assign{\\prime}{M''}(0)=\\Assign{\\prime}{M''}(1)=1$",
+            "\\begin{align*}&\\lforall[x][\\lforall[y][((\\ObjQ_{q_i}(x',y)\\land\\ObjS_{\\sigma}(x',y))\\lif{}]]\\\\&\\qquad(\\ObjQ_{q_j}(x,y')\\land\\ObjS_{\\sigma'}(x',y')\\land!A(x',y)\\land!B(y')))\\land{}\\\\&\\lforall[y][((\\ObjQ_{q_i}(\\num{0},y)\\land\\ObjS_{\\sigma}(\\num{0},y))\\lif{}]\\\\&\\qquad(\\ObjQ_{q_j}(\\num{0},y')\\land\\ObjS_{\\sigma'}(\\num{0},y')\\land!A(\\num{0},y)\\land!B(y')))\\end{align*}",
+            "$!B(\\num{0})$",
+            "$!T'(M,w)\\land!E(M,w)$",
+            "$n$",
+            "$n<n$",
+            "$!B$",
+            "$!B$",
+            "$\\Sat{M'}{!T'(M,w)\\land!E(M,w)}$"
+          ],
+          "expected_missing_commands": [
+            "\\Sat"
+          ],
+          "expected_extra_commands": [
+            "\\max",
+            "\\len",
+            "\\num"
+          ],
+          "expected_missing_tokens": [
+            "derivation"
+          ],
+          "expected_extra_tokens": [
+            "sentence"
+          ],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-712",
+          "unit_id": "OLP-0273",
+          "segment_id": "OLP-0273-S01",
+          "kind": "translation-equivalence",
+          "action": "இருவழி நிபந்தனையைத் தெளிவாகக் கூறுகிறது.",
+          "chosen_treatment": "இருவழி நிபந்தனையைத் தெளிவாகக் கூறுகிறது.",
+          "source_issue_or_choice": "Give both directions for validity versus halting, the finite-model relation definition, finite satisfiability versus halting, and finite validity versus unsatisfiability of the negation.",
+          "rationale": "Give both directions for validity versus halting, the finite-model relation definition, finite satisfiability versus halting, and finite validity versus unsatisfiability of the negation.",
+          "reader_summary_ta": "இருவழி நிபந்தனையைத் தெளிவாகக் கூறுகிறது.",
+          "reader_label_ta": "இருவழி நிபந்தனை",
+          "reader_question_ta": "இரு திசைகளிலும் நிபந்தனை என்ன கூறுகிறது?",
+          "precise_review_question": "Does the Tamil statement express both directions of the equivalence?",
+          "location_needle": "நிற்கும்போதும் அப்போது மட்டுமே $!T(M,w) \\lif !E(M,w)$ ஏற்புடையது",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TURING-AND-REPRESENTABILITY-EQUIVALENCE-CORRECTIONS-722.json",
+          "source_sha256": "bd1a1c362c23d954d78610dbb7dcde85e7a3aff378b80eb51607c26cd718e802",
+          "before_translation_sha256": "76034fde7b27730b153934651d77c9a59aa96a356a5e96f52f2ccc1819d2a1c3",
+          "after_translation_sha256": "35b280cb1306bb3821fdc983b7949e84ccea0f575864c07cbe0bbfb5ebe696d9",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "alternatives_considered": "State the biconditionals in the displayed relation and the surrounding prose, preserving the finite-model hypotheses."
+        },
+        {
+          "audit_id": "TA-REAUDIT-942",
+          "unit_id": "OLP-0273",
+          "segment_id": "OLP-0273-S01",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "!!{structure} ஒன்றில் ஓர் !!{sentence} நிறைவுறத்தக்கதா என்பதை",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "bd1a1c362c23d954d78610dbb7dcde85e7a3aff378b80eb51607c26cd718e802",
+          "before_translation_sha256": "35b280cb1306bb3821fdc983b7949e84ccea0f575864c07cbe0bbfb5ebe696d9",
+          "after_translation_sha256": "0987589bc8adab668df1cbe2913b222c7660fb72317cc8f0e7dfbc8d6a602f5a",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 2
+        }
+      ],
+      "missing_tokens": [
+        "derivation"
+      ],
+      "extra_tokens": [
+        "sentence"
+      ],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Sat"
+      ],
+      "extra_commands": [
+        "\\max",
+        "\\len",
+        "\\num"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -54,7 +216,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

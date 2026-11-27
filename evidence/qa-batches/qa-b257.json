@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0577",
       "source_sha256": "9641a137f0347689fad7fc04337f8889991e482c6179513c19a0bfbc619eaff1",
-      "translation_sha256": "c1e8650169e0dad8067f1fdf90e8286b028bf2bdfb7f87af8b4efce36a9f2849",
+      "translation_sha256": "3dc389800c4a15adcc9b64607ad41b871038a4226b0047b6ecc095abf23c7e5b",
       "source_bytes": 4730,
-      "translation_bytes": 8054,
+      "translation_bytes": 8120,
       "source_coverage_complete": true,
       "segments": 3,
       "math_multiset_parity": false,
@@ -36,8 +36,8 @@
         {
           "audit_id": "TA-STH-025",
           "unit_id": "OLP-0577",
-          "kind": "cartesian-product-rank-wrong-citation",
-          "action": "Referred to the powerset-rank clause twice when bounding the rank of the Cartesian product inside two powersets.",
+          "kind": "editorial-cartesian-product-rank-proof-route",
+          "action": "Cited the powerset-rank clause twice to state the double-powerset proof route directly; the source ordered-pair clause also proves the bound elementwise.",
           "expected_missing_math": [],
           "expected_extra_math": [],
           "expected_missing_commands": [],
@@ -49,12 +49,14 @@
               "count": 1
             }
           ],
-          "source_issue_or_choice": "The proof says A-times-B is contained in P(P(A-union-B)) but cites the ordered-pair rank clause rather than the powerset-rank clause needed to bound the displayed double powerset.",
+          "source_issue_or_choice": "The source explicitly invokes ranksupstrict throughout. Its ordered-pair rank clause gives the Cartesian-product bound elementwise, so its exranktuple citation is a valid proof route. Tamil instead calculates the rank of the displayed double powerset.",
           "chosen_treatment": "தமிழ் நிறுவல் அடுக்குக்கணத்தின் தரநிலை வாய்பாட்டை இருமுறை பயன்படுத்துகிறது.",
-          "alternatives_considered": "Retaining the mismatched ordered-pair citation while leaving the double-powerset argument unexplained.",
-          "rationale": "The displayed containment and the earlier equality rank(P(X))=rank(X)+1 directly yield the stated max-plus-two upper bound.",
-          "precise_review_question": "Does the cited clause compute the rank of P(P(A-union-B))?",
-          "location_needle": "SOURCE CORRECTION TA-STH-025"
+          "alternatives_considered": "Retain the source elementwise ordered-pair argument, or use the equivalent double-powerset containment argument.",
+          "rationale": "Both routes give rank(A times B) <= max(rank A,rank B)+2. The Tamil choice is clearer in the displayed containment context, not a necessary correction.",
+          "precise_review_question": "Does the Tamil double-powerset route preserve the bound established by the valid source elementwise route?",
+          "location_needle": "EDITORIAL PRESENTATION TA-STH-025",
+          "classification_status": "prior source-error claim retracted; editorial proof route retained",
+          "historical_claim": "The earlier GPT-6 Sol record described the ordered-pair citation as a mismatched/wrong citation requiring source repair. That claim is superseded; historical released evidence is preserved."
         },
         {
           "audit_id": "TA-STH-026",
@@ -84,7 +86,11 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -97,7 +103,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

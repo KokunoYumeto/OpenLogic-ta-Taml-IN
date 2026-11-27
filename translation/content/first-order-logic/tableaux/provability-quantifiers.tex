@@ -31,7 +31,10 @@ $\Gamma \Proves !A(c)$ என்க; அதாவது $!B_1$, \dots, $!B_n
 \{ \sFmla{\False}{\lforall[x][!A(x)]}, &
 \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n} \}.
 \end{align*}
-மூடிய !!{tableau}வை எடுத்துக்கொண்டு, முதல் எடுகோளை
+மூடிய !!{tableau}[acc] எடுத்துக்கொள்கிறோம். $x$ கட்டற்று வராதபோது
+$!A(c)$ இல் $c$ இடம்பெறாது. அப்போது பழைய மரம் $c$ ஐப் பின்னர் ஒரு
+தனிமாறியாகப் பயன்படுத்தியிருக்கலாம். அத்தகைய பயன்பாடுகளில் $c$ க்குப்
+பதிலாக ஒரு புதிய மாறிலியை இடுகிறோம். பின்னர் முதல் எடுகோளை
 $\sFmla{\False}{\lforall[x][!A(x)]}$ ஆல் மாற்றி, எடுகோள்களுக்குப் பின்
 $\sFmla{\False}{!A(c)}$ ஐச் செருகுக.
 \begin{center}
@@ -55,13 +58,14 @@ $\sFmla{\False}{!A(c)}$ ஐச் செருகுக.
 !!{tableau}[gen] மேலே கிடைப்பதால் அட்டவணை மரம் தொடர்ந்து மூடியதாக உள்ளது.
 செருகப்பட்ட வரி $\TRule{\False}{\lforall}$ இன் சரியான பயன்பாட்டின் முடிவு;
 ஏனெனில் !!{constant}~$c$ ஆனது $!B_1$, \dots, $!B_n$ அல்லது
-$\lforall[x][!A(x)]$ இல் இடம்பெறாது; அதாவது புதிய !!{tableau}வில் செருகப்பட்ட
+$\lforall[x][!A(x)]$ இல் இடம்பெறாது; அதாவது புதிய !!{tableau}[loc] செருகப்பட்ட
 வரிக்கு மேலே அது இடம்பெறாது.
 \end{proof}
 
 % SEGMENT OLP-0108-S02
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+$t$ ஒரு மூடிய சொல் என்க.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 \tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$.}{}
@@ -78,7 +82,7 @@ $\lforall[x][!A(x)]$ இல் இடம்பெறாது; அதாவத�
         [\sFmla{\False}{\formula{A}(t)}, just = {\TRule{\False}{\lexists}[1]}, close]]]
     \end{oltableau}}{}
 \tagitem{prvAll}{பின்வருவதற்கான மூடிய !!a{tableau}:
-  $\sFmla{\False}{\formula{A}(t)}, \sFmla{\True}{\lforall[x][!A(x)]}, $.
+  $\sFmla{\False}{\formula{A}(t)}, \sFmla{\True}{\lforall[x][!A(x)]}$.
   \begin{oltableau}
     [\sFmla{\False}{\formula{A}(t)}, just = \TAss
       [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just = \TAss

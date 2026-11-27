@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0498",
       "source_sha256": "b3a317c7e49f5e50aa6d36811a805910d62b6163b5d96fc723ba9ff2af9e16f4",
-      "translation_sha256": "2d37e3ffc412f92d5300ec4eb6682aef27ed4559e20051f16d0c4e5f77f20cd2",
+      "translation_sha256": "03f8729894015ca0a9fcdcec7687eb3f0e20cd3d274714bfa31c29ce44990241",
       "source_bytes": 594,
-      "translation_bytes": 1286,
+      "translation_bytes": 734,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -14,7 +14,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -24,66 +24,199 @@
         "open"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-553",
+          "unit_id": "OLP-0498",
+          "segment_id": "OLP-0498-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olchapter{int}{sem}{பொருண்மையியல்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "b3a317c7e49f5e50aa6d36811a805910d62b6163b5d96fc723ba9ff2af9e16f4",
+          "before_translation_sha256": "2d37e3ffc412f92d5300ec4eb6682aef27ed4559e20051f16d0c4e5f77f20cd2",
+          "after_translation_sha256": "03f8729894015ca0a9fcdcec7687eb3f0e20cd3d274714bfa31c29ce44990241",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0499",
       "source_sha256": "e69a3d0c1eca8eab6b6dd8fb8664ef4290fbd2e929f1c3faaa4dcd217e2d0a00",
-      "translation_sha256": "74a8f4ed5733de63c6987f67634a81d491e782f7f3018dadb3083cbf394e824c",
+      "translation_sha256": "70d231b2ba27239847661b520334f70ae17014d101cc399873fada51e5f0afcc",
       "source_bytes": 3468,
-      "translation_bytes": 9354,
+      "translation_bytes": 8890,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$!A$",
+        "$!A$",
+        "$Rww'$",
+        "$!A\\land!B$",
+        "$!B$",
+        "$!B$",
+        "$!B$",
+        "$R$",
+        "$\\land$",
+        "$\\lor$"
+      ],
+      "extra_math": [
+        "$w'$",
+        "$w$",
+        "$w$"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
         "Rww",
         "include",
+        "int",
         "logic",
         "model",
         "open",
         "propositional",
+        "rel",
         "relational",
         "section",
+        "sem",
         "variable"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-251",
+          "unit_id": "OLP-0499",
+          "segment_id": "OLP-0499-S01",
+          "kind": "relational-intuitionistic-motivation-scope",
+          "action": "Explain persistence, local conjunction and disjunction and the conditional guard at all accessible worlds.",
+          "source_issue_or_choice": "The epistemic motivation blurs the formal truth conditions and the conditional guard is unclear.",
+          "chosen_treatment": "Explain persistence, local conjunction and disjunction and the conditional guard at all accessible worlds.",
+          "alternatives_considered": "Retain the inherited exposition. The installed treatment supplies the proof, qualification or exact notation recorded for this location.",
+          "rationale": "Explain persistence, local conjunction and disjunction and the conditional guard at all accessible worlds.",
+          "reader_summary_ta": "தொடர்புமுறைப் பொருண்மையியல்",
+          "reader_label_ta": "தொடர்புமுறைப் பொருண்மையியல்",
+          "reader_question_ta": "நிபந்தனைவாக்கத்தை எந்த உலகங்களில் மதிப்பிடுகிறோம்?",
+          "precise_review_question": "நிபந்தனைவாக்கத்தை எந்த உலகங்களில் மதிப்பிடுகிறோம்?",
+          "location_needle": "நிபந்தனைவாக்கத்திற்கு, $Rww'$ ஆகும் ஒவ்வொரு $w'$ ஐயும் பார்க்கிறோம்.",
+          "expected_missing_math": [
+            "$!A$",
+            "$!A$",
+            "$Rww'$",
+            "$!B$",
+            "$!B$",
+            "$!B$",
+            "$!A\\land!B$",
+            "$R$",
+            "$\\land$",
+            "$\\lor$"
+          ],
+          "expected_extra_math": [
+            "$w'$",
+            "$w$",
+            "$w$"
+          ],
+          "expected_missing_commands": [
+            "\\land",
+            "\\land",
+            "\\lor"
+          ],
+          "expected_extra_commands": [
+            "\\olref"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\olref[int][sem][rel]{defn:true-at-w}"
+          ],
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-OPENING-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "e69a3d0c1eca8eab6b6dd8fb8664ef4290fbd2e929f1c3faaa4dcd217e2d0a00",
+          "before_translation_sha256": "74a8f4ed5733de63c6987f67634a81d491e782f7f3018dadb3083cbf394e824c",
+          "after_translation_sha256": "70d231b2ba27239847661b520334f70ae17014d101cc399873fada51e5f0afcc"
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[int][sem][rel]{defn:true-at-w}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\land",
+        "\\land",
+        "\\lor"
+      ],
+      "extra_commands": [
+        "\\olref"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0500",
       "source_sha256": "ceab9f9d7f437b8b7180b065125b178bb5b3bdcbd15f9cb8900c516875173ae0",
-      "translation_sha256": "7d606ccbb41fe7b2de5f467f9cf6c7c737d2c1192ff5e8c312b4316b22ae6fc9",
+      "translation_sha256": "550f45e0e47b86645f7171240eceb41664fad505b3a144d4862387d22bca8233",
       "source_bytes": 2564,
-      "translation_bytes": 4882,
+      "translation_bytes": 5148,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -109,12 +242,47 @@
         "variable"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-827",
+          "unit_id": "OLP-0500",
+          "segment_id": "OLP-0500-S01",
+          "kind": "intuitionistic-biconditional-wording",
+          "action": "அணு, மறுப்பு, இணைப்பிணைவு, பிரிப்பிணைவு, நிபந்தனைவாக்கம் ஆகியவற்றின் மெய்மை நிபந்தனைகள் இருதிசையிலும் பொருந்துகின்றன.",
+          "chosen_treatment": "அணு, மறுப்பு, இணைப்பிணைவு, பிரிப்பிணைவு, நிபந்தனைவாக்கம் ஆகியவற்றின் மெய்மை நிபந்தனைகள் இருதிசையிலும் பொருந்துகின்றன.",
+          "source_issue_or_choice": "Forcing of an atom, negation, conjunction, disjunction and implication, plus the negation as implication into falsum exercise. Negation and implication quantify over all accessible worlds.",
+          "rationale": "Forcing of an atom, negation, conjunction, disjunction and implication, plus the negation as implication into falsum exercise. Negation and implication quantify over all accessible worlds.",
+          "reader_summary_ta": "அணு, மறுப்பு, இணைப்பிணைவு, பிரிப்பிணைவு, நிபந்தனைவாக்கம் ஆகியவற்றின் மெய்மை நிபந்தனைகள் இருதிசையிலும் பொருந்துகின்றன.",
+          "reader_label_ta": "உறவுமுறை மெய்மை நிபந்தனைகள்",
+          "reader_question_ta": "மறுப்பும் நிபந்தனைவாக்கமும் அணுகக்கூடிய எல்லா உலகுகளையும் சார்ந்துள்ளனவா?",
+          "precise_review_question": "Forcing of an atom, negation, conjunction, disjunction and implication, plus the negation as implication into falsum exercise. Negation and implication quantify over all accessible worlds.",
+          "location_needle": "என்ற நிபந்தனை பொருந்தும்போது, அப்போதும் அப்போது மட்டுமே",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-BICONDITIONAL-CORRECTIONS-722.json",
+          "source_sha256": "ceab9f9d7f437b8b7180b065125b178bb5b3bdcbd15f9cb8900c516875173ae0",
+          "before_translation_sha256": "7d606ccbb41fe7b2de5f467f9cf6c7c737d2c1192ff5e8c312b4316b22ae6fc9",
+          "after_translation_sha256": "550f45e0e47b86645f7171240eceb41664fad505b3a144d4862387d22bca8233",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -127,7 +295,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -22,7 +22,7 @@ $\lambd[x][(fx)]$ என்ற எடுத்துக்காட்டைப�
   \emph{$\eta$-சுருக்கல்} ($\eredone$) என்பது சொற்களின்மீதான, பின்வரும்
   நிபந்தனையை நிறைவுசெய்யும் மிகச்சிறிய இசைவான தொடர்பாகும்:
   \[
-    \lambd[x][M x] \eredone M \text{ எனில் } x \notin \FV{M}
+    x \notin \FV{M} \text{ எனில் } \lambd[x][M x] \eredone M
   \]
   % SOURCE CORRECTION TA-LAM-025: restore the FV macro omitted from the three frozen freshness formulas.
 \end{defn}
@@ -40,9 +40,10 @@ $\lambd[x][(fx)]$ என்ற எடுத்துக்காட்டைப�
 \end{defn}
 
 \begin{defn}
+  % SOURCE CORRECTION TA-REAUDIT-185: put the freshness premise before its conclusion and state the general guarded eta equality rule.
   சமானத் தொடர்பு $\equal$ ஐப் பின்வரும் $\eta$-மாற்ற விதியால் விரிவாக்குகிறோம்:
   \[
-  \lambd[x][f x] \equal f
+  x \notin \FV{M} \text{ எனில் } \lambd[x][M x] \equal M
   \]
   விரிவாக்கப்பட்ட தொடர்பை $\equal[\eta]$ என்று குறிக்கிறோம்.
 \end{defn}

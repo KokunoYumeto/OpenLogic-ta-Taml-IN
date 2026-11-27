@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0718",
       "source_sha256": "fdfbf3efe6aa648adad1e98d6567ecd7941dc41aeb1917b41548ad9568bb41a2",
-      "translation_sha256": "4a13308fd2b322051cebdb0d26346b99a2f6d4e0fd4f211a0b4eaea940179ccd",
+      "translation_sha256": "c66af9864959a8209644c897f9800d4ed667caca7ce6220913ecf9f47d1f120c",
       "source_bytes": 5009,
-      "translation_bytes": 11259,
+      "translation_bytes": 12071,
       "source_coverage_complete": true,
       "segments": 10,
       "math_multiset_parity": false,
@@ -61,6 +61,27 @@
       "visual_review_complete": false,
       "audited_source_corrections": [
         {
+          "audit_id": "TA-FINAL-006",
+          "unit_id": "OLP-0718",
+          "kind": "invalid-frozen-formula-token",
+          "action": "உறைந்த மூலத்தின் வாய்பாடு தொகுத்தறிதல் பகுதியில் கணிதத்துக்குள் தவறாகப் பயன்படுத்தப்பட்ட 16 `!!^a` குறியீடுகள் `!A` என ஒரே மாதிரியாகச் சரிசெய்யப்பட்டன.",
+          "normalized_math_replacements": [
+            {
+              "from": "!!^a",
+              "to": "!A",
+              "count": 16
+            }
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "source_issue_or_choice": "Frozen OLP-0718 இன் உதாரணமும் தொகுத்தறிதல் செய்முறையும் `!!^a` என்பதை அணு வாய்பாட்டாகக் காட்டுகின்றன. ஆனால் `!!` என்பது கட்டுரையின் சொல்-அடையாளச் சுருக்கம்; கட்டாய அடையாளமின்றி அடுத்த `$` ஐ விழுங்கி தொகுப்பை முறிக்கிறது. அருகிலுள்ள இரண்டாம் வாய்பாடு `!B`, இணைப்பும் மறுப்பும் முதல் வாய்பாடு `!A` ஆக இருக்க வேண்டுமென்பதைக் காட்டுகின்றன.",
+          "chosen_treatment": "முதல் வாய்பாட்டை எல்லா 16 இடங்களிலும் `!A` என்று நிலையாகக் குறிக்கிறது; `!B`, செயற்பாடுகள், மாறிலிகள் மற்றும் வாத வரிசை மாற்றப்படவில்லை.",
+          "alternatives_considered": "தொகுக்க இயலாத `!!^a` ஐ வைத்திருத்தல்; அச்சுப் பிரதியில் வேறு குறியீட்டுடன் பொதுவாக மாற்றுதல்.",
+          "rationale": "இரண்டு வாய்பாடுகளையும் தெளிவாக வேறுபடுத்தி மூலத்தின் இணைப்பு, மறுப்பு மற்றும் அளவையுருப் படிகளைச் சரியாக வைத்திருக்கிறது.",
+          "precise_review_question": "அணு அடிப்படையில் தொடங்கும் `!A` மற்றும் அடுத்தபடி `!A`, `!B` வாதங்களின் எல்லா நிகழ்வுகளும் பொருந்துகின்றனவா?",
+          "location_needle": "$!A$, $!B$ என்ற இரண்டு"
+        },
+        {
           "unit_id": "OLP-0718",
           "audit_id": "TA-SFR-IND-001",
           "kind": "orphan-induction-path-sum-expansion-and-constructor-arity",
@@ -101,31 +122,30 @@
           "location_needle": "\\frac{k^2 + k + 2k +2}{2}"
         },
         {
-          "audit_id": "TA-FINAL-006",
+          "audit_id": "TA-REAUDIT-132",
           "unit_id": "OLP-0718",
-          "kind": "invalid-frozen-formula-token",
-          "action": "உறைந்த மூலத்தின் வாய்பாடு தொகுத்தறிதல் பகுதியில் கணிதத்துக்குள் தவறாகப் பயன்படுத்தப்பட்ட 16 `!!^a` குறியீடுகள் `!A` என ஒரே மாதிரியாகச் சரிசெய்யப்பட்டன.",
-          "normalized_math_replacements": [
-            {
-              "from": "!!^a",
-              "to": "!A",
-              "count": 16
-            }
-          ],
+          "segment_id": "OLP-0718-S01",
+          "kind": "finite-generation-and-function-domains",
+          "action": "Limit the described induction to finite generation, assume the closed set lies in the function domain, and take the predecessor example over integers. Retain every verified token/path/algebra/arity repair and exercise template.",
+          "source_issue_or_choice": "Limit the described induction to finite generation, assume the closed set lies in the function domain, and take the predecessor example over integers. Retain every verified token/path/algebra/arity repair and exercise template.",
+          "chosen_treatment": "Limit the described induction to finite generation, assume the closed set lies in the function domain, and take the predecessor example over integers. Retain every verified token/path/algebra/arity repair and exercise template.",
+          "alternatives_considered": "Retain the verified semantic ambiguity or false scope generalization; replace independently valid historical repairs; claim absent full proof or lexical approval.",
+          "rationale": "Complete frozen/current comparison and the actual parallel definitions justify the bounded prose repairs. All mathematical spans and protected identities retain their independently verified treatment.",
+          "precise_review_question": "Do the current interpretation, induction scope and premise bookkeeping agree with the exact retained formulas?",
+          "location_needle": "TA-REAUDIT-132",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
           "expected_missing_commands": [],
           "expected_extra_commands": [],
-          "source_issue_or_choice": "Frozen OLP-0718 இன் உதாரணமும் தொகுத்தறிதல் செய்முறையும் `!!^a` என்பதை அணு வாய்பாட்டாகக் காட்டுகின்றன. ஆனால் `!!` என்பது கட்டுரையின் சொல்-அடையாளச் சுருக்கம்; கட்டாய அடையாளமின்றி அடுத்த `$` ஐ விழுங்கி தொகுப்பை முறிக்கிறது. அருகிலுள்ள இரண்டாம் வாய்பாடு `!B`, இணைப்பும் மறுப்பும் முதல் வாய்பாடு `!A` ஆக இருக்க வேண்டுமென்பதைக் காட்டுகின்றன.",
-          "chosen_treatment": "முதல் வாய்பாட்டை எல்லா 16 இடங்களிலும் `!A` என்று நிலையாகக் குறிக்கிறது; `!B`, செயற்பாடுகள், மாறிலிகள் மற்றும் வாத வரிசை மாற்றப்படவில்லை.",
-          "alternatives_considered": "தொகுக்க இயலாத `!!^a` ஐ வைத்திருத்தல்; அச்சுப் பிரதியில் வேறு குறியீட்டுடன் பொதுவாக மாற்றுதல்.",
-          "rationale": "இரண்டு வாய்பாடுகளையும் தெளிவாக வேறுபடுத்தி மூலத்தின் இணைப்பு, மறுப்பு மற்றும் அளவையுருப் படிகளைச் சரியாக வைத்திருக்கிறது.",
-          "precise_review_question": "அணு அடிப்படையில் தொடங்கும் `!A` மற்றும் அடுத்தபடி `!A`, `!B` வாதங்களின் எல்லா நிகழ்வுகளும் பொருந்துகின்றனவா?",
-          "location_needle": "$!A$, $!B$ என்ற இரண்டு"
+          "reader_summary_ta": "கூறப்பட்ட தொகுத்தறிதலின் முடிவுறு உருவாக்க வரம்பும் மூடலுக்கான சார்பகமும் முழு எண்களிலான முன்னிச் சார்பும் தெளிவாக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/GENERAL-TAIL-REVIEW.md"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],

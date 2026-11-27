@@ -39,7 +39,7 @@ $A \disjointsum B = (A\times \{0\}) \cup (B \times \{1\})$.
 \begin{defn}
 எந்த வரிசையெண்கள் $\alpha_1, \alpha_2, \beta_1, \beta_2$ க்கும்:
 \begin{align*}
-  \tuple{\alpha_1, \alpha_2} \rlexless \tuple{\beta_1, \beta_2}\text{ எனில், எனில் மட்டுமே }&
+  \tuple{\alpha_1, \alpha_2} \rlexless \tuple{\beta_1, \beta_2}\text{ அப்போதும் அப்போது மட்டுமே }&
   \text{$\alpha_2 \in \beta_2$ ஆகும்; அல்லது}\\
   &\text{$\alpha_2 = \beta_2$ மற்றும் $\alpha_1 \in \beta_1$ ஆகிய இரண்டும் ஆகும்.}
 \end{align*}
@@ -48,7 +48,7 @@ $A \disjointsum B = (A\times \{0\}) \cup (B \times \{1\})$.
 இது \emph{தலைகீழ் அகராதி வரிசை}: முதலில் இரண்டாவது
 உறுப்பின்படியும், அதன் பிறகு முதலாவது உறுப்பின்படியும் வரிசைப்படுத்துகிறோம்.
 $\alpha$ வின் பிரதிக்குப் பின்னால் $\beta$ வின் பிரதியை வைத்தால்
-கிடைக்கும் வரிசை வகையாக $\alpha \ordplus \beta$ வைப் வரையறுக்க
+கிடைக்கும் வரிசை வகையாக $\alpha \ordplus \beta$ ஐ வரையறுக்க
 விரும்பினோம் என்பதை நினைவுகூருங்கள். அதற்காகப் பின்வருமாறு கூறுகிறோம்:
 
 \begin{defn}\ollabel{defordplus}
@@ -58,7 +58,8 @@ $\alpha \ordplus \beta = \ordtype{\alpha \disjointsum \beta, \rlexless}$.
 \noindent
 இங்கு குறியீட்டைச் சற்றுத் தளர்வாகப் பயன்படுத்தியுள்ளோம். கண்டிப்பாகச்
 சொன்னால், ``$\rlexless$'' என்பதற்குப் பதிலாக
-``$\Setabs{\tuple{x,y}\in \alpha\disjointsum\beta}{x \rlexless y}$''
+% SOURCE CORRECTION TA-REAUDIT-001: a binary relation consists of pairs of carrier elements.
+``$\Setabs{\tuple{x,y}\in (\alpha\disjointsum\beta)\times(\alpha\disjointsum\beta)}{x \rlexless y}$''
 என்று எழுத வேண்டும். சுருக்கத்திற்காகத் தொடர்ந்து இதே குறியீட்டைத்
 தளர்வாகப் பயன்படுத்துவோம்.
 
@@ -156,9 +157,11 @@ $\alpha \ordplus  \beta =
 \emph{கட்டமைப்பு வழியில்} வரையறுக்கலாம். அல்லது மீள்வரையறைச்
 சமன்பாடுகளை மட்டும் விதித்து \emph{மீள்வரையறை வழியில்}
 வரையறுக்கலாம். ஆனால் சரியாகச் செய்தால், இரண்டிலும் கிடைப்பது ஒன்றே.
-ஏனெனில், அந்த மீள்வரையறைச் சமன்பாடுகள் \emph{ஒரேயொரு}
-வரிசையெண்ணை நிர்ணயிக்கின்றன என்பதை
-\olref[ordinals][ordtype]{thmOrdinalRepresentation} உறுதிசெய்கிறது.
+% SOURCE CORRECTION TA-REAUDIT-002: recursion uniqueness is justified by bounded recursion, not ordinal representation.
+ஏனெனில், \olref[spine][recursion]{transrecursionfun} இன்
+ஒருமைத்தன்மைப் பகுதியின்படி, அந்த மீள்வரையறைச் சமன்பாடுகள்
+ஒவ்வொரு உள்ளீட்டுக்கும் \emph{ஒரேயொரு} வரிசையெண்ணை
+நிர்ணயிக்கின்றன.
 
 % SEGMENT OLP-0576-S04
 பல விதங்களில் வரிசையெண் எண்கணிதம் இயல் எண்களின் கூட்டலைப் போலவே

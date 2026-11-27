@@ -12,8 +12,9 @@
 \olsection{\usetoken{S}{identity} கொண்ட சரித்தன்மை}
 
 \begin{prop}
-ஒன்றாதலுக்கான விதிகளைக் கொண்ட !!^{tableau}s சரித்தன்மையுடையவை: எந்த மூடிய
-!!{tableau}வும் நிறைவுறத்தக்கதல்ல.
+சமனிய விதிகளைப் பயன்படுத்தும் !!^{tableau}s சரித்தன்மையுடையவை.
+ஒரு !!{tableau} மூடியதாக இருந்தால் அதன் தொடக்கக் குறியிட்ட
+வாக்கியங்களின் கணம் நிறைவுறத்தக்கதல்ல.
 \end{prop}
 
 % SEGMENT OLP-0111-S02
@@ -38,20 +39,26 @@ $\sFmla{\True}{\eq[t_1][t_2]}$, $\sFmla{\True}{!A(t_1)}$ ஆகிய இரண�
 கொண்டுள்ளது. எனவே $\Sat{M}{\eq[t_1][t_2]}$ மற்றும்
 $\Sat{M}{!A(t_1)}$. $s(x) = \Value{t_1}{M}$ ஆகுமாறு ஒரு மாறி
 ஒதுக்கீட்டை~$s$ என்க.
-\oliflabeldef{syn:ass:prop:sentence-sat-true}{\olref[syn][ass]{prop:sentence-sat-true}}{ஒரு
+\oliflabeldef{fol:syn:ass:prop:sentence-sat-true}{\olref[syn][ass]{prop:sentence-sat-true}}{ஒரு
 வாக்கியத்தின் நிறைவுறுத்தல் மாறி ஒதுக்கீட்டைச் சாராது என்ற முன்மொழிவு} படி,
 $\Sat{M}{!A(t_1)}[s]$. $\varAssign{s}{s}{x}$ என்பதால்,
-\oliflabeldef{syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
-இடைநிறுத்தலுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} படி,
+\oliflabeldef{fol:syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
+பதிலீட்டுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} படி,
 $\Sat{M}{!A(x)}[s]$. $\Sat{M}{\eq[t_1][t_2]}$ என்பதால்,
 $\Value{t_1}{M} = \Value{t_2}{M}$; எனவே $s(x) = \Value{t_2}{M}$.
-\oliflabeldef{syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
-இடைநிறுத்தலுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} ஐ மீண்டும்
+\oliflabeldef{fol:syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
+பதிலீட்டுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} ஐ மீண்டும்
 பயன்படுத்தினால், $\Sat{M}{!A(t_2)}[s]$ என்றும் கிடைக்கிறது.
-\oliflabeldef{syn:ass:prop:sentence-sat-true}{\olref[syn][ass]{prop:sentence-sat-true}}{ஒரு
+\oliflabeldef{fol:syn:ass:prop:sentence-sat-true}{\olref[syn][ass]{prop:sentence-sat-true}}{ஒரு
 வாக்கியத்தின் நிறைவுறுத்தல் மாறி ஒதுக்கீட்டைச் சாராது என்ற முன்மொழிவு} படி,
-$\Sat{M}{!A(t_2)}$. $\TRule{\False}{\eq}$ நேர்வும் இதேபோல்
-கையாளப்படுகிறது.
+$\Sat{M}{!A(t_2)}$.
+
+$\TRule{\False}{\eq}$ விதியில், $\Sat{M}{\eq[t_1][t_2]}$ மற்றும்
+$\Sat/{M}{!A(t_1)}$ பொருந்துகின்றன. மேலுள்ள அதே மாறி ஒதுக்கீட்டில்
+இரு மூடிய சொற்களுக்கும் ஒரே மதிப்பு உண்டு. மாற்றீட்டு
+முன்மொழிவின்படி இரு நிகழ்வு வாக்கியங்களும் ஒரே மெய்மதிப்பைக்
+கொண்டுள்ளன. ஆகவே $\Sat/{M}{!A(t_2)}$. அதனால் புதிதாகச் சேர்க்கும்
+பொய்க்குறியிட்ட வாய்பாட்டையும் அதே கட்டமைப்பு நிறைவுறுத்துகிறது.
 \end{proof}
 
 \end{document}

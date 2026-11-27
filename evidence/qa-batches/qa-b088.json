@@ -4,15 +4,21 @@
     {
       "unit_id": "OLP-0178",
       "source_sha256": "38ced5d3bad860479a37abcc7745229561d26bbfdbe77a5b2a1c6dece2a455b1",
-      "translation_sha256": "a0c21d33e8ba01fb1e9b6e7a1ff7242f49aac642476be0f0a909f8ff464ec6fa",
+      "translation_sha256": "e50010358a269cae5d8e98e9c18aadbd2a0ae03b06b0af3d06d922a7ad268ec3",
       "source_bytes": 6173,
-      "translation_bytes": 16188,
+      "translation_bytes": 16229,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\sigma$",
+        "\\begin{align*}\\Obj{R}_{st}(0)&=s\\\\\\Obj{R}_{st}(x+1)&=t(x,R_{st}(x)),\\end{align*}"
+      ],
+      "extra_math": [
+        "$\\tau$",
+        "\\begin{align*}\\Obj{R}_{st}(0)&=s\\\\\\Obj{R}_{st}(x+1)&=t(x)(\\Obj{R}_{st}(x)),\\end{align*}"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -25,14 +31,104 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-601",
+          "unit_id": "OLP-0178",
+          "segment_id": "OLP-0178-S01",
+          "kind": "higher-type-abstraction-and-recursion",
+          "action": "லாம்டா அருவமாக்கத்தின் உள்ளீடு கட்டப்பட்ட மாறியின் வகையைச் சேர்ந்தது. மீள்வரையறையின் படி இருமுறை சார்பைப் பயன்படுத்துகிறது.",
+          "chosen_treatment": "லாம்டா அருவமாக்கத்தின் உள்ளீடு கட்டப்பட்ட மாறியின் வகையைச் சேர்ந்தது. மீள்வரையறையின் படி இருமுறை சார்பைப் பயன்படுத்துகிறது.",
+          "source_issue_or_choice": "Correct the domain type of lambda abstraction and apply the typed recursion step to its two inputs successively.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Correct the domain type of lambda abstraction and apply the typed recursion step to its two inputs successively.",
+          "reader_summary_ta": "லாம்டா அருவமாக்கத்தின் உள்ளீடு கட்டப்பட்ட மாறியின் வகையைச் சேர்ந்தது. மீள்வரையறையின் படி இருமுறை சார்பைப் பயன்படுத்துகிறது.",
+          "reader_label_ta": "உயர்வகை லாம்டா அருவமாக்கம்",
+          "reader_question_ta": "அருவமாக்கிய சார்பின் உள்ளீட்டு வகை எது?",
+          "precise_review_question": "அருவமாக்கிய சார்பின் உள்ளீட்டு வகை எது?",
+          "location_needle": "உருப்படி (6) இன்படி $\\lambd[x][s]$",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FIRST-ORDER-FINAL-DEPENDENCIES-REVIEW.json",
+          "source_sha256": "38ced5d3bad860479a37abcc7745229561d26bbfdbe77a5b2a1c6dece2a455b1",
+          "before_translation_sha256": "a0c21d33e8ba01fb1e9b6e7a1ff7242f49aac642476be0f0a909f8ff464ec6fa",
+          "after_translation_sha256": "54a34f127003ec2ef06d89e37a80f1c24d63427fb3ec01e56397ac0ae454f403",
+          "expected_missing_math": [
+            "$\\sigma$",
+            "\\begin{align*}\\Obj{R}_{st}(0)&=s\\\\\\Obj{R}_{st}(x+1)&=t(x,R_{st}(x)),\\end{align*}"
+          ],
+          "expected_extra_math": [
+            "$\\tau$",
+            "\\begin{align*}\\Obj{R}_{st}(0)&=s\\\\\\Obj{R}_{st}(x+1)&=t(x)(\\Obj{R}_{st}(x)),\\end{align*}"
+          ],
+          "expected_missing_commands": [
+            "\\sigma"
+          ],
+          "expected_extra_commands": [
+            "\\tau",
+            "\\Obj"
+          ],
+          "expected_missing_tokens": [
+            "formula"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-797",
+          "unit_id": "OLP-0178",
+          "segment_id": "OLP-0178-S01",
+          "kind": "quantifier-headword-consistency",
+          "action": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "chosen_treatment": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "source_issue_or_choice": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "rationale": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "reader_summary_ta": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "reader_label_ta": "அளவையடைகள்",
+          "reader_question_ta": "இந்தப் பகுதியில் அளவையடைகள் எவ்வாறு பயன்படுத்தப்படுகின்றன?",
+          "precise_review_question": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "location_needle": "அடிப்படைச் சமன்பாடுகளையும், அளவையடைகள் மற்றும் !!{identity}",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/QUANTIFIER-HEADWORD-CORRECTION-722.json",
+          "source_sha256": "38ced5d3bad860479a37abcc7745229561d26bbfdbe77a5b2a1c6dece2a455b1",
+          "before_translation_sha256": "54a34f127003ec2ef06d89e37a80f1c24d63427fb3ec01e56397ac0ae454f403",
+          "after_translation_sha256": "e50010358a269cae5d8e98e9c18aadbd2a0ae03b06b0af3d06d922a7ad268ec3",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [
+        "formula"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\sigma"
+      ],
+      "extra_commands": [
+        "\\tau",
+        "\\Obj"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -40,7 +136,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

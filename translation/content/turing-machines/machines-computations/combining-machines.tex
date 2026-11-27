@@ -40,7 +40,7 @@
     \item நிலைமாற்றுச் சார்பு பின்வருமாறு தரப்படும் $\delta''$ என்ற சார்பு:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{$q \in Q$ எனில்}\\
+      \delta(q,\sigma) & \text{$q \in Q$ மற்றும் $\delta(q,\sigma)$ வரையறுக்கப்பட்டிருந்தால்}\\
       \delta'(q,\sigma) & \text{$q \in Q'$ எனில்}\\
       \tuple{q_0', \sigma, \TMstay} & \text{$q \in Q$ மற்றும்
       $\delta(q,\sigma)$ வரையறுக்கப்படவில்லை எனில்}
@@ -78,7 +78,7 @@
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -88,7 +88,9 @@
 செயல்பாட்டைத் தொடர விரும்புகிறோம். இரட்டிப்பான் பொறி உள்ளீட்டிலுள்ள
 முதல் கோட்டை அழித்து, தனியான வெளியீட்டில் இரு கோடுகளை எழுதுகிறது
 என்பதை நினைவுகூர்க. கூட்டல் பொறியின் வெளியீட்டிலுள்ள முதல் கோட்டை
-நாடாவின் தலை வாசிப்பதை உறுதிசெய்ய ஒரு கட்டளையைச் சேர்ப்போம்.
+நாடாவின் தலை வருடுவதை உறுதிசெய்ய, அதை இடமுனைக் குறிவரை நகர்த்தி
+அங்கிருந்து ஒரு கட்டம் வலப்புறம் நகர்த்தும் கட்டளைகளைச் சேர்ப்போம்.
+கூட்டல் முடிவு பூச்சியம் என்றால், தலை அங்குள்ள வெற்றுக் குறியை வருடும்.
 \[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -101,7 +103,7 @@
   \node[state]         (E) [below left of=D] {$q_4$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -111,8 +113,8 @@
 \]
 உள்ளீட்டை இரட்டிப்பது இப்போது எளிது---நாம் செய்ய வேண்டியதெல்லாம்
 இரட்டிப்பான் பொறியை நிலை~$q_4$ உடன் இணைப்பதே. இரட்டிப்பான் பொறியின்
-நிலைகள்~$q_0$ குப் பதிலாக~$q_4$ இல் தொடங்குமாறு அவற்றை மறுபெயரிட
-வேண்டும்---இவ்வாறு இரு தொடக்க நிலைகள் ஏற்படுவதைத் தவிர்க்கிறோம்.
+நிலைகளுக்கு புதிய பெயர்களைத் தருகிறோம்; அதன் தொடக்க நிலைக்கு
+$q_4$ என்று பெயரிடுகிறோம். இணைந்த பொறியின் தொடக்க நிலை $q_0$.
 இறுதி வரைபடம் \olref{fig:combined} இல் உள்ளதுபோல் அமைய வேண்டும்.
 \begin{figure}
 \[
@@ -131,7 +133,7 @@
   \node[state]         (6) [left of=5]  {$q_9$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -153,6 +155,10 @@
 \caption{கூட்டல் பொறியையும் இரட்டிப்பான் பொறியையும் இணைத்தல்}
 \ollabel{fig:combined}
 \end{figure}
+இவ்வரைபடத்தில் இரட்டிக்கப்பட்ட தொகுதிக்கு முன் வெற்றுக் கட்டங்கள்
+இருக்கலாம். \olref[una]{sec} இல் வரையறுத்த பொருளில் $2(m+n)$ ஐக்
+கணிக்க, ஒழுங்குக்குட்பட்ட கூட்டல் பொறிக்குப் பின் கட்டம்~$1$ இலிருந்தே
+இரட்டிக்கப்பட்ட தொகுதியை எழுதும் இரட்டிப்பானைப் பயன்படுத்தலாம்.
 \end{ex}
 
 \begin{prop}

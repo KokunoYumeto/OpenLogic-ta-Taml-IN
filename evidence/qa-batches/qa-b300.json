@@ -4,16 +4,16 @@
     {
       "unit_id": "OLP-0637",
       "source_sha256": "2ffceffef7cc6445f66391a252c598448190642ea60f60a748c6fe5e6a1ec55e",
-      "translation_sha256": "6f3a742a5a1c36edb51f64f1496d80623b2162e15048b5ff80f31fb2923ddee6",
+      "translation_sha256": "8468669ddd92e59d29a63a98944149050e4ee8e93a1b17bba7708cc85d8e2dbe",
       "source_bytes": 2243,
-      "translation_bytes": 6167,
+      "translation_bytes": 6118,
       "source_coverage_complete": true,
       "segments": 2,
       "math_multiset_parity": true,
       "missing_math": [],
       "extra_math": [],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -31,33 +31,120 @@
         "vois"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-877",
+          "unit_id": "OLP-0637",
+          "segment_id": "OLP-0637-S01",
+          "kind": "source-citation-attribution",
+          "action": "காண்டோரின் கடிதத்தில் புதுமையும் எதிர்பாராமையும் அவர் அனுப்பிய செய்திகளைப் பற்றிக் கூறப்படுகின்றன.",
+          "chosen_treatment": "காண்டோரின் கடிதத்தில் புதுமையும் எதிர்பாராமையும் அவர் அனுப்பிய செய்திகளைப் பற்றிக் கூறப்படுகின்றன.",
+          "source_issue_or_choice": "In the cited letter the pair of adjectives modifies the communications Cantor sent, rather than the theorem itself. The surrounding distinction between surprise and the request for proof confirmation remains.",
+          "rationale": "In the cited letter the pair of adjectives modifies the communications Cantor sent, rather than the theorem itself. The surrounding distinction between surprise and the request for proof confirmation remains.",
+          "reader_summary_ta": "காண்டோரின் கடிதத்தில் புதுமையும் எதிர்பாராமையும் அவர் அனுப்பிய செய்திகளைப் பற்றிக் கூறப்படுகின்றன.",
+          "reader_label_ta": "காண்டோரின் கடிதத்தில் புதுமை குறிக்கும் பொருள்",
+          "reader_question_ta": "புதுமை பற்றிய சொற்கள் காண்டோர் அண்மையில் அனுப்பிய செய்திகளைக் குறிக்கின்றனவா?",
+          "precise_review_question": "In the cited letter the pair of adjectives modifies the communications Cantor sent, rather than the theorem itself. The surrounding distinction between surprise and the request for proof confirmation remains.",
+          "location_needle": "தாம் அண்மையில் அனுப்பிய செய்திகள் தமக்கே எதிர்பாராதவையாகவும்",
+          "alternatives_considered": "Preserve the inherited attribution or correct the exact subject of the attributed passage, retaining the original cited sources.",
+          "source_error_verified": true,
+          "translation_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "primary_evidence": "https://personal.colby.edu/personal/f/fqgouvea/amer.math.monthly.118.03.198-gouvea.pdf#page=10",
+          "review_receipt": "sol6-reaudit/INLINE-QUOTATION-ATTRIBUTION-CORRECTIONS-722.json",
+          "source_sha256": "2ffceffef7cc6445f66391a252c598448190642ea60f60a748c6fe5e6a1ec55e",
+          "before_translation_sha256": "6f3a742a5a1c36edb51f64f1496d80623b2162e15048b5ff80f31fb2923ddee6",
+          "after_translation_sha256": "a2f32c4fc97297d29b2f38cf09c3cce518023a44bfe27ca850578bc9cdc260e8",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-879",
+          "unit_id": "OLP-0637",
+          "segment_id": "OLP-0637-S02",
+          "kind": "source-citation-attribution",
+          "action": "வடிவியல் உள்ளுணர்வு படமாக்கலுக்கான சார்புகளை அமைப்பதில் உதவுகிறது என்ற ஹில்பர்ட்டின் கூற்று, பியானோ மற்றும் ஹில்பர்ட்டின் மூலக் கட்டுரைகளுடன் தரப்படுகிறது.",
+          "chosen_treatment": "வடிவியல் உள்ளுணர்வு படமாக்கலுக்கான சார்புகளை அமைப்பதில் உதவுகிறது என்ற ஹில்பர்ட்டின் கூற்று, பியானோ மற்றும் ஹில்பர்ட்டின் மூலக் கட்டுரைகளுடன் தரப்படுகிறது.",
+          "source_issue_or_choice": "Hilbert's opening credits Peano and says geometric intuition makes the functions required for such a mapping clearer to construct. It does not offer a clearer explanation of Peano's particular proof. The short paragraph now cites both original papers.",
+          "rationale": "Hilbert's opening credits Peano and says geometric intuition makes the functions required for such a mapping clearer to construct. It does not offer a clearer explanation of Peano's particular proof. The short paragraph now cites both original papers.",
+          "reader_summary_ta": "வடிவியல் உள்ளுணர்வு படமாக்கலுக்கான சார்புகளை அமைப்பதில் உதவுகிறது என்ற ஹில்பர்ட்டின் கூற்று, பியானோ மற்றும் ஹில்பர்ட்டின் மூலக் கட்டுரைகளுடன் தரப்படுகிறது.",
+          "reader_label_ta": "ஹில்பர்ட்டின் வடிவியல் கட்டமைப்பு",
+          "reader_question_ta": "ஹில்பர்ட் வடிவியல் உள்ளுணர்வைப் பயன்படுத்திய நோக்கமும் இரண்டு மூலக் கட்டுரைகளின் சுட்டிகளும் சரியாக உள்ளனவா?",
+          "precise_review_question": "Hilbert's opening credits Peano and says geometric intuition makes the functions required for such a mapping clearer to construct. It does not offer a clearer explanation of Peano's particular proof. The short paragraph now cites both original papers.",
+          "location_needle": "அமைக்கலாம் என்று கூறினார் \\citep[p.~459]{Hilbert1891}",
+          "alternatives_considered": "Preserve the inherited attribution or correct the exact subject of the attributed passage, retaining the original cited sources.",
+          "source_error_verified": true,
+          "translation_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "primary_evidence": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/hilbert.pdf#page=2",
+          "review_receipt": "sol6-reaudit/PEANO-HILBERT-CONTINUITY-ATTRIBUTION-CORRECTIONS-722.json",
+          "source_sha256": "2ffceffef7cc6445f66391a252c598448190642ea60f60a748c6fe5e6a1ec55e",
+          "before_translation_sha256": "a2f32c4fc97297d29b2f38cf09c3cce518023a44bfe27ca850578bc9cdc260e8",
+          "after_translation_sha256": "8468669ddd92e59d29a63a98944149050e4ee8e93a1b17bba7708cc85d8e2dbe",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\citep",
+            "\\citep"
+          ],
+          "expected_extra_identifiers": [
+            "\\citep{Peano1890}",
+            "\\citep[p.~459]{Hilbert1891}"
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\citep{Peano1890}",
+        "\\citep[p.~459]{Hilbert1891}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\citep",
+        "\\citep"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0638",
       "source_sha256": "6abfeede65f95ac668d6e679053e537b0beb2ffcd566c1cdbdc223b0b767c737",
-      "translation_sha256": "61ec30056b960f11aee4160877e8fae8b6bc7fe6e9f6579e8465139bb9b0a245",
+      "translation_sha256": "56227522c4b95b3cc5a86850c5fc9574a53b665d02a49dcca7b6c83dd6378f54",
       "source_bytes": 3408,
-      "translation_bytes": 7706,
+      "translation_bytes": 11982,
       "source_coverage_complete": true,
       "segments": 4,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$f(a,b)=0.\\dot{1}\\dot{0}$",
+        "$\\tuple{a,b}$"
+      ],
+      "extra_math": [
+        "$0.00101010\\ldots$",
+        "\\begin{align*}a&=0.011111\\ldots=\\nicefrac{1}{2}\\\\b&=0\\end{align*}",
+        "$0.100000\\ldots$"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
-      "environment_parity": true,
+      "identifier_parity": false,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -89,18 +176,155 @@
           "rationale": "The ambiguity between terminating and repeating representations used by the example arises in base two here.",
           "precise_review_question": "Is binary expansion the intended term in the summary of the displayed base-two example?",
           "location_needle": "SOURCE CORRECTION TA-HIS-003"
+        },
+        {
+          "audit_id": "TA-REAUDIT-036",
+          "unit_id": "OLP-0638",
+          "kind": "binary-endpoint-and-expansion-convention",
+          "action": "Fix terminating expansions below 1 and the all-ones expansion for 1; explain that the original output is attained and supply the genuine interior missing value 0.00101010…; distinguish the binary adaptation from historical decimals.",
+          "source_issue_or_choice": "The source puts all closed-interval inputs in a 0.leading representation, but treats 1.000… as an admissible choice and uses the resulting endpoint failure as a missing output. It also leaves the digit convention unspecified.",
+          "chosen_treatment": "Fix terminating expansions below 1 and the all-ones expansion for 1; explain that the original output is attained and supply the genuine interior missing value 0.00101010…; distinguish the binary adaptation from historical decimals.",
+          "alternatives_considered": "Retain the previous text; a weaker note would leave the instructional defect unresolved.",
+          "rationale": "The unique binary expansion of 1/6 forces the disallowed nonterminating representation of 1/2. The reverse injection and Schroeder–Bernstein conclusion remain valid. Gouvea pp.201–202 verifies the historical decimal convention.",
+          "precise_review_question": "Does the current text preserve the source intent with a mathematically coherent limit or expansion convention?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-036",
+          "expected_missing_math": [
+            "$f(a,b)=0.\\dot{1}\\dot{0}$",
+            "$\\tuple{a,b}$"
+          ],
+          "expected_extra_math": [
+            "$0.00101010\\ldots$",
+            "\\begin{align*}a&=0.011111\\ldots=\\nicefrac{1}{2}\\\\b&=0\\end{align*}",
+            "$0.100000\\ldots$"
+          ],
+          "expected_missing_commands": [
+            "\\dot",
+            "\\dot",
+            "\\tuple"
+          ],
+          "expected_extra_commands": [
+            "\\begin",
+            "\\end",
+            "\\footnote",
+            "\\citep",
+            "\\ldots",
+            "\\ldots",
+            "\\ldots",
+            "\\nicefrac"
+          ],
+          "expected_extra_environments": [
+            "\\begin{align*}",
+            "\\end{align*}"
+          ],
+          "expected_extra_identifiers": [
+            "\\citep[pp.~201--202]{Gouvea2011}"
+          ],
+          "review_receipt": "sol6-reaudit/HISTORY-SET-THEORY-REVIEW.md",
+          "human_sources": [
+            {
+              "author": "Fernando Q. Gouvêa",
+              "title": "Was Cantor Surprised?",
+              "url": "https://www.researchgate.net/publication/233614897_Was_Cantor_Surprised",
+              "locus": "Printed pp.201–202, author-uploaded full text",
+              "content_read_utc": "2026-09-30T04:09:12.305340+00:00"
+            }
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-980",
+          "unit_id": "OLP-0638",
+          "segment_id": "OLP-0638-S02",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "இப்போது $f$ ஓர் !!{injection}. பின்னிப் பெற்ற வெளியீட்டு விரிவாக்கம்,",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "6abfeede65f95ac668d6e679053e537b0beb2ffcd566c1cdbdc223b0b767c737",
+          "before_translation_sha256": "fa7f59f888b8571aa519f6cea686059a6457e291af9ac1f94aa4ce4135cddf55",
+          "after_translation_sha256": "56227522c4b95b3cc5a86850c5fc9574a53b665d02a49dcca7b6c83dd6378f54",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
+        },
+        {
+          "audit_id": "TA-REAUDIT-981",
+          "unit_id": "OLP-0638",
+          "segment_id": "OLP-0638-S04",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "ஓர் !!{injection} இருப்பது வெளிப்படை:",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "6abfeede65f95ac668d6e679053e537b0beb2ffcd566c1cdbdc223b0b767c737",
+          "before_translation_sha256": "fa7f59f888b8571aa519f6cea686059a6457e291af9ac1f94aa4ce4135cddf55",
+          "after_translation_sha256": "56227522c4b95b3cc5a86850c5fc9574a53b665d02a49dcca7b6c83dd6378f54",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\citep[pp.~201--202]{Gouvea2011}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [
+        "\\begin{align*}",
+        "\\end{align*}"
+      ],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\dot",
+        "\\dot",
+        "\\tuple"
+      ],
+      "extra_commands": [
+        "\\begin",
+        "\\footnote",
+        "\\citep",
+        "\\end",
+        "\\ldots",
+        "\\ldots",
+        "\\ldots",
+        "\\nicefrac"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -108,7 +332,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

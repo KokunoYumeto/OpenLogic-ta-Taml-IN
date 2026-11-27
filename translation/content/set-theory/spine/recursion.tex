@@ -21,8 +21,8 @@
 \begin{defn}
 	$\tau(x)$ ஒரு சொல் என்க; $f$ ஒரு சார்பு என்க; $\alpha$ ஒரு வரிசையெண்
 	என்க. $\dom{f} = \alpha$, $(\forall \beta \in \alpha)f(\beta) =
-	\tau(\funrestrictionto{f}{\beta})$ ஆகிய இரண்டும் நிறைவேறினால், எனில்
-	மட்டுமே, $f$ ஆனது $\tau$-க்கான ஓர் \emph{$\alpha$-தோராயம்} என்று
+	\tau(\funrestrictionto{f}{\beta})$ ஆகிய இரண்டும் நிறைவேறும்போது, அப்போதும் அப்போது மட்டுமே,
+	$f$ ஆனது $\tau$-க்கான ஓர் \emph{$\alpha$-தோராயம்} என்று
 	கூறுகிறோம்.
 \end{defn}
 
@@ -35,11 +35,13 @@ $\tau$-க்கான ஒரேயொரு $\alpha$-தோராயம் உ�
 என்று காட்டுவோம்.
 
 முதலில் ஒருமையை நிறுவுகிறோம். $g$, $h$ ஆகியவை (முறையே) $\gamma$-,
-$\delta$-தோராயங்கள் என்க. அவற்றின் மாறிகள்மீதான முடிவிலிக்கடந்த
-தொகுத்தறிதல், எந்த $\beta \in \dom{g} \cap \dom{h} = \gamma \cap
-\delta = \min(\gamma, \delta)$ க்கும் $g(\beta) = h(\beta)$ என்று
-காட்டுகிறது. எனவே நமது தோராயங்கள் இருந்தால் அவை ஒருமையானவை; மேலும் எல்லா
-மதிப்புகளிலும் ஒன்றுபடுகின்றன.
+$\delta$-தோராயங்கள் என்க. அவற்றின் பொதுச் சார்பகமான $\dom{g} \cap \dom{h} = \gamma \cap
+\delta = \min(\gamma, \delta)$ மீது முடிவிலிக்கடந்த தொகுத்தறிதலைப்
+பயன்படுத்துவோம். $\beta$ க்கு முந்திய மதிப்புகள் ஒன்றாக இருந்தால்
+$\funrestrictionto{g}{\beta}=\funrestrictionto{h}{\beta}$. ஒரே
+$\tau$ வை அவற்றுக்குப் பயன்படுத்துவதால் $g(\beta)=h(\beta)$.
+எனவே பொதுச் சார்பகத்தில் அவை ஒன்றுபடுகின்றன; ஒரே சார்பகத்திற்கான
+தோராயம் இருந்தால் அது ஒரே ஒன்றுதான்.
 
 இருப்பை நிறுவ, $\delta \leq \alpha$ என்ற வரிசையெண்கள்மீது இப்போது ஓர்
 எளிய முடிவிலிக்கடந்த தொகுத்தறிதலை
@@ -51,10 +53,12 @@ $g$ ஒரு $\gamma$-தோராயம் எனில், $g \cup
 \{\tuple{\gamma, \tau(g)}\}$ ஒரு $\ordsucc{\gamma}$-தோராயம்.
 
 $\gamma$ ஓர் எல்லை வரிசையெண் என்றும், எல்லா $\delta < \gamma$ க்கும்
-$g_\delta$ ஒரு $\delta$-தோராயம் என்றும் கொள்க; $g = \bigcup_{\delta
-\in \gamma} g_\delta$ என்க. நமது பல்வேறு $g_\delta$-களும் எல்லா
-மதிப்புகளிலும் ஒன்றுபடுவதால், இது ஒரு சார்பு. மேலும் $\delta \in
-\gamma$ எனில், $g(\delta) = g_{\ordsucc{\delta}}(\delta) =
+$g_\delta$ என்ற ஒரே $\delta$-தோராயம் உள்ளது என்றும் கொள்க.
+மாற்றீட்டால் இந்தத் தோராயங்களை ஒரு கணமாகத் தொகுக்கலாம்.
+அவற்றின் சேர்ப்பு $g = \bigcup_{\delta \in \gamma} g_\delta$ என்க.
+தோராயங்கள் பொதுச் சார்பகங்களில் ஒன்றுபடுவதால் $g$ ஒரு சார்பு.
+ஒவ்வொரு $\delta\in\gamma$ க்கும் $\ordsucc{\delta}\in\gamma$;
+எனவே $g$ இன் சார்பகம் $\gamma$. மேலும் $\delta \in \gamma$ எனில், $g(\delta) = g_{\ordsucc{\delta}}(\delta) =
 \tau(\funrestrictionto{g_{\ordsucc{\delta}}}{\delta}) =
 \tau(\funrestrictionto{g}{\delta})$.
 
@@ -76,8 +80,9 @@ $\sigma(\alpha) = \tau(\funrestrictionto{\sigma}{\alpha})$ ஆக அமைய�
 \begin{proof}
 ஒவ்வொரு $\alpha$ க்கும், \olref{transrecursionfun} இன்படி
 $\tau$-க்கான ஒரேயொரு $\alpha$-தோராயம் $f_\alpha$ உள்ளது.
-$\sigma(\alpha)$ ஐ $f_{\ordsucc{\alpha}}(\alpha)$ என வரையறுக்க.
-இப்போது:
+வரிசையெண் $\alpha$ க்கு $\sigma(\alpha)$ ஐ
+$f_{\ordsucc{\alpha}}(\alpha)$ என வரையறுக்க. வரிசையெண்ணல்லாத
+உள்ளீடுகளுக்கு $\sigma$ வெற்றுக் கணத்தைத் தரட்டும். இப்போது:
 	\begin{align*}
 		\sigma(\alpha) &= 
 		f_{\ordsucc{\alpha}}(\alpha) \\&= 
@@ -115,14 +120,15 @@ $\dom{\sigma}$ எல்லா வரிசையெண்களையும் 
 \end{thm}
 
 \begin{proof}
-முதலில் $\xi(x)$ என்ற ஒரு சொல்லைப் பின்வருமாறு வரையறுக்கிறோம்:
+முதலில் $\xi(x)$ என்ற ஒரு சொல்லைப் பின்வருமாறு வரையறுக்கிறோம்.
+கடைசி இரு நேர்வுகளும் வரிசையெண்ணைச் சார்பகமாகக் கொண்ட சார்புகளுக்கு உரியவை:
 %t $\xi(x) = A$ if $x$ is not a function whose domain is an ordinal;
 %otherwise let:
 \[
 	\xi(x) = 
 	\begin{cases}
-			A &\text{$x$ ஆனது வரிசையெண்ணைச் சார்பகமாகக் கொண்ட}\\
-			&\hspace{1em}\text{சார்பு அல்ல எனில்; இல்லையெனில்:}\\
+			A &\text{$x$ வெற்றுச் சார்பாக இருந்தால், அல்லது}\\
+			&\hspace{1em}\text{$x$ வரிசையெண் சார்பகம் கொண்ட சார்பாக இல்லாவிட்டால்}\\
 			\tau(x(\alpha)) & \text{$\dom{x} = \ordsucc{\alpha}$ எனில்}\\
 			\theta(\ran{x}) & \text{$\dom{x}$ ஓர் எல்லை வரிசையெண் எனில்}
 	\end{cases}
@@ -130,9 +136,9 @@ $\dom{\sigma}$ எல்லா வரிசையெண்களையும் 
 \olref{transrecursionschema} இன்படி, ஒவ்வொரு வரிசையெண் $\alpha$ க்கும்
 $\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha})$ ஆக அமையும்
 ஒரு சொல் $\sigma(x)$ உள்ளது; மேலும் $\funrestrictionto{\sigma}{\alpha}$
-ஆனது $\alpha$ ஐச் சார்பகமாகக் கொண்ட ஒரு சார்பு. எளிய முடிவிலிக்கடந்த
-தொகுத்தறிதலால் (\olref[ordinals][opps]{simpletransrecursion}), $\sigma$
-தேவையான பண்புகளைக் கொண்டது என்று காட்டுகிறோம்.
+ஆனது $\alpha$ ஐச் சார்பகமாகக் கொண்ட ஒரு சார்பு. எளிய முடிவிலிக்கடந்த தொகுத்தறிதலில்
+(\olref[ordinals][opps]{simpletransrecursion}) பயன்படுத்தப்படும்
+அதே மூன்று நேர்வுகளில், வரையறையை நேரடியாகப் பதிலிடுவோம்.
 
 முதலில், $\sigma(\emptyset) = \xi(\emptyset) = A$.
 

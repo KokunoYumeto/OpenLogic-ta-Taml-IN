@@ -12,6 +12,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import unicodedata
 import zipfile
 from collections import Counter
@@ -20,7 +21,8 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 
 from lxml import etree
-from package_epub import configured_unit_ids
+from package_epub import configured_unit_ids, reference_pdf_vocabulary
+from generation_inputs import verify_package, read as read_generation, sha as input_sha
 
 XHTML = "http://www.w3.org/1999/xhtml"
 MATHML = "http://www.w3.org/1998/Math/MathML"
@@ -77,8 +79,8 @@ def safe_zip_name(name: str) -> bool:
         bool(name)
         and not name.startswith(("/", "\\"))
         and "\\" not in name
-        and not any(part in {"", ".", ".."} for part in candidate.parts)
-        and not (candidate.parts and ":" in candidate.parts[0])
+        and not any(part in {"", ".", ".."} for part in name.split('/'))
+        and ':' not in name
     )
 
 
@@ -122,6 +124,8 @@ def main() -> int:
     parser.add_argument("slug")
     parser.add_argument("--repo", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--state", type=Path, help="Receipt directory; defaults to build/ in this source tree")
+    parser.add_argument('--epub',type=Path,help='Actual working EPUB; defaults to the current package/combination receipt')
+    parser.add_argument('--generation-inputs',type=Path,help='Exact actual pre-conversion-derived generation receipt')
     parser.add_argument(
         "--epubcheck-jar",
         type=Path,
@@ -132,24 +136,31 @@ def main() -> int:
     repo = args.repo.resolve()
     state = (args.state or repo / "build").resolve()
     state.mkdir(parents=True, exist_ok=True)
+    (state/'EPUB-AUDIT-LAUNCH.json').write_text(json.dumps({'started_utc':datetime.now(timezone.utc).isoformat(),'critical':True,'memory_cap':None,'scope':'Audit the actual source-bound working EPUB, current exact vocabulary references and independently rebuilt ZIP; no publication or substantive/native approval'},indent=2)+'\n',encoding='utf-8')
     reader = load_reader(repo, args.slug)
-    epub = repo / "readers" / reader["filename"]
+    package_path=state/('EPUB-PACKAGE-COMPLETE_722.json' if reader['slug']=='complete-722' else f"EPUB-PACKAGE-{reader['slug'].upper().replace('-','_')}-RECEIPT.json")
+    packaged=read_generation(package_path) if package_path.is_file() else {}
+    epub=(args.epub or Path(packaged.get('epub',{}).get('path','')))
+    epub=(epub if epub.is_absolute() else repo/epub).resolve()
+    generation_path=args.generation_inputs or Path(packaged.get('generation_inputs',{}).get('path',''))
+    check(generation_path.is_file(),'Exact actual EPUB generation input receipt missing; historical EPUB cannot inherit current source approval')
+    generation=verify_package(repo,generation_path,reader,epub)
+    generation_sha=input_sha(generation_path)
     check(epub.is_file(), f"EPUB does not exist: {epub}")
     epubcheck_jar = args.epubcheck_jar
     check(epubcheck_jar is not None and epubcheck_jar.is_file(), "Pinned EPUBCheck 5.3.0 JAR is unavailable")
 
-    audit_root = (state / "epub-audit-work" / reader["slug"]).resolve()
     allowed_root = (state / "epub-audit-work").resolve()
+    allowed_root.mkdir(parents=True,exist_ok=True)
+    audit_root=Path(tempfile.mkdtemp(prefix=reader['slug']+'-',dir=allowed_root)).resolve()
     check(audit_root.parent == allowed_root, "Audit extraction path escaped its state root")
-    if audit_root.exists():
-        shutil.rmtree(audit_root)
-    audit_root.mkdir(parents=True)
 
     with zipfile.ZipFile(epub) as archive:
         entries = archive.infolist()
         names = [entry.filename for entry in entries]
         check(len(names) == len(set(names)), "Duplicate ZIP entries")
         check(all(safe_zip_name(name) for name in names), "Unsafe ZIP entry")
+        check(all((audit_root/name).resolve().is_relative_to(audit_root) for name in names),'ZIP extraction destination escaped audit directory')
         check(names and names[0] == "mimetype", "mimetype is not the first ZIP entry")
         check(entries[0].compress_type == zipfile.ZIP_STORED, "mimetype is compressed")
         check(archive.read("mimetype") == b"application/epub+zip", "mimetype payload is incorrect")
@@ -289,13 +300,15 @@ def main() -> int:
     check(actual_ids == expected_ids, "Source crosswalk unit coverage drift")
     check(crosswalk["source_revision"] == SOURCE_REVISION, "Source crosswalk revision drift")
     parity = crosswalk.get("reference_pdf_vocabulary")
+    crosswalk_sha=input_sha(crosswalk_path)
     if not crosswalk["literal_tamil_visible_coverage_pass"]:
         check(reader["slug"] in {"complete-main", "complete-722"} and parity is not None, "Literal Tamil source coverage failed without rendered-PDF parity")
+    if parity is not None:
         check(parity["pass"] and not parity["pdf_tokens_missing_from_epub"], "Rendered-PDF Tamil vocabulary parity failed")
         pdf_relative = PurePosixPath(parity["pdf"]["path"])
         expected_pdf = {
-            "complete-main": "readers/tamil-complete.pdf",
-            "complete-722": "readers/openlogic-ta-Taml-IN-complete-722.pdf",
+            "complete-main": "build/tamil-complete.pdf",
+            "complete-722": "build/openlogic-ta-Taml-IN-current-722.pdf",
         }[reader["slug"]]
         check(pdf_relative.as_posix() == expected_pdf, "Rendered-PDF parity uses an unexpected reader")
         check(safe_zip_name(pdf_relative.as_posix()), "Unsafe reference PDF path")
@@ -321,6 +334,8 @@ def main() -> int:
             body = roots[content_path].find(f"{{{XHTML}}}body")
             check(body is not None, f"EPUB body is missing: {content_path}")
             epub_words.update(rendered_tamil_words(body))
+        renewed=reference_pdf_vocabulary(repo,reader,' '.join(sorted(epub_words)),Path(parity['state_directory']),Path(parity['main_snapshot']),Path(parity['companion_snapshot']) if parity.get('companion_snapshot') else None,Path(parity['combined_receipt']) if parity.get('combined_receipt') else None)
+        check(renewed['verified_build_bindings']==parity['verified_build_bindings'] and renewed['pdf']==parity['pdf'],'Exact current PDF vocabulary reference changed')
         check(not pdf_words - epub_words, f"EPUB lacks {len(pdf_words - epub_words)} rendered-PDF Tamil words")
         check(len(pdf_words) == parity["pdf_distinct_tokens"] and len(epub_words) == parity["epub_distinct_tokens"], "PDF vocabulary receipt drift")
     else:
@@ -339,15 +354,13 @@ def main() -> int:
     page_image_pattern = re.compile(r"(?:^|[-_])(?:page|sheet)[-_]?\d+", re.IGNORECASE)
     check(not any(page_image_pattern.search(path.stem) for path in manifest if path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}), "EPUB appears to contain rasterized pages")
 
-    replay = audit_root.parent / f"{reader['slug']}-replay.epub"
-    if replay.exists():
-        replay.unlink()
+    replay = audit_root.with_name(audit_root.name+'-replay.epub')
     rebuild_zip(audit_root, replay)
     check(replay.read_bytes() == epub.read_bytes(), "EPUB is not reproducible from its unpacked payload")
 
     epubcheck_json = state / f"EPUBCHECK-{reader['slug'].upper().replace('-', '_')}.json"
     process = subprocess.run(
-        ["java", "-Xmx768m", "-jar", str(epubcheck_jar), str(epub), "--json", str(epubcheck_json)],
+        ["java", "-jar", str(epubcheck_jar), str(epub), "--json", str(epubcheck_json)],
         stdin=subprocess.DEVNULL,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
@@ -363,9 +376,16 @@ def main() -> int:
     check(messages == [], f"EPUBCheck reported {len(messages)} message(s)")
     checker_version = epubcheck.get("checker", {}).get("checkerVersion")
     check(checker_version == "5.3.0", f"Unexpected EPUBCheck version: {checker_version}")
+    verify_package(repo,generation_path,reader,epub)
+    check(input_sha(generation_path)==generation_sha and input_sha(crosswalk_path)==crosswalk_sha,'Generation or source crosswalk changed during audit')
 
     receipt = {
         "schema": "openlogic-tamil-epub-audit/1",
+        "generation_inputs_sha256":generation_sha,
+        "generation_inputs":{"path":str(generation_path),"sha256":generation_sha},
+        "source_crosswalk_sha256":crosswalk_sha,
+        "audit_work":str(audit_root),
+        "release_ready":False,
         "audited_utc": datetime.now(timezone.utc).isoformat(),
         "status": "pass",
         "reader": reader,
@@ -411,7 +431,7 @@ def main() -> int:
     }
     receipt_path = state / f"EPUB-AUDIT-{reader['slug'].upper().replace('-', '_')}.json"
     receipt_path.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(receipt, ensure_ascii=False, indent=2))
+    print(json.dumps({k:receipt[k] for k in ['status','epub','generation_inputs','source_coverage']},ensure_ascii=False))
     return 0
 
 

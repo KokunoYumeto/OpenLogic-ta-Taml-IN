@@ -4,13 +4,14 @@
     {
       "unit_id": "OLP-0708",
       "source_sha256": "3b754ac3aadeb92362d6eeb398cfa914e2a757e079d5305f3994f938e0ff6933",
-      "translation_sha256": "e7d819fc86f53ea95a692d5c5eca5f403d8739c448316a4f74ac8dca3d81602f",
+      "translation_sha256": "ac7e480d6ec149b7bf8b14b5e105d03fd4a13b086699fe15c2f88942999297ec",
       "source_bytes": 2427,
-      "translation_bytes": 3293,
+      "translation_bytes": 3705,
       "source_coverage_complete": true,
       "segments": 2,
       "math_multiset_parity": false,
       "missing_math": [
+        "$\\lfalse,\\Gamma\\Sequent\\Delta$",
         "$\\Gamma\\fCenter!A,!B$",
         "$!A(t),\\lforall[x][!A(x)]\\Gamma\\fCenter\\Delta$"
       ],
@@ -18,7 +19,8 @@
         "$\\Gamma\\fCenter!A$",
         "$\\Gamma\\fCenter!B$",
         "$\\Gamma\\fCenter!A\\lor!B$",
-        "$!A(t),\\lforall[x][!A(x)],\\Gamma\\fCenter\\Delta$"
+        "$!A(t),\\lforall[x][!A(x)],\\Gamma\\fCenter\\Delta$",
+        "$\\lfalse\\Sequent\\$"
       ],
       "token_key_parity": true,
       "identifier_parity": false,
@@ -86,12 +88,71 @@
           "rationale": "The adjacent G1i table supplies both single-succedent disjunction alternatives, whereas mG3i explicitly allows a multi-conclusion right-disjunction premise. G3i's own Delta restriction rules out the frozen two-formula premise. The universal premise requires a comma as in the adjacent G3c rule and its own conclusion. The classical G3c and intuitionistic G3i tables need distinct reference labels. The adjacent G1i caption states both deletions needed for G1m; no unsupported G3m claim is introduced.",
           "precise_review_question": "Do both right-disjunction branches have exactly one succedent formula, does the G1m sentence agree with the adjacent G1i definition, and are all other G3i proof judgments and side conditions preserved?",
           "location_needle": "\\ollabel{tab:G3i}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-124",
+          "unit_id": "OLP-0708",
+          "segment_id": "OLP-0708-S01",
+          "kind": "table-core-language-and-retained-formal-repairs",
+          "action": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "source_issue_or_choice": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "chosen_treatment": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-124",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "அட்டவணையின் விரிக்கப்பட்ட மொழியும் சமத்துவ விதியின்மையும் குறிக்கப்பட்டன; செல்லுபடியான முந்தைய விதி மற்றும் சிட்டைத் திருத்தங்கள் தக்கவைக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-770",
+          "unit_id": "OLP-0708",
+          "segment_id": "OLP-0708-S02",
+          "kind": "source-mathematical-proof",
+          "action": "குறைந்தபட்ச முறைமைக்கான ஒப்பீடு இட அபத்த அடிக்கோளைத் துல்லியமாகக் குறிப்பிடுகிறது.",
+          "chosen_treatment": "குறைந்தபட்ச முறைமைக்கான ஒப்பீடு இட அபத்த அடிக்கோளைத் துல்லியமாகக் குறிப்பிடுகிறது.",
+          "source_issue_or_choice": "Use the G1i table's actual context-free falsity axiom in the G1m comparison, as in the corrected G1i caption. Keep the contextual falsity axiom of G3i intact.",
+          "rationale": "Use the G1i table's actual context-free falsity axiom in the G1m comparison, as in the corrected G1i caption. Keep the contextual falsity axiom of G3i intact.",
+          "reader_summary_ta": "குறைந்தபட்ச முறைமைக்கான ஒப்பீடு இட அபத்த அடிக்கோளைத் துல்லியமாகக் குறிப்பிடுகிறது.",
+          "reader_label_ta": "குறைந்தபட்ச முறைமையின் அபத்த அடிக்கோள்",
+          "reader_question_ta": "ஒப்பீட்டில் நீக்கப்படும் அபத்த அடிக்கோள் G1i அட்டவணையுடன் பொருந்துகிறதா?",
+          "precise_review_question": "Use the G1i table's actual context-free falsity axiom in the G1m comparison, as in the corrected G1i caption. Keep the contextual falsity axiom of G3i intact.",
+          "location_needle": "$\\lfalse \\Sequent \\ $ என்ற அடிக்கோளும்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/G3I-MINIMAL-LOGIC-CAPTION-CORRECTION-722.json",
+          "source_sha256": "3b754ac3aadeb92362d6eeb398cfa914e2a757e079d5305f3994f938e0ff6933",
+          "before_translation_sha256": "97f0f8b2790097a470a9644a00d6ce8393f885b66f942187ad7c1aaaa7168cbe",
+          "after_translation_sha256": "ac7e480d6ec149b7bf8b14b5e105d03fd4a13b086699fe15c2f88942999297ec",
+          "expected_missing_math": [
+            "$\\lfalse,\\Gamma\\Sequent\\Delta$"
+          ],
+          "expected_extra_math": [
+            "$\\lfalse\\Sequent\\$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [
+            "\\Gamma",
+            "\\Delta"
+          ],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [
@@ -102,10 +163,11 @@
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
-      "missing_commands": [],
+      "missing_commands": [
+        "\\Delta"
+      ],
       "extra_commands": [
         "\\begin",
-        "\\Gamma",
         "\\Gamma",
         "\\Axiom",
         "\\fCenter",
@@ -127,7 +189,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

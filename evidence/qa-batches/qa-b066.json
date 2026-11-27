@@ -4,14 +4,18 @@
     {
       "unit_id": "OLP-0152",
       "source_sha256": "8a31bcb40fff1de629e4bb540c781a6b49d32c412cb87cb2bc5a29efd32461e3",
-      "translation_sha256": "bd2bb07454783d5b49d29da003f948ca39c1ef1775b3b96eb54c26418689b6ea",
+      "translation_sha256": "2ebb8840c62cd674cf07fe17330fa09bb3017862d9ad30a8d09e7cf8d268f25a",
       "source_bytes": 8909,
-      "translation_bytes": 17351,
+      "translation_bytes": 17420,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\lnot!A\\lor!B)$"
+      ],
+      "extra_math": [
+        "$(\\lnot!A\\lor!B)$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -38,11 +42,39 @@
         "syn"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-134",
+          "unit_id": "OLP-0152",
+          "kind": "first-order-abbreviation-and-runtime-wording",
+          "action": "Restore the defined implication's opening parenthesis; align term/formula/arithmetic/successor vocabulary and identity condition; remove duplicate literal articles and stray plural s; state abbreviation meaning in both truth/falsity branches.",
+          "reader_summary_ta": "உட்கிடைச் சுருக்கத்தின் அடைப்புக்குறி மீட்கப்பட்டது; சொல், வாய்பாடு, எண்கணிதம், தொடரி சொல்லாட்சியும் இரு சுருக்கக் கிளைகளும் சீராக்கப்பட்டன; இரட்டைக் கட்டுரைக் குறிகளும் கூடுதல் s உம் நீக்கப்பட்டன.",
+          "normalized_math_replacements": [
+            {
+              "from": "$\\lnot!A\\lor!B)$",
+              "to": "$(\\lnot!A\\lor!B)$",
+              "count": 1
+            }
+          ],
+          "segment_id": "OLP-0152-S01",
+          "source_issue_or_choice": "Restore the defined implication's opening parenthesis; align term/formula/arithmetic/successor vocabulary and identity condition; remove duplicate literal articles and stray plural s; state abbreviation meaning in both truth/falsity branches.",
+          "chosen_treatment": "Restore the defined implication's opening parenthesis; align term/formula/arithmetic/successor vocabulary and identity condition; remove duplicate literal articles and stray plural s; state abbreviation meaning in both truth/falsity branches.",
+          "alternatives_considered": "Retain the specifically verified error, overstate unprovided proof cases or inherit historical approval.",
+          "rationale": "Complete frozen/current comparison and the actual definitions justify the bounded treatment; exact details and limitations are in the linked review receipt.",
+          "precise_review_question": "Do the corrected current prose and exact displayed judgments agree with the recorded argument and preserve every declared invariant?",
+          "location_needle": "TA-REAUDIT-134",
+          "review_receipt": "sol6-reaudit/EARLIER-SYNTAX-REVIEW.md",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],

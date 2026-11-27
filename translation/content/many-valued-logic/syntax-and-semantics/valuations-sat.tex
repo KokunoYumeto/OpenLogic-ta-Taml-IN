@@ -12,11 +12,10 @@
 \olsection{\usetoken{P}{valuation} மற்றும் நிறைவுறுத்தல்}
 
 \begin{defn}[!!^{valuation}s]
-$V$ என்பது மெய்மதிப்புகளின் ஒரு கணம் என்க. $\Lang{L}$ இலிருந்து~$V$
-க்குச் செல்லும் ஓர் \emph{!!{valuation}} என்பது மொழியின்
-!!{propositional variable}s ஒவ்வொன்றுக்கும்~$V$ இன் !!a{element} ஐ
-ஒதுக்கும் சார்பு~$\pAssign{v}$; அதாவது, $\pAssign{v} \colon
-\PVar \to V$.
+$V$ என்பது மெய்மதிப்புகளின் ஒரு கணம் என்க. $\Lang{L}$ மொழிக்கான
+ஓர் \emph{!!{valuation}} என்பது அதன் !!{propositional variable}s
+ஒவ்வொன்றுக்கும்~$V$ இன் !!a{element} ஒன்றை ஒதுக்கும்
+சார்பு~$\pAssign{v}$; அதாவது, $\pAssign{v} \colon \PVar \to V$.
 \end{defn}
 
 \begin{defn}\ollabel{defn:pValue}
@@ -28,7 +27,7 @@ $V$ என்பது மெய்மதிப்புகளின் ஒர�
     \item $\pValue{v}(\Obj p_n) = \pAssign{v}(\Obj p_n)$;
     \item $\star$ என்பது $0$-இட இணைப்பி எனில்,
     $\pValue{v}(\star)  = \tf{\star}[\Log L]$;
-    \item $\star$ என்பது $n$-இட இணைப்பி எனில்,
+    \item $\star$ என்பது $n>0$ இடங்களைக் கொண்ட இணைப்பி எனில்,
     \[
       \pValue{v}(\star(!A_1, \dots, !A_n)) = \tf{\star}[\Log L]
       (\pValue{v}(!A_1), \dots, \pValue{v}(!A_n)).

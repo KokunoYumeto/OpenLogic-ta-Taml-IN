@@ -17,6 +17,13 @@
 சுவையானவை; மேலும் அவை ஒவ்வொன்றும் நிறைவுத் தேற்றத்தின் நிறுவலில் ஒரு பங்கு
 வகிக்கும்.
 
+$\Gamma\cup\{!B\}$ முரணுடையது எனில், அதன் வாய்பாடுகளைக் கொண்ட
+ஒரு முடிவுறு முன்தொடரும் வெற்றுப் பின்தொடரும் உள்ள தொடரணி
+வருவிக்கத்தக்கது. முன்தொடரில் உள்ள $!B$ நிகழ்வுகளை இடமாற்றி இடது முனையில் வைத்து ஒன்றாகச் சுருக்கலாம்.
+$!B$ இடம்பெறாவிட்டால் இடத் தளர்த்தலால் சேர்க்கலாம். எனவே
+$!B,\Gamma_1\Sequent$ என்பது வருவிக்கத்தக்கது. இங்கு $\Gamma_1$
+என்பது $\Gamma$ இல் உள்ள வாய்பாடுகளின் முடிவுறு தொடர்.
+
 % SEGMENT OLP-0078-S02
 \begin{prop}\ollabel{prop:provability-contr}
   $\Gamma \Proves !A$ என்றும், $\Gamma \cup \{!A\}$ முரணுடையது என்றும்
@@ -27,7 +34,7 @@
 $\Log{LK}$ ஆனது $\Gamma_0 \Sequent !A$, $!A, \Gamma_1 \Sequent \quad$
 ஆகியவற்றை !!{derive}s எனுமாறு முடிவுறு $\Gamma_0$, $\Gamma_1 \subseteq
 \Gamma$ உள்ளன. $\Gamma_0 \Sequent !A$ இன் $\Log{LK}$-!!{derivation}[acc]
-~$\pi_0$ என்றும், $\Gamma_1, !A \Sequent \quad$ இன்
+~$\pi_0$ என்றும், $!A, \Gamma_1 \Sequent \quad$ இன்
 $\Log{LK}$-!!{derivation}[acc]~$\pi_1$ என்றும் கொள்க. அப்போது பின்வருமாறு
 !!{derive} இயலும்:
 \begin{prooftree}
@@ -53,23 +60,25 @@ $\Gamma \Proves !A$ என்பது, அப்போதும் அப்ப
 \end{prop}
 
 \begin{proof}
-முதலில் $\Gamma \Proves !A$ என்க; அதாவது, $\Gamma \Sequent !A$ இன்
+முதலில் $\Gamma \Proves !A$ என்க. $\Gamma$ இல் உள்ள வாய்பாடுகளின்
+முடிவுறு தொடர் $\Gamma_0$ க்கு $\Gamma_0 \Sequent !A$ இன்
 !!a{derivation}~$\pi_0$ உள்ளது. ஒரு $\LeftR{\lnot}$ விதியைச் சேர்ப்பதன்
-மூலம்~$\lnot !A, \Gamma \Sequent \quad$ இன் !!a{derivation} ஒன்றைப்
+மூலம்~$\lnot !A, \Gamma_0 \Sequent \quad$ இன் !!a{derivation} ஒன்றைப்
 பெறுகிறோம்; அதாவது, $\Gamma \cup \{\lnot !A\}$ முரணுடையது.
 
-$\Gamma \cup \{\lnot !A\}$ முரணுடையது எனில், $\lnot !A, \Gamma
-\Sequent \quad$ இன் !!a{derivation}~$\pi_1$ உள்ளது. பின்வருவது $\Gamma
-\Sequent !A$ இன் !!a{derivation}:
+$\Gamma\cup\{\lnot !A\}$ முரணுடையது எனில், முன்தொடரை மேலுள்ளபடி
+அமைத்தால் $\lnot !A,\Gamma_1\Sequent\quad$ இன்
+!!a{derivation}~$\pi_1$ கிடைக்கிறது. பின்வரும் !!a{derivation}
+$\Gamma_1\Sequent !A$ ஐ நிறுவுகிறது.
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_1 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_1 \fCenter !A$
 \end{prooftree}
 \end{proof}
 
@@ -88,7 +97,7 @@ $\Gamma \Proves \lnot !A$ என்பது, அப்போதும் அப
 \begin{proof}
   $\Gamma \Proves !A$ என்றும் $\lnot !A \in \Gamma$ என்றும் கொள்க.
   $\Gamma_0 \Sequent !A$ என்ற தொடரணியின் !!a{derivation}~$\pi$ ஒன்று
-  உள்ளது. $\lnot !A, \Gamma_0 \Sequent \quad$ தொடரணியும்
+  உள்ளது. $\Gamma_0, \lnot !A \Sequent \quad$ தொடரணியும்
   !!{derivable}:
   \begin{prooftree}
     \AxiomC{}

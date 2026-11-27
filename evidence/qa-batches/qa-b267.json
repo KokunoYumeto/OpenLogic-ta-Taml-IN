@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0589",
       "source_sha256": "3c24595966608c406bd3b8f2eec62edc0476017588fee15ec14ba64798b208ec",
-      "translation_sha256": "5a90e782ea947c8fc322ea285255c50941c1909e711cb44c5b92b276616b9fcc",
+      "translation_sha256": "31443526c6fb6320989c6708ef7e0d41bede01c2b9a7eacbbff4ea41236ad07e",
       "source_bytes": 4360,
-      "translation_bytes": 7838,
+      "translation_bytes": 8715,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": false,
@@ -18,10 +18,15 @@
       "extra_math": [
         "$f\\mapsto\\tuple{f_{\\cardfont{b}},f_\\cardfont{c}}$",
         "$\\funfromto{\\cardfont{c}}{(\\funfromto{\\cardfont{b}}{\\cardfont{a}})}\\to\\funfromto{\\cardfont{b}\\times\\cardfont{c}}{\\cardfont{a}}$",
+        "$2\\leq\\cardfont{a}\\leq\\cardfont{b}$",
+        "$\\cardfont{b}$",
+        "$\\cardfont{a}$",
+        "$\\cardfont{a}$",
+        "$\\cardfont{b}\\leq\\cardfont{a}\\cardtimes\\cardfont{b}\\leq\\cardfont{b}\\cardtimes\\cardfont{b}=\\cardfont{b}$",
         "$0<n\\in\\omega$"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -110,21 +115,102 @@
           "rationale": "A product of n copies of an infinite cardinal is the same cardinal only for positive finite n; the empty product has cardinal one.",
           "precise_review_question": "Is the proposition now restricted to positive n while preserving the conventional zero power?",
           "location_needle": "SOURCE CORRECTION TA-STH-035"
+        },
+        {
+          "audit_id": "TA-REAUDIT-004",
+          "unit_id": "OLP-0589",
+          "kind": "editorial-finite-base-exponent-reduction-proof",
+          "action": "Included the finite-base case in the last product simplification.",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\cardfont{a}$",
+            "$\\cardfont{a}$",
+            "$2\\leq\\cardfont{a}\\leq\\cardfont{b}$",
+            "$\\cardfont{b}\\leq\\cardfont{a}\\cardtimes\\cardfont{b}\\leq\\cardfont{b}\\cardtimes\\cardfont{b}=\\cardfont{b}$",
+            "$\\cardfont{b}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\cardfont",
+            "\\leq",
+            "\\leq",
+            "\\leq",
+            "\\leq",
+            "\\cardtimes",
+            "\\cardtimes"
+          ],
+          "source_issue_or_choice": "The exponent-reduction proposition allows a finite base >=2, while the cited product maximum theorem is stated for two infinite factors.",
+          "chosen_treatment": "முடிவுறு அடியின் நிலையிலும் பெருக்கற்பலன் முடிவுறாத அடுக்குக்குறியின் கண அளவெண்ணுக்குச் சமம் என்பதை வெளிப்படையாக நிறுவுகிறது.",
+          "alternatives_considered": "Retain the implicit source step; make the stated domains and proof mechanism explicit without changing the true theorem.",
+          "rationale": "For infinite b and 2<=a<=b, b<=a*b<=b*b=b, so a*b=b also for finite a.",
+          "precise_review_question": "Does the last proof step cover all permitted bases?",
+          "location_needle": "EDITORIAL PROOF COMPLETION TA-REAUDIT-004"
+        },
+        {
+          "audit_id": "TA-REAUDIT-005",
+          "unit_id": "OLP-0589",
+          "kind": "editorial-strict-cantor-inequality-citation",
+          "action": "Cited the strict-inequality corollary directly.",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "source_issue_or_choice": "The source cites the powerset-size identity for the strict Cantor inequality; the preceding corollary explicitly states that inequality.",
+          "chosen_treatment": "கண்டிப்பான சமனின்மையைக் கூறும் முன்னைய துணைமுடிவு நேரடியாக மேற்கோள் காட்டப்படுகிறது.",
+          "alternatives_considered": "Retain the implicit source step; make the stated domains and proof mechanism explicit without changing the true theorem.",
+          "rationale": "Cantorcor already combines Cantor with the powerset-size identity. The true inequality is unchanged.",
+          "precise_review_question": "Does the locator point directly to the strict inequality used?",
+          "location_needle": "EDITORIAL CITATION TA-REAUDIT-005",
+          "identifier_replacements": [
+            {
+              "from": "\\olref[card-arithmetic][opps]{lem:SizePowerset2Exp}",
+              "to": "\\olref[card-arithmetic][opps]{cantorcor}",
+              "count": 1
+            }
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
-      "missing_commands": [
-        "\\cardtimes"
-      ],
+      "missing_commands": [],
       "extra_commands": [
-        "\\tuple"
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardfont",
+        "\\cardtimes",
+        "\\tuple",
+        "\\leq",
+        "\\leq",
+        "\\leq",
+        "\\leq"
       ],
       "command_parity_or_audited_correction": true
     }
@@ -133,7 +219,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

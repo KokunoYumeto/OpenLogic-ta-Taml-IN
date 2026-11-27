@@ -15,7 +15,9 @@
 \end{lem}
 
 \begin{proof}
-$\Zero$ என்பது $\lambd[x][\lambd[y][y]]$ மட்டுமே.
+% SOURCE CORRECTION TA-REAUDIT-171: the unary zero function first discards its numerical argument.
+$\Zero$ என்பது உள்ளீட்டை விட்டுவிட்டு சர்ச் எண்ணுரு பூச்சியத்தைத் திருப்பித்தரும்
+$\lambd[u][\lambd[x][\lambd[y][y]]]$ ஆகும்.
 
 அடுத்தெண் சார்பு~$\Succ$ ஆனது
 $\fn{Succ}(u) = \lambd[x][\lambd[y][x(uxy)]]$ ஆல் வரையறுக்கப்படுகிறது.

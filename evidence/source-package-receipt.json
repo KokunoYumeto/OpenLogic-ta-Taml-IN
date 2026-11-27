@@ -1,13 +1,15 @@
 {
-  "schema": "openlogic-tamil-complete-source-package-receipt/1",
-  "built_utc": "2026-09-28T14:41:15.230202+00:00",
+  "schema": "openlogic-tamil-complete-source-package-receipt/2",
+  "built_utc": "2026-11-14T03:42:00.425352+00:00",
   "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
-  "path": "release/openlogic-ta-Taml-IN-complete-source.zip",
-  "bytes": 18666340,
-  "sha256": "882cd9f2d4ab3e44c18b21fb80157fe27de8f3b0613bf473282bfc0359709867",
-  "file_count": 1560,
+  "path": "release/working/openlogic-ta-Taml-IN-complete-source.zip",
+  "bytes": 26816047,
+  "sha256": "20ef7f633e60ad5da90bb63a0bcc5b90518e9f41ea391dde3924191da2795a53",
+  "file_count": 1963,
   "editable_masters_present": true,
   "zip_readback_pass": true,
   "entry_sha256_pass": true,
-  "source_target_units_verified": 722
+  "source_target_units_verified": 722,
+  "release_ready": false,
+  "limitations": "Current editable source package and entry hashes verified. Historical reader/EPUB evidence is not current edition approval; current compiled-reader, visual, quotation, semantic and publication gates remain separate."
 }

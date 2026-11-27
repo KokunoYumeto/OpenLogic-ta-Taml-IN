@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0470",
       "source_sha256": "94307f3948f0d7279630b64423a6095dd687e47e84368fde684e0e2203d256a1",
-      "translation_sha256": "6980b4a3b5c4e103216367c0f399c72cb8ec5d479189c73346f212776096363e",
+      "translation_sha256": "d7d9b47754a89907c96b52359e629fcddc9a4dbef2ce093397c6a2427b8fa11c",
       "source_bytes": 556,
-      "translation_bytes": 959,
+      "translation_bytes": 857,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -14,7 +14,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -24,47 +24,171 @@
         "open"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-549",
+          "unit_id": "OLP-0470",
+          "segment_id": "OLP-0470-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olchapter{nml}{seq}{வாய்ப்புநிலைத் தொடரணிக் கணியம்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "94307f3948f0d7279630b64423a6095dd687e47e84368fde684e0e2203d256a1",
+          "before_translation_sha256": "6980b4a3b5c4e103216367c0f399c72cb8ec5d479189c73346f212776096363e",
+          "after_translation_sha256": "d7d9b47754a89907c96b52359e629fcddc9a4dbef2ce093397c6a2427b8fa11c",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0471",
       "source_sha256": "c647612a3cbf98569d9533d15a111b2df1457e6c19a63a8e77f1a2f75c895897",
-      "translation_sha256": "c171576e4ae15efe4cf566cfbc3ce3af310c312e07e28d2b9058cfadb9bb199c",
+      "translation_sha256": "f89809688af899f8e3d79c32a204dad0c6281f10f44b6c55929e3bfd141a675b",
       "source_bytes": 1505,
-      "translation_bytes": 2599,
+      "translation_bytes": 3013,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\Log{LK}$"
+      ],
+      "extra_math": [
+        "$\\Log{S5}$",
+        "$\\Log{S5}$"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "Andrzej",
+        "Bulletin",
+        "DOI",
+        "Indrzejczak",
+        "Logic",
+        "Section",
         "include",
         "logic",
+        "mru",
         "open",
-        "section"
+        "section",
+        "the"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-228",
+          "unit_id": "OLP-0471",
+          "segment_id": "OLP-0471-S01",
+          "kind": "scope-of-cut-free-s5-incompleteness",
+          "action": "Keep the semantic observation and hypersequent treatment. Tie the cut-free limitation to the displayed rules and cite the distinct ordinary-sequent calculus with modal-normal-form rewriting.",
+          "source_issue_or_choice": "The frozen introduction extends an incompleteness result for these rules to an outdated claim about the availability of an LK-style cut-free S5 calculus.",
+          "chosen_treatment": "Keep the semantic observation and hypersequent treatment. Tie the cut-free limitation to the displayed rules and cite the distinct ordinary-sequent calculus with modal-normal-form rewriting.",
+          "alternatives_considered": "Keep the inherited wording and proof labels. The repair preserves all worked examples and exercises with explicit scope.",
+          "rationale": "S5 validity on equivalence frames reduces to their individual universal components. The chapter supplies an atomic counterexample for its own rules. Indrzejczak 2016 uses distinct rewrite rules.",
+          "reader_summary_ta": "வெட்டற்ற நிறைவின்மை இவ்வதிகாரத்தின் விதிகளுக்குரியது.",
+          "reader_label_ta": "வெட்டற்ற நிறைவின்மையின் வரம்பு",
+          "reader_question_ta": "கூற்று இவ்வதிகாரத்தில் தரப்பட்ட கணியத்தை மட்டும் குறிக்கிறதா?",
+          "precise_review_question": "கூற்று இவ்வதிகாரத்தில் தரப்பட்ட கணியத்தை மட்டும் குறிக்கிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-228",
+          "expected_missing_math": [
+            "$\\Log{LK}$"
+          ],
+          "expected_extra_math": [
+            "$\\Log{S5}$",
+            "$\\Log{S5}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Log",
+            "\\olref",
+            "\\emph",
+            "\\href"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\olref[mru]{tab:logics-rules}",
+            "\\href{https://doi.org/10.18778/0138-0680.45.2.05}"
+          ],
+          "review_receipt": "sol6-reaudit/MODAL-SEQUENT-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "c647612a3cbf98569d9533d15a111b2df1457e6c19a63a8e77f1a2f75c895897",
+          "before_translation_sha256": "c171576e4ae15efe4cf566cfbc3ce3af310c312e07e28d2b9058cfadb9bb199c",
+          "after_translation_sha256": "f89809688af899f8e3d79c32a204dad0c6281f10f44b6c55929e3bfd141a675b"
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[mru]{tab:logics-rules}",
+        "\\href{https://doi.org/10.18778/0138-0680.45.2.05}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Log",
+        "\\olref",
+        "\\emph",
+        "\\href"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -72,7 +196,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

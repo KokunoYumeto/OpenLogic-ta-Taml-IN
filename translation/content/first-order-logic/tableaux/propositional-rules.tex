@@ -79,6 +79,31 @@
 \end{defish}
 
 % SEGMENT OLP-0100-S05
+\iftag{prvIff}{%
+\subsection{$\liff$ க்கான விதிகள்}
+
+\begin{defish}
+\AxiomC{\sFmla{\True}{!A \liff !B}}
+\RightLabel{\TRule{\True}{\liff}}
+\UnaryInfC{$\begin{array}{c|c}
+\sFmla{\True}{!A} & \sFmla{\False}{!A}\\
+\sFmla{\True}{!B} & \sFmla{\False}{!B}
+\end{array}$}
+\DisplayProof
+\hfill
+\AxiomC{\sFmla{\False}{!A \liff !B}}
+\RightLabel{\TRule{\False}{\liff}}
+\UnaryInfC{$\begin{array}{c|c}
+\sFmla{\True}{!A} & \sFmla{\False}{!A}\\
+\sFmla{\False}{!B} & \sFmla{\True}{!B}
+\end{array}$}
+\DisplayProof
+\end{defish}
+
+ஒவ்வொரு நிரலும் ஒரு புதிய கிளையைக் குறிக்கிறது. ஒரே நிரலிலுள்ள
+இரு குறியிட்ட வாய்பாடுகளையும் அதே கிளையில் சேர்க்கிறோம்.
+}{}
+
 \subsection{வெட்டு விதி}
 
 \begin{defish}
@@ -90,11 +115,11 @@
 
 % SEGMENT OLP-0100-S06
 \Cut{} விதி முந்தைய !!a{signed formula}விற்கு ``பயன்படுத்தப்படுவது'' அல்ல;
-மாறாக, !!a{tableau}விலுள்ள ஒவ்வொரு கிளையையும் இரண்டாகப் பிரிக்க அது
+மாறாக, !!a{tableau}[locrel] தேர்ந்தெடுத்த கிளையை இரண்டாகப் பிரிக்க அது
 அனுமதிக்கிறது: ஒரு கிளையில் $\sFmla{\True}{!A}$ உம், மற்றதில்
 $\sFmla{\False}{!A}$ உம் இருக்கும். இந்த விதி இன்றியமையாததல்ல---மூடிய
 !!a{tableau} உடைய எந்த !!{signed formula}s கணத்திற்கும் \Cut{} ஐப்
-பயன்படுத்தாத ஒன்றும் உண்டு---ஆனால் !!{tableau}s ஐ
+பயன்படுத்தாத ஒன்றும் உண்டு---ஆனால் !!{tableau}s[acc]
 வசதியாக இணைக்க இது உதவுகிறது.
 
 \end{document}

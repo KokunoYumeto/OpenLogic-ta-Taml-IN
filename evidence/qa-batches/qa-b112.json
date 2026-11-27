@@ -4,14 +4,20 @@
     {
       "unit_id": "OLP-0212",
       "source_sha256": "a9cd5dc0f4ae4fa06879d81b829b0ae4b57473bc00b801ba6532a98dbdb1dc4a",
-      "translation_sha256": "65e7902a6c0f193830188fe4fb9cce8571be97f7777c304b8918eddcd234cf95",
+      "translation_sha256": "8ffa3cf20900cbc535670f60de11e71c57ffa6b55aab70a9201e2e2cbed7007a",
       "source_bytes": 3445,
-      "translation_bytes": 7540,
+      "translation_bytes": 7476,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$h(x_0,\\dots,x_{k-1})=f(y_0,\\dots,y_{k-1})$",
+        "$\\Proj{k}{i}$"
+      ],
+      "extra_math": [
+        "$h(x_0,\\dots,x_{n-1})=f(y_0,\\dots,y_{k-1})$",
+        "$0\\lei<n$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -24,14 +30,68 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-605",
+          "unit_id": "OLP-0212",
+          "segment_id": "OLP-0212-S01",
+          "kind": "composition-input-arity",
+          "action": "சேர்ப்பால் கிடைக்கும் சார்பின் இடஎண் உள்சார்புகளின் இடஎண்ணுக்குச் சமம்.",
+          "chosen_treatment": "சேர்ப்பால் கிடைக்கும் சார்பின் இடஎண் உள்சார்புகளின் இடஎண்ணுக்குச் சமம்.",
+          "source_issue_or_choice": "Both language versions end the input tuple for h with k-1 in the evaluation prose. The inner functions and h have n inputs, and the outer f has k. The projection definition also switches arity index without explanation. Make the generic statement use n and specify the allowed projection indices. All examples were checked.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Both language versions end the input tuple for h with k-1 in the evaluation prose. The inner functions and h have n inputs, and the outer f has k. The projection definition also switches arity index without explanation. Make the generic statement use n and specify the allowed projection indices. All examples were checked.",
+          "reader_summary_ta": "சேர்ப்பால் கிடைக்கும் சார்பின் இடஎண் உள்சார்புகளின் இடஎண்ணுக்குச் சமம்.",
+          "reader_label_ta": "சார்புச் சேர்ப்பின் இடஎண்",
+          "reader_question_ta": "சேர்ப்பால் கிடைக்கும் சார்பின் உள்ளீடுகள் எத்தனை?",
+          "precise_review_question": "சேர்ப்பால் கிடைக்கும் சார்பின் உள்ளீடுகள் எத்தனை?",
+          "location_needle": "உள்ளீடாக அளித்து $h(x_0, \\dots, x_{n-1})",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-RECURSION-REVIEW.json",
+          "source_sha256": "a9cd5dc0f4ae4fa06879d81b829b0ae4b57473bc00b801ba6532a98dbdb1dc4a",
+          "before_translation_sha256": "65e7902a6c0f193830188fe4fb9cce8571be97f7777c304b8918eddcd234cf95",
+          "after_translation_sha256": "8ffa3cf20900cbc535670f60de11e71c57ffa6b55aab70a9201e2e2cbed7007a",
+          "expected_missing_math": [
+            "$h(x_0,\\dots,x_{k-1})=f(y_0,\\dots,y_{k-1})$",
+            "$\\Proj{k}{i}$"
+          ],
+          "expected_extra_math": [
+            "$h(x_0,\\dots,x_{n-1})=f(y_0,\\dots,y_{k-1})$",
+            "$0\\lei<n$"
+          ],
+          "expected_missing_commands": [
+            "\\Proj"
+          ],
+          "expected_extra_commands": [
+            "\\le"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Proj"
+      ],
+      "extra_commands": [
+        "\\le"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -39,7 +99,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

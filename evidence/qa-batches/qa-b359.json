@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0703",
       "source_sha256": "a27d60734d10b75dad7ff081448ddad7036694cdb489b2a0cfa8c97d002bc480",
-      "translation_sha256": "8c9106b31a66827c2fc45ef25475ac5bd8cb66a91f2846d2548150dea42b9866",
+      "translation_sha256": "a38d2879212acbabe67e73759a811c848c0759c20471c1bea279b80f4a4df61a",
       "source_bytes": 6648,
-      "translation_bytes": 13054,
+      "translation_bytes": 15439,
       "source_coverage_complete": true,
       "segments": 10,
       "math_multiset_parity": false,
@@ -60,13 +60,36 @@
           "rationale": "The adjacent frozen G3c table puts the universal formula in the antecedent under LeftR forall. The regularity definition confines each eigenvariable above its own inference; a substitution term free of old eigenvariables does not add any to the conclusion. Picking a highest dirty inference ensures all eigenvariable inferences in its immediate subproof are clean, so the substitution lemma applies and the dirty count decreases.",
           "precise_review_question": "Do the two rule labels and the strengthened induction step justify regular substitution and renaming without changing any other displayed sequent?",
           "location_needle": "\\RightLabel{\\LeftR{\\lforall}}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-112",
+          "unit_id": "OLP-0703",
+          "segment_id": "OLP-0703-S01",
+          "kind": "capture-avoiding-regularity-and-strict-count-decrease",
+          "action": "Use capture-avoiding substitution on each multiset occurrence, define eigenparameter scope, and bound the remaining dirty inferences by at most n-minus-one.",
+          "source_issue_or_choice": "Use capture-avoiding substitution on each multiset occurrence, define eigenparameter scope, and bound the remaining dirty inferences by at most n-minus-one.",
+          "chosen_treatment": "Use capture-avoiding substitution on each multiset occurrence, define eigenparameter scope, and bound the remaining dirty inferences by at most n-minus-one.",
+          "alternatives_considered": "Retain overloaded height notation, incorrect G1c label, necessity overclaim, insufficient substitution freshness and exact dirty-count decrement.",
+          "rationale": "Full source/target and actual rule/grammar comparison establish these precise repairs. Valid historical formal corrections remain.",
+          "precise_review_question": "Do the displayed system, height bounds, closure conditions and freshening scopes establish exactly the stated bounded claim?",
+          "location_needle": "TA-REAUDIT-112",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "ஒவ்வொரு பன்மைக் கண நிகழ்விலும் பிடிப்பைத் தவிர்க்கும் பதிலீடு கூறப்பட்டது; அழுக்கு அனுமானங்கள் அதிகபட்சம் n−1 எனக் குறைக்கப்பட்டு முன்கோள் சொல்லாட்சி சீராக்கப்பட்டது.",
+          "review_receipt": "sol6-reaudit/SEQUENT-INVERSION-REVIEW.md"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
@@ -85,7 +108,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

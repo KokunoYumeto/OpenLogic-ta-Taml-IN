@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0647",
       "source_sha256": "95d02f4982ae3ce8a01422b06515b4a37aeaedfac49e2f883dcad351def072d0",
-      "translation_sha256": "683a5b0e79cebf557b1117c44cf1465fb45b66c9fbf2afe503721fca666d444d",
+      "translation_sha256": "9ab35d5d332c5be5605a785ca8bfeab4acebf4f9e3c6bbff4c29400cbdb041bb",
       "source_bytes": 7585,
-      "translation_bytes": 18390,
+      "translation_bytes": 19279,
       "source_coverage_complete": true,
       "segments": 10,
       "math_multiset_parity": false,
@@ -34,8 +34,8 @@
         {
           "audit_id": "TA-INC-041",
           "unit_id": "OLP-0647",
-          "kind": "composition-representation-scoping-and-bracketing",
-          "action": "Moved the final representing conjunct inside the existential matrix and balanced both quantifier bodies.",
+          "kind": "composition-representation-parenthesis-repair",
+          "action": "Remove the redundant closing parenthesis and place the complete matrix consistently in the optional macro arguments.",
           "expected_missing_math": [],
           "expected_extra_math": [],
           "expected_missing_commands": [],
@@ -47,24 +47,90 @@
               "count": 1
             }
           ],
-          "source_issue_or_choice": "The frozen displayed formula closes both existential brackets immediately after a trailing conjunction, leaving the final A_f conjunct outside their scope and with unmatched closing punctuation.",
+          "source_issue_or_choice": "The actual lexists macro inserts no automatic parentheses. The source has one opening matrix parenthesis and two closing parentheses; optional TeX brackets do not themselves delimit printed logical scope.",
           "chosen_treatment": "இருத்தல் அளவையடைகளின் உட்பகுதிக்குள் எல்லா g_i வாய்பாடுகளையும் இறுதி f வாய்பாட்டையும் இணைத்து, அடைப்புகளைச் சமநிலைப்படுத்துகிறது.",
           "alternatives_considered": "Keep the frozen brackets and leave a syntactically broken formula that cannot represent composition.",
-          "rationale": "Representing h requires one simultaneous witness tuple z_0 through z_{k-1} satisfying every g_i graph formula and the f graph formula; all conjuncts must be inside the existential scope.",
-          "precise_review_question": "Does the repaired matrix quantify every intermediate value and conjoin exactly the g_i and f representation formulas?",
-          "location_needle": "SOURCE CORRECTION TA-INC-041"
+          "rationale": "The source and current target quantify the simultaneous intermediate values over the conjunctive matrix when rendered. The corrected target balances its parentheses. The prior claim that optional-argument closure left the final conjunct outside logical scope is retracted.",
+          "precise_review_question": "Does the rendered matrix have balanced parentheses and the intended simultaneous existential witnesses?",
+          "location_needle": "SOURCE CORRECTION TA-INC-041",
+          "scope_claim_before_reaudit": {
+            "kind": "composition-representation-scoping-and-bracketing",
+            "action": "Moved the final representing conjunct inside the existential matrix and balanced both quantifier bodies.",
+            "source_issue_or_choice": "The frozen displayed formula closes both existential brackets immediately after a trailing conjunction, leaving the final A_f conjunct outside their scope and with unmatched closing punctuation.",
+            "rationale": "Representing h requires one simultaneous witness tuple z_0 through z_{k-1} satisfying every g_i graph formula and the f graph formula; all conjuncts must be inside the existential scope.",
+            "precise_review_question": "Does the repaired matrix quantify every intermediate value and conjoin exactly the g_i and f representation formulas?"
+          },
+          "review_receipt": "sol6-reaudit/REPRESENTABILITY-PROPOSITIONS-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-041",
+          "unit_id": "OLP-0647",
+          "kind": "representability-converse-hypotheses",
+          "action": "Require consistency, effective proof checking and provable separation of distinct numerals; state the PA/ZF examples conditionally on consistency.",
+          "source_issue_or_choice": "The proof-search converse requires the preceding proof uniqueness argument to identify a unique correct numeral. The blanket prose omitted required hypotheses or did not qualify its examples.",
+          "chosen_treatment": "முரணின்மை, கணிக்கத்தக்க நிறுவல் சரிபார்ப்பு, வெவ்வேறு எண்ணுருக்களின் வேறுபாட்டை நிறுவுதல் ஆகிய நிபந்தனைகள் வெளிப்படையாகக் கூறப்படுகின்றன.",
+          "alternatives_considered": "Keep the blanket effective-proof claim; require consistency alone in an arbitrary theory.",
+          "rationale": "Representable-comp.tex explicitly uses Q consistency and numeral inequality. Without consistency every formula is provable; without provable numeral separation the proof-search result need not determine the represented function value.",
+          "precise_review_question": "Do the generalized claims now state the exact hypotheses needed to search proofs and identify the represented total function output?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-041",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/REPRESENTABILITY-PROPOSITIONS-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-748",
+          "unit_id": "OLP-0647",
+          "segment_id": "OLP-0647-S07",
+          "kind": "source-mathematical-proof",
+          "action": "தொகுத்தறிதல் எடுகோளை அடுத்தெண் செயலியின் உள்ளே பயன்படுத்துகிறோம். கடைசிச் சமத்துவம் அடிக்கோள் 5 இலிருந்து கிடைக்கிறது.",
+          "chosen_treatment": "தொகுத்தறிதல் எடுகோளை அடுத்தெண் செயலியின் உள்ளே பயன்படுத்துகிறோம். கடைசிச் சமத்துவம் அடிக்கோள் 5 இலிருந்து கிடைக்கிறது.",
+          "source_issue_or_choice": "The last equality in the induction step silently uses both the induction hypothesis under successor and a further application of axiom 5. Show the intermediate double successor and name the justification for each step.",
+          "rationale": "The last equality in the induction step silently uses both the induction hypothesis under successor and a further application of axiom 5. Show the intermediate double successor and name the justification for each step.",
+          "reader_summary_ta": "தொகுத்தறிதல் எடுகோளை அடுத்தெண் செயலியின் உள்ளே பயன்படுத்துகிறோம். கடைசிச் சமத்துவம் அடிக்கோள் 5 இலிருந்து கிடைக்கிறது.",
+          "reader_label_ta": "கூட்டல் நிறுவலில் அடுத்தெண்",
+          "reader_question_ta": "தொகுத்தறிதல் எடுகோளையும் அடிக்கோள் 5 ஐயும் எந்தச் சமத்துவங்களில் பயன்படுத்துகிறோம்?",
+          "precise_review_question": "The last equality in the induction step silently uses both the induction hypothesis under successor and a further application of axiom 5. Show the intermediate double successor and name the justification for each step.",
+          "location_needle": "& \\eq & (x + \\num n)''",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/Q-ADDITION-INDUCTION-CORRECTION-722.json",
+          "source_sha256": "95d02f4982ae3ce8a01422b06515b4a37aeaedfac49e2f883dcad351def072d0",
+          "before_translation_sha256": "75a8b196daa0a858a4bcc0e6b55d9107df32de2fb1a1cb0f473a7b21fcd37493",
+          "after_translation_sha256": "9ab35d5d332c5be5605a785ca8bfeab4acebf4f9e3c6bbff4c29400cbdb041bb",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\num",
+            "\\eq",
+            "\\quad"
+          ]
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\num",
+        "\\eq",
+        "\\quad"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -72,7 +138,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -55,11 +55,14 @@
   % SOURCE CORRECTION TA-AXD-006: this displayed instance is ax:lnot2.
   \item \olref[prp]{ax:lnot2} இலிருந்து $\Proves \lnot !A \lif (!A
     \lif \lfalse)$ மற்றும் $\Proves \lnot !B \lif (!B \lif \lfalse)$
-    கிடைக்கின்றன. எனவே கழித்தல் தேற்றத்தால் $\{\lnot !A\} \Proves !A
+    கிடைக்கின்றன. மோடஸ் போனென்ஸால் $\{\lnot !A\} \Proves !A
     \lif \lfalse$ மற்றும் $\{\lnot !B\} \Proves !B \lif \lfalse$
-    கிடைக்கின்றன. \olref[prp]{ax:lor3} இலிருந்து $\{\lnot !A, \lnot
-    !B\} \Proves (!A \lor !B) \lif \lfalse$ கிடைக்கிறது. கழித்தல்
-    தேற்றத்தால் $\{!A \lor !B, \lnot !A, \lnot !B\} \Proves \lfalse$.
+    கிடைக்கின்றன. \olref[prp]{ax:lor3} இல் $!C$ க்கு $\lfalse$ ஐப்
+    பதிலிட்டு மோடஸ் போனென்ஸை இருமுறை பயன்படுத்தினால்
+    $\{\lnot !A, \lnot !B\} \Proves (!A \lor !B) \lif \lfalse$
+    கிடைக்கிறது. $!A \lor !B$ ஐக் கூடுதல் கருதுகோளாகச் சேர்த்து
+    மோடஸ் போனென்ஸைப் பயன்படுத்தினால்
+    $\{!A \lor !B, \lnot !A, \lnot !B\} \Proves \lfalse$ கிடைக்கிறது.
   \item \olref[prp]{ax:lor1}, \olref[prp]{ax:lor2} ஆகியவற்றிலிருந்து
     மோடஸ் போனென்ஸால்.
   \end{enumerate}
@@ -83,9 +86,33 @@
       3. & $!B$ & 1, 2, \MP
     \end{derivation}
     
-  \item முறையே \olref[prp]{ax:lnot2}, \olref[prp]{ax:lif1}, மற்றும்
-    கழித்தல் தேற்றத்தால்.
+  \item முறையே \olref[prp]{ax:lnot2}, \olref[prp]{ax:lif1} ஆகியவற்றுடன்
+    மோடஸ் போனென்ஸைப் பயன்படுத்துவதால்.
   \end{enumerate}
 \end{proof}
+
+\iftag{prvTrue}{%
+\begin{prop}
+\ollabel{prop:provability-ltrue}
+$\Proves \ltrue$.
+\end{prop}
+\begin{proof}
+$\ltrue$ என்பது \olref[prp]{ax:ltrue} என்ற அடிகோள்.
+\end{proof}
+}{}
+
+\iftag{prvIff}{%
+\begin{prop}
+\ollabel{prop:provability-liff}
+$!A \liff !B \Proves (!A \lif !B) \land (!B \lif !A)$ மற்றும்
+$(!A \lif !B) \land (!B \lif !A) \Proves !A \liff !B$.
+\end{prop}
+\begin{proof}
+ஒவ்வொரு திசையிலும் இடப்புற வாய்பாட்டைக் கருதுகோளாகக் கொள்க.
+முறையே \olref[prp]{ax:liff1}, \olref[prp]{ax:liff2} ஆகிய
+அடிகோள்களுடன் மோடஸ் போனென்ஸை ஒருமுறை பயன்படுத்தினால்
+வலப்புற வாய்பாடு கிடைக்கிறது.
+\end{proof}
+}{}
 
 \end{document}

@@ -81,11 +81,19 @@ $\cardexpo{\cardfont{a}}{\cardfont{b}} =
 	&= \cardexpo{2}{\cardfont{b}}
 	\text{, \olref[simp]{cardplustimesmax} இன்படி}
 \end{align*}
+% EDITORIAL PROOF COMPLETION TA-REAUDIT-004: the cited maximum theorem assumes both factors are infinite; include the finite-base case.
+கடைசிப் படியில் $\cardfont{a}$ முடிவுறாததாக இருந்தால் மேற்கோள்
+காட்டிய தேற்றம் நேரடியாகப் பொருந்தும். $\cardfont{a}$ முடிவுறுவதாக
+இருந்தாலும், $2 \leq \cardfont{a} \leq \cardfont{b}$ என்பதால்
+$\cardfont{b} \leq \cardfont{a} \cardtimes \cardfont{b}
+\leq \cardfont{b} \cardtimes \cardfont{b} = \cardfont{b}$.
+எனவே இந்த நிலையிலும் அந்தப் பெருக்கற்பலன் $\cardfont{b}$ தான்.
 \end{proof}
 
 % SEGMENT OLP-0589-S04
 இதற்கு மேலும் எளிதாக்கலாம் என்று எதிர்பார்க்க வேண்டாம்.
-ஏனெனில் \olref[card-arithmetic][opps]{lem:SizePowerset2Exp} இன்படி
+% EDITORIAL CITATION TA-REAUDIT-005: cite the strict-inequality corollary directly.
+ஏனெனில் \olref[card-arithmetic][opps]{cantorcor} இன்படி
 $\cardfont{b} < \cardexpo{2}{\cardfont{b}}$.
 ஆனால் $\cardfont{b} < \cardfont{a}$ எனும்போது
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ பற்றி என்ன சொல்லலாம்

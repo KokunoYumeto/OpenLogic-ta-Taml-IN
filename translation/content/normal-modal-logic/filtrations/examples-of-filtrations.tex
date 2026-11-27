@@ -12,8 +12,9 @@
 \olsection{வடிகட்டல்களின் எடுத்துக்காட்டுகள்}
 
 வடிகட்டல்கள் ஏதேனும் உள்ளன என்று நாம் இன்னும் காட்டவில்லை. ஆனால் உண்மையில்,
-எந்த மாதிரி $\mModel{M}$ க்கும், $\Gamma$ வழியாக $\mModel{M}$ இன் பல
-வடிகட்டல்கள் உள்ளன. அவற்றுள் குறிப்பாக இரண்டை அடையாளம் காண்கிறோம்:
+எந்த மாதிரி $\mModel{M}$ க்கும், $\Gamma$ வழியாகக் குறைந்தது ஒரு
+வடிகட்டல் உள்ளது. இரு எல்லை வடிவங்களை அடையாளம் காண்கிறோம். அவை சில
+நேர்வுகளில் ஒன்றாகவும் இருக்கலாம்:
 மிகநுண்ணிய வடிகட்டலையும் மிகத்தடித்த வடிகட்டலையும். ஒரே மாதிரிகளின்
 வடிகட்டல்கள் அவற்றின் அணுகுறவுத் தொடர்புகளில் வேறுபடும்
 ($W^*$ உம்~$V^*$ உம் எவ்வாறு இருக்க வேண்டும் என்பதை
@@ -110,7 +111,8 @@
 
 \begin{ex}
   $W = \PosInt$, $Rnm$ அப்போதும் அப்போதுமட்டுமே $m = n + 1$, மற்றும்
-  $V(p) = \Setabs{2n}{n \in \Nat}$ என்க.
+  % SOURCE CORRECTION TA-REAUDIT-213: valuations are subsets of their declared world sets.
+  $V(p) = \Setabs{2n}{n \in \PosInt}$ என்க.
   $\mModel{M} = \tuple{W, R, V}$ என்ற மாதிரி
   \olref{fig:ex-filtration} இல் காட்டப்பட்டுள்ளது. உலகங்கள் $1$, $2$
   முதலியன; ஒவ்வோர் உலகமும் சரியாக ஒரே ஓர் உலகத்தை---அதன் அடுத்த எண்ணை---
@@ -184,11 +186,10 @@
   $W = \Setabs{0\sigma}{\sigma \in \Bin^*}$ என்பது~$0$ இல் தொடங்கும்
   $0$s மற்றும்~$1$s இன் தொடர்களின் கணமாகவும், $R\sigma\sigma'$
   அப்போதும் அப்போதுமட்டுமே $\sigma' = \sigma 0$ அல்லது
-  $\sigma' = \sigma 1$ ஆகவும், $V(p) = \Setabs{\sigma
-    0}{\sigma \in \Bin^*}$ மற்றும் $V(q) = \Setabs{\sigma 1}{\sigma \in
+  $\sigma' = \sigma 1$ ஆகவும், $V(p) = W \cap \Setabs{\sigma
+    0}{\sigma \in \Bin^*}$ மற்றும் $V(q) = W \cap \Setabs{\sigma 1}{\sigma \in
     \Bin^* \setminus \{1\}}$ ஆகவும் உள்ள பின்வரும் மாதிரி
   $\mModel{M} = \tuple{W, R, V}$ ஐக் கருதுக. இதோ ஒரு படம்:
-  % SOURCE ISSUE TA-NML-032: the frozen valuation sets are not restricted to W.
   \begin{center}
     \begin{tikzpicture}[modal,
         node distance=2cm

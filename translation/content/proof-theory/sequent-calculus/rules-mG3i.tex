@@ -7,6 +7,10 @@
 
 \begin{document}
 
+% TA-REAUDIT-126: retain the multi-conclusion succedent in right universal.
+மெய்மையும் இருநிபந்தனையும் உட்கிடை மற்றும் இணையலால் மீளுருவாக
+விரிக்கப்பட்ட மொழிக்கான அட்டவணை இது. சமத்துவ விதிகள் இதில் இல்லை.
+
 \begin{table}
 \begin{tabular}{@{}c@{}c@{}}
 \multicolumn{2}{@{}c@{}}{அடிக்கோள்கள்}\\[2ex]
@@ -63,7 +67,7 @@ $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 &
 \Axiom$ \Gamma \fCenter !A(a) $
 \RightLabel{\RightR{\lforall}}
-\UnaryInf$ \Gamma \fCenter \lforall[x][!A(x)]$
+\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
 \DisplayProof
 \\[4ex]
 \Axiom$ !A(a), \Gamma \fCenter \Delta $
@@ -82,8 +86,10 @@ $\LeftR{\exists}$ ஆகிய விதிகளில், !!{constant}~$a$
 முடிவுத் தொடரணியில் இடம்பெறக் கூடாது. $\Gamma$ மற்றும்
 $\Delta$ ஆகியவை !!{formula}s இன் பன்மைக் கணங்கள்.
 அடிக்கோள்களில் !!{formula}~$!C$ அணு வாய்பாடாக இருக்க வேண்டும்.
+மூலத்தில் தரப்படும் கூடுதல் ஒப்பீட்டின்படி,
 \Log{mG1m} என்பது $\lfalse, \Gamma \Sequent \Delta$
-என்ற அடிக்கோள்கள் நீக்கப்பட்ட \Log{mG1i} ஆகும்.}
+என்ற அடிக்கோள்கள் நீக்கப்பட்ட \Log{mG1i} ஆகும்;
+அவ்விரு ஒப்பீட்டு முறைமைகளின் முழு அட்டவணைகள் இங்கு தரப்படவில்லை.}
 \ollabel{tab:mG3i}
 \end{table}
 

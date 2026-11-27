@@ -4,14 +4,22 @@
     {
       "unit_id": "OLP-0590",
       "source_sha256": "b1bdee185ce2a21eeba54cce52ebec13154b54b77a6652820ad4f7ac61e8b212",
-      "translation_sha256": "8b702696f3155c8fab107e8ef748539bfcbbc3ed54caca244b4f8734e669ff6b",
+      "translation_sha256": "d92b54db0409ed3236d98d97e7f544ee3e5273cee6704d087144f3e1e54ec627",
       "source_bytes": 6837,
-      "translation_bytes": 14599,
+      "translation_bytes": 15438,
       "source_coverage_complete": true,
       "segments": 4,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\cardfont{a}=\\bigcup_{\\cardfont{b}<\\cardfont{a}}\\cardfont{b}=\\bigcup_{\\cardfont{b}<\\cardfont{a}}{\\aleph_{\\gamma_\\cardfont{b}}}$",
+        "$\\gamma=\\bigcup_{\\cardfont{b}<\\cardfont{a}}\\gamma_\\cardfont{b}$"
+      ],
+      "extra_math": [
+        "$\\cardfont{a}=\\omega$",
+        "$\\gamma=0$",
+        "$\\cardfont{a}=\\bigcup_{\\omega\\leq\\cardfont{b}<\\cardfont{a}}\\cardfont{b}=\\bigcup_{\\omega\\leq\\cardfont{b}<\\cardfont{a}}{\\aleph_{\\gamma_\\cardfont{b}}}$",
+        "$\\gamma=\\bigcup_{\\omega\\leq\\cardfont{b}<\\cardfont{a}}\\gamma_\\cardfont{b}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -29,17 +37,102 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-STH-036",
+          "unit_id": "OLP-0590",
+          "kind": "editorial-least-greater-cardinal-justification",
+          "action": "Stated leastness directly by well-ordering; the source transfinite-induction least-witness route is also valid.",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "source_issue_or_choice": "Transfinite induction implies the least-witness principle for a nonempty definable class of ordinals. The source invocation is valid; Tamil uses the equivalent direct well-ordering route.",
+          "chosen_treatment": "பெரிய கண அளவெண் இருப்பதை முதலில் பயன்படுத்தி, அவற்றுள் மீச்சிறியதை வரிசையெண்களின் நன்கு வரிசைப்படுத்தலால் பெறுகிறது.",
+          "alternatives_considered": "Retain the valid transfinite-induction attribution, or state its equivalent least-witness consequence directly.",
+          "rationale": "If a nonempty class had no least ordinal, the induction premise for its complement would hold at every ordinal, contradicting nonemptiness. Both explanations justify the least greater cardinal.",
+          "precise_review_question": "Does the direct Tamil well-ordering explanation preserve the valid source least-witness argument?",
+          "location_needle": "EDITORIAL PRESENTATION TA-STH-036",
+          "classification_status": "prior source-error claim retracted; direct well-ordering argument retained",
+          "historical_claim": "The earlier GPT-6 Sol record asserted leastness came from well-ordering and not from transfinite induction. That denial is superseded; released historical evidence is preserved."
+        },
+        {
+          "audit_id": "TA-STH-037",
+          "unit_id": "OLP-0590",
+          "kind": "transfinite-recursion-referent",
+          "action": "Clarified that transfinite recursion supplies the remaining aleph and beth sequence definitions, not a remaining definition of the cardinal a.",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "source_issue_or_choice": "The source says 'the rest of the definition of a is provided by Transfinite Recursion', although a is a parameter of the successor-cardinal operation; the recursions define the aleph and beth sequences.",
+          "chosen_treatment": "கண அளவெண்ணின் தொடர்ச்சி தனியாக வரையறுக்கப்பட்டதாகவும், அலெஃப் மற்றும் பெத் தொடர்களின் எஞ்சிய வரையறைகள் முடிவிலிக்கடந்த மீள்வரையறையால் கிடைப்பதாகவும் தெளிவுபடுத்துகிறது.",
+          "alternatives_considered": "Preserving the source's ambiguous attribution to a.",
+          "rationale": "The displayed equations recursively define two ordinal-indexed sequences while the successor operation on an arbitrary cardinal is already specified by leastness.",
+          "precise_review_question": "Does the prose identify the two sequences as the objects defined by transfinite recursion?",
+          "location_needle": "SOURCE CORRECTION TA-STH-037"
+        },
+        {
+          "audit_id": "TA-REAUDIT-006",
+          "unit_id": "OLP-0590",
+          "kind": "aleph-enumeration-base-and-predecessor-domain",
+          "action": "Added the omega base case, restricted aleph-indexed predecessors to infinite cardinals, and made index uniqueness explicit.",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\cardfont{a}=\\omega$",
+            "$\\gamma=0$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\cardfont",
+            "\\omega",
+            "\\omega",
+            "\\omega",
+            "\\omega",
+            "\\gamma",
+            "\\leq",
+            "\\leq",
+            "\\leq"
+          ],
+          "source_issue_or_choice": "The source induction hypothesis and gamma_b-indexed unions include finite cardinals, which have no aleph index; the omega base case is unstated.",
+          "chosen_treatment": "ஒமேகா முதல்நிலையும் முடிவுறாத முன்னைய கண அளவெண்களுக்கான குறியீடுகளும் ஒருமைத்தன்மையும் வெளிப்படையாகக் கூறப்படுகின்றன.",
+          "alternatives_considered": "Retain the implicit source step; make the stated domains and proof mechanism explicit without changing the true theorem.",
+          "rationale": "Every smaller infinite cardinal has an aleph index by induction. Above omega, a limit cardinal is the union of its smaller infinite cardinals; strict increase makes the index unique.",
+          "precise_review_question": "Are all gamma_b indices defined, and is omega included as the initial case?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-006",
+          "normalized_math_replacements": [
+            {
+              "from": "\\bigcup_{\\cardfont{b}<\\cardfont{a}}",
+              "to": "\\bigcup_{\\omega\\leq\\cardfont{b}<\\cardfont{a}}",
+              "count": 3
+            }
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\cardfont",
+        "\\omega",
+        "\\omega",
+        "\\omega",
+        "\\omega",
+        "\\gamma",
+        "\\leq",
+        "\\leq",
+        "\\leq"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -47,7 +140,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

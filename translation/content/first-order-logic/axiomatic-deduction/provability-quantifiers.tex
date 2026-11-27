@@ -27,15 +27,18 @@ $\Gamma \Proves \lforall[x][!A(x)]$.
 \end{thm}
 
 \begin{proof}
-கழித்தல் தேற்றத்தால் $\Gamma \Proves \ltrue \lif !A(c)$. $c$ ஆனது
-$\Gamma$ அல்லது~$\top$ இல் இடம்பெறாததால், $\Gamma \Proves \ltrue \lif
-\lforall[x][!A(x)]$ கிடைக்கிறது. கழித்தல் தேற்றத்தை மீண்டும் பயன்படுத்தினால்,
+\olref[prp]{ax:lif1} என்ற அடிகோளின் நிகழ்வையும் மோடஸ் போனென்ஸையும்
+பயன்படுத்தி $\Gamma \Proves \ltrue \lif !A(c)$ பெறுகிறோம்.
+$c$ ஆனது $\Gamma$, $\top$, $!A(x)$ ஆகியவற்றில் வராததால், \QR{} படி
+$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$ கிடைக்கிறது.
+$\ltrue$ என்பது ஓர் அடிகோள். மோடஸ் போனென்ஸால்
 $\Gamma \Proves \lforall[x][!A(x)]$.
 \end{proof}
 
 % SEGMENT OLP-0123-S03
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+$t$ ஒரு மூடிய சொல் என்க.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 
@@ -45,8 +48,8 @@ $\Gamma \Proves \lforall[x][!A(x)]$.
 
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{\olref[qua]{ax:q2} மற்றும் கழித்தல் தேற்றத்தால்.}{}
-\tagitem{prvAll}{\olref[qua]{ax:q1} மற்றும் கழித்தல் தேற்றத்தால்.}{}
+\tagitem{prvEx}{\olref[qua]{ax:q2} என்ற அடிகோளுடன் மோடஸ் போனென்ஸைப் பயன்படுத்துவதால்.}{}
+\tagitem{prvAll}{\olref[qua]{ax:q1} என்ற அடிகோளுடன் மோடஸ் போனென்ஸைப் பயன்படுத்துவதால்.}{}
 \end{tagenumerate}
 \end{proof}
 

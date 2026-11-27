@@ -4,14 +4,16 @@
     {
       "unit_id": "OLP-0545",
       "source_sha256": "33f3b77912ba9c7217893e6a0e9f59c16b2ca51e5b0652f99850bed6aeb8f12c",
-      "translation_sha256": "d40661bc1f1117f632202d00c302d04e47634a63b5e2c886560729cae6e2e292",
+      "translation_sha256": "5c7df444a5478cb46a5f595b91451e38b2d36a1caec147070f520b573839338b",
       "source_bytes": 2773,
-      "translation_bytes": 6840,
+      "translation_bytes": 7732,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\emptyset$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -35,48 +37,76 @@
       "visual_review_complete": false,
       "audited_source_corrections": [
         {
-          "audit_id": "TA-STH-008",
+          "audit_id": "TA-REAUDIT-289",
           "unit_id": "OLP-0545",
-          "kind": "natural-number-stipulation-demonstrative-grammar",
-          "action": "Rendered ‘this significance of this stipulation’ as ‘the significance of this stipulation.’",
+          "segment_id": "OLP-0545-S01",
+          "kind": "zermelo-singleton-inductive-closure",
+          "action": "செர்மேலோவின் ஒற்றுறுப்பு சார்பு ஒன்றுக்கொன்றானது. வெற்றுக் கணத்தைக் கொண்ட மிகச் சிறிய மூடிய உட்கணத்தில் அது இயல் எண்களின் இயற்கணிதத்தைத் தருகிறது.",
+          "chosen_treatment": "செர்மேலோவின் ஒற்றுறுப்பு சார்பு ஒன்றுக்கொன்றானது. வெற்றுக் கணத்தைக் கொண்ட மிகச் சிறிய மூடிய உட்கணத்தில் அது இயல் எண்களின் இயற்கணிதத்தைத் தருகிறது.",
+          "source_issue_or_choice": "The singleton map proves Dedekind infinitude of a witness. The corresponding algebra uses the least singleton-closed subset. A source correction annotation belongs in the preceding Infinity section.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The singleton map proves Dedekind infinitude of a witness. The corresponding algebra uses the least singleton-closed subset. A source correction annotation belongs in the preceding Infinity section.",
+          "reader_summary_ta": "செர்மேலோவின் ஒற்றுறுப்பு சார்பு ஒன்றுக்கொன்றானது. வெற்றுக் கணத்தைக் கொண்ட மிகச் சிறிய மூடிய உட்கணத்தில் அது இயல் எண்களின் இயற்கணிதத்தைத் தருகிறது.",
+          "reader_label_ta": "செர்மேலோவின் இயல் எண் குறியீடு",
+          "reader_question_ta": "ஒற்றுறுப்புச் சார்பு இயல் எண்களுக்கான இயற்கணிதத்தை எவ்வாறு தருகிறது?",
+          "precise_review_question": "ஒற்றுறுப்புச் சார்பு இயல் எண்களுக்கான இயற்கணிதத்தை எவ்வாறு தருகிறது?",
+          "location_needle": "இரண்டு ஒற்றுறுப்புக் கணங்கள் சமமெனில்",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SET-THEORY-AND-CITATIONS-REVIEW.json",
+          "source_sha256": "33f3b77912ba9c7217893e6a0e9f59c16b2ca51e5b0652f99850bed6aeb8f12c",
+          "before_translation_sha256": "d40661bc1f1117f632202d00c302d04e47634a63b5e2c886560729cae6e2e292",
+          "after_translation_sha256": "5c7df444a5478cb46a5f595b91451e38b2d36a1caec147070f520b573839338b",
           "expected_missing_math": [],
-          "expected_extra_math": [],
+          "expected_extra_math": [
+            "$\\emptyset$"
+          ],
           "expected_missing_commands": [],
-          "expected_extra_commands": [],
-          "source_issue_or_choice": "The source has a stray demonstrative in ‘We will discuss this significance of this stipulation.’",
-          "chosen_treatment": "தமிழ் இந்த நிர்ணயத்தின் முக்கியத்துவத்தை விவாதிப்போம் என்று இலக்கணமுற்ற வாக்கியமாகக் கூறுகிறது.",
-          "alternatives_considered": "Treating the duplicated demonstrative as a substantive distinction.",
-          "rationale": "The following section is plainly announced as discussing the stipulation's significance.",
-          "precise_review_question": "Does the sentence announce discussion of the stipulation's significance?",
-          "location_needle": "SOURCE CORRECTION TA-STH-008"
+          "expected_extra_commands": [
+            "\\emptyset"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\emptyset"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0546",
       "source_sha256": "866857905e11e5f329a248326ba04ba14f293b388bd8e3573caaf05fb2b7d56d",
-      "translation_sha256": "93b0c3602bfd8bfb5457b3f542f48feaeafb9ff109984dd585911ee9796606be",
+      "translation_sha256": "f1802f256a2999d38ece5fcb2a95a777158bd68ef541a4f6669003413bb3ea1c",
       "source_bytes": 2979,
-      "translation_bytes": 6551,
+      "translation_bytes": 7343,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
-      "missing_math": [
-        "$x\\inc$"
-      ],
+      "missing_math": [],
       "extra_math": [
-        "$x\\inC$"
+        "$C$",
+        "$S$",
+        "$\\phi$",
+        "$\\phi$",
+        "$x\\inS$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -120,18 +150,68 @@
           "rationale": "Both the target biconditional and Separation definition use C, so the final membership claim must use the same set.",
           "precise_review_question": "Does the inactive proof conclude x is a member of uppercase C?",
           "location_needle": "SOURCE CORRECTION TA-STH-009"
+        },
+        {
+          "audit_id": "TA-REAUDIT-290",
+          "unit_id": "OLP-0546",
+          "segment_id": "OLP-0546-S01",
+          "kind": "predicate-intersection-witness",
+          "action": "ஒரு சான்றுக் கணத்திற்குள் பிரிப்பைப் பயன்படுத்தி வெட்டை வரையறுக்கிறோம். உறுப்புசார் சமத்துவம் அதன் தனித்தன்மையைத் தருகிறது.",
+          "chosen_treatment": "ஒரு சான்றுக் கணத்திற்குள் பிரிப்பைப் பயன்படுத்தி வெட்டை வரையறுக்கிறோம். உறுப்புசார் சமத்துவம் அதன் தனித்தன்மையைத் தருகிறது.",
+          "source_issue_or_choice": "An intersection over a predicate is bounded by one witness set. Existence and uniqueness do not require a set of all witnesses.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "An intersection over a predicate is bounded by one witness set. Existence and uniqueness do not require a set of all witnesses.",
+          "reader_summary_ta": "ஒரு சான்றுக் கணத்திற்குள் பிரிப்பைப் பயன்படுத்தி வெட்டை வரையறுக்கிறோம். உறுப்புசார் சமத்துவம் அதன் தனித்தன்மையைத் தருகிறது.",
+          "reader_label_ta": "சான்றுக் கணத்திற்குள் வெட்டு",
+          "reader_question_ta": "பண்பை நிறைவேற்றும் எல்லாக் கணங்களும் ஒரே கணமாகத் தேவையில்லாதது ஏன்?",
+          "precise_review_question": "பண்பை நிறைவேற்றும் எல்லாக் கணங்களும் ஒரே கணமாகத் தேவையில்லாதது ஏன்?",
+          "location_needle": "பிரித்தெடுக்கப்படும் கணத்திற்கான",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SET-THEORY-AND-CITATIONS-REVIEW.json",
+          "source_sha256": "866857905e11e5f329a248326ba04ba14f293b388bd8e3573caaf05fb2b7d56d",
+          "before_translation_sha256": "93b0c3602bfd8bfb5457b3f542f48feaeafb9ff109984dd585911ee9796606be",
+          "after_translation_sha256": "f1802f256a2999d38ece5fcb2a95a777158bd68ef541a4f6669003413bb3ea1c",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$C$",
+            "$S$",
+            "$\\phi$",
+            "$\\phi$",
+            "$x\\inS$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\in",
+            "\\phi",
+            "\\phi"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
-      "normalized_math_replacements_valid": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
+      "normalized_math_replacements_valid": false,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\in",
+        "\\phi",
+        "\\phi"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -139,7 +219,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

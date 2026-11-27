@@ -9,7 +9,9 @@
 % SEGMENT OLP-0154-S01
 \olfileid{fol}{syn}{mai}
 
-\olsection{\printtoken{S}{main operator} ஒரு சூத்திரத்தில்}
+\olsection{ஒரு வாய்பாட்டின் \printtoken{S}{main operator}}
+
+% TA-REAUDIT-135: localize both quantifier table names and align literal formula terminology.
 
 \begin{explain}
 !!a{formula}~$!A$ ஐ உருவாக்கப் பயன்படுத்திய கடைசி இயக்கியைப் பற்றி பேசுவது
@@ -48,7 +50,7 @@
 \end{enumerate}
 \end{defn}
 
-ஒவ்வொரு நிலையிலும், சூத்திரத்தில் சுட்டிக்காட்டப்பட்ட !!{main operator} இன்
+ஒவ்வொரு நிலையிலும், வாய்பாட்டில் சுட்டிக்காட்டப்பட்ட !!{main operator} இன்
 குறிப்பிட்ட \emph{நிகழ்வையே} குறிக்கிறோம். உதாரணமாக,
 $((!D \lif !E) \lif (!E \lif !D))$ என்பது $(!B \lif !C)$ வடிவில் உள்ளது;
 இங்கு $!B$ என்பது $(!D \lif !E)$, $!C$ என்பது $(!E \lif !D)$. ஆகவே
@@ -72,7 +74,7 @@ $\lif$ இன் இரண்டாவது நிகழ்வே !!{main opera
 \olref{tab:main-op} இல் உள்ள பெயர்களால் அழைக்கிறோம்.\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
 { ஆனால் வரையறுக்கப்பட்ட இயக்கிகள் அதிகாரப்பூர்வமாக !!{formula}s இல்
 தோன்றுவதில்லை என்பதை நினைவில் கொள்ளுங்கள். அவை சுருக்கங்கள் மட்டுமே; எனவே
-அதிகாரப்பூர்வமாக ஒரு சூத்திரத்தின் முதன்மை இயக்கியாக இருக்க முடியாது.
+அதிகாரப்பூர்வமாக ஒரு வாய்பாட்டின் முதன்மை இயக்கியாக இருக்க முடியாது.
 அனைத்து !!{formula}s பற்றிய நிறுவல்களில் அவற்றைத் தனித்தனியாகக் கருதத்
 தேவையில்லை.}
 
@@ -91,8 +93,8 @@ $\land$ & இணையல் & $(!A \land !B$) \\
 $\lor$ & பிரிப்பிணைவு & $(!A \lor !B$) \\
 $\lif$ & !!{conditional} & $(!A \lif !B$) \\
 $\liff$ & !!{biconditional} & $(!A \liff !B)$ \\
-$\lforall[][]$ & universal (!!{formula})& $\lforall[x][!A]$ \\
-$\lexists[][]$ & existential (!!{formula})& $\lexists[x][!A]$
+$\lforall[][]$ & பொது (!!{formula})& $\lforall[x][!A]$ \\
+$\lexists[][]$ & இருப்பு (!!{formula})& $\lexists[x][!A]$
 \end{tabular}
 \caption{முதன்மை இயக்கியும் !!{formula}s இன் பெயர்களும்}
 \ollabel{tab:main-op}

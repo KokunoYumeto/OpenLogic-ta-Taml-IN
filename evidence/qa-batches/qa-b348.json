@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0692",
       "source_sha256": "028e19b146423187a4a0057fee449ac084cdfc3c987f0a366787784aa64a2ee2",
-      "translation_sha256": "e9e8cdde19367a8bb2611b591304447f40e4a7efc9050aae058dd5ca40554e5f",
+      "translation_sha256": "384481018ab9cfd57b7e53732c14182980cfc6358038cdd8f505fc63d888d38b",
       "source_bytes": 2056,
-      "translation_bytes": 2287,
+      "translation_bytes": 3030,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -24,12 +24,36 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-101",
+          "unit_id": "OLP-0692",
+          "segment_id": "OLP-0692-S01",
+          "kind": "typed-N2-compatible-label-and-vacuous-rule-convention",
+          "action": "State compatible labelled-set combination, residual context and vacuous-discharge conventions in the tN2 rule caption.",
+          "source_issue_or_choice": "State compatible labelled-set combination, residual context and vacuous-discharge conventions in the tN2 rule caption.",
+          "chosen_treatment": "State compatible labelled-set combination, residual context and vacuous-discharge conventions in the tN2 rule caption.",
+          "alternatives_considered": "Retain the inherited unqualified statement or incorrect lexical/formal convention.",
+          "rationale": "Full source/target and actual rule/macro comparison establishes the stated scope; missing source proofs remain explicitly uncompleted.",
+          "precise_review_question": "Do the stated typing, context and reduction conditions support the exact claim without an inherited existence or complete-proof overclaim?",
+          "location_needle": "TA-REAUDIT-101",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PTY-REVIEW.md",
+          "reader_summary_ta": "tN2 அட்டவணையில் பொருந்தும் சிட்டைகள், கணச் சேர்க்கை, மீதிச் சூழல், வெற்று விடுவிப்பு ஆகிய மரபுகள் கூறப்பட்டன."
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -42,7 +66,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

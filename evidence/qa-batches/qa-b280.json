@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0607",
       "source_sha256": "d9536cc5ffc9bcaa7dee417fe8bbfb1c7f7dc99a5abec3fdf5fd58ea4593922a",
-      "translation_sha256": "2cf4c8f258ce297e428f06eb6a7cd86f839de6613c298603b00e191bbffb3f47",
+      "translation_sha256": "5dca761f3e3c5c1241b778b61bd4f5443706e169feae4bcd45dfc364471dcc50",
       "source_bytes": 7955,
-      "translation_bytes": 15824,
+      "translation_bytes": 15985,
       "source_coverage_complete": true,
       "segments": 7,
       "math_multiset_parity": true,
@@ -24,12 +24,46 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-724",
+          "unit_id": "OLP-0607",
+          "segment_id": "OLP-0607-S02",
+          "kind": "translation-equivalence",
+          "action": "கணச் சமத்துவம், கண அமைப்புக் குறியீடு, ஒன்றிப்பு ஆகியவற்றுக்கான இருவழி நிபந்தனைகளை வெளிப்படையாகக் கூறுகிறது.",
+          "chosen_treatment": "கணச் சமத்துவம், கண அமைப்புக் குறியீடு, ஒன்றிப்பு ஆகியவற்றுக்கான இருவழி நிபந்தனைகளை வெளிப்படையாகக் கூறுகிறது.",
+          "source_issue_or_choice": "State the three biconditionals in the distributivity example explicitly and retain the two directions and all set expressions.",
+          "rationale": "State the three biconditionals in the distributivity example explicitly and retain the two directions and all set expressions.",
+          "reader_summary_ta": "கணச் சமத்துவம், கண அமைப்புக் குறியீடு, ஒன்றிப்பு ஆகியவற்றுக்கான இருவழி நிபந்தனைகளை வெளிப்படையாகக் கூறுகிறது.",
+          "reader_label_ta": "கண உறுப்புத்துவத்தின் இருவழி நிபந்தனைகள்",
+          "reader_question_ta": "கணச் சமத்துவத்திற்குத் தேவையானதும் போதுமானதுமான நிபந்தனை எது?",
+          "precise_review_question": "State the three biconditionals in the distributivity example explicitly and retain the two directions and all set expressions.",
+          "location_needle": "என்பதற்குத் தேவையானதும் போதுமானதுமான நிபந்தனை பின்வருவது.",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/PROOF-METHODS-AND-QUOTATION-CORRECTIONS-722.json",
+          "source_sha256": "d9536cc5ffc9bcaa7dee417fe8bbfb1c7f7dc99a5abec3fdf5fd58ea4593922a",
+          "before_translation_sha256": "2cf4c8f258ce297e428f06eb6a7cd86f839de6613c298603b00e191bbffb3f47",
+          "after_translation_sha256": "5dca761f3e3c5c1241b778b61bd4f5443706e169feae4bcd45dfc364471dcc50",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -42,7 +76,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

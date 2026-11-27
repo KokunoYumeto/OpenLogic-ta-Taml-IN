@@ -4,14 +4,21 @@
     {
       "unit_id": "OLP-0235",
       "source_sha256": "7bd566448fde580f1a32b27cd9382544c05535009656f0710b2ea41135799cd7",
-      "translation_sha256": "d5a1ce95f72d378612676f6b6597ea1e8b5577da186df95d33600bd0270bd500",
+      "translation_sha256": "bb89a7df57ee21b3500ec264f8b55fe90e1ea28edabd88a8091737ae8f8bc1aa",
       "source_bytes": 3549,
-      "translation_bytes": 8483,
+      "translation_bytes": 8450,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{align*}g(0,e,x)&\\simeq0\\\\g(y+1,e,x)&\\simeq\\fn{Un}(e,x);\\end{align*}",
+        "\\[\\fn{Un'}(e,x)\\simeqg(h(e,x),e,x).\\]"
+      ],
+      "extra_math": [
+        "\\begin{align*}g(e,x,0)&\\simeq0\\\\g(e,x,y+1)&\\simeq\\fn{Un}(e,x).\\end{align*}",
+        "\\[\\fn{Un'}(e,x)\\simeqg(e,x,h(e,x)).\\]",
+        "$1$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -26,9 +33,56 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-624",
+          "unit_id": "OLP-0235",
+          "segment_id": "OLP-0235-S01",
+          "kind": "halting-proof-step-argument",
+          "action": "படிச் சார்பில் மீள்வரையறையின் உள்ளீடு கடைசியில் வருகிறது. நிற்றல் சோதனை எல்லா உள்ளீடுகளிலும் சுழியம் அல்லது ஒன்று தருகிறது.",
+          "chosen_treatment": "படிச் சார்பில் மீள்வரையறையின் உள்ளீடு கடைசியில் வருகிறது. நிற்றல் சோதனை எல்லா உள்ளீடுகளிலும் சுழியம் அல்லது ஒன்று தருகிறது.",
+          "source_issue_or_choice": "Both proofs and the tagged machine explanation are present. Correct the arity order of the helper recursion so that its step argument is the last argument, as in the declared schema. In the second proof explicitly use the total bit-valued h. Apply the section’s exact definedness equivalence in the tagged argument.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Both proofs and the tagged machine explanation are present. Correct the arity order of the helper recursion so that its step argument is the last argument, as in the declared schema. In the second proof explicitly use the total bit-valued h. Apply the section’s exact definedness equivalence in the tagged argument.",
+          "reader_summary_ta": "படிச் சார்பில் மீள்வரையறையின் உள்ளீடு கடைசியில் வருகிறது. நிற்றல் சோதனை எல்லா உள்ளீடுகளிலும் சுழியம் அல்லது ஒன்று தருகிறது.",
+          "reader_label_ta": "நிற்றல் சிக்கலின் இரு நிரூபிப்புகள்",
+          "reader_question_ta": "உதவிச் சார்பின் மீள்வரையறை உள்ளீடு எந்த இடத்தில் வருகிறது?",
+          "precise_review_question": "உதவிச் சார்பின் மீள்வரையறை உள்ளீடு எந்த இடத்தில் வருகிறது?",
+          "location_needle": "g(e,x,y+1) & \\simeq \\fn{Un}(e,x)",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-THEORY-OPENING-REVIEW.json",
+          "source_sha256": "7bd566448fde580f1a32b27cd9382544c05535009656f0710b2ea41135799cd7",
+          "before_translation_sha256": "d5a1ce95f72d378612676f6b6597ea1e8b5577da186df95d33600bd0270bd500",
+          "after_translation_sha256": "bb89a7df57ee21b3500ec264f8b55fe90e1ea28edabd88a8091737ae8f8bc1aa",
+          "expected_missing_math": [
+            "\\begin{align*}g(0,e,x)&\\simeq0\\\\g(y+1,e,x)&\\simeq\\fn{Un}(e,x);\\end{align*}",
+            "\\[\\fn{Un'}(e,x)\\simeqg(h(e,x),e,x).\\]"
+          ],
+          "expected_extra_math": [
+            "\\begin{align*}g(e,x,0)&\\simeq0\\\\g(e,x,y+1)&\\simeq\\fn{Un}(e,x).\\end{align*}",
+            "\\[\\fn{Un'}(e,x)\\simeqg(e,x,h(e,x)).\\]",
+            "$1$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -39,14 +93,20 @@
     {
       "unit_id": "OLP-0236",
       "source_sha256": "eb1fc81105316b076e39d9a9737473da60dcbec63583615813773d5c0649b98b",
-      "translation_sha256": "5d074e408df66a63545bf53d98afe036527ab09784ec5d29708cbcde207dac2d",
+      "translation_sha256": "ba2585323d73d63a06cbd0db4b06f2b541f3ed3d1109207529cea473abf2a330",
       "source_bytes": 2712,
-      "translation_bytes": 6641,
+      "translation_bytes": 6960,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$X\\notinS$",
+        "\\[G(x)=\\begin{cases}1&$f_x(x)\\downarrow=0$\\\\0&\\end{cases}\\]"
+      ],
+      "extra_math": [
+        "$S\\notinS$",
+        "\\[G(x)=\\begin{cases}1&$f_x(x)$$0$\\\\0&\\end{cases}\\]"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -59,13 +119,93 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-625",
+          "unit_id": "OLP-0236",
+          "segment_id": "OLP-0236-S01",
+          "kind": "russell-bound-variable-and-universal-class",
+          "action": "ரசலின் வாதத்தில் ஒரே கணத்தின் தற்சேர்க்கை சோதிக்கப்படுகிறது. அனைத்துச் சார்புகளும் ஒரு கணம் என்ற அனுமானத்திலும் மூலைவிட்ட முரண்பாடு கிடைக்கிறது.",
+          "chosen_treatment": "ரசலின் வாதத்தில் ஒரே கணத்தின் தற்சேர்க்கை சோதிக்கப்படுகிறது. அனைத்துச் சார்புகளும் ஒரு கணம் என்ற அனுமானத்திலும் மூலைவிட்ட முரண்பாடு கிடைக்கிறது.",
+          "source_issue_or_choice": "Correct the Russell variable X to S and explain the universal function class contradiction under the explicit assumption that it is a set. Preserve the diagonal against the unary partial computable enumeration and make the four totality/computability cases disjoint.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Correct the Russell variable X to S and explain the universal function class contradiction under the explicit assumption that it is a set. Preserve the diagonal against the unary partial computable enumeration and make the four totality/computability cases disjoint.",
+          "reader_summary_ta": "ரசலின் வாதத்தில் ஒரே கணத்தின் தற்சேர்க்கை சோதிக்கப்படுகிறது. அனைத்துச் சார்புகளும் ஒரு கணம் என்ற அனுமானத்திலும் மூலைவிட்ட முரண்பாடு கிடைக்கிறது.",
+          "reader_label_ta": "ரசலின் முரண்புதிரும் மூலைவிட்டமும்",
+          "reader_question_ta": "ரசலின் சமநிபந்தனையின் இரு பக்கங்களிலும் எந்தக் கணம் வருகிறது?",
+          "precise_review_question": "ரசலின் சமநிபந்தனையின் இரு பக்கங்களிலும் எந்தக் கணம் வருகிறது?",
+          "location_needle": "$S \\notin S$. இது ஒரு முரண்பாடு.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-THEORY-OPENING-REVIEW.json",
+          "source_sha256": "eb1fc81105316b076e39d9a9737473da60dcbec63583615813773d5c0649b98b",
+          "before_translation_sha256": "5d074e408df66a63545bf53d98afe036527ab09784ec5d29708cbcde207dac2d",
+          "after_translation_sha256": "950b9a4403501bf45c33f1311de7cd2eb9a6fd4d6ae4aa8aa03fec59a23c761f",
+          "expected_missing_math": [
+            "$X\\notinS$",
+            "\\[G(x)=\\begin{cases}1&$f_x(x)\\downarrow=0$\\\\0&\\end{cases}\\]"
+          ],
+          "expected_extra_math": [
+            "$S\\notinS$",
+            "\\[G(x)=\\begin{cases}1&$f_x(x)$$0$\\\\0&\\end{cases}\\]"
+          ],
+          "expected_missing_commands": [
+            "\\downarrow"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-857",
+          "unit_id": "OLP-0236",
+          "segment_id": "OLP-0236-S01",
+          "kind": "translation-biconditional-wording",
+          "action": "பட்டியலிலுள்ள சார்பாக எடுத்தால் அதன் மூலைவிட்ட மதிப்பு ஒன்றாக இருப்பதும் பூச்சியமாக இருப்பதும் சமமாகிவிடும்.",
+          "chosen_treatment": "பட்டியலிலுள்ள சார்பாக எடுத்தால் அதன் மூலைவிட்ட மதிப்பு ஒன்றாக இருப்பதும் பூச்சியமாக இருப்பதும் சமமாகிவிடும்.",
+          "source_issue_or_choice": "The assumption that the binary-valued diagonal function is a listed function forces its diagonal value to equal 1 exactly when it equals 0.",
+          "rationale": "The assumption that the binary-valued diagonal function is a listed function forces its diagonal value to equal 1 exactly when it equals 0.",
+          "reader_summary_ta": "பட்டியலிலுள்ள சார்பாக எடுத்தால் அதன் மூலைவிட்ட மதிப்பு ஒன்றாக இருப்பதும் பூச்சியமாக இருப்பதும் சமமாகிவிடும்.",
+          "reader_label_ta": "மூலைவிட்ட முரண்பாடு",
+          "reader_question_ta": "மூலைவிட்டத்தில் இரு மதிப்புகளுக்கிடையிலான முரண்பாடு இரு திசைகளிலும் தெளிவா?",
+          "precise_review_question": "The assumption that the binary-valued diagonal function is a listed function forces its diagonal value to equal 1 exactly when it equals 0.",
+          "location_needle": "$G(k) = 1$ அப்போதும் அப்போது மட்டுமே $G(k) = 0$;",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-DEFINEDNESS-AND-MEMBERSHIP-WORDING-722.json",
+          "source_sha256": "eb1fc81105316b076e39d9a9737473da60dcbec63583615813773d5c0649b98b",
+          "before_translation_sha256": "950b9a4403501bf45c33f1311de7cd2eb9a6fd4d6ae4aa8aa03fec59a23c761f",
+          "after_translation_sha256": "ba2585323d73d63a06cbd0db4b06f2b541f3ed3d1109207529cea473abf2a330",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\downarrow"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     }
@@ -74,7 +214,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

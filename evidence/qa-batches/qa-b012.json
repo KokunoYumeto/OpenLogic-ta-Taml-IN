@@ -4,21 +4,35 @@
     {
       "unit_id": "OLP-0029",
       "source_sha256": "bf6be35c0e393cb6e1d227f8e9024df4216792e663f23beb7277045487acfa67",
-      "translation_sha256": "05594eb5cae8fff6d0c8f864d4d6fb8866c7b739e8f64b859e8890936f7868b8",
+      "translation_sha256": "2cfc9cc7aa03c86832ec11b84de7f21cf3e8574ec2354085efd3fc8cc136676b",
       "source_bytes": 12006,
-      "translation_bytes": 30087,
+      "translation_bytes": 31137,
       "source_coverage_complete": true,
       "segments": 26,
       "math_multiset_parity": false,
       "missing_math": [
-        "\\[\\begin{array}{cccccccc}f(1)&f(2)&f(3)&f(4)&f(5)&f(6)&f(7)&\\dots\\\\\\\\-\\lceil\\tfrac{0}{2}\\rceil&\\lceil\\tfrac{1}{2}\\rceil&-\\lceil\\tfrac{2}{2}\\rceil&\\lceil\\tfrac{3}{2}\\rceil&-\\lceil\\tfrac{4}{2}\\rceil&\\lceil\\tfrac{5}{2}\\rceil&-\\lceil\\tfrac{6}{2}\\rceil&\\dots\\\\\\\\0&1&-1&2&-2&3&\\dots\\end{array}\\]"
+        "\\[\\begin{array}{cccccccc}f(1)&f(2)&f(3)&f(4)&f(5)&f(6)&f(7)&\\dots\\\\\\\\-\\lceil\\tfrac{0}{2}\\rceil&\\lceil\\tfrac{1}{2}\\rceil&-\\lceil\\tfrac{2}{2}\\rceil&\\lceil\\tfrac{3}{2}\\rceil&-\\lceil\\tfrac{4}{2}\\rceil&\\lceil\\tfrac{5}{2}\\rceil&-\\lceil\\tfrac{6}{2}\\rceil&\\dots\\\\\\\\0&1&-1&2&-2&3&\\dots\\end{array}\\]",
+        "$g(i)$",
+        "$i$"
       ],
       "extra_math": [
-        "\\[\\begin{array}{cccccccc}f(1)&f(2)&f(3)&f(4)&f(5)&f(6)&f(7)&\\dots\\\\\\\\-\\lceil\\tfrac{0}{2}\\rceil&\\lceil\\tfrac{1}{2}\\rceil&-\\lceil\\tfrac{2}{2}\\rceil&\\lceil\\tfrac{3}{2}\\rceil&-\\lceil\\tfrac{4}{2}\\rceil&\\lceil\\tfrac{5}{2}\\rceil&-\\lceil\\tfrac{6}{2}\\rceil&\\dots\\\\\\\\0&1&-1&2&-2&3&-3&\\dots\\end{array}\\]"
+        "$\\PosInt$",
+        "$A$",
+        "$A$",
+        "$f$",
+        "$n\\in\\PosInt$",
+        "\\[\\begin{array}{cccccccc}f(1)&f(2)&f(3)&f(4)&f(5)&f(6)&f(7)&\\dots\\\\\\\\-\\lceil\\tfrac{0}{2}\\rceil&\\lceil\\tfrac{1}{2}\\rceil&-\\lceil\\tfrac{2}{2}\\rceil&\\lceil\\tfrac{3}{2}\\rceil&-\\lceil\\tfrac{4}{2}\\rceil&\\lceil\\tfrac{5}{2}\\rceil&-\\lceil\\tfrac{6}{2}\\rceil&\\dots\\\\\\\\0&1&-1&2&-2&3&-3&\\dots\\end{array}\\]",
+        "$B$",
+        "$k\\in\\Nat$",
+        "$f(k+1)=g(k)$",
+        "$f(k)$",
+        "$f(1),\\dots,f(k)$",
+        "$k$",
+        "$k$"
       ],
-      "token_key_parity": true,
+      "token_key_parity": false,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -54,15 +68,140 @@
           "rationale": "The preceding formula fixes f(7) as -ceil(6/2)=-3.",
           "precise_review_question": "Does the repaired value row now correspond one-to-one with all seven headers?",
           "location_needle": "SOURCE CORRECTION OLSIZ-001"
+        },
+        {
+          "audit_id": "TA-REAUDIT-341",
+          "unit_id": "OLP-0029",
+          "segment_id": "OLP-0029-S04",
+          "kind": "enumeration-conventions-and-first-occurrences",
+          "action": "முடிவுறு இடங்களில் மட்டுமே உறுப்புகள் இடம்பெறும். வெற்றுக் கணத்தை வெற்றுப் பட்டியல் பட்டியலாக்குகிறது. ஒரு மதிப்பின் முதல் இடம்பெறுதலை வைத்தால் ஒவ்வோர் உறுப்பும் புதிய பட்டியலில் இடம்பெறும்.",
+          "chosen_treatment": "முடிவுறு இடங்களில் மட்டுமே உறுப்புகள் இடம்பெறும். வெற்றுக் கணத்தை வெற்றுப் பட்டியல் பட்டியலாக்குகிறது. ஒரு மதிப்பின் முதல் இடம்பெறுதலை வைத்தால் ஒவ்வோர் உறுப்பும் புதிய பட்டியலில் இடம்பெறும்.",
+          "source_issue_or_choice": "Finite positions and the empty case need explicit treatment. Corestrict the two examples to their attained sets. Prove surjectivity after deleting repetitions using the first occurrence index.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Finite positions and the empty case need explicit treatment. Corestrict the two examples to their attained sets. Prove surjectivity after deleting repetitions using the first occurrence index.",
+          "reader_summary_ta": "முடிவுறு இடங்களில் மட்டுமே உறுப்புகள் இடம்பெறும். வெற்றுக் கணத்தை வெற்றுப் பட்டியல் பட்டியலாக்குகிறது. ஒரு மதிப்பின் முதல் இடம்பெறுதலை வைத்தால் ஒவ்வோர் உறுப்பும் புதிய பட்டியலில் இடம்பெறும்.",
+          "reader_label_ta": "பட்டியலின் இடங்களும் முதல் இடம்பெறுதலும்",
+          "reader_question_ta": "மீள இடம்பெறுதல்களை நீக்கிய பட்டியல் ஏன் எல்லா உறுப்புகளையும் கொண்டுள்ளது?",
+          "precise_review_question": "மீள இடம்பெறுதல்களை நீக்கிய பட்டியல் ஏன் எல்லா உறுப்புகளையும் கொண்டுள்ளது?",
+          "location_needle": "வெற்றல்லாத பட்டியலின் இடங்கள்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SIZE-OPENING-REVIEW.json",
+          "source_sha256": "bf6be35c0e393cb6e1d227f8e9024df4216792e663f23beb7277045487acfa67",
+          "before_translation_sha256": "05594eb5cae8fff6d0c8f864d4d6fb8866c7b739e8f64b859e8890936f7868b8",
+          "after_translation_sha256": "d64e046661a7972a54ecc3750a274c16f7c8f4ec9d319d9c8c18e234523dc2f6",
+          "expected_missing_math": [
+            "$g(i)$",
+            "$i$"
+          ],
+          "expected_extra_math": [
+            "$\\PosInt$",
+            "$A$",
+            "$A$",
+            "$f$",
+            "$n\\in\\PosInt$",
+            "$B$",
+            "$k\\in\\Nat$",
+            "$f(k+1)=g(k)$",
+            "$f(k)$",
+            "$f(1),\\dots,f(k)$",
+            "$k$",
+            "$k$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\PosInt",
+            "\\PosInt",
+            "\\Nat",
+            "\\dots",
+            "\\in",
+            "\\in"
+          ],
+          "expected_missing_tokens": [
+            "element",
+            "element",
+            "element"
+          ],
+          "expected_extra_tokens": [
+            "surjective"
+          ],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-511",
+          "unit_id": "OLP-0029",
+          "segment_id": "OLP-0029-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olsection{பட்டியலாக்கங்களும் \\usetoken{S}{enumerable} கணங்களும்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "bf6be35c0e393cb6e1d227f8e9024df4216792e663f23beb7277045487acfa67",
+          "before_translation_sha256": "d64e046661a7972a54ecc3750a274c16f7c8f4ec9d319d9c8c18e234523dc2f6",
+          "after_translation_sha256": "2cfc9cc7aa03c86832ec11b84de7f21cf3e8574ec2354085efd3fc8cc136676b",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [
+        "element",
+        "element",
+        "element"
+      ],
+      "extra_tokens": [
+        "surjective"
+      ],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\PosInt",
+        "\\PosInt",
+        "\\Nat",
+        "\\dots",
+        "\\in",
+        "\\in"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -70,7 +209,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

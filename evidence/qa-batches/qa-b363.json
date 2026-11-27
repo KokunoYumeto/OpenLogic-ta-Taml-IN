@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0707",
       "source_sha256": "0beb76005abcb4f20109400d18ae1d632e7126bd6dea43c20c9f42d114c9664d",
-      "translation_sha256": "93863bb2d2191e90d699c5474bb6d95abf61e93b13252b85d3ccb65510183c03",
+      "translation_sha256": "055f59dafe2646ca0e6c0355044e6fa0cd8b56e8f161f3df1fed00341fe645e3",
       "source_bytes": 2413,
-      "translation_bytes": 2825,
+      "translation_bytes": 3258,
       "source_coverage_complete": true,
       "segments": 2,
       "math_multiset_parity": false,
@@ -50,13 +50,36 @@
           "rationale": "G3c is the context-retaining version of left universal: its premise contains the instance and the same universal formula in addition to Gamma. The adjacent source introduction and other G3c rules use commas to separate formula occurrences from multiset contexts.",
           "precise_review_question": "Does the repaired premise have exactly the G3c retained universal formula, instantiated formula and Gamma context separated by commas, with the conclusion and all other math unchanged?",
           "location_needle": "\\Axiom$ !A(t), \\lforall[x][!A(x)],\\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "audit_id": "TA-REAUDIT-123",
+          "unit_id": "OLP-0707",
+          "segment_id": "OLP-0707-S01",
+          "kind": "table-core-language-and-retained-formal-repairs",
+          "action": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "source_issue_or_choice": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "chosen_treatment": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-123",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "அட்டவணையின் விரிக்கப்பட்ட மொழியும் சமத்துவ விதியின்மையும் குறிக்கப்பட்டன; செல்லுபடியான முந்தைய விதி மற்றும் சிட்டைத் திருத்தங்கள் தக்கவைக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -69,7 +92,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

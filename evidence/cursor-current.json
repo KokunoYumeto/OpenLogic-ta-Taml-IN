@@ -1,10 +1,556 @@
 {
-  "schema": "openlogic-tamil-cursor/4",
-  "phase": "complete-pdf-and-source-public-epub-in-progress",
+  "schema": "openlogic-tamil-current-reaudit-cursor/1",
+  "recorded_utc": "2026-11-13T12:11:29.963793+00:00",
+  "goal_status": "active",
+  "goal_complete": false,
+  "reasoning_effort": "ultra",
   "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
-  "source_verified_units": 722,
-  "total_units": 722,
-  "drafted_units": [
+  "fresh_source_target_review_units": 722,
+  "current_textual_source_assembly_units": 722,
+  "semantic_native_approval_from_textual_bindings": false,
+  "pending_build_scope": [
+    "OLP-0180",
+    "OLP-0210",
+    "OLP-0236",
+    "OLP-0237",
+    "OLP-0240",
+    "OLP-0242",
+    "OLP-0244",
+    "OLP-0246",
+    "OLP-0249",
+    "OLP-0258",
+    "OLP-0292",
+    "OLP-0295",
+    "OLP-0297",
+    "OLP-0298",
+    "OLP-0299",
+    "OLP-0300",
+    "OLP-0305",
+    "OLP-0316",
+    "OLP-0328",
+    "OLP-0424",
+    "OLP-0425",
+    "OLP-0426",
+    "OLP-0428",
+    "OLP-0440",
+    "OLP-0443",
+    "OLP-0446",
+    "OLP-0448",
+    "OLP-0453",
+    "OLP-0464",
+    "OLP-0500",
+    "OLP-0501",
+    "OLP-0502",
+    "OLP-0506",
+    "OLP-0507",
+    "OLP-0508",
+    "OLP-0510",
+    "OLP-0512",
+    "OLP-0513",
+    "OLP-0515",
+    "OLP-0518",
+    "OLP-0520",
+    "OLP-0524",
+    "OLP-0560",
+    "OLP-0605",
+    "OLP-0608",
+    "OLP-0610",
+    "OLP-0619",
+    "OLP-0635",
+    "OLP-0654"
+  ],
+  "pending_reader_visual_scope": [
+    "OLP-0002",
+    "OLP-0003",
+    "OLP-0027",
+    "OLP-0048",
+    "OLP-0049",
+    "OLP-0050",
+    "OLP-0051",
+    "OLP-0052",
+    "OLP-0053",
+    "OLP-0054",
+    "OLP-0055",
+    "OLP-0056",
+    "OLP-0057",
+    "OLP-0058",
+    "OLP-0059",
+    "OLP-0060",
+    "OLP-0061",
+    "OLP-0063",
+    "OLP-0064",
+    "OLP-0065",
+    "OLP-0066",
+    "OLP-0067",
+    "OLP-0068",
+    "OLP-0069",
+    "OLP-0070",
+    "OLP-0071",
+    "OLP-0072",
+    "OLP-0074",
+    "OLP-0076",
+    "OLP-0077",
+    "OLP-0079",
+    "OLP-0081",
+    "OLP-0084",
+    "OLP-0085",
+    "OLP-0086",
+    "OLP-0088",
+    "OLP-0091",
+    "OLP-0093",
+    "OLP-0095",
+    "OLP-0096",
+    "OLP-0097",
+    "OLP-0098",
+    "OLP-0099",
+    "OLP-0100",
+    "OLP-0101",
+    "OLP-0102",
+    "OLP-0103",
+    "OLP-0104",
+    "OLP-0105",
+    "OLP-0106",
+    "OLP-0107",
+    "OLP-0108",
+    "OLP-0109",
+    "OLP-0110",
+    "OLP-0111",
+    "OLP-0112",
+    "OLP-0113",
+    "OLP-0114",
+    "OLP-0115",
+    "OLP-0116",
+    "OLP-0117",
+    "OLP-0118",
+    "OLP-0119",
+    "OLP-0120",
+    "OLP-0121",
+    "OLP-0122",
+    "OLP-0123",
+    "OLP-0124",
+    "OLP-0125",
+    "OLP-0127",
+    "OLP-0128",
+    "OLP-0129",
+    "OLP-0130",
+    "OLP-0131",
+    "OLP-0132",
+    "OLP-0133",
+    "OLP-0134",
+    "OLP-0136",
+    "OLP-0137",
+    "OLP-0138",
+    "OLP-0140",
+    "OLP-0141",
+    "OLP-0142",
+    "OLP-0143",
+    "OLP-0144",
+    "OLP-0145",
+    "OLP-0146",
+    "OLP-0147",
+    "OLP-0148",
+    "OLP-0150",
+    "OLP-0151",
+    "OLP-0153",
+    "OLP-0155",
+    "OLP-0157",
+    "OLP-0158",
+    "OLP-0160",
+    "OLP-0161",
+    "OLP-0162",
+    "OLP-0163",
+    "OLP-0164",
+    "OLP-0165",
+    "OLP-0170",
+    "OLP-0171",
+    "OLP-0172",
+    "OLP-0173",
+    "OLP-0174",
+    "OLP-0175",
+    "OLP-0176",
+    "OLP-0177",
+    "OLP-0178",
+    "OLP-0179",
+    "OLP-0180",
+    "OLP-0181",
+    "OLP-0182",
+    "OLP-0184",
+    "OLP-0185",
+    "OLP-0186",
+    "OLP-0187",
+    "OLP-0188",
+    "OLP-0189",
+    "OLP-0190",
+    "OLP-0192",
+    "OLP-0193",
+    "OLP-0194",
+    "OLP-0195",
+    "OLP-0196",
+    "OLP-0197",
+    "OLP-0199",
+    "OLP-0200",
+    "OLP-0201",
+    "OLP-0202",
+    "OLP-0205",
+    "OLP-0206",
+    "OLP-0207",
+    "OLP-0208",
+    "OLP-0209",
+    "OLP-0210",
+    "OLP-0211",
+    "OLP-0212",
+    "OLP-0213",
+    "OLP-0214",
+    "OLP-0216",
+    "OLP-0217",
+    "OLP-0218",
+    "OLP-0219",
+    "OLP-0220",
+    "OLP-0221",
+    "OLP-0222",
+    "OLP-0223",
+    "OLP-0224",
+    "OLP-0225",
+    "OLP-0226",
+    "OLP-0227",
+    "OLP-0228",
+    "OLP-0229",
+    "OLP-0230",
+    "OLP-0231",
+    "OLP-0232",
+    "OLP-0233",
+    "OLP-0234",
+    "OLP-0235",
+    "OLP-0236",
+    "OLP-0237",
+    "OLP-0239",
+    "OLP-0240",
+    "OLP-0241",
+    "OLP-0242",
+    "OLP-0243",
+    "OLP-0244",
+    "OLP-0245",
+    "OLP-0246",
+    "OLP-0247",
+    "OLP-0248",
+    "OLP-0249",
+    "OLP-0250",
+    "OLP-0251",
+    "OLP-0254",
+    "OLP-0255",
+    "OLP-0256",
+    "OLP-0257",
+    "OLP-0258",
+    "OLP-0259",
+    "OLP-0260",
+    "OLP-0261",
+    "OLP-0262",
+    "OLP-0263",
+    "OLP-0265",
+    "OLP-0266",
+    "OLP-0267",
+    "OLP-0268",
+    "OLP-0269",
+    "OLP-0270",
+    "OLP-0271",
+    "OLP-0272",
+    "OLP-0273",
+    "OLP-0274",
+    "OLP-0276",
+    "OLP-0277",
+    "OLP-0278",
+    "OLP-0279",
+    "OLP-0280",
+    "OLP-0281",
+    "OLP-0282",
+    "OLP-0283",
+    "OLP-0284",
+    "OLP-0285",
+    "OLP-0286",
+    "OLP-0287",
+    "OLP-0288",
+    "OLP-0290",
+    "OLP-0291",
+    "OLP-0292",
+    "OLP-0293",
+    "OLP-0294",
+    "OLP-0295",
+    "OLP-0296",
+    "OLP-0297",
+    "OLP-0298",
+    "OLP-0299",
+    "OLP-0300",
+    "OLP-0301",
+    "OLP-0302",
+    "OLP-0303",
+    "OLP-0304",
+    "OLP-0305",
+    "OLP-0306",
+    "OLP-0307",
+    "OLP-0308",
+    "OLP-0309",
+    "OLP-0310",
+    "OLP-0311",
+    "OLP-0313",
+    "OLP-0314",
+    "OLP-0315",
+    "OLP-0316",
+    "OLP-0317",
+    "OLP-0318",
+    "OLP-0319",
+    "OLP-0320",
+    "OLP-0321",
+    "OLP-0322",
+    "OLP-0323",
+    "OLP-0324",
+    "OLP-0325",
+    "OLP-0326",
+    "OLP-0327",
+    "OLP-0328",
+    "OLP-0329",
+    "OLP-0331",
+    "OLP-0332",
+    "OLP-0333",
+    "OLP-0334",
+    "OLP-0335",
+    "OLP-0336",
+    "OLP-0338",
+    "OLP-0339",
+    "OLP-0340",
+    "OLP-0341",
+    "OLP-0342",
+    "OLP-0343",
+    "OLP-0348",
+    "OLP-0364",
+    "OLP-0369",
+    "OLP-0371",
+    "OLP-0373",
+    "OLP-0375",
+    "OLP-0383",
+    "OLP-0386",
+    "OLP-0389",
+    "OLP-0391",
+    "OLP-0394",
+    "OLP-0395",
+    "OLP-0396",
+    "OLP-0397",
+    "OLP-0399",
+    "OLP-0400",
+    "OLP-0401",
+    "OLP-0404",
+    "OLP-0405",
+    "OLP-0407",
+    "OLP-0409",
+    "OLP-0410",
+    "OLP-0411",
+    "OLP-0412",
+    "OLP-0413",
+    "OLP-0414",
+    "OLP-0415",
+    "OLP-0416",
+    "OLP-0417",
+    "OLP-0418",
+    "OLP-0420",
+    "OLP-0421",
+    "OLP-0422",
+    "OLP-0423",
+    "OLP-0424",
+    "OLP-0425",
+    "OLP-0426",
+    "OLP-0428",
+    "OLP-0429",
+    "OLP-0436",
+    "OLP-0438",
+    "OLP-0440",
+    "OLP-0443",
+    "OLP-0444",
+    "OLP-0445",
+    "OLP-0446",
+    "OLP-0447",
+    "OLP-0448",
+    "OLP-0449",
+    "OLP-0451",
+    "OLP-0452",
+    "OLP-0453",
+    "OLP-0454",
+    "OLP-0456",
+    "OLP-0457",
+    "OLP-0458",
+    "OLP-0459",
+    "OLP-0460",
+    "OLP-0461",
+    "OLP-0462",
+    "OLP-0463",
+    "OLP-0464",
+    "OLP-0465",
+    "OLP-0466",
+    "OLP-0467",
+    "OLP-0468",
+    "OLP-0469",
+    "OLP-0470",
+    "OLP-0471",
+    "OLP-0472",
+    "OLP-0473",
+    "OLP-0474",
+    "OLP-0475",
+    "OLP-0476",
+    "OLP-0477",
+    "OLP-0478",
+    "OLP-0479",
+    "OLP-0480",
+    "OLP-0481",
+    "OLP-0482",
+    "OLP-0483",
+    "OLP-0484",
+    "OLP-0485",
+    "OLP-0486",
+    "OLP-0487",
+    "OLP-0488",
+    "OLP-0489",
+    "OLP-0490",
+    "OLP-0493",
+    "OLP-0494",
+    "OLP-0495",
+    "OLP-0496",
+    "OLP-0497",
+    "OLP-0498",
+    "OLP-0499",
+    "OLP-0500",
+    "OLP-0501",
+    "OLP-0502",
+    "OLP-0503",
+    "OLP-0504",
+    "OLP-0505",
+    "OLP-0506",
+    "OLP-0507",
+    "OLP-0508",
+    "OLP-0509",
+    "OLP-0510",
+    "OLP-0511",
+    "OLP-0512",
+    "OLP-0513",
+    "OLP-0515",
+    "OLP-0518",
+    "OLP-0519",
+    "OLP-0520",
+    "OLP-0521",
+    "OLP-0523",
+    "OLP-0524",
+    "OLP-0525",
+    "OLP-0526",
+    "OLP-0527",
+    "OLP-0528",
+    "OLP-0531",
+    "OLP-0532",
+    "OLP-0533",
+    "OLP-0534",
+    "OLP-0535",
+    "OLP-0536",
+    "OLP-0538",
+    "OLP-0539",
+    "OLP-0540",
+    "OLP-0541",
+    "OLP-0542",
+    "OLP-0543",
+    "OLP-0544",
+    "OLP-0545",
+    "OLP-0546",
+    "OLP-0548",
+    "OLP-0549",
+    "OLP-0554",
+    "OLP-0555",
+    "OLP-0559",
+    "OLP-0560",
+    "OLP-0562",
+    "OLP-0563",
+    "OLP-0564",
+    "OLP-0566",
+    "OLP-0567",
+    "OLP-0568",
+    "OLP-0569",
+    "OLP-0570",
+    "OLP-0571",
+    "OLP-0572",
+    "OLP-0585",
+    "OLP-0591",
+    "OLP-0595",
+    "OLP-0596",
+    "OLP-0601",
+    "OLP-0605",
+    "OLP-0606",
+    "OLP-0607",
+    "OLP-0608",
+    "OLP-0609",
+    "OLP-0610",
+    "OLP-0616",
+    "OLP-0619",
+    "OLP-0623",
+    "OLP-0633",
+    "OLP-0635",
+    "OLP-0640",
+    "OLP-0643",
+    "OLP-0644",
+    "OLP-0645",
+    "OLP-0647",
+    "OLP-0649",
+    "OLP-0651",
+    "OLP-0653",
+    "OLP-0654",
+    "OLP-0655",
+    "OLP-0656",
+    "OLP-0658",
+    "OLP-0659",
+    "OLP-0660",
+    "OLP-0661",
+    "OLP-0667",
+    "OLP-0670",
+    "OLP-0671",
+    "OLP-0678",
+    "OLP-0679",
+    "OLP-0683",
+    "OLP-0684",
+    "OLP-0685",
+    "OLP-0687",
+    "OLP-0690",
+    "OLP-0694",
+    "OLP-0696",
+    "OLP-0698",
+    "OLP-0699",
+    "OLP-0700",
+    "OLP-0701",
+    "OLP-0702",
+    "OLP-0705",
+    "OLP-0708",
+    "OLP-0709",
+    "OLP-0710",
+    "OLP-0714",
+    "OLP-0715",
+    "OLP-0716",
+    "OLP-0718",
+    "OLP-0720",
+    "OLP-0721",
+    "OLP-0722"
+  ],
+  "reader_source_currentness": "The verified PDF includes the 25-section revision, and its EPUB is converting. Twenty-four further sections are corrected in working source.",
+  "current_source_published": false,
+  "current_release_published": false,
+  "historical_public_readback": "PUBLIC-READBACK-VALIDATION.json",
+  "historical_public_readback_scope": "Exact older edition bytes; no current source or reader approval",
+  "full_reader_visual_complete": false,
+  "independent_native_review_claimed": false,
+  "release_ready": false,
+  "historical_state_prior": "sol6-reaudit/CHECKPOINT-WORKFLOW-PRIOR.json",
+  "limitations": "Current re-audit scopes only. Prior QA/cursor/checkpoint bytes preserved; no current publication, complete canon, native, all-page or copy-accessibility approval.",
+  "phase": "gpt6-sol-full-reaudit-active",
+  "current_scripts_reviewed": 42,
+  "remaining_original_current_script": "Installed script verified. Historical generator and remaining original paraphrases still under review.",
+  "remaining_removed_script_history": null,
+  "next_actions": [
+    "Continue full GPT-6 Sol audit from sol6-reaudit/STATUS.json",
+    "Validate accumulated current reader changes at a bounded TeX checkpoint; occupied slot does not block translation"
+  ],
+  "removed_script_history_review_receipt": "sol6-reaudit/DELETED-METADATA-SCRIPT-REVIEW.json",
+  "reaudit_source_target_reviewed_units": [
     "OLP-0001",
     "OLP-0002",
     "OLP-0003",
@@ -728,44 +1274,2132 @@
     "OLP-0721",
     "OLP-0722"
   ],
-  "translated_units": 722,
-  "semantic_reviewed_units": 722,
-  "reader_verified_distinct_units": 722,
-  "combined_reader_verified_units": 51,
-  "proof_systems_reader_verified_units": 49,
-  "axiomatic_deduction_reader_verified_units": 14,
-  "computability_reader_verified_units": 44,
-  "turing_machines_reader_verified_units": 22,
-  "incompleteness_arithmetization_reader_verified_units": 12,
-  "representability_in_q_reader_verified_units": 11,
-  "set_theory_story_reader_verified_units": 8,
-  "set_theory_z_reader_verified_units": 10,
-  "set_theory_ordinals_reader_verified_units": 11,
-  "set_theory_spine_reader_verified_units": 7,
-  "set_theory_replacement_reader_verified_units": 9,
-  "set_theory_ord_arithmetic_reader_verified_units": 6,
-  "release_verified_units": 722,
-  "published_source_units": 722,
-  "public_source_commit": "fb5de0ed004498712b961b2f247cd2e82e46c950",
-  "source_publication_readback": "publication-readback-complete-source-722.json",
-  "current_source_published": true,
-  "checkpoint": "CHECKPOINT-CURRENT.json",
-  "public_release": "https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/tag/v1.0.0-complete",
-  "live_build_handle": null,
-  "next_contiguous_unit": null,
-  "next_actions": [
-    "Run final complete-edition verification",
-    "Continue full-reader visible-text/reference review; static assembly accounts for 695 main and 27 companion source units",
-    "Preserve the audited main and companion PDF readers while checking EPUB conversion",
-    "Finish, audit, render and publish reflowable EPUB3 editions of the complete main and companion readers",
-    "Record the manager-owned hub's stale 561/722 row; keep the Tamil repository and releases current",
-    "Preserve the published complete PDF/source release and anonymously verify any EPUB follow-up assets"
+  "current_reference_reader_validation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-REFERENCE-READER-VALIDATION.json",
+    "sha256": "dc47f5beff21d087d83b19d9378e3da86ab3b04a3d353fd9132448be3a966519",
+    "selected_actual_inspection": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NATURAL-DEDUCTION-VISUAL-READBACK.json",
+      "sha256": "660398c4a8627cfd71ca737859fb67ba4ec6bdf82497ac01be459a6f75ce4f2a"
+    },
+    "full_reader_approval": false
+  },
+  "original_literal_replay": {
+    "actual_blocks": 45,
+    "actual_predicates": 332,
+    "counts": {
+      "true": 303,
+      "false": 29,
+      "errors": 0
+    },
+    "original_omitted_groups_restored": [
+      "nml_axioms_opening_regression",
+      "nml_completeness_regression",
+      "nml_derived_modal_systems_regression",
+      "nml_frame_definability_regression",
+      "nml_soundness_consistency_regression"
+    ],
+    "receipt": "sol6-reaudit/ORIGINAL-LITERAL-REPLAY.json",
+    "sha256": "71cac5a8f225ae37a3356604c749de99604001b44dfabad4f22afc5999bc85e4",
+    "failure_trace_receipt": "sol6-reaudit/ORIGINAL-LITERAL-FAILURE-TRACE.json",
+    "failure_trace_sha256": "627cf0beb640fb542edfb2c33f24b25f74842b4dea1a522169eb63a74faae7ab",
+    "new_substantive_review_credit": 0,
+    "full_original_executable_and_claim_review_complete": false,
+    "limitation": "Literal results concern exact strings and finite fixture operations. All original control paths,1457 historical paraphrases and303 source-issue claims still require their own review; true predicates do not establish semantic approval."
+  },
+  "pending_build_support_files": [],
+  "claude_satisfaction_current_archive": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-LATEST-ARCHIVE-READBACK-722.json",
+    "sha256": "d3507949a70d52176baad40893aee40a9765baa7edb7a79791afbbec6c1f169c"
+  },
+  "historical_predicate_readback_index": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\ORIGINAL-REPLAY-SCOPED-READBACK-INDEX-722.json",
+    "sha256": "b0779dbb6efdaa19d64a45b23c8487dcfde8b4adf2e32dacd75684c8824d404b"
+  },
+  "last_goal_turn_classification": {
+    "classification": "progress",
+    "full_goal": "active",
+    "evidence": [
+      "FINAL-SEQUENT-AND-CORPUS-HISTORICAL-READBACK-722.json",
+      "SEMANTIC-CURRENT-ENTRYPOINT-REVIEW-722.json",
+      "PROPOSITIONAL-CLOSURE-REFERENCE-CORRECTION-722.json",
+      "OTHER-LOGICS-TAMIL-CASE-CORRECTION-722.json",
+      "EPUB-IMPORTED-ALPHA-NUMBER-CORRECTION-722.json"
+    ]
+  },
+  "canonical_modal_proof_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANONICAL-MODAL-PROOF-CORRECTIONS-722.json",
+    "sha256": "ae48b2e531342ff22a8a691457beb2740d00cbfb81e4d33f0035a85198ac0316"
+  },
+  "historical_claim_index": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HISTORICAL-CLAIM-INDEX-722.json",
+    "sha256": "be795b95d33f418db4269fd11f8a7944e37f638a481408263d20dfb3cda70c3a"
+  },
+  "intuitionistic_world_scope_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INTUITIONISTIC-WORLD-SCOPE-CORRECTIONS-722.json",
+    "sha256": "7d3c82dcc26ea04cf92b59c943cf37a1d44ecc7a92bc575d434cea8233b5aa04"
+  },
+  "canon_current_readback_index": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-CURRENT-READBACK-INDEX-722.json",
+    "sha256": "4b295090f07b03204660e08b9624f78faf34739da424e3d5e07d1fb09070daa5"
+  },
+  "reflection_selector_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REFLECTION-SELECTOR-CORRECTION-722.json",
+    "sha256": "905b0799a6e0f23e8bf3fcbea29f2c83c6814f96129cc39c17027add9d6f4219"
+  },
+  "schema_freshness_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SCHEMA-FRESHNESS-CORRECTIONS-722.json",
+    "sha256": "23eab4f55b5569fdca300bc4307901895caf2d1269ae8a58cfdc64678c54a40d"
+  },
+  "hartogs_choice_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HARTOGS-CHOICE-CORRECTIONS-722.json",
+    "sha256": "1ed95420520ff7a486fc2aa751d53ac61f3b30668600f33ba52296e5d7ce9578"
+  },
+  "current_clean_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUOTATIONS-AND-CONTRADICTION-PDF-READBACK-722.json",
+    "sha256": "10c1f9022191d8b3858d5e2a980881d066ad0db0a0cd70474fc83866fd9e56ee"
+  },
+  "current_clean_pdf_exact_line_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-EQUIVALENCE-PDF-EXACT-PAGE-MAP-722.json",
+    "sha256": "3f74e3e209aa14715bd7dab987879e147503c745d7ee6e49a03df126f296c320"
+  },
+  "axiom_heading_rendering_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\AXIOM-HEADING-RENDERING-CORRECTION-722.json",
+    "sha256": "dd84b9d1d4a824d2d69bc034cded4ac6825404b724a76cbee603b80f953e7efa"
+  },
+  "epub_glyph_dynamic_position": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-GLYPH-DYNAMIC-POSITION-722.json",
+    "sha256": "ec3d26db2b02aa67d64dcd8bac00869e0ee3b55de4925ea22eee78e45775b75d"
+  },
+  "original_predicate_coverage": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\ORIGINAL-PREDICATE-COVERAGE-722.json",
+    "sha256": "9678532cf7f7abdaf8a0a1979a0802d43a23693592f971048c5dad0e44fb578a"
+  },
+  "current_clean_pdf_layout_scan": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-EQUIVALENCE-PDF-LAYOUT-SCAN-722.json",
+    "sha256": "66a5c7619ae3eba8d3a6c9285769d8da8ad8b5745409db17c1f36229f393d1f8"
+  },
+  "satisfaction_current_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-STAGED-ARCHIVE-AND-PDF-722.json",
+    "sha256": "74099210784ef4f3a137576e565a2d668bf6ef0102a9609d52fa1c16d8a473ec"
+  },
+  "latest_portable_input_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\LATEST-PORTABLE-BUILD-INPUT-READBACK-722.json",
+    "sha256": "8bf7f79b65d9b0ca6ade7ec16f0d81cd6753f477e330f2884678949df4905049"
+  },
+  "clean_deliverable_attempt": {
+    "status": "slot-unavailable",
+    "pdf_result": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T001739690527Z\\clean-deliverables-20261114T001835704385Z\\RESULT.json",
+      "sha256": "59924ea2d93bb98358c7aa72b953c3e581aaa344c87e42692b3754dd10b90245"
+    }
+  },
+  "current_epub_build_observation": {
+    "status": "The quotation and contradiction snapshot passed the complete EPUB audit. The current staged snapshot is building PDF components.",
+    "previous_verified_combined_epub": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T113214123901Z\\unpacked\\epub\\working\\openlogic-ta-Taml-IN-complete-722.epub",
+      "sha256": "588f62f6d7d3712e6e8a86968a575af640ac1de0021015051beeecc446a35143"
+    },
+    "previous_verified_epub_audit": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T113214123901Z\\clean-deliverables-20261113T113356428339Z\\EPUB-AUDIT-COMPLETE_722.json",
+      "sha256": "ba64e2e7053ac92a5a614583903ee4d00e4b360751417ecf1d1f3bc62ab22956"
+    },
+    "bibliography_readback": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMBINED-EPUB-BIBLIOGRAPHY-REPAIR-READBACK-722.json",
+      "sha256": "9db07950ddc07ed969cf9ef66d6a5fefc558d79ab3272e8fa3d12725a8c003b2"
+    },
+    "active_source_archive_sha256": "b9c52a04079a39b2c21271a55a2eb2f21380127a6c37ca34cff4cf4949c3f3be",
+    "active_main_epub_launch": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T113214123901Z\\clean-deliverables-20261113T113356428339Z\\EPUB-HTML-LAUNCH-e3542efa45b84faf80033de451e52518.json",
+      "sha256": "4cc49e40e83d96e1cee3d06f7a7d11a4ee59cdbe97e7a02b0e800459a4abc31c"
+    },
+    "active_exec_session": 87573,
+    "main_component_audit": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T113214123901Z\\clean-deliverables-20261113T113356428339Z\\EPUB-AUDIT-COMPLETE_MAIN.json",
+      "sha256": "45b57d71907305f1cfb428e93dab3c73a2ca70c826311948a871c2c44a5c6591"
+    },
+    "companion_component_audit": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T113214123901Z\\clean-deliverables-20261113T113356428339Z\\EPUB-AUDIT-COMPLETE_COMPANION.json",
+      "sha256": "b22930d1349427930cb48af7ebc4fbf31db3a5c61fc5d94472107c8530dabbb2"
+    },
+    "last_snapshot_result": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T113214123901Z\\clean-deliverables-20261113T113356428339Z\\CLEAN-PDF-EPUB-DELIVERABLES.json",
+      "sha256": "1a101d89465e2f10b9e4a1fa969f135551c44cfa6ef127a05d3a653cfb63a43a"
+    },
+    "scoped_readback": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUOTATIONS-AND-CONTRADICTION-EPUB-READBACK-722.json",
+      "sha256": "f5ed93d480d64b09a638a7796542dad6e99cf86d0a3eb31850a4e161f9034287"
+    }
+  },
+  "latest_verified_combined_reader": {
+    "pdf": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T031356739996Z\\unpacked\\build\\openlogic-ta-Taml-IN-current-722.pdf",
+      "sha256": "2c33af0dd5e9aa5723980211c4a9be622b2504bfcb9bfff0ce505b701c4e67d2"
+    },
+    "proof": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T031356739996Z\\clean-deliverables-20261114T032403465241Z\\CLEAN-COMBINED-PDF-VERIFIED.json",
+      "sha256": "c55172ef91b0520b2fb42893f39fce86370025e2fbf9a1ed40eb69ec17f6f340"
+    },
+    "pages": 1285,
+    "source_archive": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T031356739996Z\\openlogic-ta-Taml-IN-editable-sources.zip",
+      "sha256": "ec2e0a616c7b901f77efc185d03597921b352f19164de497b0561785d32acdb3"
+    },
+    "current_compared_source": false
+  },
+  "canon_primary_final_passages": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-PRIMARY-FINAL-PASSAGES-722.json",
+    "sha256": "b0a8d29ab69bd5bbbe0b67950df6aa69f8799eaf2b08ff8201f839adb44d38c5"
+  },
+  "early_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EARLY-SETS-FUNCTIONS-HISTORICAL-READBACK-722.json",
+    "sha256": "6a1bb1a064a6fe54387e516fa9acb2cf7f53dd5ba3733f576531544f17373c9d"
+  },
+  "turing_equivalence_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\TURING-EQUIVALENCE-HISTORICAL-READBACK-722.json",
+    "sha256": "96199286de0c651994758b46435b8982706f66cfe27404fcb7adecd0958aa9a5"
+  },
+  "turing_equivalence_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\TURING-AND-REPRESENTABILITY-EQUIVALENCE-CORRECTIONS-722.json",
+    "sha256": "74ac0f34087f8a690366e2a2a62a39930f1b6b228f244a2f1514aa1780658e1b"
+  },
+  "epub_diagram_input_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-DIAGRAM-INPUT-CORRECTION-722.json",
+    "sha256": "743f4e61cce86729c73600507db3fcad6aa85008e0a4200b04d989f3f234929d"
+  },
+  "first_logic_example_quote_comparisons": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FIRST-LOGIC-EXAMPLE-QUOTE-COMPARISONS-722.json",
+    "sha256": "e1ad899934b1c08fb0ab3377a308ba4bfef6f682da80ea71bfb2828e9cdc1c4c"
+  },
+  "quotation_source_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FULL-SOURCE-QUOTATION-READBACK-722.json",
+    "sha256": "09de0f7e259c036efcca72637855370c40c1e5d1ac945d202162d973d4904240"
+  },
+  "preserved_reader_spotchecks": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PRESERVED-SPOTCHECKS-CURRENT-PDF-722.json",
+    "sha256": "a12892bc452f57f7145dd06e9b2ad7a90ab36fd92a9a893d79e4106bf43b792d"
+  },
+  "archived_claim_identities": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\ARCHIVED-SEMANTIC-CLAIM-IDENTITIES-722.json",
+    "sha256": "a8c619c51353844cf277419dd3dec170befafd9c6690ab8dbbd27b2d1c162064"
+  },
+  "archived_claim_versions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\ARCHIVED-SEMANTIC-CLAIM-VERSION-READBACK-722.json",
+    "sha256": "3798aff1237101f92a115c3fd57b9bf69cfa09bdff0325d8516ec5aa35a5764c"
+  },
+  "set_size_and_proof_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-SIZE-AND-PROOF-HISTORICAL-READBACK-722.json",
+    "sha256": "16ae456bdc156f57323ec800fec2c1060b62474f5ed6c0d137060b14a23ec951"
+  },
+  "real_number_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REAL-NUMBER-HISTORICAL-READBACK-722.json",
+    "sha256": "c8122e63d43ce773f365bbee60f94350b372af381f71955c41a5798ff2984eb4"
+  },
+  "equivalence_decision_schema_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EQUIVALENCE-DECISION-SCHEMA-REPAIR-722.json",
+    "sha256": "12b6ca700244a1171952bb233fe2f644f6cb48df638356d2ae2919b3ad0828e5"
+  },
+  "current_equivalence_decision_locations": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-EQUIVALENCE-DECISION-LOCATIONS-722.json",
+    "sha256": "8a446f4b7ea3107fbd58e539ada62fb220efe66c7d131b6763d74328a453be4c"
+  },
+  "axiomatic_completeness_historical_issues": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\AXIOMATIC-COMPLETENESS-HISTORICAL-ISSUES-722.json",
+    "sha256": "18d70470a9379793b0cadc92cf9e22580587ae6d20b130d913db2b1c5e8b393e"
+  },
+  "first_order_model_historical_issues": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FIRST-ORDER-MODEL-HISTORICAL-ISSUES-722.json",
+    "sha256": "60567b950874068c4dc365654bac205cddf7a85cdf9200106d07e0d7f904a0cf"
+  },
+  "claude_satisfaction_current_attachment": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-CURRENT-ATTACHMENT-722.json",
+    "sha256": "b9bfb98335707cdc1d632c9ed3f643d6feb95280780d535eba401cda6b9531b8"
+  },
+  "infinite_sets_and_computability_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INFINITE-SETS-AND-COMPUTABILITY-HISTORICAL-READBACK-722.json",
+    "sha256": "cca5dfde3cd27577b16ce1aac7489be11cc14ebbd87c49e6981916d9d596bd20"
+  },
+  "sequent_and_arithmetization_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SEQUENT-AND-ARITHMETIZATION-HISTORICAL-READBACK-722.json",
+    "sha256": "c242ef9fffb6cd2a0b172d5e416a24596969522799fcfadd94ff289b713dbb9e"
+  },
+  "computability_equivalence_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPUTABILITY-EQUIVALENCE-HISTORICAL-READBACK-722.json",
+    "sha256": "e3d1912b9d3f67e5598248dd26f99e59df53daa7a253814063a1ce67ceffb285"
+  },
+  "computability_equivalence_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPUTABILITY-EQUIVALENCE-CORRECTIONS-722.json",
+    "sha256": "b823dc396dee81bc268db88f29a40e7ec25ae4108ac2c4f95ed33e43790a782f"
+  },
+  "epub_packaging_dependencies_and_links": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-PACKAGING-DEPENDENCIES-AND-LINKS-722.json",
+    "sha256": "4e766eb2f527474a4135b0efa760e6834a3c26ef5d2d0a0aa47ac7e203595917"
+  },
+  "current_task_model_pin_scan": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-TASK-MODEL-PINS-722.json",
+    "sha256": "7addf43ce45ba9376a7ef5a018622bac2024476efd845b9793b194299b7e7f03"
+  },
+  "proof_and_representability_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-AND-REPRESENTABILITY-CORRECTIONS-722.json",
+    "sha256": "38e0d285f0b5ee0b1da33724dbd4e2b903a29fed9c26dea8827e65acc6a5569d"
+  },
+  "q2_decision_locator": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\Q2-DECISION-LOCATOR-REPAIR-722.json",
+    "sha256": "53d6136febcb28317fa7a707652a9927abefa3d0693d5c0e08ae26c79312cfa9"
+  },
+  "proof_and_representability_decision_locations": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-AND-REPRESENTABILITY-DECISION-LOCATIONS-722.json",
+    "sha256": "1c52f422afbda14f9bb74c8182552e4b64d4f37e32e4e4c80082e1bc8ef6ecb1"
+  },
+  "computability_equivalence_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPUTABILITY-EQUIVALENCE-PDF-READBACK-722.json",
+    "sha256": "914c27731bbac541fa46a22d399099d46bdc23d8509a16434ac92b7f954b1b6f"
+  },
+  "sequent_soundness_and_representability_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SEQUENT-SOUNDNESS-AND-REPRESENTABILITY-HISTORICAL-READBACK-722.json",
+    "sha256": "9c90352d10e7f856003df9dca25418b9861d5f2170d40b3a7057635ace22dcb6"
+  },
+  "natural_deduction_and_second_order_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NATURAL-DEDUCTION-AND-SECOND-ORDER-HISTORICAL-READBACK-722.json",
+    "sha256": "30e14a80998268a1900b27225b67804f9aee7aa7b5102f423350d187c019e047"
+  },
+  "natural_deduction_soundness_and_lambda_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NATURAL-DEDUCTION-SOUNDNESS-AND-LAMBDA-HISTORICAL-READBACK-722.json",
+    "sha256": "8e6afa9f324a7ce437dcd6a122496a09bdb39f8b69375b9ee603d1b8ce2b6ba6"
+  },
+  "canon_computability_exact_uses": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-EXACT-COMPUTABILITY-USES-722.json",
+    "sha256": "5df2add62a0a9cc904c51783c60cf2e2b0ae36fa9a10e51bb12098bfd4a591b1"
+  },
+  "hilbert_and_set_theory_quote_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HILBERT-AND-SET-THEORY-QUOTE-COMPARISONS-722.json",
+    "sha256": "eb92086c7c4f08663f0ed91be9b16f1a0555c46ae2039f7918e272bae0f91779"
+  },
+  "biconditional_wording_review_queue": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BICONDITIONAL-WORDING-REVIEW-QUEUE-722.json",
+    "sha256": "e6fbf68b8ee2883651fbbdac5c1f95766139594b90f09950f93d93aeae2c33a3"
+  },
+  "q_successor_cancellation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\Q-SUCCESSOR-CANCELLATION-CORRECTION-722.json",
+    "sha256": "0bb63f54df078d2b1cac3311a437d9cf51ff1cf800256ba0148b8990364f4e32"
+  },
+  "sets_ordinals_choice_quote_comparisons": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SETS-ORDINALS-AND-CHOICE-QUOTE-COMPARISONS-722.json",
+    "sha256": "ce29139a51732eb7b10baa0d4f125f52579efa92465f2324055b42c9740b0643"
+  },
+  "identity_tableaux_and_lambda_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\IDENTITY-TABLEAUX-AND-LAMBDA-HISTORICAL-READBACK-722.json",
+    "sha256": "aebc89f4258c63605f4343346a643d475f315725895fb382a1e6ea732ec73d34"
+  },
+  "explicit_quotation_comparison_index": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EXPLICIT-QUOTATION-COMPARISON-INDEX-722.json",
+    "sha256": "b7afc6c5f3e5378e6a559cd4701580f6511bd326db4634044e221e4c59350570"
+  },
+  "inference_patterns_quote_comparisons": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INFERENCE-PATTERNS-QUOTE-COMPARISONS-722.json",
+    "sha256": "dcf89210f20a7694db235db05d53d7ebe6fa8c1c9099ac4538ce4ba8389a8459"
+  },
+  "epub_bibliography_fragment_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-BIBLIOGRAPHY-FRAGMENT-REPAIR-722.json",
+    "sha256": "cd0a48c992f241e5a3537cf9a5e8969fe17bc10127807bedf462939cecb5752a"
+  },
+  "latest_clean_build_input_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\LATEST-CLEAN-BUILD-INPUT-READBACK-722.json",
+    "sha256": "952934267e612f065fb257115b0e24de1b34e8fbbba6cffcf7d5898f1a84cf68"
+  },
+  "tableaux_and_lambda_confluence_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\TABLEAUX-AND-LAMBDA-CONFLUENCE-HISTORICAL-READBACK-722.json",
+    "sha256": "5fd75e5d5554c8abd38a51ec40dbc6b4a028e849196a39d9783014fb8ef9c824"
+  },
+  "tableau_soundness_and_valuations_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\TABLEAU-SOUNDNESS-AND-VALUATIONS-HISTORICAL-READBACK-722.json",
+    "sha256": "9833daae1b6bdba4454a40550f6bb2b8a2261176a6bc317053ad05c5b4bbe4b7"
+  },
+  "lambda_beta_eta_triangle": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\LAMBDA-BETA-ETA-TRIANGLE-CORRECTION-722.json",
+    "sha256": "134a147d2939d0a56df2370fed8e10c1aaab9df8be62f04b0be9a2ca81f47b7d"
+  },
+  "lambda_beta_eta_triangle_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\LAMBDA-BETA-ETA-TRIANGLE-READBACK-722.json",
+    "sha256": "e50a275113d2cf970ab0443eb65dc7acf53ed47902747c066762e196d7f00fb4"
+  },
+  "lambda_beta_eta_triangle_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\LAMBDA-BETA-ETA-TRIANGLE-CONTROLS-722.json",
+    "sha256": "22b2af5e666f9df88b21dfa9d1162e20b7cb86bb40ce0e2921565218217a98fd"
+  },
+  "canon_exact_lambda_confluence_uses": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-EXACT-LAMBDA-CONFLUENCE-USES-722.json",
+    "sha256": "a97dd1d6bac44e87564638a69baf51ce603c2422a331d5a381340022643883fd"
+  },
+  "set_example_quote_comparisons": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-EXAMPLE-QUOTE-COMPARISONS-722.json",
+    "sha256": "c273fa57e157587222096b439eecadc618985b6b0f0d9de9b90e55b320743f7f"
+  },
+  "q_proof_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\Q-PROOF-AND-NOTATION-PDF-READBACK-722.json",
+    "sha256": "28cd49d9f1bdffdec53301f9f3013a1687633e29ad8c8481c6630439463eea88"
+  },
+  "q_proof_pdf_layout_scan": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\Q-PROOF-PDF-LAYOUT-SCAN-722.json",
+    "sha256": "bc2b740b5d6a5aa3ee43e06f6c654bc773a544f073442f7ad88d304ae6b55498"
+  },
+  "q_proof_pdf_source_reconciliation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\Q-PROOF-PDF-SOURCE-RECONCILIATION-722.json",
+    "sha256": "0d2e516b4b4a19c5162b295a9eeba7ce3680f7666196cd56feee81f43d986894"
+  },
+  "epub_prior_missing_citations_inventory": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-PRE-ANCHOR-FIX-LINK-INVENTORY-722.json",
+    "sha256": "f6b696d83154a4bfb46a82462935003fcb02df337a03e720ac5331f10f5bb04d"
+  },
+  "historical_claim_counts": {
+    "samples": 1457,
+    "source_issues": 303,
+    "explicit_fresh_segment_assessments": 1036,
+    "scoped_sample_receipts_bound_here": 1457,
+    "scoped_source_issue_receipts_bound_here": 303
+  },
+  "proof_methods_source_and_quotation_followup": {
+    "AXIOMATIC-DEDUCTION-AND-MANY-VALUED-HISTORICAL-READBACK-722": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\AXIOMATIC-DEDUCTION-AND-MANY-VALUED-HISTORICAL-READBACK-722.json",
+      "sha256": "fa72cadca2b1d96eb96ae89bfd8d0ad31c248773806677a15230786565d04f38"
+    },
+    "PROOF-METHODS-AND-QUOTATION-CORRECTIONS-722": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHODS-AND-QUOTATION-CORRECTIONS-722.json",
+      "sha256": "e93ac1fe6652509fac8c085b35a2485e523fe6819bee7710059cdaa6b7eeab5f"
+    },
+    "PROOF-METHODS-QUOTATION-READBACK-722": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHODS-QUOTATION-READBACK-722.json",
+      "sha256": "b4c6b4f1155ee96076270dd222266785779ff19943484ac14115b6683594e313"
+    }
+  },
+  "current_source_reconciliation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FULL-SOURCE-RECONCILIATION-722.json",
+    "sha256": "09c08937b22b16f1cef8778141024937bd7f86d9239ae8d1eea8d9af775f0284"
+  },
+  "modal_validity_and_least_system_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-VALIDITY-AND-LEAST-SYSTEM-HISTORICAL-SAMPLES-722.json",
+    "sha256": "8bd4dc19c3c7ae99c34d2fd52ede70a9e3e6131a7e36058f5115561aef12e201"
+  },
+  "alpha_companion_reference_workflow": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\ALPHA-COMPANION-REFERENCE-WORKFLOW-722.json",
+    "sha256": "92a944f1fadcefa63ed79f84989ed138b1c3d04ae6aaf82cfa54da7c4b8d276a"
+  },
+  "current_source_build_launch": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLEAN-DELIVERABLE-BUILD-LAUNCH-722.json",
+    "sha256": "f28df10c0f196da29ff73ca5283a5b045dde69966a657922e7c34aff9d45424f"
+  },
+  "current_source_build_exec_session": 42182,
+  "claude_satisfaction_latest_review": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-LATEST-REVIEW-722.json",
+    "sha256": "d8575004a2f61527c2921ec025cb1ce594df8fe81b4b57e51da909e8d60c9a49"
+  },
+  "epub_tamil_glossary_rendering": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-TAMIL-GLOSSARY-RENDERING-722.json",
+    "sha256": "24dc947164bc5ba8b83869ae5491894ba009cf862d4b46bdc5345bce558a62ca"
+  },
+  "precise_pdf_navigation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PRECISE-CROSS-VOLUME-PDF-NAVIGATION-722.json",
+    "sha256": "71b431bd61dbb9e2d361bc44a49029a87b1f3c7c75c5a18ab9b870f4c6708e0a"
+  },
+  "latest_checked_local_source_archive": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T165745294959Z\\openlogic-ta-Taml-IN-editable-sources.zip",
+    "sha256": "44e4080691717e6cc5d802d86e0d137658dce09d5ab33e62f4aabe934bcf9735"
+  },
+  "rebuilt_unique_readability_pdf": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REBUILT-UNIQUE-READABILITY-AND-PDF-NAVIGATION-722.json",
+    "sha256": "174a9a031555fcccf356145889a7f32e301bc747bc1102045f2c45eb79453a0a"
+  },
+  "cut_interpolation_nd_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CUT-INTERPOLATION-ND-HISTORICAL-READBACK-722.json",
+    "sha256": "922b31548cbc967df3d0b89840a1b4c3f535a1752f1e357a6606b65147289802"
+  },
+  "main_html_tamil_glossary": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MAIN-HTML-TAMIL-GLOSSARY-READBACK-722.json",
+    "sha256": "61311c9f64638a04a5f1591d27e5f8e6f5cbf09d263bd73dcb6c56a539ff027b"
+  },
+  "semantic_current_entrypoint_review": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SEMANTIC-CURRENT-ENTRYPOINT-REVIEW-722.json",
+    "sha256": "40472de527e34260f199b98e1006cc08c820d4957e0fc944541f07084a172ce7"
+  },
+  "latest_combined_epub_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMBINED-EPUB-GLOSSARY-AND-ALPHA-READBACK-722.json",
+    "sha256": "0d463e7dd38d52210efd497eba43d1890949898c68ba692c14625d871b6492ca"
+  },
+  "epub_alpha_imported_number": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-IMPORTED-ALPHA-NUMBER-CORRECTION-722.json",
+    "sha256": "7bff27cceff0026543c87eba493ce250cbee7834d8a4b34e642afa43b2d30e24"
+  },
+  "model_theory_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-HISTORICAL-SAMPLES-722.json",
+    "sha256": "7863cf0e9a23be2d48172b6a41dea0f4624de1b9063f34c5d7274bfaa2be8fa7"
+  },
+  "claude_satisfaction_current_rebuild_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-CURRENT-REBUILD-READBACK-722.json",
+    "sha256": "ec64f128b2ee33dfaf53e6d7cf4c4cc51180a0e3083c5239376564870c71332a"
+  },
+  "new_clean_combined_pdf_receipt": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T132754900116Z\\clean-deliverables-20261113T132818721454Z\\CLEAN-COMBINED-PDF-VERIFIED.json",
+    "sha256": "98d7674bd23386ec4f93274556e44fbdc59cbaf2a0ab859a8b5d4d7a28404acb"
+  },
+  "recursive_functions_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\RECURSIVE-FUNCTIONS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "3032f5365ca3be03a449a79b35349227cb9e58581f00eaa60f45bee788d5de86"
+  },
+  "computability_foundations_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPUTABILITY-FOUNDATIONS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "3aec9741aa0a0931dca3362cb0d1411d4c0de530d11f8b7014494366a9b740dd"
+  },
+  "recent_six_corrections_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\RECENT-SIX-CORRECTIONS-CURRENT-PDF-READBACK-722.json",
+    "sha256": "d83d31fe37ba6ef754d1eb0ecae1272fae0fcb0f2cd49b05a06875a1e19e041f"
+  },
+  "rebuilt_pdf_layout_and_raster_comparison": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REBUILT-COMBINED-PDF-LAYOUT-AND-RASTER-COMPARISON-722.json",
+    "sha256": "fb1fdd990b77517283e2e51ec0115d2260c04f40f81a7dcf39bca8379acceca4"
+  },
+  "rebuilt_pdf_pagination_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REBUILT-COMBINED-PDF-PAGINATION-READBACK-722.json",
+    "sha256": "df4f387ed2e6cbb801e7828f280093d4845ea83839bf5bb93161d9a3f8a3046b"
+  },
+  "rebuilt_pdf_pagination_visual": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REBUILT-COMBINED-PDF-PAGINATION-VISUAL-722.json",
+    "sha256": "9268c2c26405b7597448ed70ca4b356631f0b154d4d7432673d7b1c6a1b808d9"
+  },
+  "computability_fixed_point_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPUTABILITY-FIXED-POINT-HISTORICAL-SAMPLES-722.json",
+    "sha256": "bb9dd51faaa1357281f2016db0f955e8c0b5c8c0cff60f97865b678ebffa7aec"
+  },
+  "representability_incompleteness_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REPRESENTABILITY-INCOMPLETENESS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "ad5ab52920ed76d391d5bd278af71d235025395cb670ca851b41c3ca0501eb2b"
+  },
+  "canon_six_corrections_exact_uses": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-SIX-CORRECTIONS-EXACT-USES-722.json",
+    "sha256": "52dc57cbf9f04f7156c8b5da627f9fc6393bfef48a2f78d10bbe6219aedff221"
+  },
+  "current_exact_decision_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-1281-DECISION-PROJECTION-VERIFIED.json",
+    "sha256": "1df2d18608d715a661a9ca22bcee4bf81e349aac250fd6e39ba2a579ce2309b0"
+  },
+  "tarski_second_order_syntax_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\TARSKI-SECOND-ORDER-SYNTAX-HISTORICAL-SAMPLES-722.json",
+    "sha256": "57fbec9ad61875dcddc53f9afbb0fb1bf809a8e279ce691b657a0719d6981274"
+  },
+  "public_reader_history_cleanup": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PUBLIC-READER-HISTORY-CLEANUP-722.json",
+    "sha256": "5adccbf6d262c98b8a14dc75438d0de3ec5360db5b7a212e7b82e09982fabb6d"
+  },
+  "pre_appendix_cleanup_epub_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PRE-APPENDIX-CLEANUP-ALPHA-AND-EPUB-READBACK-722.json",
+    "sha256": "684e6580b16733f8111cc5a45a05383371f1d69bb637a15b383fb8b3439fda6e"
+  },
+  "exact_previous_decision_projection": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-1281-DECISION-PROJECTION-VERIFIED.json",
+    "sha256": "1df2d18608d715a661a9ca22bcee4bf81e349aac250fd6e39ba2a579ce2309b0"
+  },
+  "second_order_metatheory_lambda_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-METATHEORY-AND-LAMBDA-HISTORICAL-SAMPLES-722.json",
+    "sha256": "d15a87b22c9f2114ac36ad534474acf5aa2966198627f411df96270807cc8ffe"
+  },
+  "appendix_cleanup_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPENDIX-CLEANUP-1277-PDF-READBACK-722.json",
+    "sha256": "1bc2adfbb55736967ccf741e928034f827f425731d2af46dd59b5371fccd4082"
+  },
+  "second_order_soundness_clean_archive": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-SOUNDNESS-CLEAN-ARCHIVE-722.json",
+    "sha256": "dee54156aa8e1fb7504e9ad8087952d22c6b60aa5505e844db3b777bd222f30d"
+  },
+  "second_order_soundness_terminology": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-SOUNDNESS-TERMINOLOGY-CORRECTION-722.json",
+    "sha256": "2e85c30df2e6e04585d8ecfd7c05f042c0f1e327b81c9a1ac44b5302c9accb93"
+  },
+  "canon_second_order_soundness_exact_uses": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-SECOND-ORDER-SOUNDNESS-EXACT-USES-722.json",
+    "sha256": "4dbeb7349a618ee5bd4ea9d607d59bdf9160a2b86ebbb1b211ca936c1ee0f977"
+  },
+  "claude_satisfaction_source_and_archive_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-SOURCE-AND-ARCHIVE-READBACK-722.json",
+    "sha256": "c7aa874b6d3a5140f15cc45529e635d9dbf7224156a3f5c2aac9c463ed234c49"
+  },
+  "updated_utc": "2026-11-14T03:34:31.713552+00:00",
+  "formal_lambda_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FORMAL-LAMBDA-SYNTAX-AND-ENCODINGS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "b294e52e47200171dd72d603a2a8ddbd9f2babee85fa8b0c89a6f9d21e335c18"
+  },
+  "lambda_many_valued_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\LAMBDA-COMPUTABILITY-AND-MANY-VALUED-FOUNDATIONS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "1fb6e586b9035c50036aacbc8b1ae04bc3c7e7af6152aeb57e295551b00fba65"
+  },
+  "satisfaction_historical_claims_current": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SATISFACTION-HISTORICAL-CLAIMS-CURRENT-722.json",
+    "sha256": "959d1719e1c00469387561e301a2a3ae0dbaa77d19750012ad03ecb7fe88eea5"
+  },
+  "many_valued_matrices_and_sequents_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MANY-VALUED-MATRICES-AND-SEQUENTS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "c18efb8d2813e0359d08d6386973e77c831bf04c1017e9eb206bdc44d672dd4c"
+  },
+  "basic_modal_semantics_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BASIC-MODAL-SEMANTICS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "f25d82e7dee8e36c3b0e74a24300a0c8248ef26d025ced9963420cc7f82a58ba"
+  },
+  "tree_decision_locator_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\TREE-DECISION-LOCATOR-REPAIR-722.json",
+    "sha256": "d7abebc287ed8c53443243f3a3d9b3d55009a53aa4d1c1c27803aa2f4b1aa98c"
+  },
+  "appendix_cleanup_main_epub_html": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPENDIX-CLEANUP-MAIN-EPUB-HTML-READBACK-722.json",
+    "sha256": "1c4317483b097b936e4fbfe6e631b05bf6256d9c2702ce8cd149079e6878c192"
+  },
+  "current_model_pin_rescan": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-ARCHIVE-MODEL-PIN-READBACK-722.json",
+    "sha256": "06860b8f69f52bb9fda18a64ba139596e7a1d7ba32a7d2159c027a0febfa63e3"
+  },
+  "appendix_cleanup_main_epub_package": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPENDIX-CLEANUP-MAIN-EPUB-PACKAGE-READBACK-722.json",
+    "sha256": "f88e6e30a651cd105b33f051826a7f557ef32ccc4e739d9ccd7d76bc4626b38c"
+  },
+  "appendix_cleanup_combined_epub": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPENDIX-CLEANUP-COMBINED-EPUB-READBACK-722.json",
+    "sha256": "0281884fa42b96c7f511f92dc20adfb4123d6def40d4c2f8cd88eab036e13b49"
+  },
+  "current_clean_component_build_launch": {
+    "shell_session_id": 65902,
+    "state": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T164028950836Z\\clean-deliverables-20261113T164153507922Z",
+    "launch": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T164028950836Z\\clean-deliverables-20261113T164153507922Z\\LAUNCH.json",
+      "sha256": "f37b771dc6c1a3c8859dad3d4991987cdd5517e6ba8e8fb439c1c8d097d4c932"
+    },
+    "archive_sha256": "41c1a0a3ec3baa40dd212c428489216da05e37f8804197cdd5be42d19991e7ea",
+    "observed_utc": "2026-11-13T16:45:59.430919+00:00",
+    "last_observation": "Live xelatex PID 10644 in guarded main build; last completed stage main-prepare."
+  },
+  "latest_verified_combined_epub": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T022707543774Z\\unpacked\\epub\\working\\openlogic-ta-Taml-IN-complete-722.epub",
+    "sha256": "067d700be55688ece9f19b48451e777f0a0de13db0f5b0cb70bdd823929ae8e5",
+    "source_archive": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T022707543774Z\\openlogic-ta-Taml-IN-editable-sources.zip",
+      "sha256": "345fd9f2012f0684b418c252d786039e876edb7bae62c6551b39c26c3b82c38a"
+    },
+    "audit": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T022707543774Z\\clean-deliverables-20261114T023843499875Z\\EPUB-AUDIT-COMPLETE_722.json",
+      "sha256": "2324f2e0cdb872ed7ebccfff5347c6f1443c0103355b643b74203fb8bd6d1939"
+    },
+    "current_compared_source": false,
+    "translation_units_changed_after_snapshot": [
+      "OLP-0180",
+      "OLP-0328",
+      "OLP-0424",
+      "OLP-0425",
+      "OLP-0426",
+      "OLP-0428",
+      "OLP-0440",
+      "OLP-0443",
+      "OLP-0448",
+      "OLP-0453",
+      "OLP-0464",
+      "OLP-0500",
+      "OLP-0501",
+      "OLP-0502",
+      "OLP-0506",
+      "OLP-0507",
+      "OLP-0508",
+      "OLP-0510",
+      "OLP-0512",
+      "OLP-0513",
+      "OLP-0515",
+      "OLP-0518",
+      "OLP-0520",
+      "OLP-0524",
+      "OLP-0654"
+    ]
+  },
+  "latest_completed_clean_deliverables": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T141005093660Z\\clean-deliverables-20261113T141129946776Z\\CLEAN-PDF-EPUB-DELIVERABLES.json",
+    "sha256": "72e116f996c3ef790f3060df31d92e96ea24a0153d0dbea7b6eec2f125185305"
+  },
+  "frame_definability_and_proof_foundations_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-DEFINABILITY-AND-MODAL-PROOF-FOUNDATIONS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "fb73b000d88e118a7a9820ecad3ce7192f612bef98ebf8d3ae983c73aa729be0"
+  },
+  "current_1277_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-1277-PDF-SATISFACTION-AND-SOUNDNESS-READBACK-722.json",
+    "sha256": "76b5922dc5acf15ead2bae979482599d41f58ea6b3de389b55116e8ab22a4671"
+  },
+  "current_1277_pdf_exact_page_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-1277-PDF-EXACT-PAGE-MAP-722.json",
+    "sha256": "b3162281ed3a8f8b86d59050f54a935c20de25ec646141c3f8a59a0c12477dc9"
+  },
+  "modal_derivations_and_consistency_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-DERIVATIONS-AND-CONSISTENCY-HISTORICAL-SAMPLES-722.json",
+    "sha256": "810d55ab80755cd78c9f03d6e81dd6f1d8a66380a35ee95d66c482d1dfdb4b59"
+  },
+  "modal_soundness_and_premise_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-SOUNDNESS-AND-PREMISE-CORRECTIONS-722.json",
+    "sha256": "82f4f6f2a0a7462e7f3d72e1f825076dfed9ce1ba5be039889e4324ac0c9cd70"
+  },
+  "modal_proof_source_archive_and_decision_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-PROOF-SOURCE-ARCHIVE-AND-DECISION-MAP-722.json",
+    "sha256": "04e72a03e6512d49a624b36155f4be291b65fa0906a2172cb0ff74d98447f1b6"
+  },
+  "reference_and_companion_foundations_historical_samples": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\REFERENCE-AND-COMPANION-FOUNDATIONS-HISTORICAL-SAMPLES-722.json",
+    "sha256": "f610eea8b66cff1f7fc168bb383b3aa81de41804c92cd9486fe27953015561fe"
+  },
+  "q_addition_and_composition_source_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\Q-ADDITION-AND-COMPOSITION-SOURCE-READBACK-722.json",
+    "sha256": "d21a858884e457c4b69a768c56a22346b1cd8df87954a4e12d5c30d42c9ef33c"
+  },
+  "q_addition_induction_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\Q-ADDITION-INDUCTION-CORRECTION-722.json",
+    "sha256": "9bd0409574cd16a638643bf33100262b40a0da3675ba3627dd004449a1d0bd54"
+  },
+  "church_lists_and_companion_lk": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CHURCH-LISTS-AND-COMPANION-LK-HISTORICAL-SAMPLES-722.json",
+    "sha256": "774f4f16334b0218fa5179b7b23d148ba97131fa3fad68323b63a597014ccb46"
+  },
+  "claude_satisfaction_current_archive_and_reader_recheck": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-NOV13-PDF-EPUB-READBACK-722.json",
+    "sha256": "479a4351a134e43b0f5b27cfe3ef55bceb40931ae5de079a00335da113c087ab"
+  },
+  "n2_to_g2_remaining_rules_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\N2-TO-G2-REMAINING-RULES-PDF-READBACK-722.json",
+    "sha256": "f7f3b21be1289b1b52d00079f2932193f2a1ab85bf9f8e7d6d89aaf5ec60ad3b"
+  },
+  "latest_completed_pdf_components": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T164028950836Z\\clean-deliverables-20261113T164153507922Z\\RESULT.json",
+    "sha256": "5e1818c268dcb02ba9e0d10254a20230269b724f3ca1737823ba3bb77fa3237a"
+  },
+  "normality_and_term_fairness_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NORMALITY-AND-TERM-FAIRNESS-CORRECTION-722.json",
+    "sha256": "320ccb3a3652effcafc1c7e9315ffc8346609a0e7c2688ea82205b5f721228c8"
+  },
+  "reader_currentness": "The 1,285-page PDF from the staged 25-section revision passed content, layout and navigation checks. The matching EPUB is converting. A newer editable archive adds four proof-method sections.",
+  "next_action": "Verify the 25-section EPUB and advance the four proof-method corrections. Continue the remaining source and PDF text layer checks.",
+  "normal_reverse_translation_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NORMAL-REVERSE-TRANSLATION-PDF-READBACK-722.json",
+    "sha256": "0f7f61fb0e3171258543766169e9680af8f8cde11df1cfed2f40a285cef33cd7"
+  },
+  "proof_search_effectiveness_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-SEARCH-EFFECTIVENESS-PDF-READBACK-722.json",
+    "sha256": "b58042851ba3ace28620e6e58a5c0951a51baf8bfd0315dc4e34b4b72b7a32b5"
+  },
+  "latest_verified_combined_pdf_only": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T164028950836Z\\unpacked\\build\\openlogic-ta-Taml-IN-current-722.pdf",
+    "sha256": "2b0e73aa01a556ce757b016b629ca7891fbeb12231246f93d29884af331ed7d8"
+  },
+  "older_archive_epub_build_observation": {
+    "session_id": 85342,
+    "observed_utc": "2026-11-13T17:00:06.587438+00:00",
+    "archive_sha256": "41c1a0a3ec3baa40dd212c428489216da05e37f8804197cdd5be42d19991e7ea",
+    "steps": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T164028950836Z\\clean-deliverables-20261113T164153507922Z\\portable-reader-attempt-20261113T164741955222Z\\STEPS.json",
+      "sha256": "a5b730d365d41cefb79abd5e4fea6972b553a709a0d212457e964541f2a24e26"
+    },
+    "last_observed": "make4ht PID 14296 active after combined PDF verification"
+  },
+  "current_staged_source_reader_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "12102cf93edcfe9056da7f3e456b77a215d8805ea1d173fd006d3f59cde1e074"
+  },
+  "full_historical_claim_review_complete": true,
+  "latest_pdf_visual_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NORMALIZATION-AND-SEQUENT-PDF-READBACK-722.json",
+    "sha256": "9393e06fcd6a11f614c6d65f1eb5351be05273c7cefd81e8e8a33b615371ada4"
+  },
+  "current_pdf_layout_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-CLEAN-PDF-SEQUENT-VISUAL-READBACK-722.json",
+    "sha256": "471a53876bbf19c44496169e5a5c66c639f327ac41957eca60eacd54a6f5c40c"
+  },
+  "current_epub_reference_baseline": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-THEOREM-REFERENCE-BASELINE-722.json",
+    "sha256": "b345af3adf3357d728833978a93211eb373e881864c828e16b5039c34749704a"
+  },
+  "current_staging_workflow_replay": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLEAN-ARCHIVE-STAGING-WORKFLOW-REPLAY-722.json",
+    "sha256": "0d22ce8dd71109b0adf2b7b3dcb95ef0b24046406a893b44094c8fd1f5df866d"
+  },
+  "staged_source_provenance_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-SOURCE-PROVENANCE-722.json",
+    "sha256": "fe719dc28a52c9807e79e5fb487b9f0c6b16390ed30e078efb07dacdb1bf9d06"
+  },
+  "current_reader_private_marker_screen": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-READER-PRIVATE-MARKER-SCREEN-722.json",
+    "sha256": "b3316110c08d5855772e9f15db845e5812057faff56f04c3568386a36910a28e"
+  },
+  "historical_github_metadata_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HISTORICAL-GITHUB-METADATA-AND-DIGEST-READBACK-722.json",
+    "sha256": "6fa2b125f0830007a644e69269c8dcba4f6d5a1f377ab958d3cf272461b72aa0"
+  },
+  "satisfaction_attachment_exact_reader_recheck": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-EXACT-READER-RECHECK-722.json",
+    "sha256": "a3912acda5fc32ec7212012a85e8134ed7c9f8975a7a2b55c948fb0bf527e243"
+  },
+  "cardinality_token_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\DENUMERABLE-TOKEN-CORRECTION-722.json",
+    "sha256": "73ed4d8f2132a1c2e01f1c381d7b472a4b47d64edd718e4c8e63108af3e1b931"
+  },
+  "cardinality_context_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CARDINALITY-CONTEXT-CORRECTION-722.json",
+    "sha256": "3412c661db4c929942e6d87e3b74308a14961edf11accdef60539bfbb1fdf3b4"
+  },
+  "preceding_main_epub_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PRECEDING-MAIN-EPUB-SEQUENT-AND-REFERENCE-READBACK-722.json",
+    "sha256": "f542645eebd0498b7cb896c95ad7352eefa759b7afe0b718c77e5f8c16098c09"
+  },
+  "current_cardinality_reader_build": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CARDINALITY-CONTEXT-READER-BUILD-LAUNCH-722.json",
+    "sha256": "991964619b48d88fa6203f31c6f9f2d9ead5e896c6a4d2f61195fa8a65272854"
+  },
+  "cardinality_context_canon_rebind": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CARDINALITY-CONTEXT-CANON-REBIND-722.json",
+    "sha256": "fca3ed434c715029ac3868e29304a9ae9ff442a1ee0657f8853f30e2bee46dd6"
+  },
+  "working_source_archive_status": "Verified editable archive includes both model-theory wording corrections. Reader rebuild is pending.",
+  "current_cardinality_main_pdf": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-CARDINALITY-MAIN-PDF-CONTENT-AND-ANCHOR-722.json",
+    "sha256": "5dff0ca8a64ac8a18c4d634bddd164baeaa59c6937f27112f3b20b23388acfcd"
+  },
+  "current_canon_target_reconciliation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-CURRENT-READBACK-INDEX-722.json",
+    "sha256": "61ae0dcfb9d7eac84098181253540b05e3a153e6d83965d54d08cea4f013c6cd"
+  },
+  "cardinality_and_turing_exact_canon_uses": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CARDINALITY-AND-TURING-EXACT-CANON-USES-722.json",
+    "sha256": "d576ca9725b6c685e4b7784c93bd364e0fcc82b209ead4cdbd55a59028bf2fa7"
+  },
+  "current_main_pdf_layout_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-CARDINALITY-MAIN-PDF-LAYOUT-READBACK-722.json",
+    "sha256": "2e54471a050363e9d4b2c82d11071bf46dd742f3817f04166ca01bd7799fcfd5"
+  },
+  "epub_diagram_presentation_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-ORIGINAL-DIAGRAM-PRESENTATION-CORRECTION-722.json",
+    "sha256": "36966ab71438840138e876fa64a80fbbf034859e7092cb0f8e18eddaaf97730d"
+  },
+  "epub_original_diagram_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PRECEDING-MAIN-EPUB-ORIGINAL-DIAGRAM-READBACK-722.json",
+    "sha256": "8bcd1833f4a85a4ff498cbc6d3c8585877da15e6394b9c8297bc0c636846a470"
+  },
+  "epub_diagram_validation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-ORIGINAL-DIAGRAM-PRESENTATION-FIXTURE-722.json",
+    "sha256": "33d56598cfee9b6a6ce7359ba8bd8e7b3c0f184d35557447286fcaea1c1c1db3"
+  },
+  "epub_diagram_epubcheck": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EPUB-DIAGRAM-PAYLOAD-EPUBCHECK-DIAGNOSTIC-722.json",
+    "sha256": "20952e255dea36cdf3df16000af74e74362a7c7bb07e5ab6ac56566154043fe2"
+  },
+  "current_main_copy_checks": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-MAIN-PDF-COPY-AND-ORDER-READBACK-722.json",
+    "sha256": "529a7b9a7254cf8e67c47fbcff5c44c6ea35b633cc5c987dc1a00a1b14103687"
+  },
+  "math_font_copy_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-CMSY10-TEXT-MAPPING-DIAGNOSTIC-722.json",
+    "sha256": "2d1e60f8d4df052fc978c89ddbdddae16f085bf0a9961f630a2956c953c87042"
+  },
+  "math_copy_reproduction_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-COPY-REPRODUCTION-FIXTURE-722.json",
+    "sha256": "671d5dd22d5311c1fafb6b841f9604f945ebda16696abee149deefb365e37824"
+  },
+  "current_session_model_observation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-SESSION-METADATA.json",
+    "sha256": "00e2eabcdabd7b4b6379d6aeddeb40ec5bf02f0344b9eec5700ec4459fcfec5e"
+  },
+  "second_order_satisfaction_and_cardinality_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-SATISFACTION-AND-CARDINALITY-CORRECTION-722.json",
+    "sha256": "3ebac3b330910b476ed621a706566396aa870825d3f308d67379fa8f98b9da2a"
+  },
+  "second_order_semantic_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-SATISFACTION-AND-CARDINALITY-SEMANTIC-CONTROLS-722.json",
+    "sha256": "704e4746449a1c5d5f9635b671bf6c8adde9ca432f861e1e6b0068c91dc02b28"
+  },
+  "second_order_cardinality_canon": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-SATISFACTION-AND-CARDINALITY-EXACT-CANON-USES-722.json",
+    "sha256": "d85144419d6654d325c03e0854b10425bb1604fa0977c362251c7199b7b39e11"
+  },
+  "current_combined_pdf_validation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INDUCTION-AND-CONTINUUM-CURRENT-COMBINED-PDF-VALIDATION-722.json",
+    "sha256": "15b9226007bf184202fbf3b0c27c97165aecefbcfd478e519af85bc5a5cb350c"
+  },
+  "current_second_order_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-CURRENT-MAIN-PDF-READBACK-722.json",
+    "sha256": "4a8916cc31032ca93c0a620c6bb8ff620e1369a830660556634536a70ccfafd1"
+  },
+  "claude_satisfaction_current_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-MODEL-THEORY-EDITION-READBACK-722.json",
+    "sha256": "bf77af14cf02242ded963e94d9bf2c66bcb20135a85119e37222025d9f8a32ff"
+  },
+  "combined_pdf_automated_layout_scan": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-CURRENT-COMBINED-PDF-LAYOUT-SCAN-722.json",
+    "sha256": "ea0312247c0e4bfe1516fb549c03c2022f7be47bd436c684ab97b27bc5c7797a"
+  },
+  "second_order_induction_schema_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-INDUCTION-SCHEMA-CORRECTION-722.json",
+    "sha256": "4d74cefef53047bff06f0a8ecbf347dd12aecd2d1486747767b8c05c674dea97"
+  },
+  "second_order_induction_schema_historical": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-INDUCTION-SCHEMA-HISTORICAL-READBACK-722.json",
+    "sha256": "3de0b20dabd2b5cd33db5eaa75a5935e84b33254853442d89ed4c472e9f0daef"
+  },
+  "second_order_induction_schema_canon": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-INDUCTION-SCHEMA-EXACT-CANON-USES-722.json",
+    "sha256": "ea816b38953a9896935dc10b4af040fb3070b83502eb770dc4243a46e61072ec"
+  },
+  "current_math_copy_baseline": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-1285-PAGE-PDF-MATH-COPY-BASELINE-722.json",
+    "sha256": "84ea110a0773ceb058dba2f2ee913d7cf16f6a9e7dab7ce1dc2503a0538ba79b"
+  },
+  "latest_archive_build_terminal": {
+    "build": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T193445027544Z\\clean-deliverables-20261113T194630280225Z\\RESULT.json",
+      "sha256": "7e3958ce36ea5c3728bbbc95d8b3af329a7ccc311cca8fa4c7163ab332e2d0fc"
+    },
+    "main_guard": {
+      "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T193445027544Z\\clean-deliverables-20261113T194630280225Z\\TEX-clean-main-20261113T194630280225Z.json",
+      "sha256": "d1996706e1157cc54261979d8d78ce6019aa506627453f73be29ee9877463d98"
+    },
+    "status": "slot-unavailable",
+    "scope": "Main build input preparation passed for the current archive. The attempt ended before the first TeX engine pass."
+  },
+  "math_copy_native_glyph_followup": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\tmp\\pdfs\\math-copy-native-glyph-20261113T193122999197Z\\TEX-MATH-COPY-CURRENT-READER-FIXTURE.json",
+    "sha256": "b788d860b849a4384cddfd488b69aca25d3089db1428293f2c39b48f80efe974"
+  },
+  "retained_1285_pdf_layout_and_contents": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\1285-PAGE-PDF-CHANGED-LAYOUT-AND-CONTENTS-READBACK-722.json",
+    "sha256": "88e9b3617c5482a1c8e46ba7d0f9fde746bc68762e6c155ce5070c548fb8ddb3"
+  },
+  "retained_pdf_math_copy_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-COPY-CORPUS-DIAGNOSTIC-READBACK-722.json",
+    "sha256": "295ed7c60e6f3009b609f6900a06d0f13156541f6c9703ba4b1eda991909b10c"
+  },
+  "current_exact_build_launch": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T214109041925Z\\clean-deliverables-20261113T215431312467Z\\CURRENT-EPUB-RETRY-HANDLE.json",
+    "sha256": "eb8684348052ce7b2a4c088c04147f9a21b8eb6ec891596d7e2422de2a4ad993"
+  },
+  "continuum_ambient_domain_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CONTINUUM-AMBIENT-DOMAIN-CORRECTION-722.json",
+    "sha256": "f49c607e2a854c409d85fb00438d3fed35b605f0d11c76c222be709cc1786d77"
+  },
+  "continuum_ambient_domain_historical": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CONTINUUM-AMBIENT-DOMAIN-HISTORICAL-READBACK-722.json",
+    "sha256": "b9736b6a8ea1abe4d061dcfda153cd0d91876e87201f5b78b4bc445852bbf7e6"
+  },
+  "continuum_ambient_domain_canon": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CONTINUUM-AMBIENT-DOMAIN-EXACT-CANON-USES-722.json",
+    "sha256": "876a4cab27aad831a9f67b8a9278814742c4e5df92ba742746c7fa1b3611455a"
+  },
+  "continuum_unique_code_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CONTINUUM-UNIQUE-CODES-FINITE-CONTROLS-722.json",
+    "sha256": "2c0f284b05c29621baa727ab09383f0716321e94d318a245ffdf0a14e9834978"
+  },
+  "current_archive_component_build_terminal": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T195804636866Z\\clean-deliverables-20261113T195838629381Z\\RESULT.json",
+    "sha256": "145e9e3384acea76b107da531c3689d21de468c777567e39d19909d88dd3634b"
+  },
+  "current_combined_pdf_layout_comparison": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INDUCTION-AND-CONTINUUM-CURRENT-COMBINED-PDF-LAYOUT-SCAN-722.json",
+    "sha256": "0e8fa0cd7775956ca951cda4e4b67bf3fe1dce69b34096b635e8b77abc6c6f89"
+  },
+  "portable_current_archive_direct_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-ARCHIVE-DIRECT-SOURCE-PORTABILITY-722.json",
+    "sha256": "151417cbeccd17cf5723f11dadc4c79e207c0958f7b4effda11bbf6d0325f5f3"
+  },
+  "current_direct_source_guard_attempt": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\tmp\\current-portable-source-20261113T200817130217Z\\standalone-build-state\\TEX-CURRENT-DIRECT.json",
+    "sha256": "48b05146a557d7b7275efc64d10d4a12081cc50854af3ba70a511c38baebadf6"
+  },
+  "current_direct_source_input_manifest": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\tmp\\current-portable-source-20261113T200817130217Z\\standalone-build-state\\CURRENT-DIRECT-BUILD-INPUTS.json",
+    "sha256": "235aa6becc2fd04e4d5249ba6e725266e947c26687952df538e263c595e4ef63"
+  },
+  "superseded_model_workflow_entrypoints": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SUPERSEDED-MODEL-WORKFLOW-ENTRYPOINTS-722.json",
+    "sha256": "831b7b4f48781db19e569d1ae4d7d72cc598df95a1880f82a3905fa1c635ffe5"
+  },
+  "current_epub_terminal": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T195804636866Z\\clean-deliverables-20261113T195838629381Z\\CLEAN-PDF-EPUB-DELIVERABLES.json",
+    "sha256": "47e72862a19bb2722df4b58cb424b0203ab7c1edccea4e84932cdad43809daa7"
+  },
+  "retained_epub_exact_source_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-RETAINED-EPUB-EXACT-DELTA-722.json",
+    "sha256": "7e5c1364ea43bca423f4d672bde7ee39d1f50e01c9c858137b26e137b31532cc"
+  },
+  "current_pdf_retained_epub_delta_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-READBACK-OF-RETAINED-EPUB-DELTA-722.json",
+    "sha256": "924530d15b8f9c13a3efd87a8b27c8a0d0d980b29221a2e6201a2e0d1af4cdc0"
+  },
+  "current_pdf_math_copy_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPONENT-LICENCE-CURRENT-PDF-MATH-COPY-DIAGNOSTIC-722.json",
+    "sha256": "24f30056465a0c25f35fb0212aa7dc0e3a5e070777f655d4f6227dc2fa46a7bf"
+  },
+  "current_pdf_math_copy_layout": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-INDUCTION-CONTINUUM-MATH-COPY-LAYOUT-READBACK-722.json",
+    "sha256": "83a0827f5d46facfb9cfee5e4343077142a97f83919a903ef29fef274d44c2ff"
+  },
+  "current_epub_active_build": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T195804636866Z\\clean-deliverables-20261113T195838629381Z\\CURRENT-EPUB-BUILD-HANDLE.json",
+    "sha256": "1e2e56a0f10ac4db1ce9ace022c4156953417ec452b9bad8345e39fe2e48dd96"
+  },
+  "computability_truth_table_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPUTABILITY-TRUTH-TABLE-CANON-DISPOSITIONS-722.json",
+    "sha256": "8a120414a4ade757216297dac54509e6e6e96458ce9af252431ae924afba7a31"
+  },
+  "current_historical_predicate_evidence_rebind": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-HISTORICAL-PREDICATE-EVIDENCE-REBIND-722.json",
+    "sha256": "b60f30be9ed173818a363e68fb421d7bb21373713a5a6294dd1df144ec658dd2"
+  },
+  "current_historical_predicate_coverage": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\ORIGINAL-PREDICATE-COVERAGE-722.json",
+    "sha256": "7cedf7dc12a1abb8c306b7cc6b9f9997593d057b8e9d832504bb1f93a0b9ffc8"
+  },
+  "opening_canon_use_and_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\OPENING-CANON-USE-AND-DISPOSITIONS-722.json",
+    "sha256": "02b5e5acfb53d6605a59100eccac1433ae282d117f52e24bb7d3a8ff8e277367"
+  },
+  "canon_review_coverage": {
+    "passage_links": 5869,
+    "exact_use_readbacks": 346,
+    "unsupported_use_dispositions": 34,
+    "complete": false
+  },
+  "hume_treatise_citation_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-TREATISE-CITATION-CORRECTION-722.json",
+    "sha256": "4bbe2ec28e05e4b5139b84b3add85c241a56e2ad3887552a68b83ddb77597185"
+  },
+  "primary_quotation_readback_hume_russell_berkeley": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-RUSSELL-BERKELEY-PRIMARY-QUOTATION-READBACK-722.json",
+    "sha256": "8a57a1f8cdebef1c801d12fcb7f2adf6b50b6256925057f2968c6142a6d715b4"
+  },
+  "predicativity_citation_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PREDICATIVITY-CITATION-CORRECTIONS-722.json",
+    "sha256": "75fd5556eb1ba02bf06687e80c994509e28d04e5bb58e9163e2189d28f87f55b"
+  },
+  "preceding_main_epub_content_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INDUCTION-CONTINUUM-MAIN-EPUB-CONTENT-722.json",
+    "sha256": "4ecf0921269fd90b6d2d4603dd8b7f496ec2052437aa1593ebff505a7300c482"
+  },
+  "primary_quotation_readback_frege_dedekind_principia_ramsey": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FREGE-DEDEKIND-PRINCIPIA-RAMSEY-PRIMARY-QUOTATION-READBACK-722.json",
+    "sha256": "90a15c982b44fc1673de63e9fa4891520b04d0a958d6d3e9d205d1ffb5084cd1"
+  },
+  "preceding_complete_epub_build": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T195804636866Z\\clean-deliverables-20261113T195838629381Z\\CLEAN-PDF-EPUB-DELIVERABLES.json",
+    "sha256": "4fc1371d0f5a439a9f40b45da8de8972e129dde7dc692e853382463be3f2c85a"
+  },
+  "preceding_combined_epub_content": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INDUCTION-CONTINUUM-COMBINED-EPUB-CONTENT-722.json",
+    "sha256": "6852af9e9a9bb67e01970cd7d8c9807a806dc969028ed17e43a76f4df0b587ad"
+  },
+  "citation_corrections_bibtex_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CITATION-CORRECTIONS-BIBTEX-READBACK-722.json",
+    "sha256": "bd9663b9736ab1f7eadf89593ede834dd7fb33e76e803baa2cd8c0dc3df20c8e"
+  },
+  "citation_corrections_pdf_build_handle": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CITATION-CORRECTIONS-PDF-BUILD-HANDLE-722.json",
+    "sha256": "424871923da07c0826eaa9a0320adde8a2dfe56e6cfa5fdbc4239009d03f6728"
+  },
+  "hume_predicativity_terminology_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-PREDICATIVITY-TERMINOLOGY-CORRECTION-722.json",
+    "sha256": "fc48cb9633741e76eba166460c8385b466e921e2a963d7d3bdad99946a46429b"
+  },
+  "citation_corrections_combined_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CITATION-CORRECTIONS-COMBINED-PDF-READBACK-722.json",
+    "sha256": "277353238ef194ae7a0b5e0f625c8ab014c2e64a2e8c6ddcd2299b7f44a4f1fe"
+  },
+  "hume_terminology_pdf_build_handle": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-TERMINOLOGY-PDF-BUILD-HANDLE-722.json",
+    "sha256": "0de5b1a182118ef562d01d203d3d0e3bcd47e065576228ec28148d30b2eb22b8"
+  },
+  "equinumerosity_and_predicativity_canon_review": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EQUINUMEROSITY-AND-PREDICATIVITY-CANON-722.json",
+    "sha256": "1ab33808cd9da0f24c1fc18c096ce7e3bed2ad3f87ddaa7876d3b293a7f16e87"
+  },
+  "current_epub_citation_delta_baseline": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CITATIONS-AND-HUME-TERMINOLOGY-EPUB-BASELINE-722.json",
+    "sha256": "201517f46c2c0998dc161871695c738f6c0cbed256eb655b1e321076e3a0b9b2"
+  },
+  "hume_abstraction_canon_review": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-ABSTRACTION-CANON-722.json",
+    "sha256": "388bfe232ff0bbda8cfebe1369f7942bdc95365ea5d1b644f279ef707a6fb01a"
+  },
+  "companion_resume_slot_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T210748251587Z\\clean-deliverables-20261113T210921682314Z\\PDF-RESULT-COMPANION-RESUME-SLOT-UNAVAILABLE.json",
+    "sha256": "2aef33cd8ca2234c75bb637858c793908bd1c58df5c331105d3a02df04eae80c"
+  },
+  "hume_terminology_main_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-TERMINOLOGY-MAIN-PDF-READBACK-722.json",
+    "sha256": "e463fecf8cd7518782b6c7818b68db143a85e3f221e9d09b8e75a8b1e669d82c"
+  },
+  "hume_terminology_main_pdf_layout_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-TERMINOLOGY-MAIN-PDF-LAYOUT-DELTA-722.json",
+    "sha256": "c559ae3ca897f9c59a3cc09762fdabc94e4348a9ac86225a533e0b99c9d59084"
+  },
+  "hume_terminology_combined_pdf_layout_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-TERMINOLOGY-COMBINED-PDF-DELTA-722.json",
+    "sha256": "873b52245731a26bf00b47b7c53a045724860a3ce0dc9825950fd83e5de246e8"
+  },
+  "math_copy_native_glyph_fixture_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-COPY-NATIVE-GLYPH-READBACK-722.json",
+    "sha256": "bbc5366f79f9e0464b851c5efa115b72e2202ccbf7f7ebaf4151254dc63ad29d"
+  },
+  "reader_source_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "12102cf93edcfe9056da7f3e456b77a215d8805ea1d173fd006d3f59cde1e074"
+  },
+  "quantifier_headword_correction": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-CORRECTION-722.json",
+    "sha256": "f139d078c39fb264fb979ef26492918aef7e102b673673af306edd13af2a2ebb"
+  },
+  "quantifier_headword_canon_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-CANON-READBACK-722.json",
+    "sha256": "562c8bfbd13d1f5d834a5c4e5c243c752b75c29d1c0c6ae360eb12b7bf8616b5"
+  },
+  "quantifier_headword_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-HISTORICAL-READBACK-722.json",
+    "sha256": "737413cc9debe5f990691dcb3855ee9262bf14f11e18cf3796cc6a694eea3299"
+  },
+  "quantifier_headword_archive_and_epub_baseline": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-ARCHIVE-AND-RETAINED-EPUB-722.json",
+    "sha256": "7da793b11df8498540157e6f7bf61dd84a73fc63882b943bf8cf42668d5f7c2b"
+  },
+  "first_order_satisfaction_canon_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FIRST-ORDER-SATISFACTION-CANON-722.json",
+    "sha256": "d4df1ba8609e0a7f31fb2169833f7dca58e2b9141c17d182bac6de6f75122e79"
+  },
+  "current_historical_claim_index": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HISTORICAL-CLAIM-INDEX-722.json",
+    "sha256": "17a67019d9785d2311dfa9ba77790f85ec1010c2e871c2eaa827cbe767cd1b08"
+  },
+  "cmsy_cmap_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMSY-SOURCE-FIXTURE-722.json",
+    "sha256": "cff31b48bb64fdfbd55addbd5d4eb1e4f20de008e82f56a148cfb24dc22c70fe"
+  },
+  "cmsy_cmap_fixture_bounded_attempt": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\tmp\\pdfs\\dvipdfmx-math-cmap-fixture-20261113T213400496163Z\\TEX-MATH-CMSY-MAP-CANDIDATE.json",
+    "sha256": "c47cc14e0c9e74071d004d46b6bcd1e88f445cca1fa80d003e6fdcab8bb4f402"
+  },
+  "quantifier_headword_pdf_readback_baseline": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-RETAINED-PDF-BASELINE-722.json",
+    "sha256": "e295ba389ecb3db939ab1cbbbfd383f90b902e878a1422891d505bc20aa1bce6"
+  },
+  "quantifier_chapters_other_canon_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-CHAPTERS-OTHER-CANON-722.json",
+    "sha256": "73aa93b34f5cbfe5381959b9448a11088dd76fac137d48742e80571e0e7342bc"
+  },
+  "cmsy_cmap_source_fixture_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMSY-SOURCE-FIXTURE-READBACK-722.json",
+    "sha256": "1a57bbcce037b28669e158bba2e2ae63b06eb50a14d9fbf524cf9f69f3c4f668"
+  },
+  "current_pdf_build_handle": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T214109041925Z\\clean-deliverables-20261113T215431312467Z\\PDF-BUILD-HANDLE.json",
+    "sha256": "17c639f4d522ee28afc9f6e458cf6abc6d1db5ddceebc5c09eda26ea45766960"
+  },
+  "quantifier_pdf_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-quantifier-headword-combined-pdf-722.py",
+    "sha256": "2a16a75c73117d9b5a742eba5a1970365854410c2a00f32a17f8e73c8f377070"
+  },
+  "hume_main_epub_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-AND-RAMSEY-MAIN-EPUB-READBACK-722.json",
+    "sha256": "493937a5e1f71773d39f19d2769692cb5086caa8375bc21d2c96095d097ee1b4"
+  },
+  "hume_companion_epub_slot_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T210748251587Z\\clean-deliverables-20261113T210921682314Z\\HUME-COMPANION-SLOT-RESULT-722.json",
+    "sha256": "e1ad3a9f6926f7f9173ee6d006cc83feac637442b900d3ad1bf89e80791dab7d"
+  },
+  "explicit_retained_epub_build_resume_script": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\assemble-clean-pdf-epub-722.py",
+    "sha256": "dcd91627e492164f635769973b336a4a43e3050c28608bcc2b9126b2daef1d5d"
+  },
+  "preceding_hume_main_epub_contents": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\HUME-MAIN-EPUB-CONTENT-AND-DIAGRAMS-722.json",
+    "sha256": "08dce816f93fa5dcaade422f1f54d18227c28cd042291e4772c6beff9a9ec4e3"
+  },
+  "current_pdf_component_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T214109041925Z\\clean-deliverables-20261113T215431312467Z\\RESULT.json",
+    "sha256": "ea70422d51ab95f60aad395ce42c64cbe7e8174aa635975041ea7b126ac5253b"
+  },
+  "quantifier_headword_combined_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-COMBINED-PDF-READBACK-722.json",
+    "sha256": "0c73922a3ba0939b2425531d3310803ac540935f219bb5608c20f9722979c5d0"
+  },
+  "quantifier_headword_combined_pdf_layout": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-COMBINED-PDF-LAYOUT-722.json",
+    "sha256": "7f0a38cc3512282689800bb64fa48eee3014db4f6b3580ce0a725df100b8fba7"
+  },
+  "quantifier_headword_pdf_visual_inspection": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-PDF-VISUAL-INSPECTION-722.json",
+    "sha256": "db99c0343c9fd3c092bf9ac27437bb5c2cf54f7d592ac056d338bfa4018afb9d"
+  },
+  "quantifier_headword_combined_pdf_references": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-HEADWORD-COMBINED-PDF-REFERENCES-722.json",
+    "sha256": "d58f08e7f873c9d7bd89d5bc7cd2f4704acc760d01dbcab33bd0fe8c3d12aa03"
+  },
+  "quantifier_archive_component_rights_evidence": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-ARCHIVE-RIGHTS-EVIDENCE-722.json",
+    "sha256": "bff85f6e2746eca56b63e667c43ac0dd666e38eb2855b1dc9f894a89f13ae522"
+  },
+  "math_symbol_sections_canon_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MATH-SYMBOL-SECTIONS-CANON-722.json",
+    "sha256": "045c9ce8440fd2bd6592d76e66fa240d0aaaab0a3d0120163a6aa648ac4e029e"
+  },
+  "current_pdf_math_copy_extended_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-MATH-TEXT-LAYER-EXTENDED-DIAGNOSTIC-722.json",
+    "sha256": "9c487bac6ce47be29b1c6ac21988797899cff849b5e1dc97b8931e8bb569d23d"
+  },
+  "cmsy_cmap_resource_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMSY-RESOURCE-CMAP-FIXTURE-722.json",
+    "sha256": "7a0db42220d6f642ff5965c0a4f7b93d955ed8134d6c9439f2a826a17a66c164"
+  },
+  "current_epub_first_terminal": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T214109041925Z\\clean-deliverables-20261113T215431312467Z\\portable-reader-attempt-20261113T220026217372Z\\TERMINAL.json",
+    "sha256": "51f557a284c5e1638053f41351c8deb79737e1360bc24af90fc48614bee57988"
+  },
+  "cmsy_cmap_resource_fixture_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMSY-RESOURCE-CMAP-READBACK-722.json",
+    "sha256": "6432c18e9a2ca5102f1b39d24ca24c806f853e45eae87d1b6428ebf87db3f461"
+  },
+  "claude_satisfaction_previous_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-QUANTIFIER-EDITION-READBACK-722.json",
+    "sha256": "87b0fb437f6e4db7fa8c27f96dbe02f0d58c34f54017404a073488f4be38a368"
+  },
+  "current_pdf_composite_braces_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-COMPOSITE-BRACES-DIAGNOSTIC-722.json",
+    "sha256": "451a304416afff36e6f6d76cd45e911f841d5356e66a128ba551ddcdb4074ea9"
+  },
+  "cmsy_cmap_relative_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMSY-RELATIVE-RESOURCE-FIXTURE-722.json",
+    "sha256": "5ca925b4df721a08773be9368c44db04fe9eb63ee31ece56553247f266f4830a"
+  },
+  "tamil_actualtext_mupdf_diagnosis": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-TAMIL-ACTUALTEXT-MUPDF-DIAGNOSIS-722.json",
+    "sha256": "42511920cdae0230fd4dcf4fad37ac66cf669d89d8e8d3f236ef1c4058332dcf"
+  },
+  "current_pdf_math_relation_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-PDF-MATH-RELATION-PLACEMENT-DIAGNOSTIC-722.json",
+    "sha256": "79a488ce50e2af1b284561a9aa89cc4087bd468afcc57776beb8897cf8dc14ec"
+  },
+  "current_pdf_math_relation_diagnostic_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-PDF-MATH-RELATION-READBACK-722.json",
+    "sha256": "76c9c8cf3b7e18a9499436e8a697768faf305875eb952bd0522c4b3a9cd5f5ff"
+  },
+  "current_pdf_windows_font_embedding": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-READER-WINDOWS-FONT-EMBEDDING-722.json",
+    "sha256": "0b2fe300707273bb4b082ecc5724b6fed87b8b9704c7a2885b5bd27a48b8c4f9"
+  },
+  "current_pdf_tex_font_embedding": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-READER-TEX-FONT-EMBEDDING-722.json",
+    "sha256": "adc39714f37a467d08153db59d7fc7f1c743fc9c8854da9c273f81cf2334964c"
+  },
+  "current_archive_logo_dependencies": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-ARCHIVE-LOGO-DEPENDENCY-722.json",
+    "sha256": "b04256549442610e97a2e2a6172d01eba16cd9123690b93a87a423f95d8c7fda"
+  },
+  "current_main_epub_retry_html_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-MAIN-EPUB-HTML-RETRY-READBACK-722.json",
+    "sha256": "d180da7df72340c034740337a8c3178513f61865bbf9f9542c5e001ec11d2aba"
+  },
+  "current_main_epub_contents": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-MAIN-EPUB-CONTENT-AND-DIAGRAMS-722.json",
+    "sha256": "a9b70bf9ef48cbb37b3d41ef60e7617e99d9ae60b2ec70c105f0515d4b330ea9"
+  },
+  "current_main_epub_exact_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-MAIN-EPUB-EXACT-DELTA-722.json",
+    "sha256": "a5d7b441abca73715470cba7feb251e5f0d72c6107f2ee36c37e57773b255abb"
+  },
+  "current_epub_companion_bounded_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-COMPANION-EPUB-BOUNDED-SLOT-RESULT-722.json",
+    "sha256": "4d46458b5d50ec0ed7c0b0acfc01ef89eecf08edcd2bd1d97544a18c521f4916"
+  },
+  "cmsy_cmap_portable_style_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMSY-PORTABLE-STYLE-FIXTURE-722.json",
+    "sha256": "ad43be77d061adcde4f5e21850785797bc7d7aad61a0041a859513771837d212"
+  },
+  "first_order_semantic_notion_canon_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FIRST-ORDER-SEMANTIC-NOTIONS-AND-THEORIES-CANON-722.json",
+    "sha256": "06eedcee8a1144faa531d7632464f7201dceb527ca6d91be89b61324b0ba573b"
+  },
+  "current_epub_retry_terminal": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T214109041925Z\\clean-deliverables-20261113T215431312467Z\\portable-reader-attempt-20261113T221655414205Z\\TERMINAL.json",
+    "sha256": "f8939553b857ada4adcb6cd34c8f3b5d4071ee0c334bf0c2c913d6bdf38d3978"
+  },
+  "claude_satisfaction_current_main_epub": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-CURRENT-MAIN-EPUB-722.json",
+    "sha256": "304a988ffa9f6adf02eb172cc48609bffc6a6c5322d5fbf5e6993428455b0289"
+  },
+  "model_theory_wording_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-WORDING-CORRECTIONS-722.json",
+    "sha256": "9f4cf4789579c858c758b9bff3501562347ef98221521c9b98d1b6147832e9a7"
+  },
+  "model_theory_wording_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-WORDING-HISTORICAL-READBACK-722.json",
+    "sha256": "23714c529087173497738c027b5108ab0f56b2e31d7f324c91e49292572ad463"
+  },
+  "model_theory_wording_source_archive_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-WORDING-EDITABLE-SOURCE-READBACK-722.json",
+    "sha256": "ae07f0090650b606b4bc070ff864333f08b23b82a628cb6d1040032303b55a48"
+  },
+  "first_order_cardinality_and_beyond_canon": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FIRST-ORDER-CARDINALITY-AND-BEYOND-CANON-722.json",
+    "sha256": "e21a651c08150cb4c267aa14c8830f38c08f0b5fb319dcb048b01fcfb5d6ea01"
+  },
+  "current_epub_companion_resume_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\QUANTIFIER-COMPANION-EPUB-RESUME-SLOT-RESULT-722.json",
+    "sha256": "0c189954e413152bb5d19b41039a39950c407b88f0696623400f4377fe4a2c72"
+  },
+  "citation_decision_ledger_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CITATION-DECISION-LEDGER-FIELD-REPAIR-722.json",
+    "sha256": "0c582f04fa732810f111953a5da997b470544597e73ce3bc666cea5ad0a3ea1c"
+  },
+  "model_theory_retained_epub_exact_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-RETAINED-EPUB-EXACT-DELTA-722.json",
+    "sha256": "6142bda6e0039146ae71369bac2c543ca8b33163955181169ddc011c019c6a6c"
+  },
+  "model_theory_retained_pdf_baseline": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-WORDING-RETAINED-PDF-BASELINE-722.json",
+    "sha256": "858683cdde66b3aaf22225f496740786e9fe2fad2fc5b5806440ae34180dbc6a"
+  },
+  "current_historical_decision_anchor_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-HISTORICAL-DECISION-ANCHOR-REPAIR-722.json",
+    "sha256": "d57896464bf941795caa2f9d6878090ac819fb326dcd12feeaa0a354ee74473a"
+  },
+  "current_model_theory_pdf_build_handle": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-CLEAN-PDF-BUILD-HANDLE-722.json",
+    "sha256": "8fcbcfb1179994d1d720d25d10811afdb093a1a171e958f5b67fd8b5b1097df4"
+  },
+  "current_model_theory_archive_model_pin_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-ARCHIVE-WORKFLOW-MODEL-PIN-722.json",
+    "sha256": "692270e2656ff3f483e050e928736ced8df398f5aa94f665386e793e2118373f"
+  },
+  "first_order_modal_and_model_basics_canon_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FIRST-ORDER-MODAL-AND-MODEL-BASICS-CANON-722.json",
+    "sha256": "7ba3fb013af9841f72b5cddaba1fc8a9e6b9522a1ec03eac79aba549d535d9ed"
+  },
+  "pty_opening_historical_decision_locator": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PTY-OPENING-HISTORICAL-DECISION-LOCATOR-722.json",
+    "sha256": "2c163f5020f6026192ed9e314d2aa64e801f5d38ef5414daf7bc567f89d64ff3"
+  },
+  "current_pdf_only_assembly_workflow": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\assemble-clean-pdf-epub-722.py",
+    "sha256": "ec0f8f3eb88ffdb9809474e68ff1fd23a6845b8c1fbb5ef62dfca15cb668e006"
+  },
+  "model_theory_pdf_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-model-theory-wording-combined-pdf-722.py",
+    "sha256": "0950c42656fd190d725891c8fbc5ce4375190ae64cf8e3a1e6bba69dfde51f2b"
+  },
+  "model_theory_combined_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-WORDING-COMBINED-PDF-READBACK-722.json",
+    "sha256": "2647fa385fde63f4ed78ca743d6b446258c752ed81f675531bef87fc38e9e7cd"
+  },
+  "model_theory_combined_pdf_layout": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-WORDING-COMBINED-PDF-LAYOUT-722.json",
+    "sha256": "7e074a82892c7fa8e0e9cdc7cda79a1fba5dcd81109f618cd5e20c6953f92ed7"
+  },
+  "model_theory_combined_pdf_references": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-COMBINED-PDF-REFERENCES-722.json",
+    "sha256": "dc524ed365de939e9c0a70d326ec83ff2efe4a739d0efd59587ca21338f3e871"
+  },
+  "model_theory_pdf_visual_inspection": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-WORDING-PDF-VISUAL-INSPECTION-722.json",
+    "sha256": "3fe348cb19774883bd43f2850d86fd1074a7144e5a37f5d0bd31f711e15ed035"
+  },
+  "model_theory_epub_bounded_slot_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-EPUB-BOUNDED-SLOT-RESULT-722.json",
+    "sha256": "bab88537dc51fb27576f528865a84d0a5160b74c6239949a00cd16b371d9b559"
+  },
+  "model_theory_epub_retry_handle": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-EPUB-RETRY-HANDLE-722.json",
+    "sha256": "1d480b9b3860eb7f0c4532d1d3fd07d1fe5529eaab4a67349c50b60e13862382"
+  },
+  "model_theory_pdf_navigation_preservation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-PDF-NAVIGATION-PRESERVATION-722.json",
+    "sha256": "436fdfec2c3cc85679d2d3ac072ccdda79d67ac4be95669c68dc30c6276951ac"
+  },
+  "model_theory_exact_pdf_page_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-CURRENT-PDF-EXACT-PAGE-MAP-722.json",
+    "sha256": "5fe9853e21aeffd663f37bb5f1a5cf278240098921e0de42f0330376b273c9bf"
+  },
+  "current_model_theory_decision_regeneration": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\DECISION-REGENERATION.json",
+    "sha256": "cf89fb5ca7afbbf4d04538f338b8a4be8d060b66c0df58f9b0cc47e8119f272d"
+  },
+  "current_pdf_decision_map_installation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-PDF-DECISION-MAP-INSTALLATION-722.json",
+    "sha256": "38e72e0149590dd917d47540ada6ee91c07495f86652e636d513874819844471"
+  },
+  "current_model_theory_pdf_math_text_layer": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-PDF-MATH-TEXT-LAYER-722.json",
+    "sha256": "3d5a8962fe8ef22dbdd4afa793766426570f059bf18c1bd47e0121122ef3e53b"
+  },
+  "current_model_theory_pdf_composite_braces": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-PDF-COMPOSITE-BRACES-722.json",
+    "sha256": "0b4bd1f8e75862db35a50f4eef42c13c54351ba2a608605ca80d7806d8cec39b"
+  },
+  "current_model_theory_pdf_math_relation_placement": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-PDF-MATH-RELATION-PLACEMENT-DIAGNOSTIC-722.json",
+    "sha256": "e45241ed52fba1202a86269d72f40928f6a7c185f3ea6e27e1d96ce1cbd3fbaf"
+  },
+  "current_model_theory_pdf_math_relation_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-PDF-MATH-RELATION-READBACK-722.json",
+    "sha256": "ce6b644ef14735f0e13bc4036eda695637dda36c7365ecff31124a8515330199"
+  },
+  "current_model_theory_decision_index_verified": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-CURRENT-DECISION-INDEX-VERIFIED-722.json",
+    "sha256": "8c37b844df34b5d5911356624c919ba2876852fba9c464f761d8bbeb18c7a933"
+  },
+  "back_and_forth_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-CORRECTIONS-722.json",
+    "sha256": "4df1ede696af5f7e4b00b0986d8074448e935793cef5b488229d9eeccf0fc785"
+  },
+  "back_and_forth_editable_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-EDITABLE-SOURCE-READBACK-722.json",
+    "sha256": "e08d35009fda7f1fa12b4987594cbbd955ceafe1d24c33eea2e4d447f5cdad02"
+  },
+  "pre_back_and_forth_exact_reader_bindings": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\back-and-forth-preceding-reader-bindings-20261113T234304201390Z\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "904017b4a7fabd3e8443bde5a55c556d3619390a6012e5a7478b276461136857"
+  },
+  "model_theory_pdf_horizontal_brace_and_bar_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-PDF-HORIZONTAL-BRACES-AND-BARS-722.json",
+    "sha256": "ccd7f21e71c8219b9e499b800a004fcb654f4401496cf93fdb7555ed0435860f"
+  },
+  "back_and_forth_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-CANON-DISPOSITIONS-722.json",
+    "sha256": "5566b45e54cd4e1e5217cf167c2f38994f4b03a8c603d6079d3c7d23e426b292"
+  },
+  "back_and_forth_math_witnesses": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-MATHEMATICAL-WITNESSES-722.json",
+    "sha256": "c3352f7776078834671691b80a70c8f3499f80274575555d10eabf326bbd5217"
+  },
+  "back_and_forth_decision_regeneration_launch": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-DECISION-REGENERATION-LAUNCH-722.json",
+    "sha256": "e72b02d446155b81589d77a3d6714cc465f6fb0a59a0485b5e216a922a066876"
+  },
+  "back_and_forth_current_decision_index": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-CURRENT-DECISION-INDEX-VERIFIED-722.json",
+    "sha256": "f34e78f56402df4696d28aaa188c9a76d121530b9e23c1ee07f6c38030d3e05f"
+  },
+  "preceding_model_theory_main_epub_exact_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-MAIN-EPUB-EXACT-DELTA-722.json",
+    "sha256": "8dd8560f877b630c89f98e60e299fae8fa800673c4546c48e86abba4098b2d82"
+  },
+  "preceding_model_theory_main_epub_content_and_diagrams": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-MAIN-EPUB-CONTENT-AND-DIAGRAMS-722.json",
+    "sha256": "697ceb3f2d11b2ecb64389e927ce7f7846185d24e186bdaa04d32ada92847720"
+  },
+  "back_and_forth_pdf_verification_workflow": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-back-and-forth-pdf-722.py",
+    "sha256": "33a8f01eee4cadbe36fd7e6f02bdd3738588fdb42417975628eaf1c1aed67165"
+  },
+  "back_and_forth_pdf_build_handle": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-PDF-BUILD-HANDLE-722.json",
+    "sha256": "ac7c0b385ab7a48f4c3893f836a5e897964cdd763c590a5f170770111ce32211"
+  },
+  "back_and_forth_archive_workflow_model_pin": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-ARCHIVE-WORKFLOW-MODEL-PIN-722.json",
+    "sha256": "859cdb6b5c90b1727ed405ea0733d735f267ef544d9659dcfcbb18b363ef6923"
+  },
+  "back_and_forth_preceding_cumulative_epub": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-PREVIOUS-CUMULATIVE-EPUB-BINDING-722.json",
+    "sha256": "00943f24137d599cabfad050cad8fedb21a5b62a591de698961e85beb2f3abaa"
+  },
+  "previous_model_theory_combined_epub_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261113T225942893797Z\\clean-deliverables-20261113T230758936043Z\\CLEAN-PDF-EPUB-DELIVERABLES.json",
+    "sha256": "fa66eb025a927a72e1df576d497cf2f4c3f3621f137ce873b2a8a61cc9f54feb"
+  },
+  "current_stage_validation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PUBLICATION-STAGING-BOUNDARY-VALIDATION.json",
+    "sha256": "eed36d131a8a8ebea7e464c7f7d3a62c9921fe0ddaf7610e1b4c87068b284186"
+  },
+  "current_source_projection": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PUBLICATION-SOURCE-PROJECTION.json",
+    "sha256": "ae5d69f1e3a63113c04c95ec5502a006655d2c1eb370385a095911493560c215"
+  },
+  "back_and_forth_retained_epub_exact_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-RETAINED-EPUB-EXACT-DELTA-722.json",
+    "sha256": "6f626d0e351fcd6e2c5943528359256b2447c34fd547b95bcee8ab4bbbcdce96"
+  },
+  "back_and_forth_epub_delta_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-retained-epub-exact-delta-722.py",
+    "sha256": "3fa6ede2257864e95c31538431dea07fc853d0efc276848e44523a114fd5585d"
+  },
+  "back_and_forth_staged_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-STAGED-PROVENANCE-722.json",
+    "sha256": "a99d058747deb4ae03623d5ef410e47dbc9f32ae1b7bee4b25631cd61e3e5d14"
+  },
+  "back_and_forth_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-COMBINED-PDF-READBACK-722.json",
+    "sha256": "b44f42f4619b380e379b154e62ee3d9c00af493e4857e53c73cee33e33fc6c0c"
+  },
+  "back_and_forth_pdf_visual_review": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-PDF-VISUAL-REVIEW-722.json",
+    "sha256": "c3546ca1b194794b250e7f9b0dc7711d6de15a12cfc0ec8877aac43ff928f3eb"
+  },
+  "back_and_forth_pdf_navigation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-PDF-NAVIGATION-722.json",
+    "sha256": "6a0674c42be1997e5178d2dbec82be6d384469cdd4964d6839eff80416bac680"
+  },
+  "back_and_forth_pdf_exact_page_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-PDF-EXACT-PAGE-MAP-722.json",
+    "sha256": "09c22b55c889bd986e02e17943bddd92169d3521dfa2448c263bffb792c82f8f"
+  },
+  "back_and_forth_pdf_page_map_installation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-PDF-DECISION-MAP-INSTALLATION-722.json",
+    "sha256": "e28bab4fa591565514314cccc725c9e297983f719df13760ea545f5a43550ad4"
+  },
+  "back_and_forth_epub_bounded_slot_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-EPUB-BOUNDED-SLOT-RESULT-722.json",
+    "sha256": "323582f0a83e8976ea9588fc5f7bfe868c46d22257434b26f5dab446ad4f3172"
+  },
+  "back_and_forth_exact_decision_regeneration_launch": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-EXACT-DECISION-REGENERATION-LAUNCH-722.json",
+    "sha256": "03e23f9dacc80b2c05096320bb54491aec5f76d4875fa42cb282b5df8e190fdd"
+  },
+  "preceding_back_and_forth_pdf_bindings": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\back-and-forth-preceding-pdf-bindings-20261114T000238178383Z\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "bcd5d522475bc9a9f945da011ad1944457cc9f098b6805964c683b1f140850aa"
+  },
+  "back_and_forth_source_and_pdf_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-SOURCE-AND-PDF-PROVENANCE-722.json",
+    "sha256": "3abe0e1db29594b2644d81c4e76bfa6dd1bd4f572ebca00d5ec2ca2610d2c5a8"
+  },
+  "back_and_forth_pdf_math_text_layer": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-PDF-MATH-TEXT-LAYER-722.json",
+    "sha256": "7a9f020779c1c11b6df2bec0c4797ea19b5e5e530c7690831c25422cd56dcb2b"
+  },
+  "back_and_forth_exact_decisions_verified": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-DECISIONS-WITH-PDF-PAGES-722.json",
+    "sha256": "9f00a5197972d19ed192fdda90a73975394082e94361b8113414df5e814c8cad"
+  },
+  "back_and_forth_epub_resume_bounded_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\BACK-AND-FORTH-EPUB-RESUME-BOUNDED-RESULT-722.json",
+    "sha256": "ed5fb34e5559fcfb5b1242177021079326ddc14b478728d9cb19ee4b992a437a"
+  },
+  "model_theory_biconditional_editable_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-BICONDITIONAL-EDITABLE-SOURCE-722.json",
+    "sha256": "91531316a1571b8a7c928953cb7b1b027390bbc1a98f202f4e1fe54b28466a39"
+  },
+  "preceding_biconditional_reader_bindings": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\model-theory-biconditional-preceding-bindings-20261114T001006354414Z\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "d46a6278e11e26f9e84b36bdfbbb71afed18cae9d7c5085a69fae4806d6ac88a"
+  },
+  "model_theory_biconditional_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-BICONDITIONAL-CANON-DISPOSITIONS-722.json",
+    "sha256": "594606ac67db3ec81a98e995672d0fe9dba23ae44f74dde5b2b4d906548e8207"
+  },
+  "model_theory_biconditional_pdf_bounded_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-BICONDITIONAL-PDF-BOUNDED-RESULT-722.json",
+    "sha256": "84c8550dbf616640a1bc794910e6d77ee619fbc7e1254012020f8b332ae76188"
+  },
+  "model_theory_biconditional_retained_epub_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-BICONDITIONAL-RETAINED-EPUB-DELTA-722.json",
+    "sha256": "57cc98d577de73849ed3dfdc9c2ba8e712a7e85369ed125c2637598bbb3736c9"
+  },
+  "model_theory_biconditional_staged_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODEL-THEORY-BICONDITIONAL-STAGED-PROVENANCE-722.json",
+    "sha256": "549e83bef372b0648ac0735dc055cd5d9b0c49107845a5480d7d9f47f075c414"
+  },
+  "model_theory_biconditional_pdf_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-model-theory-biconditional-pdf-722.py",
+    "sha256": "65b1fc2f6efeaafc61932c65198891b4235ce73607242169e044567e917c530e"
+  },
+  "second_order_biconditional_editable_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-EDITABLE-SOURCE-722.json",
+    "sha256": "8b62482972443740d7856cb3de436c919315ce343a31a6a2b4d72c1b5eca3bc8"
+  },
+  "preceding_second_order_biconditional_reader_bindings": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\second-order-biconditional-preceding-bindings-20261114T001829134966Z\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "fa32d4d45e7c744cc79758a440b2c2caff80b3055d35a6aa8f92d18932743119"
+  },
+  "second_order_biconditional_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-CANON-DISPOSITIONS-722.json",
+    "sha256": "dbc1751ed88b18f68a4c0bbee3fa077b7fa914df3ab9a728a6b9799fc55f4ff8"
+  },
+  "second_order_biconditional_pdf_bounded_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-PDF-BOUNDED-RESULT-722.json",
+    "sha256": "62a1c97e5bc9661cc53a24672a25d05b421fb257d3b4ed65367fc3ac56da8a47"
+  },
+  "second_order_biconditional_retained_epub_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-RETAINED-EPUB-DELTA-722.json",
+    "sha256": "f4a616820afbc5a2454acab946946380a19ed0fd763d2d47d4dd9828e012906e"
+  },
+  "second_order_biconditional_staged_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-STAGED-PROVENANCE-722.json",
+    "sha256": "4887d680604c54c0999fdd2156607e7d5c2f40fb30c2000782752686f60ea3a8"
+  },
+  "second_order_biconditional_archive_workflow_pins": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-ARCHIVE-WORKFLOW-PINS-722.json",
+    "sha256": "9a064577bee48e265b514877dbed2b19a5031d3da22516fbc5d127bc0fb7d346"
+  },
+  "second_order_biconditional_decision_regeneration_launch": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-DECISION-REGENERATION-LAUNCH-722.json",
+    "sha256": "a330bd4ea91ee264dedf74a3ca8dc27bf308bc0e827841474035530d06d5ea48"
+  },
+  "current_biconditional_pdf_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-current-biconditional-pdf-722.py",
+    "sha256": "014392a7fd5f09c9844d1dda1bafc9938732f16a0ec084e23d9ebc9c3b7ab9cd"
+  },
+  "current_biconditional_historical_claims": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-BICONDITIONAL-HISTORICAL-READBACK-722.json",
+    "sha256": "f0ac4b9561cb7341fda35e11d9e1fdf27c0a0f3a7ae2da25bcb13511a342511f"
+  },
+  "claude_satisfaction_current_deliverables": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-CURRENT-DELIVERABLE-READBACK-722.json",
+    "sha256": "d4e6ed6f1d62ea4e2b10e75d4f36577c3401442b7fea7dcd4bce9848b4478fcd"
+  },
+  "current_reader_asset_and_font_inventory": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-READER-ASSET-AND-FONT-INVENTORY-722.json",
+    "sha256": "0bb91a2d68ddf27f7b17a81f6af5ab7a5a507e38a1b1741276cb746f25c55d25"
+  },
+  "current_retained_epub_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-MATCHED-RETAINED-EPUB-DELTA-722.json",
+    "sha256": "3c61b40dbc26a6e7995603e1f276ff193f4df79bd6c6e979c6d486f3235a9ece"
+  },
+  "continuum_decision_locator_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CONTINUUM-DECISION-LOCATOR-REPAIR-722.json",
+    "sha256": "28ec44ad8aa0a1491ac8de5dbedee6ce688901f1d4685d3ede87212098c3dae6"
+  },
+  "latest_bounded_pdf_attempt": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-ARCHIVE-PDF-BOUNDED-RETRY-722.json",
+    "sha256": "f5053b31c22a626b3bf8304c629964d00b5bb0d242d90dd8095211f9ba863e45"
+  },
+  "current_biconditional_decision_occurrences": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SECOND-ORDER-BICONDITIONAL-DECISIONS-VERIFIED-722.json",
+    "sha256": "b12d29f74ed191178dec632f778cefface6d8571c10350dbb575ec8b755e7169"
+  },
+  "edition_component_licence_scope": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\EDITION-COMPONENT-LICENSE-SOURCE-AND-EPUB-FIXTURE-722.json",
+    "sha256": "bbc68200f9258749e8dc94acf7f57b939e7d571232d3e6ebbce0cf0ee820618f"
+  },
+  "latest_staged_edition_archive": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T004611621480Z\\openlogic-ta-Taml-IN-editable-sources.zip",
+    "sha256": "bc015fdb862fb30059f15493a56945f70c5502fd5f3529caa45c800a3f010726"
+  },
+  "component_licence_staged_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPONENT-LICENCE-STAGED-PROVENANCE-722.json",
+    "sha256": "c47cec5f2ecf88fe20bf9af6d088ba3af9fd2907ac5f302a653d405c07928e2c"
+  },
+  "current_edition_component_rights_evidence": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-EDITION-COMPONENT-RIGHTS-READBACK-722.json",
+    "sha256": "9280d5bfef4c507428ff8452c11b8c1c4a772142ff540f99bbe39598e7bcc923"
+  },
+  "component_licence_archive_workflow_pin_scan": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPONENT-LICENCE-ARCHIVE-WORKFLOW-PINS-722.json",
+    "sha256": "6276349159ac87dea757dab5ab3d866874a19423a876a39fa196be2d0381a7b5"
+  },
+  "current_component_licence_guarded_build": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-COMPONENT-LICENCE-GUARDED-PDF-LAUNCH-722.json",
+    "sha256": "0f8ec469676dd9e1361bb02308176550921ab21fcc398fc589ea98aa9b8dc8cc"
+  },
+  "current_component_licence_pdf_visual": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPONENT-LICENCE-CURRENT-PDF-VISUAL-722.json",
+    "sha256": "6869e8fc15998bfe07a62852fcffc018095de47d780083202cf835db6620af2b"
+  },
+  "current_component_licence_pdf_decision_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPONENT-LICENCE-CURRENT-PDF-MAP-INSTALLATION-722.json",
+    "sha256": "a9ce1618d9d9cd09c5f0ed1b7cc3b316e92466c0d85cb6030bd497ea1c2ddcae"
+  },
+  "current_component_licence_epub_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-COMPONENT-LICENCE-EPUB-LIVE-722.json",
+    "sha256": "b3b436c4f0a5dfd9d7cde4f236caa98d80f6ef475c87cca02f89425e9706d25d"
+  },
+  "current_pdf_font_and_logo_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-COMPONENT-LICENCE-PDF-FONT-AND-LOGO-READBACK-722.json",
+    "sha256": "e6f842d7e8c7b807d7bdad370cb031702ee85e3bda5c478ef3ddecf40f930801"
+  },
+  "current_component_licence_decision_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-COMPONENT-LICENCE-DECISION-LIVE-722.json",
+    "sha256": "fea23413b71df34000577ac493b57b5b84add57e77cd3caa0b3e16c077d09208"
+  },
+  "current_cmsy_map_compatibility": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-CMSY-PORTABLE-MAP-COMPATIBILITY-722.json",
+    "sha256": "7c5c8ea596ef9c90ce754002c146374ae25ea19e5277ea37774c02dfc48c4b3a"
+  },
+  "current_pdf_bound_decision_projections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COMPONENT-LICENCE-CURRENT-PDF-DECISIONS-VERIFIED-722.json",
+    "sha256": "f6f1eb4822ed396e2bc484acfc97d1b0fd1e51906b3c7cd7c9d92c2a6c254dec"
+  },
+  "claude_satisfaction_attachment_reaudit_current": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-ATTACHMENT-REAUDIT-CURRENT-722.json",
+    "sha256": "2184c316755fe65504541496448008d310ed7e9f0ed39759c865879f12d25246"
+  },
+  "current_pdf_vertical_brace_copy_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-VERTICAL-BRACE-COPY-DIAGNOSTIC-722.json",
+    "sha256": "25cdb8a75bb62e50a9b4d1a2d68ffbce5de4c0a1f4360763dd5683d6ed423d65"
+  },
+  "current_pdf_relation_order_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-CURRENT-PDF-RELATION-ORDER-722.json",
+    "sha256": "8833b1493486b0a909d5102e79437482eeecd42bdc87adc0079a7cace0a3f71a"
+  },
+  "current_pdf_math_corpus_copy_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-CURRENT-PDF-MATH-CORPUS-READBACK-722.json",
+    "sha256": "fc958d76da38f44aedbde4a59df957d04b3e34d8a7d65a9a23c55b4270a8195b"
+  },
+  "pdf_math_source_cmap_and_arrow_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-SOURCE-CMAP-AND-ARROW-FIXTURE-COMPLETE-722.json",
+    "sha256": "b4b697e115e9b975d8ea2c37cb14894ff4903c6fe0f4f1dc4ef138684ab1ac58"
+  },
+  "current_pdf_inverses_and_set_size_visual": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-INVERSES-AND-SET-SIZE-VISUAL-722.json",
+    "sha256": "7b117146f78e4ee5976b6804ee185fe7d504244d4416365a244dfb21a061df56"
+  },
+  "claude_satisfaction_first_example_finite_model": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-FIRST-EXAMPLE-FINITE-MODEL-722.json",
+    "sha256": "4e8c96f2944d8c8b7de44a1b5e4109254c21d45d560afbbde901445e373ddb20"
+  },
+  "set_theory_biconditional_scope": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-BICONDITIONAL-EXACT-SCOPE-722.json",
+    "sha256": "4259f4c12f90afae19ba587074ebd9124e68de84f6d50dc4f01b59e19922476f"
+  },
+  "set_theory_biconditional_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-BICONDITIONAL-CORRECTIONS-722.json",
+    "sha256": "ebf26419eee63e4b6838ed749c9dd41adb1ac2979d7dc1e01c9796ad53da3a26"
+  },
+  "epub_diacritics_source_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-EPUB-DIACRITICS-SOURCE-REPAIR-722.json",
+    "sha256": "6a03d78ca3020bd5e52d1c4ef66f525c87c55dacc2033d03e4a98c0ab82baf28"
+  },
+  "set_theory_and_diacritics_editable_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-EDITABLE-SOURCE-722.json",
+    "sha256": "9b5b60711ff51d7c4165d9633767c763ba7c27b574e3791d9fb4dbf445f881a3"
+  },
+  "set_theory_and_diacritics_build_attempt": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T013927442111Z\\clean-deliverables-20261114T014124850868Z\\RESULT.json",
+    "sha256": "63ff3af194d23b361fffe3c2e82b33335d74ecce7948969c601b1d13b805999f"
+  },
+  "set_theory_and_diacritics_slot_receipt": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T013927442111Z\\clean-deliverables-20261114T014124850868Z\\TEX-clean-main-20261114T014124850868Z.json",
+    "sha256": "436fdbc1418e616b593b0e011d8c50d02edbed6e10266116f7b43cdf7850a77d"
+  },
+  "previous_epub_terminal_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\set-theory-and-diacritics-projection-20261114T013921680764Z\\PRIOR-EPUB-TERMINAL.json",
+    "sha256": "3eadb0a709692046707efbecc6ee734c15e27cd6d7636c9662ee9aad45e04689"
+  },
+  "set_theory_and_diacritics_staged_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-STAGED-PROVENANCE-722.json",
+    "sha256": "379d31823c62fccfd7aa79719d29bc74fccbe20ffe305e75c056b0a9644a62a5"
+  },
+  "set_theory_and_diacritics_retained_epub": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-RETAINED-EPUB-722.json",
+    "sha256": "693003570a697a1be71e93a68b7cca4c3de8c18d726b7abc709a972839d4c13f"
+  },
+  "set_theory_biconditional_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-BICONDITIONAL-CANON-DISPOSITIONS-722.json",
+    "sha256": "6777d54883aadcb7a5630d2bcaa9234f7bd775abd97139d5d6db227c595c3b07"
+  },
+  "current_canon_index_after_set_theory": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-CURRENT-READBACK-INDEX-722.json",
+    "sha256": "e971a3643534289677154c4ff78a943ba4a9a075c3c2ad309b70e46c91f5c41f"
+  },
+  "set_theory_and_diacritics_reader_build_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-READER-BUILD-LIVE-722.json",
+    "sha256": "ddbe3c4f6ec9a10ce327fb2c39ca3a8e05d48932c4191a3c13d330a1c203f841"
+  },
+  "retained_pdf_countability_and_number_systems_visual": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\RETAINED-PDF-COUNTABILITY-AND-NUMBER-SYSTEMS-VISUAL-722.json",
+    "sha256": "a0bd53bb0e9ce2688c5fa7cc669d129492cbb7c928785376cf09ecec7125f2fa"
+  },
+  "set_theory_and_diacritics_workflow_pins": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-WORKFLOW-PINS-722.json",
+    "sha256": "9f1b08be63567a7447918142b98c4dcacd7687a78d11eea3ae7e14da9e054efe"
+  },
+  "set_theory_and_diacritics_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-PDF-READBACK-722.json",
+    "sha256": "782a9db2a68d1cdbda57483c049a08e19a3310e6b153bfffc190a6a548fadf8a"
+  },
+  "set_theory_and_diacritics_pdf_layout": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-PDF-LAYOUT-722.json",
+    "sha256": "769a21b038287ad1e4335956bd062f9232d972ea823b70d4b9aae3f8c8775450"
+  },
+  "set_theory_and_diacritics_pdf_visual": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-CURRENT-PDF-VISUAL-722.json",
+    "sha256": "7006e6f2ef2fe35a14746ce4c8462528a911695a1b70cbee87853528b460d148"
+  },
+  "set_theory_and_diacritics_epub_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-EPUB-LIVE-722.json",
+    "sha256": "ac877464a4667f686433abe32020d2a8312ec9df69a1ff01ef0d0de6034d1020"
+  },
+  "set_theory_and_diacritics_current_pdf_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-CURRENT-PDF-PROVENANCE-722.json",
+    "sha256": "0f2e763d0380cd3b93c2eacae5eb29fdaa5fc35f5b54151d09bdf18c76d40134"
+  },
+  "set_theory_and_diacritics_exact_pdf_page_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-PDF-EXACT-PAGE-MAP-722.json",
+    "sha256": "2b2a7928a2b8a27ddc8aef16460faf02da5720adcfcad133cb4acf9bfa1e7069"
+  },
+  "set_theory_and_diacritics_active_decision_map": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-DECISION-MAP-INSTALLATION-722.json",
+    "sha256": "90538d96b6ce74389ae7d732b155e4596fce2fb2185009bd92e0ecccccfd1ee0"
+  },
+  "set_theory_and_diacritics_decision_regeneration_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-DECISION-REGENERATION-LIVE-722.json",
+    "sha256": "838a34a1fae09e3e011a26ee88dc41f1853f3084dfa78fcaaca350b5adef51f9"
+  },
+  "session_metadata_backscan_repair": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-SESSION-METADATA-BACKSCAN-REPAIR.json",
+    "sha256": "0e148c94efa0a1f08d2d153e5c44d8f9efb37d5a793bb2a3faba49e19981ee97"
+  },
+  "set_theory_current_pdf_math_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-CURRENT-PDF-MATH-DIAGNOSTIC-722.json",
+    "sha256": "0c23e6e54651f27d6b2549c56dd89f707e8c6f202b65ba4e63dee584291d53da"
+  },
+  "current_pdf_vertical_brace_diagnostic": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-CURRENT-PDF-VERTICAL-BRACES-722.json",
+    "sha256": "27eecfa3c39eb3394a6d62e87fa8e67bd2cb8e9550db7c6133c853364aa1e794"
+  },
+  "set_theory_exact_english_locators": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-BICONDITIONAL-EXACT-ENGLISH-LOCATORS-722.json",
+    "sha256": "bc3e9084ba95926899785fe33530ae58a1540ddb2fbc888a75cf16ed01e970a9"
+  },
+  "set_theory_and_diacritics_verified_decisions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-PDF-DECISIONS-VERIFIED-722.json",
+    "sha256": "a0fd93069f2d9d60fe2d75702515d8c1a0b7da0b43516792a8d5a2525b28b2e8"
+  },
+  "applied_modal_biconditional_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-BICONDITIONAL-CORRECTIONS-722.json",
+    "sha256": "f0444b4d42b988a9d37044a7c376330513125efc76703fdd231a7cc4e7e9036d"
+  },
+  "applied_modal_semantic_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-BICONDITIONAL-SEMANTIC-CONTROLS-722.json",
+    "sha256": "4937ab59098355cc65937614ccd6c961d4608462115cee72923b2fd2eb2eb791"
+  },
+  "applied_modal_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-BICONDITIONAL-CANON-DISPOSITIONS-722.json",
+    "sha256": "042731093c057eb25eb80b9c090cd8ee3b989d0f28bf09896c8b6f154380b9f0"
+  },
+  "applied_modal_working_source_and_reader_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-WORKING-SOURCE-AND-READER-DELTA-722.json",
+    "sha256": "5f5d495e151875e6e50a88951d40758279a79a73cc0d8e41d90e7c4af41f931a"
+  },
+  "current_pdf_relation_layout_order_details": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-PDF-RELATION-LAYOUT-ORDER-DETAILS-722.json",
+    "sha256": "ba6e27afd74f51db4a584fbc3fa852962bbedb3b9e5adec47d327b19633e7cf1"
+  },
+  "working_translation_units_pending_projection": [
+    "OLP-0605",
+    "OLP-0608",
+    "OLP-0610",
+    "OLP-0619"
   ],
-  "unresolved": [
-    "All 722 frozen source units pass batch textual and author semantic QA",
-    "Reflowable EPUB3 production, validation and publication remain in progress for the exact bounded readers",
-    "Advanced provisional terminology requires ongoing contextual canon consultation",
-    "The 722-unit main/companion PDFs, direct-source render equivalence, source ZIP, GitHub and Zenodo assets pass public-byte checks; EPUB publication remains",
-    "Manager-owned hub links to the Tamil repository but its public row still reports 561/722 units and the 203-unit reader"
-  ]
+  "current_pdf_tamil_actualtext_duplication": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-TAMIL-ACTUALTEXT-DUPLICATION-722.json",
+    "sha256": "71af64578f9360d894883717b525f5ca087c264a32a44c842f172287087dad65"
+  },
+  "current_pdf_tamil_hyphen_one_page_test": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-TAMIL-HYPHEN-ACTUALTEXT-TEST-722.json",
+    "sha256": "ae484e0f0d847e4563b44c4612d7360be5feb0258c0b27209bec6b7a9d96498e"
+  },
+  "current_pdf_tamil_hyphen_scope": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-TAMIL-HYPHEN-ACTUALTEXT-SCOPE-722.json",
+    "sha256": "9bbda346d678725657bacace66d237708cfa2a46a242e5a106cfad1bf675cbb7"
+  },
+  "current_pdf_tamil_hyphen_corpus_candidate": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-TAMIL-HYPHEN-CORPUS-CANDIDATE-722.json",
+    "sha256": "f5aa6203b3378c0658d6739fbed5f2045407ecdf594656e2e17543d3a94e5f0d"
+  },
+  "current_pdf_tamil_hyphen_mupdf_deltas": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-TAMIL-HYPHEN-CANDIDATE-MUPDF-DELTAS-722.json",
+    "sha256": "6ad900e878339ef68b946d4fc3010c91b4df2ef02dab11d04e52d2729ad50361"
+  },
+  "current_pdf_tamil_hyphen_source_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CURRENT-PDF-TAMIL-HYPHEN-SOURCE-FIXTURE-722.json",
+    "sha256": "85725f073c880621d8e52f400a8c33cedef8d5e10a1b6b114eeded898f0b2f59"
+  },
+  "claude_satisfaction_set_theory_pdf": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-SET-THEORY-PDF-722.json",
+    "sha256": "726c78dd2457398479559f77c1e160bd718420791ca4f2fe24a2bc831dac912b"
+  },
+  "set_theory_epub_main_diacritics_generation": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-EPUB-MAIN-DIACRITICS-GENERATION-READBACK-722.json",
+    "sha256": "0e3b239c5499536921e9a9de327658c56946f32d4777492e14d789054376d08b"
+  },
+  "applied_modal_exact_source_locators": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-BICONDITIONAL-EXACT-LOCATORS-722.json",
+    "sha256": "37ffbe4e5f41cd0332e95089d448ead74511e5b01cad9e3fbb50267e961cec42"
+  },
+  "set_theory_packaged_main_epub_names_and_rights": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-PACKAGED-MAIN-EPUB-NAMES-AND-RIGHTS-722.json",
+    "sha256": "1fbbbf672552a55da27545005bbc732793c7c8eb27c1044352206d2fb39f6129"
+  },
+  "set_theory_main_epub_verified_companion_bounded": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-EPUB-MAIN-VERIFIED-COMPANION-BOUNDED-722.json",
+    "sha256": "9e7343cb94150ce37fcd5a89242e98ef5dfe7b1f3ffd8936c0f0762ceb227a28"
+  },
+  "set_theory_main_epub_exact_content": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-MAIN-EPUB-EXACT-CONTENT-722.json",
+    "sha256": "49d17e03df7bf2d1678283d3a591b9035e76a18ff565bd065a508143c8cea20c"
+  },
+  "set_theory_epub_companion_resume_bounded": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-EPUB-COMPANION-RESUME-BOUNDED-722.json",
+    "sha256": "c3f221d49e794879726a6c42ea10dde2a0c831688b7fbcfd79bebd11ca957178"
+  },
+  "applied_modal_editable_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-EDITABLE-SOURCE-722.json",
+    "sha256": "6c6f30728ec480565aa6fc1da8f1c4b69f1714592fd6ca82decc77bf7974dbbe"
+  },
+  "set_theory_epub_companion_latest_bounded": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-EPUB-COMPANION-POST-PROJECTION-BOUNDED-722.json",
+    "sha256": "ed297e6c48d0d9992f1c4b4ac347be6da6578064fb67c8da7ce30f10b80dcc84"
+  },
+  "applied_modal_retained_epub_delta": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-MATCHED-RETAINED-EPUB-DELTA-722.json",
+    "sha256": "3c61b40dbc26a6e7995603e1f276ff193f4df79bd6c6e979c6d486f3235a9ece"
+  },
+  "applied_modal_staged_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-STAGED-PROVENANCE-722.json",
+    "sha256": "d2a216293509fa8b20b33d1740ff148393968c60c728dc43ba8b65e29836978e"
+  },
+  "pdf_math_source_fixture_bounded_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-SOURCE-CMAP-AND-ARROW-GUARDED-RESULT-722.json",
+    "sha256": "59618ba211505b80e1d759ae7ececc8a4c01d61ffe18c9f420321acdf13282ff"
+  },
+  "set_theory_and_diacritics_combined_epub_terminal": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T013927442111Z\\clean-deliverables-20261114T014622193265Z\\CLEAN-PDF-EPUB-DELIVERABLES.json",
+    "sha256": "3d8adfd95d4c8ce0b83c242d5080915c006c95af39a4848c42f254eede5bfcb9"
+  },
+  "set_theory_and_diacritics_combined_epub_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\SET-THEORY-AND-DIACRITICS-CUMULATIVE-EPUB-READBACK-722.json",
+    "sha256": "00531f9b72b22a2d736d77e3613f60b7579bb1b91b115e3dcef8f371ff368f48"
+  },
+  "claude_satisfaction_matched_readers": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CLAUDE-SATISFACTION-MATCHED-READERS-722.json",
+    "sha256": "367826a2018438778fb6bae0066f5bdc6354b6aecb703a521e513a2f05dc7024"
+  },
+  "intuitionistic_biconditional_exact_locators": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INTUITIONISTIC-BICONDITIONAL-EXACT-LOCATORS-722.json",
+    "sha256": "bbfc5850808663632362d489a880b88a11b5ffe14f637e407509ed9b7025645f"
+  },
+  "intuitionistic_biconditional_semantic_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INTUITIONISTIC-BICONDITIONAL-SEMANTIC-CONTROLS-722.json",
+    "sha256": "4b1c8551ce22d4a5db31703241b32295aa6dc6f5d9282b284daafa8937ad6828"
+  },
+  "intuitionistic_biconditional_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INTUITIONISTIC-BICONDITIONAL-CORRECTIONS-722.json",
+    "sha256": "0da340a33b33740c58b47f39f0faf0b79acef078fbf91ced93635cd2ec23a331"
+  },
+  "applied_modal_reader_build_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-READER-BUILD-LIVE-722.json",
+    "sha256": "745e9d12630383af4f4c016f751cdfaae253ac0aae7229cc5ed51a82892f139c"
+  },
+  "applied_modal_pdf_readback_workflow": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-applied-modal-pdf-722.py",
+    "sha256": "d073890cee68d4b356925b486becb28055d95c88a6396ba0f0b3324612529d3e"
+  },
+  "applied_modal_matched_reader_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-WITH-VERIFIED-SET-THEORY-READERS-PROVENANCE-722.json",
+    "sha256": "b7c0650e1893e42fcf4a0fc23319cab60d3a364829f669c05b3e82657538b661"
+  },
+  "pdf_math_source_fixture_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-SOURCE-CMAP-AND-ARROW-FIXTURE-READBACK-722.json",
+    "sha256": "9435f0dbe9f80b9d915c6f247ce6568d5a20acef55be000ed969c7029c5fc228"
+  },
+  "applied_modal_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-PDF-READBACK-722.json",
+    "sha256": "9f6102afebf9d9b891ed413e9b5c1af612f5ab5d0743afea1985696a690d6c0b"
+  },
+  "applied_modal_pdf_layout": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-PDF-LAYOUT-722.json",
+    "sha256": "eda359af2fe12b8b17e094677be7fa7b38145b7205540571ed9ffc7988ff7a13"
+  },
+  "applied_modal_pdf_visual": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-PDF-VISUAL-722.json",
+    "sha256": "d77f1f446cce520cc580780c942240b1407fbaf4b93826b8d183503d117a0633"
+  },
+  "next_verified_editable_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-EDITABLE-SOURCE-CANDIDATE-722.json",
+    "sha256": "ca87452d500d4a83c169c76c6133bb40c580ab1cc0ecd8f5228f1686c9dd1d7f"
+  },
+  "next_verified_source_projection": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-SOURCE-PROJECTION-CANDIDATE-722.json",
+    "sha256": "2770d5dc2ffe1950f44ecaa130082b5d1bdf2757119ecb8964295d6fa20e713b"
+  },
+  "next_verified_staging_boundary": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-STAGING-CANDIDATE-722.json",
+    "sha256": "fedec8d4645682defb8d02f3a3b6fe273ab0d21e98749af178b1de2ea5e87ea0"
+  },
+  "next_source_projection_archive": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T033021439335Z\\openlogic-ta-Taml-IN-editable-sources.zip",
+    "sha256": "666dfb8aee89eac7a437d0cff11bfa651be5eea8689c7f6e63932ca3fdcb8059"
+  },
+  "intuitionistic_biconditional_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INTUITIONISTIC-BICONDITIONAL-HISTORICAL-CLAIMS-722.json",
+    "sha256": "3e6fe76ebdb11fc67dbecaaefab78c92e4f4b5293783a05b5c741a33f98c72db"
+  },
+  "modal_and_set_theory_biconditional_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-AND-SET-THEORY-BICONDITIONAL-HISTORICAL-CLAIMS-722.json",
+    "sha256": "a06fe9fa0af350469fcebf8545147933c07868ab049bbacdbc17165dc3fe7be8"
+  },
+  "intuitionistic_biconditional_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\INTUITIONISTIC-BICONDITIONAL-CANON-DISPOSITIONS-722.json",
+    "sha256": "2a3b1e34f8d1af5b061dc6610eea2c431126dc5dbbdac85c3b3b7e1c0c2f832b"
+  },
+  "current_canon_readback_index": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\CANON-CURRENT-READBACK-INDEX-722.json",
+    "sha256": "584bf212dc6ce7d9d373c569233a99ff21fa0bb9c7fe677ca66d39d5c1bef314"
+  },
+  "applied_modal_delta_before_next_projection": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\modal-frame-successor-verified-20261114T031641973362Z\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "d1dacab32ae6ba57f3e33ebd22946cf542b7b500b6ab6cc9ccb96529086bec38"
+  },
+  "next_source_provenance_continuity": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-PROVENANCE-CONTINUITY-CANDIDATE-722.json",
+    "sha256": "fb832bb1b066a611b8d2c44579e68bb56f583c78d33a66ee04fa60944b071a21"
+  },
+  "counterfactual_and_relation_equivalence_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COUNTERFACTUAL-AND-RELATION-EQUIVALENCE-CORRECTIONS-722.json",
+    "sha256": "8b7996b83df9fd7771e88fc88da88e6984e8bc4ae99e71e25df77c8167469ee3"
+  },
+  "counterfactual_and_relation_equivalence_semantic_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COUNTERFACTUAL-AND-RELATION-SEMANTIC-CONTROLS-722.json",
+    "sha256": "c94a543452815d2a442b3ec0f73068c1beb87d6abacbb6b01be0e4b2c25674ed"
+  },
+  "counterfactual_and_relation_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COUNTERFACTUAL-AND-RELATION-HISTORICAL-CLAIMS-722.json",
+    "sha256": "fd2db575af7cffb8a755ad21c195fbe415eafe3caec4e8ae7207c3a6a678cf48"
+  },
+  "counterfactual_and_relation_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\COUNTERFACTUAL-AND-RELATION-CANON-DISPOSITIONS-722.json",
+    "sha256": "ec045e30136c9cef1b1eacc9d0eceedb72bfebf90b7b21af49e276710dd92b21"
+  },
+  "applied_modal_combined_epub_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-CUMULATIVE-EPUB-SESSION-722.json",
+    "sha256": "a83a78be59a96eeeb50562f138206058db886a94c753f9c10e59092d4aab7c49"
+  },
+  "normal_modal_equivalence_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NORMAL-MODAL-EQUIVALENCE-CORRECTIONS-722.json",
+    "sha256": "3754a8156eb573ecc4e0af8059e12d33421a7a53e1426940ddbe7f5d3c35299d"
+  },
+  "normal_modal_equivalence_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NORMAL-MODAL-EQUIVALENCES-HISTORICAL-CLAIMS-722.json",
+    "sha256": "6b85d93daf6ef8672ef9e5a79f57232152427b99e5db417142174254402decdb"
+  },
+  "normal_modal_equivalence_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\NORMAL-MODAL-EQUIVALENCE-CANON-DISPOSITIONS-722.json",
+    "sha256": "e2cc2bdf138a0ab988fb920610102e5c3b146f182557893a52ae2884b1341770"
+  },
+  "cumulative_equivalence_epub_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-cumulative-equivalence-epub-722.py",
+    "sha256": "b2c603eca96d79930afcf7cd57e45007ba3581c22bda25986ca0325aaa01b1c7"
+  },
+  "modal_frame_equivalence_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-FRAME-EQUIVALENCE-CORRECTIONS-722.json",
+    "sha256": "4aabd66e90eda3b2040588f6b6337bf9b80916f4ea2782a39044a49767002eef"
+  },
+  "modal_frame_equivalence_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-FRAME-EQUIVALENCES-HISTORICAL-CLAIMS-722.json",
+    "sha256": "14233d2b903ac463cb540dd71953656b9bbeb54438b1987d187bb80dbb97d4ce"
+  },
+  "modal_frame_equivalence_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-FRAME-EQUIVALENCE-CANON-DISPOSITIONS-722.json",
+    "sha256": "d321d40cef2ac2e1454f85d0cc74db201f7a4ea95292cb58b7b7cb1ef56f7a03"
+  },
+  "modal_frame_equivalence_semantic_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\MODAL-FRAME-EQUIVALENCE-SEMANTIC-CONTROLS-722.json",
+    "sha256": "7b365edd31bc1525afdc3e68ed2afeea93653aac7ebdc26b8bf4c24c6334f289"
+  },
+  "applied_modal_main_epub_html_result": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-MAIN-EPUB-HTML-RESULT-722.json",
+    "sha256": "2056330f8c7cba7e6613388d5c3435d07ff7a9ef1cef9ce933440571490e7276"
+  },
+  "applied_modal_main_html_content": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-MAIN-HTML-EXACT-CONTENT-722.json",
+    "sha256": "e1f603f088f70090ed50e8df3a527329974837cd05ff86077b09a76e2995511e"
+  },
+  "applied_modal_packaged_main_epub_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-PACKAGED-MAIN-EPUB-READBACK-722.json",
+    "sha256": "d22f855c7e756b271d2df0aa2ad7f167d94fb9bfffd19ca9e60285261186dc18"
+  },
+  "applied_modal_verified_main_and_companion_launch": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-MAIN-VERIFIED-COMPANION-LIVE-722.json",
+    "sha256": "9a7e2d72085ca7d473a85524fd49ed618ec3a80741282a74a89b9a663c845299"
+  },
+  "pdf_copy_source_refinement_fixture": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMEX-BRACE-AND-ARROW-BOX-FIXTURE-722.json",
+    "sha256": "423b2aff660d18b55075b1355fb5dfcee32289ae1b0a437560fcf184e50578a0"
+  },
+  "applied_modal_combined_epub_terminal": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\publication-source-projection-20261114T022707543774Z\\clean-deliverables-20261114T023843499875Z\\CLEAN-PDF-EPUB-DELIVERABLES.json",
+    "sha256": "7b34175b08135c65966df7ebb8b5330472085fe1afa46212fd8d1beafa517360"
+  },
+  "applied_modal_combined_epub_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-CUMULATIVE-EPUB-READBACK-722.json",
+    "sha256": "068098682cc515619374328ee8b639988a2660239a702aea667d345f33736be9"
+  },
+  "cumulative_equivalence_retained_epub_baseline": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-RETAINED-EPUB-BASELINE-722.json",
+    "sha256": "fa47976db6d517e4231a7ecd7e9adc9f2b1b2b32ecb5d62e4934f6e7ec0796c5"
+  },
+  "cumulative_equivalence_editable_source": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-EDITABLE-SOURCE-CANDIDATE-722.json",
+    "sha256": "7f00a542d192ae96388aaccd00f72959ff44943d29ba08b7019a658da16522cf"
+  },
+  "previous_staged_reader_bindings": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\frame-cumulative-source-and-applied-reader-adoption-20261114T032356165749Z\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "d1dacab32ae6ba57f3e33ebd22946cf542b7b500b6ab6cc9ccb96529086bec38"
+  },
+  "cumulative_frame_reader_build_live": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-READER-BUILD-LIVE-722.json",
+    "sha256": "7e9eb85064257ea7682afd8310db53b6fd32b66cb5c00d7cee51792b7c0f61ad"
+  },
+  "cumulative_equivalence_pdf_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-cumulative-equivalence-pdf-722.py",
+    "sha256": "6bae80d49a89b17774bfbd380d1fa5ebcac2f1c361c4f0d80a11c03a579de50a"
+  },
+  "cumulative_staged_source_and_retained_readers_provenance": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-STAGED-SOURCE-AND-RETAINED-READERS-PROVENANCE-722.json",
+    "sha256": "8fa25b41739f256eb11fba98120f4e4c75dc658d0db74bcfc17655153c44560d"
+  },
+  "cumulative_staged_and_retained_epub_rights_payload": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-RIGHTS-AND-RETAINED-EPUB-PAYLOAD-722.json",
+    "sha256": "38120668b7afb1d98394ac5b7e755ab2107ae54e1d56deae034bac1348eeb697"
+  },
+  "matched_retained_reader_fonts_and_assets": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\APPLIED-MODAL-MATCHED-READER-FONT-AND-ASSET-INVENTORY-722.json",
+    "sha256": "877f2582a71f5724c9e4e6b254053adda20f37b6b22ebcd02732182f4725048e"
+  },
+  "pdf_cmex_brace_source_fixture_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMEX-LEFT-BRACE-FIXTURE-READBACK-722.json",
+    "sha256": "78ec7b7972499f9af1ceeada4e8337bdc95af0ddab74fec5b745a3fc8a20089a"
+  },
+  "pdf_arrow_box_source_fixture_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PDF-MATH-CMEX-ARROW-BOX-FIXTURE-READBACK-722.json",
+    "sha256": "4c41a0d2a9deaa0398774f04eede5c45e47ab9c833947001bff65f67e5bdcff6"
+  },
+  "cumulative_frame_pdf_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-PDF-READBACK-722.json",
+    "sha256": "bd25c3108cf20b9f08cd3883b46044ca64f4f82f793b07bae4974465b84d3a8b"
+  },
+  "cumulative_frame_pdf_layout": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-PDF-LAYOUT-722.json",
+    "sha256": "1e42e323440b1bb0a340935774eb69fb3947805797462444629bc1d2c2b60757"
+  },
+  "cumulative_frame_pdf_visual": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\FRAME-CUMULATIVE-PDF-VISUAL-722.json",
+    "sha256": "d23ee20e3f48d2477b1a9d1e708b2a19d980b540cbece7405d07dc0ebd1d1a20"
+  },
+  "cumulative_frame_pdf_verifier": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\verify-cumulative-equivalence-pdf-722.py",
+    "sha256": "598aed4a2b1d14793f1d071dfdd938d5be67cf7f8929b74f8b68fc9d14b4aeb7"
+  },
+  "proof_method_editable_source_candidate": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-EDITABLE-SOURCE-CANDIDATE-722.json",
+    "sha256": "ca87452d500d4a83c169c76c6133bb40c580ab1cc0ecd8f5228f1686c9dd1d7f"
+  },
+  "proof_method_equivalence_corrections": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-EQUIVALENCE-CORRECTIONS-722.json",
+    "sha256": "bafa6aa173f609290264dc7ca8c8e1d5e92021c0c26aad5d9b3404dbf87a9044"
+  },
+  "proof_method_equivalence_semantic_controls": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-EQUIVALENCE-SEMANTIC-CONTROLS-722.json",
+    "sha256": "455b83970d81fd62b72caeb6c8994216ae6d131b34189914ec094485ec8580eb"
+  },
+  "proof_method_historical_readback": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-EQUIVALENCES-HISTORICAL-CLAIMS-722.json",
+    "sha256": "b4bef71eb6cb00734f01149b7b8d15179d60a15c2a481e450a23d6b0ac46a5d3"
+  },
+  "preceding_cumulative_pdf_bindings": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\cumulative-frame-pdf-and-proof-method-source-20261114T033314567098Z\\CURRENT-STAGED-SOURCE-READER-DELTA-722.json",
+    "sha256": "f2af821c60fdd0a53b13150b494b1cf0ba077b965fc9a116278bc9e279ac6d0a"
+  },
+  "proof_method_equivalence_canon_dispositions": {
+    "path": "C:\\interlanguage-task-state\\openlogic-ta-Taml-IN\\sol6-reaudit\\PROOF-METHOD-EQUIVALENCE-CANON-DISPOSITIONS-722.json",
+    "sha256": "e3265a3cdba3456b56672baabf1e2abcf043300f1c9239bc4b73586325bb276b"
+  }
 }

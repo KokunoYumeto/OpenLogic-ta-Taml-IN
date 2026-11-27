@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0488",
       "source_sha256": "3be0d4f2009365ab48416c0235ba2a8dfa8a5c04a68c0066d377959a0489c60d",
-      "translation_sha256": "5749ccbdb727514b0c2bc24d08a2bac1c7bb6259326690700916cfb5547a7ab1",
+      "translation_sha256": "a64d6b454ede544d03f5fdca2d64a6ba531dccfbfd395de385d505a109414477",
       "source_bytes": 4103,
-      "translation_bytes": 8366,
+      "translation_bytes": 12500,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -15,8 +15,13 @@
         "$a\\inA$"
       ],
       "extra_math": [
+        "$G$",
         "$a\\inG$",
-        "$a\\inG$"
+        "$a\\inG$",
+        "$\\Knows_a!B$",
+        "$a$",
+        "$!B$",
+        "$!B$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -66,19 +71,98 @@
           "alternatives_considered": "Introducing a second unexplained agent set A or preserving the free set symbol.",
           "rationale": "The indexed accessibility relations and all preceding language and model definitions use G, making the intended set unambiguous.",
           "precise_review_question": "Do both bisimulation direction clauses quantify every agent in G?",
-          "location_needle": "SOURCE CORRECTION TA-AML-004"
+          "location_needle": "SOURCE CORRECTION TA-AML-004",
+          "review_receipt": "sol6-reaudit/MODAL-EPISTEMIC-REVIEW.json",
+          "reviewed_utc": "2026-11-06T12:12:08.562467+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-243",
+          "unit_id": "OLP-0488",
+          "segment_id": "OLP-0488-S01",
+          "kind": "bisimulation-proof-and-figure-valuation",
+          "action": "Give induction for the base and group language, specify agreeing valuations, and resolve the opening singleton-versus-chain question.",
+          "source_issue_or_choice": "The inherited theorem lacked a proof, and the diagram’s dotted pairs require an unstated valuation agreement.",
+          "chosen_treatment": "Give induction for the base and group language, specify agreeing valuations, and resolve the opening singleton-versus-chain question.",
+          "alternatives_considered": "Keep the inherited wording and implicit path and update clauses. The repair preserves the examples and computes the exact relevant relations and worlds.",
+          "rationale": "Forth and back transfer each agent step and therefore every positive finite path. They can relate multiple worlds to one world. The original figure and TA-AML-004 remain.",
+          "reader_summary_ta": "இருதிசை ஒப்புறவு காக்கும் மெய்மையும் படத்தின் மதிப்பளிப்பும் நிறுவப்படுகின்றன.",
+          "reader_label_ta": "இருதிசை ஒப்புறவால் மெய்மை காக்கப்படுதல்",
+          "reader_question_ta": "இரு திசைகளிலும் ஒவ்வொரு முகவரின் பாதையையும் பொருத்த முடியுமா?",
+          "precise_review_question": "இரு திசைகளிலும் ஒவ்வொரு முகவரின் பாதையையும் பொருத்த முடியுமா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-243",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$G$",
+            "$\\Knows_a!B$",
+            "$a$",
+            "$!B$",
+            "$!B$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\emph",
+            "\\Knows"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-EPISTEMIC-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "3be0d4f2009365ab48416c0235ba2a8dfa8a5c04a68c0066d377959a0489c60d",
+          "before_translation_sha256": "5749ccbdb727514b0c2bc24d08a2bac1c7bb6259326690700916cfb5547a7ab1",
+          "after_translation_sha256": "813528f96586f4f3574b6a18c115fcaee2b21f3df52614ae9b3ea95c5b49e7e8"
+        },
+        {
+          "audit_id": "TA-REAUDIT-825",
+          "unit_id": "OLP-0488",
+          "segment_id": "OLP-0488-S01",
+          "kind": "applied-modal-truth-biconditional",
+          "action": "பொருத்தப்பட்ட உலகங்களில் கூற்று மாறிகளின் மதிப்பும் ஒவ்வொரு வாய்பாட்டின் மெய்மையும் இரு திசைகளிலும் ஒத்திருக்கின்றன.",
+          "chosen_treatment": "பொருத்தப்பட்ட உலகங்களில் கூற்று மாறிகளின் மதிப்பும் ஒவ்வொரு வாய்பாட்டின் மெய்மையும் இரு திசைகளிலும் ஒத்திருக்கின்றன.",
+          "source_issue_or_choice": "Atom agreement and preservation of formula truth are stated in both directions, with the original point and formula quantifiers.",
+          "rationale": "Atom agreement and preservation of formula truth are stated in both directions, with the original point and formula quantifiers.",
+          "reader_summary_ta": "பொருத்தப்பட்ட உலகங்களில் கூற்று மாறிகளின் மதிப்பும் ஒவ்வொரு வாய்பாட்டின் மெய்மையும் இரு திசைகளிலும் ஒத்திருக்கின்றன.",
+          "reader_label_ta": "இருவழி ஒப்புருவில் மெய்மை",
+          "reader_question_ta": "பொருத்தப்பட்ட உலகங்கள் எந்த வாய்பாடுகளுக்கு ஒரே மெய்மதிப்பை அளிக்கின்றன?",
+          "precise_review_question": "Atom agreement and preservation of formula truth are stated in both directions, with the original point and formula quantifiers.",
+          "location_needle": "$\\mSat{M_1}{!A}[w_1]$ அப்போதும் அப்போது மட்டுமே",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/APPLIED-MODAL-BICONDITIONAL-CORRECTIONS-722.json",
+          "source_sha256": "3be0d4f2009365ab48416c0235ba2a8dfa8a5c04a68c0066d377959a0489c60d",
+          "before_translation_sha256": "813528f96586f4f3574b6a18c115fcaee2b21f3df52614ae9b3ea95c5b49e7e8",
+          "after_translation_sha256": "a64d6b454ede544d03f5fdca2d64a6ba531dccfbfd395de385d505a109414477",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\emph",
+        "\\Knows"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -86,7 +170,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

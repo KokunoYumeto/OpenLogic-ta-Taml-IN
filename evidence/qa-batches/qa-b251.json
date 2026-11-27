@@ -29,7 +29,11 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -40,9 +44,9 @@
     {
       "unit_id": "OLP-0566",
       "source_sha256": "e623e78d259b8d80570492733074213737414fe7fbbc8d7dc641d77760783ad6",
-      "translation_sha256": "045b88a7762623a14aaab22926ab54df40c6a9372a504fc5a422b845a79c2e83",
+      "translation_sha256": "643a70546b6667809bc4277623456d91a482becc00d5c739d83ddf93e3a1747d",
       "source_bytes": 1184,
-      "translation_bytes": 2942,
+      "translation_bytes": 2948,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -64,12 +68,49 @@
         "sth"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-310",
+          "unit_id": "OLP-0566",
+          "segment_id": "OLP-0566-S01",
+          "kind": "replacement-introduction-inflection",
+          "action": "மாற்றீட்டைப் பற்றிய கேள்வி தெளிவாக முன்வைக்கப்படுகிறது.",
+          "chosen_treatment": "மாற்றீட்டைப் பற்றிய கேள்வி தெளிவாக முன்வைக்கப்படுகிறது.",
+          "source_issue_or_choice": "The accusative form of the word for question is malformed.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The accusative form of the word for question is malformed.",
+          "reader_summary_ta": "மாற்றீட்டைப் பற்றிய கேள்வி தெளிவாக முன்வைக்கப்படுகிறது.",
+          "reader_label_ta": "மாற்றீட்டைப் பற்றிய கேள்வி",
+          "reader_question_ta": "இக்கேள்வியை என்ற வேற்றுமை வடிவம் சரியாக உள்ளதா?",
+          "precise_review_question": "இக்கேள்வியை என்ற வேற்றுமை வடிவம் சரியாக உள்ளதா?",
+          "location_needle": "இக்கேள்வியைத் துல்லியமாக்க",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/REPLACEMENT-REVIEW.json",
+          "source_sha256": "e623e78d259b8d80570492733074213737414fe7fbbc8d7dc641d77760783ad6",
+          "before_translation_sha256": "045b88a7762623a14aaab22926ab54df40c6a9372a504fc5a422b845a79c2e83",
+          "after_translation_sha256": "643a70546b6667809bc4277623456d91a482becc00d5c739d83ddf93e3a1747d",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -80,16 +121,22 @@
     {
       "unit_id": "OLP-0567",
       "source_sha256": "4f3e4108f3ab822b38f880ddcade17b6e270a0f0272d9b0c40e9a9a389911301",
-      "translation_sha256": "4a07dffaf75ed52d62e3e7502dc8eb21ed75ea43097913aac4bccfa87b67a455",
+      "translation_sha256": "6a301ae1076fbb5f29f765eb90b95693ae0caa5ac7487bcb4e9556fc4993a57c",
       "source_bytes": 2769,
-      "translation_bytes": 6131,
+      "translation_bytes": 8471,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\Z$"
+      ],
+      "extra_math": [
+        "$\\ZF$",
+        "$\\ZF$",
+        "$\\omega$"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -97,6 +144,7 @@
         "align",
         "arithmetic",
         "card",
+        "finiteaxiomatizability",
         "fix",
         "idea",
         "include",
@@ -107,7 +155,8 @@
         "rank",
         "replacement",
         "section",
-        "spine"
+        "spine",
+        "sth"
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [
@@ -125,19 +174,115 @@
           "alternatives_considered": "Preserving two competing comparative constructions.",
           "rationale": "The paragraph previews later results measuring how tall Replacement forces the hierarchy to be.",
           "precise_review_question": "Does the sentence make one coherent comparison about gaining a better sense of the hierarchy's height?",
-          "location_needle": "SOURCE CORRECTION TA-STH-017"
+          "location_needle": "SOURCE CORRECTION TA-STH-017",
+          "review_receipt": "sol6-reaudit/REPLACEMENT-REVIEW.json",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-311",
+          "unit_id": "OLP-0567",
+          "segment_id": "OLP-0567-S01",
+          "kind": "zermelo-model-and-ordinal-order-type",
+          "action": "மாற்றீடற்ற கோட்பாட்டின் வரம்பை ஒரு படிநிலை மாதிரியைக் கொண்டு விளக்குகிறோம்.",
+          "chosen_treatment": "மாற்றீடற்ற கோட்பாட்டின் வரம்பை ஒரு படிநிலை மாதிரியைக் கொண்டு விளக்குகிறோம்.",
+          "source_issue_or_choice": "The nonderivability claim needs its metatheoretic hypothesis. The model argument omits the closure and ordinal absoluteness steps.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The nonderivability claim needs its metatheoretic hypothesis. The model argument omits the closure and ordinal absoluteness steps.",
+          "reader_summary_ta": "மாற்றீடற்ற கோட்பாட்டின் வரம்பை ஒரு படிநிலை மாதிரியைக் கொண்டு விளக்குகிறோம்.",
+          "reader_label_ta": "மாற்றீடற்ற கோட்பாட்டின் படிநிலை மாதிரி",
+          "reader_question_ta": "மாதிரிக்குள் வரிசையெண் வகை இல்லாமை எந்தக் கருதுகோளின் கீழ் கிடைக்கிறது?",
+          "precise_review_question": "மாதிரிக்குள் வரிசையெண் வகை இல்லாமை எந்தக் கருதுகோளின் கீழ் கிடைக்கிறது?",
+          "location_needle": "$\\ZF$ முரணற்றது எனக் கொண்டால்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/REPLACEMENT-REVIEW.json",
+          "source_sha256": "4f3e4108f3ab822b38f880ddcade17b6e270a0f0272d9b0c40e9a9a389911301",
+          "before_translation_sha256": "4a07dffaf75ed52d62e3e7502dc8eb21ed75ea43097913aac4bccfa87b67a455",
+          "after_translation_sha256": "93478ced50385f09c04c91b942a5b3ddf63479b6717e62dc69930842c60060e9",
+          "expected_missing_math": [
+            "$\\Z$"
+          ],
+          "expected_extra_math": [
+            "$\\ZF$",
+            "$\\ZF$",
+            "$\\omega$"
+          ],
+          "expected_missing_commands": [
+            "\\Z",
+            "\\emph",
+            "\\emph"
+          ],
+          "expected_extra_commands": [
+            "\\ZF",
+            "\\ZF",
+            "\\omega",
+            "\\olref"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [
+            "\\olref[sth][replacement][finiteaxiomatizability]{sec}"
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-799",
+          "unit_id": "OLP-0567",
+          "segment_id": "OLP-0567-S01",
+          "kind": "quantifier-headword-consistency",
+          "action": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "chosen_treatment": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "source_issue_or_choice": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "rationale": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "reader_summary_ta": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "reader_label_ta": "அளவையடைகள்",
+          "reader_question_ta": "இந்தப் பகுதியில் அளவையடைகள் எவ்வாறு பயன்படுத்தப்படுகின்றன?",
+          "precise_review_question": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "location_needle": "அளவையடைகளையும் $M$ க்குக் கட்டுப்படுத்துவதால் கிடைக்கும்",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/QUANTIFIER-HEADWORD-CORRECTION-722.json",
+          "source_sha256": "4f3e4108f3ab822b38f880ddcade17b6e270a0f0272d9b0c40e9a9a389911301",
+          "before_translation_sha256": "93478ced50385f09c04c91b942a5b3ddf63479b6717e62dc69930842c60060e9",
+          "after_translation_sha256": "6a301ae1076fbb5f29f765eb90b95693ae0caa5ac7487bcb4e9556fc4993a57c",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[sth][replacement][finiteaxiomatizability]{sec}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Z",
+        "\\emph",
+        "\\emph"
+      ],
+      "extra_commands": [
+        "\\ZF",
+        "\\ZF",
+        "\\omega",
+        "\\olref"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -145,7 +290,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -10,6 +10,8 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import argparse
+from datetime import datetime,timezone
 from pathlib import Path
 
 
@@ -24,6 +26,11 @@ END = r"\end{document}"
 UNIT_BEGIN = re.compile(r"(?m)^% BEGIN SOURCE UNIT (OLP-\d{4}) ")
 UNIT_END = re.compile(r"(?m)^% END SOURCE UNIT (OLP-\d{4})\s*$")
 SEGMENT = re.compile(r"(?m)^% SEGMENT (OLP-\d{4}-S\d+)\s*$")
+STATE=ROOT/'build'
+parser=argparse.ArgumentParser()
+parser.add_argument('--direct-qa',type=Path,default=ROOT/'evidence/COMPLETE-DIRECT-TEX-QA.json',help='Exact current modular-to-direct source assembly receipt')
+args=parser.parse_args()
+(STATE/'complete-722-tex-current-launch.json').write_text(json.dumps({'started_utc':datetime.now(timezone.utc).isoformat(),'critical':True,'memory_cap':None,'reason':'Required exact-source combination of the current modular-bound direct reader bodies.','process_scope':'This local assembler only; no TeX, Git, remote operations or tasks.','verification':'Current direct-input receipt, all modular source unit hash headers and segment markers; source-only result, no compilation approval.'},indent=2)+'\n',encoding='utf-8')
 
 
 def require(condition: bool, message: str) -> None:
@@ -33,6 +40,31 @@ def require(condition: bool, message: str) -> None:
 
 def digest(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
+
+
+def verify_direct_inputs(receipt_path: Path, main_bytes: bytes, companion_bytes: bytes) -> str:
+    receipt_bytes=receipt_path.read_bytes()
+    direct=json.loads(receipt_bytes)
+    require(direct.get('result')=='pass','Direct-source receipt has not passed')
+    assembly_path=receipt_path.parent/'COMPLETE-READER-ASSEMBLY-QA.json'
+    require(direct.get('assembly_qa_sha256')==digest(assembly_path.read_bytes()),'Direct source assembly receipt is stale')
+    rows={row['volume']:row for row in direct['artifacts']}
+    require(len(direct['artifacts'])==2 and set(rows)=={'main','companion'},'Expected exactly two direct source artifacts')
+    for volume,payload,units,segments in [('main',main_bytes,695,2100),('companion',companion_bytes,27,142)]:
+        row=rows[volume]
+        expected=MAIN if volume=='main' else COMPANION
+        require((ROOT/row['path']).resolve()==expected.resolve(),'Direct source path mismatch')
+        require(row['bytes']==len(payload) and row['sha256']==digest(payload),'Changed direct source body: '+volume)
+        require(row['source_units']==units and row['aligned_segment_markers']==segments,'Direct source coverage mismatch')
+        master=(ROOT/row['master']).resolve()
+        require(master==BUILD/('tamil-complete.tex' if volume=='main' else 'tamil-source-companion.tex'),'Direct master path mismatch')
+        require(digest(master.read_bytes())==row['master_sha256'],'Changed direct source master: '+volume)
+        for note in row.get('edition_notes',[]):
+            path=(ROOT/note['path']).resolve()
+            require(path.is_relative_to(ROOT),'Edition note outside project')
+            data=path.read_bytes()
+            require(len(data)==note['bytes'] and digest(data)==note['sha256'],'Changed direct edition note')
+    return digest(receipt_bytes)
 
 
 def parts(text: str) -> tuple[str, str, str]:
@@ -53,12 +85,24 @@ def unit_ids(text: str) -> list[str]:
     return starts
 
 
+def verify_modular_bindings(text: str) -> None:
+    headers=re.findall(r'(?m)^% BEGIN SOURCE UNIT (OLP-\d{4}) (content/[^\n]+)\n% Exact modular target bytes: (\d+); SHA256: ([0-9a-f]{64})$',text)
+    require(len(headers)==len(UNIT_BEGIN.findall(text)), 'Missing exact modular unit bindings')
+    for uid,relative,size,expected in headers:
+        path=(ROOT/'translation'/relative).resolve()
+        require(path.is_relative_to((ROOT/'translation').resolve()), 'Source binding outside translation tree')
+        payload=path.read_bytes()
+        require(len(payload)==int(size) and digest(payload)==expected, 'Stale direct source: '+uid)
+
+
 main_bytes, companion_bytes = MAIN.read_bytes(), COMPANION.read_bytes()
+direct_qa_sha256=verify_direct_inputs(args.direct_qa.resolve(),main_bytes,companion_bytes)
 main = main_bytes.decode("utf-8").replace("\r\n", "\n")
 companion = companion_bytes.decode("utf-8").replace("\r\n", "\n")
 main_preamble, main_body, main_tail = parts(main)
 companion_preamble, companion_body, companion_tail = parts(companion)
 main_units, companion_units = unit_ids(main_body), unit_ids(companion_body)
+verify_modular_bindings(main_body);verify_modular_bindings(companion_body)
 require(len(main_units) == 695 and len(companion_units) == 27, "Component unit count changed")
 require(set(main_units).isdisjoint(companion_units), "The components repeat source units")
 require(len(SEGMENT.findall(main_body)) == 2100 and len(SEGMENT.findall(companion_body)) == 142,
@@ -119,9 +163,15 @@ require(combined.count(BEGIN) == 1 and combined.count(END) == 1,
         "Cumulative source has multiple documents")
 
 output_bytes = combined.encode("utf-8")
+require(MAIN.read_bytes()==main_bytes and COMPANION.read_bytes()==companion_bytes,'Direct inputs changed during assembly')
+require(verify_direct_inputs(args.direct_qa.resolve(),main_bytes,companion_bytes)==direct_qa_sha256,'Direct source receipt changed during assembly')
+verify_modular_bindings(main_body);verify_modular_bindings(companion_body)
+direct_evidence_bytes=args.direct_qa.resolve().read_bytes()
+require(digest(direct_evidence_bytes)==direct_qa_sha256,'Direct source review-mode receipt changed during assembly')
+input_review=json.loads(direct_evidence_bytes).get('input_review',{'mode':'legacy source-only assembly; substantive review separate','semantic_native_reader_approval_inherited':False})
 OUTPUT.write_bytes(output_bytes)
 receipt = {
-    "schema": "openlogic-tamil-complete-722-direct-tex/1",
+    "schema": "openlogic-tamil-complete-722-direct-tex/2",
     "status": "source-assembled",
     "output": {"path": OUTPUT.relative_to(ROOT).as_posix(), "bytes": len(output_bytes),
                "sha256": digest(output_bytes)},
@@ -132,10 +182,16 @@ receipt = {
          "sha256": digest(companion_bytes), "units": 27},
     ],
     "source_units": 722,
-    "unaltered_source_unit_blocks": 722,
+    "direct_assembly_receipt_sha256": direct_qa_sha256,
+    "input_review": input_review,
+    "release_ready": False,
+    "modular_target_bindings_verified": 722,
+    "component_source_blocks_preserved": 722,
     "aligned_segment_markers": 2242,
     "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
     "released_reader_build": "Guarded component builds, then assemble-complete-722-reader.py",
+    "render_equivalence_verified": False,
+    "limitations": "Exact current direct assembly receipt, body/master/note hashes, modular target hashes and component body retention checked; source assembly does not certify compilation, visual layout or PDF equivalence.",
 }
 RECEIPT.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(receipt, ensure_ascii=False))

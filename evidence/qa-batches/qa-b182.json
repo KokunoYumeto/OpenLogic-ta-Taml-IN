@@ -42,8 +42,15 @@
           "location_needle": "SOURCE CORRECTION TA-MVL-015"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -54,9 +61,9 @@
     {
       "unit_id": "OLP-0399",
       "source_sha256": "4ce56099c4d8b852148cfe24eb6d1ed00a03fce30c9e1770e52eadbd4412762c",
-      "translation_sha256": "ebe1d3b4e210803969648ad467d69d404d190699fe28705b87c6fc17f256604e",
+      "translation_sha256": "f1073b07a7d70346c25f1139f8a47b36f9133ee7e3a575c234cba9fa81dd777e",
       "source_bytes": 1303,
-      "translation_bytes": 3153,
+      "translation_bytes": 3175,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -64,7 +71,7 @@
         "\\begin{align*}V_\\infty&=\\Setabs{\\frac{n}{m}}{n,m\\in\\Natn\\lem}.V_m&=\\Setabs{\\frac{n}{m-1}}{n\\in\\Natn\\lem}$V_5$$5$V_5&=\\{0,\\frac{1}{4},\\frac{1}{2},\\frac{3}{4},1\\}.\\end{align*}"
       ],
       "extra_math": [
-        "\\begin{align*}V_\\infty&=\\Setabs{\\frac{n}{m}}{n,m\\in\\Natn\\lem}.V_m&=\\Setabs{\\frac{n}{m-1}}{n\\in\\Natn<m}$V_5$$5$V_5&=\\{0,\\frac{1}{4},\\frac{1}{2},\\frac{3}{4},1\\}.\\end{align*}"
+        "\\begin{align*}V_\\infty&=\\Setabs{\\frac{n}{m}}{n,m\\in\\Nat0<m,\\n\\lem}.V_m&=\\Setabs{\\frac{n}{m-1}}{n\\in\\Natn<m}\\qquad(m\\ge2)$V_5$$5$V_5&=\\{0,\\frac{1}{4},\\frac{1}{2},\\frac{3}{4},1\\}.\\end{align*}"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -104,33 +111,87 @@
           "rationale": "For natural numbers beginning at zero, n<m and n less than or equal to m-1 are equivalent; n<m is concise and exactly reproduces the displayed V_5 example.",
           "precise_review_question": "Does the repaired comprehension yield exactly the m equally spaced points 0, 1/(m-1), through 1?",
           "location_needle": "SOURCE CORRECTION TA-MVL-016"
+        },
+        {
+          "audit_id": "TA-REAUDIT-570",
+          "unit_id": "OLP-0399",
+          "segment_id": "OLP-0399-S01",
+          "kind": "positive-truth-grid-denominators",
+          "action": "விகிதமுறு எண்களுக்கான வகுத்தெண் நேர்மம். முடிவுறு மதிப்புக் கணத்துக்கு குறைந்தது இரண்டு மதிப்புகள் தேவை.",
+          "chosen_treatment": "விகிதமுறு எண்களுக்கான வகுத்தெண் நேர்மம். முடிவுறு மதிப்புக் கணத்துக்கு குறைந்தது இரண்டு மதிப்புகள் தேவை.",
+          "source_issue_or_choice": "Natural numbers include zero in the edition. Require m>0 in the rational representation and m≥2 in the finite grid, preserving the earlier correction n<m.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Natural numbers include zero in the edition. Require m>0 in the rational representation and m≥2 in the finite grid, preserving the earlier correction n<m.",
+          "reader_summary_ta": "விகிதமுறு எண்களுக்கான வகுத்தெண் நேர்மம். முடிவுறு மதிப்புக் கணத்துக்கு குறைந்தது இரண்டு மதிப்புகள் தேவை.",
+          "reader_label_ta": "மெய்மதிப்புக் கணங்களின் வகுத்தெண்கள்",
+          "reader_question_ta": "இரு மதிப்புக் கணங்களிலும் வகுத்தெண் பூச்சியமாகாமல் இருக்க என்ன நிபந்தனைகள் தேவை?",
+          "precise_review_question": "இரு மதிப்புக் கணங்களிலும் வகுத்தெண் பூச்சியமாகாமல் இருக்க என்ன நிபந்தனைகள் தேவை?",
+          "location_needle": "0<m,\\ n\\le m",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MANY-VALUED-SEMANTICS-REVIEW.json",
+          "source_sha256": "4ce56099c4d8b852148cfe24eb6d1ed00a03fce30c9e1770e52eadbd4412762c",
+          "before_translation_sha256": "ebe1d3b4e210803969648ad467d69d404d190699fe28705b87c6fc17f256604e",
+          "after_translation_sha256": "f1073b07a7d70346c25f1139f8a47b36f9133ee7e3a575c234cba9fa81dd777e",
+          "expected_missing_math": [
+            "\\begin{align*}V_\\infty&=\\Setabs{\\frac{n}{m}}{n,m\\in\\Natn\\lem}.V_m&=\\Setabs{\\frac{n}{m-1}}{n\\in\\Natn<m}$V_5$$5$V_5&=\\{0,\\frac{1}{4},\\frac{1}{2},\\frac{3}{4},1\\}.\\end{align*}"
+          ],
+          "expected_extra_math": [
+            "\\begin{align*}V_\\infty&=\\Setabs{\\frac{n}{m}}{n,m\\in\\Nat0<m,\\n\\lem}.V_m&=\\Setabs{\\frac{n}{m-1}}{n\\in\\Natn<m}\\qquad(m\\ge2)$V_5$$5$V_5&=\\{0,\\frac{1}{4},\\frac{1}{2},\\frac{3}{4},1\\}.\\end{align*}"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\qquad",
+            "\\ge"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
         "\\le"
       ],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\qquad",
+        "\\ge"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0400",
       "source_sha256": "cd08c78b079f961505db9f62af56babd0570bf52682f8375f6ba4d340c2afcc6",
-      "translation_sha256": "9689aaccf5f62ac3b9eb42fa36fb6636eb022b99d04d51e465d040bc3db6bfc9",
+      "translation_sha256": "a6be4d1e9ac41f6da71160a69d9667a1bdebaf0b95b6bf63b92afc4faf391bfc",
       "source_bytes": 3022,
-      "translation_bytes": 5156,
+      "translation_bytes": 6430,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$1$",
+        "$1$",
+        "$\\Gamma$",
+        "$V_m$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -163,23 +224,85 @@
           "rationale": "Correcting the nonexecuting header preserves every stable TeX identifier while making the metadata truthful.",
           "precise_review_question": "Does the header now name the chapter identified by mvl/inf/luk?",
           "location_needle": "SOURCE CORRECTION TA-MVL-017"
+        },
+        {
+          "audit_id": "TA-REAUDIT-544",
+          "unit_id": "OLP-0400",
+          "segment_id": "OLP-0400-S01",
+          "kind": "finite-premise-converse",
+          "action": "முடிவுறு முன்கோள்களுக்கு விகிதமுறு எதிர்மதிப்பளிப்பு ஒரு முடிவுறு மதிப்புக் கணத்தில் அமைகிறது.",
+          "chosen_treatment": "முடிவுறு முன்கோள்களுக்கு விகிதமுறு எதிர்மதிப்பளிப்பு ஒரு முடிவுறு மதிப்புக் கணத்தில் அமைகிறது.",
+          "source_issue_or_choice": "Compare definitions, closure, finite tables, propositions and exercise. State and justify the converse for finite premise sets by choosing a rational countervaluation on a common finite grid.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Compare definitions, closure, finite tables, propositions and exercise. State and justify the converse for finite premise sets by choosing a rational countervaluation on a common finite grid.",
+          "reader_summary_ta": "முடிவுறு முன்கோள்களுக்கு விகிதமுறு எதிர்மதிப்பளிப்பு ஒரு முடிவுறு மதிப்புக் கணத்தில் அமைகிறது.",
+          "reader_label_ta": "லூகாசியேவிச் தருக்கத்தின் முடிவுறு எதிர்மாதிரி",
+          "reader_question_ta": "முடிவுறு முன்கோள்கள் இருந்தால் விகிதமுறு மதிப்புகளை எவ்வாறு ஒரு பொதுவான மதிப்புக் கணத்தில் அமைக்கலாம்?",
+          "precise_review_question": "முடிவுறு முன்கோள்கள் இருந்தால் விகிதமுறு மதிப்புகளை எவ்வாறு ஒரு பொதுவான மதிப்புக் கணத்தில் அமைக்கலாம்?",
+          "location_needle": "$\\Gamma$ முடிவுறு கணமாக இருக்கும்போது",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "cd08c78b079f961505db9f62af56babd0570bf52682f8375f6ba4d340c2afcc6",
+          "before_translation_sha256": "9689aaccf5f62ac3b9eb42fa36fb6636eb022b99d04d51e465d040bc3db6bfc9",
+          "after_translation_sha256": "a6be4d1e9ac41f6da71160a69d9667a1bdebaf0b95b6bf63b92afc4faf391bfc",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$1$",
+            "$1$",
+            "$\\Gamma$",
+            "$V_m$"
+          ],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\L",
+            "\\end"
+          ],
+          "expected_extra_commands": [
+            "\\Gamma"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\L",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\Gamma"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0401",
       "source_sha256": "5d2ee265f4bec099c01297f7e6d605c3c0100e59a96cce2cf9636ec9fb9e186b",
-      "translation_sha256": "db495200c73d58f3b8a1c31fac31cd72fa17b3c37983deb6c5bf03a3ab0955c7",
+      "translation_sha256": "d7772d02fe932676e68085f3da83297b92d3dd6298e5919cf6a99ce4cecc107d",
       "source_bytes": 3866,
-      "translation_bytes": 6496,
+      "translation_bytes": 7331,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -187,11 +310,17 @@
         "\\begin{align*}\\tf{\\lfalse}&=0\\\\\\tf{\\lnot}[\\LogGod](x)&=\\begin{cases}$1$&x=0\\\\$0$&\\end{cases}\\\\\\tf{\\land}[\\LogGod](x,y)&=\\min(x,y)\\\\\\tf{\\lor}[\\LogGod](x,y)&=\\max(x,y)\\\\\\tf{\\lif}[\\LogGod](x,y)&=\\begin{cases}1&x\\ley\\\\y&\\end{cases}\\end{align*}"
       ],
       "extra_math": [
-        "\\begin{align*}\\tf{\\lfalse}&=0\\\\\\tf{\\lnot}[\\LogGod](x)&=\\begin{cases}1&x=0\\\\0&\\end{cases}\\\\\\tf{\\land}[\\LogGod](x,y)&=\\min(x,y)\\\\\\tf{\\lor}[\\LogGod](x,y)&=\\max(x,y)\\\\\\tf{\\lif}[\\LogGod](x,y)&=\\begin{cases}1&x\\ley\\\\y&\\end{cases}\\end{align*}"
+        "$1$",
+        "$1$",
+        "$1$",
+        "\\begin{align*}\\tf{\\lfalse}&=0\\\\\\tf{\\lnot}[\\LogGod](x)&=\\begin{cases}1&x=0\\\\0&\\end{cases}\\\\\\tf{\\land}[\\LogGod](x,y)&=\\min(x,y)\\\\\\tf{\\lor}[\\LogGod](x,y)&=\\max(x,y)\\\\\\tf{\\lif}[\\LogGod](x,y)&=\\begin{cases}1&x\\ley\\\\y&\\end{cases}\\end{align*}",
+        "$0$",
+        "$\\Gamma$",
+        "$V_m$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -253,15 +382,77 @@
           "rationale": "Removing only the redundant delimiters preserves the function values and produces valid TeX structure.",
           "precise_review_question": "Does the repaired cases expression keep results 1 and 0 while avoiding nested math mode?",
           "location_needle": "SOURCE CORRECTION TA-MVL-019"
+        },
+        {
+          "audit_id": "TA-REAUDIT-545",
+          "unit_id": "OLP-0401",
+          "segment_id": "OLP-0401-S01",
+          "kind": "finite-premise-converse",
+          "action": "முடிவுறு முன்கோள்களுக்கு எதிர்மதிப்பளிப்பின் வரிசையைப் பேணி முடிவுறு மதிப்புக் கணம் பெறப்படுகிறது.",
+          "chosen_treatment": "முடிவுறு முன்கோள்களுக்கு எதிர்மதிப்பளிப்பின் வரிசையைப் பேணி முடிவுறு மதிப்புக் கணம் பெறப்படுகிறது.",
+          "source_issue_or_choice": "Compare definitions, closure, finite tables, consequence, six examples and the strict-chain exercise. State and justify the converse for finite premise sets by preserving the order of relevant truth values.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Compare definitions, closure, finite tables, consequence, six examples and the strict-chain exercise. State and justify the converse for finite premise sets by preserving the order of relevant truth values.",
+          "reader_summary_ta": "முடிவுறு முன்கோள்களுக்கு எதிர்மதிப்பளிப்பின் வரிசையைப் பேணி முடிவுறு மதிப்புக் கணம் பெறப்படுகிறது.",
+          "reader_label_ta": "கோடல் தருக்கத்தின் முடிவுறு எதிர்மாதிரி",
+          "reader_question_ta": "எதிர்மதிப்பளிப்பின் மதிப்பு வரிசையைப் பேணுவது ஏன் போதும்?",
+          "precise_review_question": "எதிர்மதிப்பளிப்பின் மதிப்பு வரிசையைப் பேணுவது ஏன் போதும்?",
+          "location_needle": "$\\Gamma$ முடிவுறு கணமாக இருக்கும்போது",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "5d2ee265f4bec099c01297f7e6d605c3c0100e59a96cce2cf9636ec9fb9e186b",
+          "before_translation_sha256": "db495200c73d58f3b8a1c31fac31cd72fa17b3c37983deb6c5bf03a3ab0955c7",
+          "after_translation_sha256": "d7772d02fe932676e68085f3da83297b92d3dd6298e5919cf6a99ce4cecc107d",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$1$",
+            "$1$",
+            "$1$",
+            "$0$",
+            "$\\Gamma$",
+            "$V_m$"
+          ],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [
+            "\\Gamma"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\Gamma"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -269,7 +460,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

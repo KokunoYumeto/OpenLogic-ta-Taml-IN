@@ -4,15 +4,19 @@
     {
       "unit_id": "OLP-0160",
       "source_sha256": "0c17fd8bd7b0a2218229c8f217581bf09cde11ec08a602019f46b20f174a4722",
-      "translation_sha256": "32f5baf5e07f4e7c230867aa2a7c7122fbeef19505f3e2e45583be507bf1b16d",
+      "translation_sha256": "7602ae8fe5f43c973c3f36f78bf88ce170d3a8e26f2d6b031b316a25bc15af66",
       "source_bytes": 2368,
-      "translation_bytes": 5925,
+      "translation_bytes": 6414,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "extra_math": [
+        "$n$",
+        "$n$",
+        "$n$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -24,9 +28,58 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-453",
+          "unit_id": "OLP-0160",
+          "segment_id": "OLP-0160-S01",
+          "kind": "arity-of-structure-interpretations",
+          "action": "இட எண்ணுக்கு ஏற்ப வரிசைகள் சார்புகளின் உள்ளீடுகளாகவும் பயனிலைகளின் உறுப்புகளாகவும் அமைகின்றன.",
+          "chosen_treatment": "இட எண்ணுக்கு ஏற்ப வரிசைகள் சார்புகளின் உள்ளீடுகளாகவும் பயனிலைகளின் உறுப்புகளாகவும் அமைகின்றன.",
+          "source_issue_or_choice": "An n-ary function is interpreted on the n-fold Cartesian power, and a nonlogical predicate by a relation on that power. State the fixed interpretation of equality.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "An n-ary function is interpreted on the n-fold Cartesian power, and a nonlogical predicate by a relation on that power. State the fixed interpretation of equality.",
+          "reader_summary_ta": "இட எண்ணுக்கு ஏற்ப வரிசைகள் சார்புகளின் உள்ளீடுகளாகவும் பயனிலைகளின் உறுப்புகளாகவும் அமைகின்றன.",
+          "reader_label_ta": "சார்புகளும் பயனிலைகளும்",
+          "reader_question_ta": "இரு இடச் சார்பு எந்த வரிசைகளை உள்ளீடாகப் பெறுகிறது?",
+          "precise_review_question": "இரு இடச் சார்பு எந்த வரிசைகளை உள்ளீடாகப் பெறுகிறது?",
+          "location_needle": "இன் $n$-உறுப்பு வரிசைகளை",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FOL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "0c17fd8bd7b0a2218229c8f217581bf09cde11ec08a602019f46b20f174a4722",
+          "before_translation_sha256": "32f5baf5e07f4e7c230867aa2a7c7122fbeef19505f3e2e45583be507bf1b16d",
+          "after_translation_sha256": "7602ae8fe5f43c973c3f36f78bf88ce170d3a8e26f2d6b031b316a25bc15af66",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$n$",
+            "$n$",
+            "$n$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [
+            "domain"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        }
+      ],
+      "missing_tokens": [
+        "domain"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -39,7 +92,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

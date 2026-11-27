@@ -96,7 +96,42 @@
 \addto\captionsenglish{\renewcommand{\contentsname}{பொருளடக்கம்}\renewcommand{\bibname}{மேற்கோள் நூல்}}
 \tagtrue{prfSC,prfND,prfTab,prfAX}
 \includeenv{editorial}
-\externaldocument{tamil-complete}[tamil-complete.pdf]
+\externaldocument[TAMain-][nocite]{tamil-complete}[tamil-complete.pdf]
+% BEGIN TAMIL MAIN LABEL ALIASES
+% Namespace imported labels; only these non-local destinations use their original names.
+\newcommand\TAUseMainReference[1]{%
+  \ifcsdef{r@TAMain-#1}{%
+    \ifcsdef{r@#1}{%
+      \PackageError{Tamil companion references}{Local label collides with main label #1}{Keep local and cross-volume label names distinct.}%
+    }{%
+      \csletcs{r@#1}{r@TAMain-#1}%
+      \ifcsdef{r@TAMain-#1@cref}{%
+        \csletcs{r@#1@cref}{r@TAMain-#1@cref}%
+      }{\PackageError{Tamil companion references}{Missing main cleveref label #1}{Build the current main volume first.}}%
+    }%
+  }{\PackageError{Tamil companion references}{Missing main label #1}{Build the current main volume first.}}%
+}
+\TAUseMainReference{pl:syn:sem:prop:semanticalfacts}
+\TAUseMainReference{fol:seq:ptn:prop:incons}
+\TAUseMainReference{fol:seq:prv:prop:provability-contr}
+\TAUseMainReference{fol:seq:prv:prop:provability-exhaustive}
+\TAUseMainReference{fol:seq:ppr:prop:provability-land-left}
+\TAUseMainReference{fol:seq:ppr:prop:provability-land-right}
+\TAUseMainReference{fol:seq:ppr:prop:provability-lor}
+\TAUseMainReference{fol:seq:ppr:prop:provability-lif-left}
+\TAUseMainReference{fol:seq:ppr:prop:provability-lif-right}
+\TAUseMainReference{fol:ntd:prv:prop:provability-contr}
+\TAUseMainReference{fol:ntd:prv:prop:provability-exhaustive}
+\TAUseMainReference{fol:ntd:ppr:prop:provability-land-left}
+\TAUseMainReference{fol:ntd:ppr:prop:provability-land-right}
+\TAUseMainReference{fol:ntd:ppr:prop:provability-lor}
+\TAUseMainReference{fol:ntd:ppr:prop:provability-lif-left}
+\TAUseMainReference{fol:ntd:ppr:prop:provability-lif-right}
+\TAUseMainReference{mod:bas:iso:thm:isom}
+\TAUseMainReference{mod:bas:dlo:thm:cantorQ}
+\TAUseMainReference{pt:seq:inv:prop:G3c-cont-adm}
+\TAUseMainReference{lam:syn:alp:defn:aconv}
+% END TAMIL MAIN LABEL ALIASES
 \makeatletter
 \newcommand\TADriverHeadingMode{\def\ol@chaptercs{section}\def\ol@partcs{section}}
 \makeatother
@@ -154,7 +189,9 @@
 OpenAI Codex — GPT-5.6 Sol, Ultra சிந்தனை நிலையில் செய்யப்பட்டன.
 மீதமுள்ள 152 அலகுகளின் தமிழாக்கமும் பின்னைய பதிப்புத் திருத்தங்களும்
 OpenAI Codex — GPT-6 Sol, Ultra சிந்தனை நிலையில் செய்யப்பட்டன.
-சுயாதீனமான தாய்மொழி மதிப்புரை செய்யப்பட்டதாகக் கூறப்படவில்லை.
+இப்பதிப்பின் செயற்கை நுண்ணறிவு தயாரித்த திருத்தங்கள்:
+OpenAI Codex — GPT-6.1 Sol, Ultra சிந்தனை நிலை.
+இப்பதிப்பு தனித்த தாய்மொழி நிபுணரால் மதிப்பிடப்படவில்லை.
 இந்தத் துணைநூலும் முதன்மை நூலும்
 சேர்ந்து உறைந்த மூலத்தின் 722 அலகுகளையும் கணக்கிடுகின்றன.
 
@@ -172,8 +209,8 @@ OpenAI Codex — GPT-6 Sol, Ultra சிந்தனை நிலையில்
 மூலத்தின் மாற்று வடிவங்கள் சில இடங்களில் அதே அடையாளங்களைப்
 பயன்படுத்துகின்றன. இந்நூலில் உள்ள உள்ளூர் முடிவுகளின் இணைப்புகள்
 இந்நூலுக்குள்ளும், பிற மேற்கோள்கள் முதன்மை நூலுக்கும் செல்கின்றன.
-உறைந்த மூலத்தில் இல்லாத நிறுவல் அல்லது விளக்கம் சேர்க்கப்பட்டதாகக்
-கூறப்படவில்லை.
+இது திருத்தப்பட்ட தமிழ்ப் பதிப்பு. உறைந்த மூலமும் தமிழாக்கமும்
+திருத்தத்தக்க மூலத் தொகுப்பில் தனித்தனியாக உள்ளன.
 
 \clearpage
 \begingroup

@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0599",
       "source_sha256": "51f2d8e142b4bccd21bc0aa06330ecff874360d32005b34c415955eaaa24943a",
-      "translation_sha256": "b8fcb2eb4952103b86f4a2d132407d64df397e139c8d5260fbd40c3c07cf0bd1",
+      "translation_sha256": "bfde7df059bc5d852fa60a0eb40018c621a7951ebd60811bdca642ff20040568",
       "source_bytes": 3942,
-      "translation_bytes": 10027,
+      "translation_bytes": 10703,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": false,
@@ -59,13 +59,49 @@
           "rationale": "The standard map r↦tan(pi(r-1/2)) sends (0,1) bijectively onto the real line and requires exactly two closing parentheses.",
           "precise_review_question": "Is the example the balanced tangent map from (0,1) onto the reals?",
           "location_needle": "SOURCE CORRECTION TA-STH-046"
+        },
+        {
+          "audit_id": "TA-REAUDIT-012",
+          "unit_id": "OLP-0599",
+          "kind": "editorial-banach-tarski-ball-domain",
+          "action": "State the positive-radius three-dimensional domain.",
+          "source_issue_or_choice": "Any ball needs the implicit positive-radius three-dimensional Euclidean domain.",
+          "chosen_treatment": "State the positive-radius three-dimensional domain.",
+          "alternatives_considered": "Keep the source wording with its implicit conventions; state the exact scope or missing case explicitly.",
+          "rationale": "Zero-radius balls cannot be doubled and the planar analogue is false for finite rigid-motion decompositions.",
+          "precise_review_question": "Are the ambient dimension and nondegeneracy explicit?",
+          "location_needle": "EDITORIAL DOMAIN CLARIFICATION TA-REAUDIT-012",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-013",
+          "unit_id": "OLP-0599",
+          "kind": "measure-quantifier-and-additivity",
+          "action": "State that at least one piece fails measurability and that volume cannot be assigned to all pieces consistently.",
+          "source_issue_or_choice": "Failure of all pieces to be measurable does not imply every individual piece is nonmeasurable.",
+          "chosen_treatment": "State that at least one piece fails measurability and that volume cannot be assigned to all pieces consistently.",
+          "alternatives_considered": "Keep the source wording with its implicit conventions; state the exact scope or missing case explicitly.",
+          "rationale": "Finite additivity and isometry invariance rule out all pieces being measurable together; they do not establish individual nonmeasurability for each piece.",
+          "precise_review_question": "Does the prose preserve the correct quantifier?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-013",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -78,7 +114,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

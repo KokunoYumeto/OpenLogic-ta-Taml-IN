@@ -14,11 +14,24 @@
 \begin{lem}\ollabel{lem:one-par}
   $M \bredone M'$ எனில், $M \bredpar M'$.
 \end{lem}
-\begin{proof} $M \bredone M'$ எனில், ஏதோ $x$, $N$,~$Q$ க்கு $M$ என்பது
+\begin{proof}
+% SOURCE CORRECTION TA-REAUDIT-188: cover compatible contexts, not only the root redex, and the zero-contraction closure case.
+  ஒற்றைப்படி குறைப்பின் வருவித்தல் மீது தொகுத்தறிதல் பயன்படுத்துகிறோம்.
+  நேரடியாக மூல ரெடெக்ஸ் சுருக்கப்படும் நேர்வில், ஏதோ $x$, $N$,~$Q$ க்கு $M$ என்பது
     $(\lambd[x][N])Q$; $M'$ என்பது $\Subst{N}{Q}{x}$.
     \olref[pb]{thm:refl} இன்படி $N \bredpar N$, $Q \bredpar Q$ என்பதால்,
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4} இன்படி உடனடியாக
     $(\lambd[x][N])Q \bredpar \Subst{N}{Q}{x}$.
+
+  மற்ற நேர்வுகள் இசைவு விதிகளால் பெறப்படுகின்றன. உட்சொல்
+  $A \bredone A'$ எனில் தொகுத்தறிதல் கருதுகோளால் $A \bredpar A'$.
+  அருவமாக்கச் சூழலில் \olref[pb]{defn:bredpar2} இன்படி
+  $\lambd[x][A] \bredpar \lambd[x][A']$.
+  செயல்படுத்தலின் இடது உட்சொல்லில் சுருக்கினால், மாற்றமில்லாத வலது
+  உட்சொல்லின் தற்சுட்டுத்தன்மையுடன் \olref[pb]{defn:bredpar3} ஐப்
+  பயன்படுத்துகிறோம்; வலது உட்சொல்லில் சுருக்கினால் மாற்றமில்லாத இடது
+  உட்சொல்லின் தற்சுட்டுத்தன்மையைப் பயன்படுத்துகிறோம். இவை ஒற்றைப்படி
+  குறைப்பின் எல்லா வருவித்தல் விதிகளையும் உள்ளடக்குகின்றன.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}
@@ -59,6 +72,11 @@
 \begin{proof}
   $\xred$ என்பது $\bredpar$ ஐக் கொண்டிருக்கும் மிகச்சிறிய கடப்புத் தொடர்பாக
   இருக்கட்டும்.
+
+  முதலில் பூச்சிய சுருக்கல்கள் கொண்ட நேர்வைக் கவனிக்க: அப்போது
+  $M \ident M'$. \olref[pb]{thm:refl} இன்படி $M \bredpar M$;
+  ஆகவே $\xred$ இன் வரையறையால் $M \xred M$.
+  நேர்ம நீளப் பாதைகளுக்கு:
 
   $\bred \subseteq \xred$: $M \bred M'$, அதாவது $M \ident M_1
   \bredone \dots \bredone M_k \ident M'$, என்று கொள்க.

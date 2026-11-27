@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0618",
       "source_sha256": "f57f94a62ed4aab37f569b5d56430b3756ee6e3a5281a0488cae5c233f2a62d8",
-      "translation_sha256": "58477ffb5e2ba04e88907f7ec7981edf60e986f304c87dc8eb82c743b2494a53",
+      "translation_sha256": "407810d8f955124e8bb3536c6a16bc387c95ac73b667ffee8c0c667e31753f60",
       "source_bytes": 4482,
-      "translation_bytes": 10367,
+      "translation_bytes": 10594,
       "source_coverage_complete": true,
       "segments": 9,
       "math_multiset_parity": true,
@@ -25,12 +25,33 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-022",
+          "unit_id": "OLP-0618",
+          "kind": "empty-proper-prefix-exception",
+          "action": "Restrict the strict theorem and its induction cases to nonempty proper prefixes.",
+          "source_issue_or_choice": "The source defines a proper initial segment as any shorter agreeing string, allowing the empty string, but asserts strictly more opening than closing brackets in every proper prefix.",
+          "chosen_treatment": "Restrict the strict theorem and its induction cases to nonempty proper prefixes.",
+          "alternatives_considered": "Leave the source convention or literal Tamil unstated.",
+          "rationale": "The empty prefix has zero opening and zero closing brackets. For a letter there is no nonempty proper prefix; the five compound cases exhaust the nonempty prefixes and preserve the strict count.",
+          "precise_review_question": "Does the correction respect the quantifier domain, empty case and downstream dependency?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-022",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -43,7 +64,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

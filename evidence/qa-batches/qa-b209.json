@@ -4,25 +4,32 @@
     {
       "unit_id": "OLP-0469",
       "source_sha256": "c47ac240cc48f6e82093505895045e59de1a1f034b7e377086c5b53944d744bd",
-      "translation_sha256": "aa7ffba6728bafa72bf781f4c0bca3f1fd6c8b30a751215ac0197f23e21b71d0",
+      "translation_sha256": "a22270d0645579397f816d4ab67287f7f8b96feb1726b2bc0fab050a7db4913f",
       "source_bytes": 12874,
-      "translation_bytes": 19571,
+      "translation_bytes": 17532,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
         "$\\Entails/A$",
+        "$\\Log{K}$",
+        "$\\sFmla{S}{!A}[\\sigma]$",
+        "$\\TRule{\\False}{\\Box}$",
         "$\\TRule{\\True}{\\Diamond}$",
+        "$\\TRule{\\True}{\\Diamond}$",
+        "$\\TRule{\\True}{\\Box}$",
         "$\\sFmla{\\True}{q}[1.1]$",
         "$\\sFmla{\\True}{\\Diamond(p\\landq)}[1]$"
       ],
       "extra_math": [
-        "$\\Entails/!A$",
-        "$\\TRule{\\False}{\\Diamond}$",
+        "$!A$",
+        "$!A$",
+        "$!A$",
+        "$\\sFmla{\\False}{!A}[1]$",
         "$\\sFmla{\\False}{\\Diamond(p\\landq)}[1]$",
         "$\\sFmla{\\True}{q}[1.2]$"
       ],
-      "token_key_parity": true,
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -39,8 +46,6 @@
         "left",
         "logic",
         "modal",
-        "notprvBox",
-        "notprvDiamond",
         "open",
         "right",
         "section",
@@ -66,7 +71,10 @@
           "alternatives_considered": "Treating bare A as a different object in one sentence.",
           "rationale": "The decision procedure constructs a countermodel to the same formula !A throughout.",
           "precise_review_question": "Does the non-entailment condition use !A consistently?",
-          "location_needle": "SOURCE CORRECTION TA-NML-054"
+          "location_needle": "SOURCE CORRECTION TA-NML-054",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-055",
@@ -94,7 +102,10 @@
           "alternatives_considered": "Changing all displayed trees and the intended countermodel search to the true-Diamond rule.",
           "rationale": "The false-Diamond rule must be applied once at every used successor prefix, exactly producing lines 8 and 9.",
           "precise_review_question": "Do the prose sign and rule now match line 3 and its two generated conclusions?",
-          "location_needle": "SOURCE CORRECTION TA-NML-055"
+          "location_needle": "SOURCE CORRECTION TA-NML-055",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-056",
@@ -110,7 +121,10 @@
           "alternatives_considered": "Rebuilding every descendant and changing the example to the valid reverse implication.",
           "rationale": "The tableau is one successive construction, so its unchanged lines must retain the same root assumption.",
           "precise_review_question": "Do all three diamond tableaux now begin with the same implication?",
-          "location_needle": "SOURCE CORRECTION TA-NML-056"
+          "location_needle": "SOURCE CORRECTION TA-NML-056",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-057",
@@ -130,7 +144,10 @@
           "alternatives_considered": "Changing the valuation, tableau line and diagram to 1.1.",
           "rationale": "The open branch makes p true at 1.1 and q true at 1.2, which is the intended countermodel.",
           "precise_review_question": "Does the V(q) explanation now cite q at prefix 1.2?",
-          "location_needle": "SOURCE CORRECTION TA-NML-057"
+          "location_needle": "SOURCE CORRECTION TA-NML-057",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-058",
@@ -146,20 +163,128 @@
           "alternatives_considered": "Calling the open trees closed; changing both examples to derivable formulas.",
           "rationale": "The completeness procedure searches exhaustively; closure is one possible outcome, while these examples exhibit the open complete outcome.",
           "precise_review_question": "Are both systematic searches now described as complete-tableau constructions?",
-          "location_needle": "SOURCE CORRECTION TA-NML-058"
+          "location_needle": "SOURCE CORRECTION TA-NML-058",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-227",
+          "unit_id": "OLP-0469",
+          "segment_id": "OLP-0469-S01",
+          "kind": "countermodel-open-branch-and-decision-scope",
+          "action": "Correct the heading. Start with arbitrary input and distinguish the closed and open outcomes using the proved bound.",
+          "source_issue_or_choice": "The decision discussion assumes invalidity before claiming termination, and uses completeness alone where an open branch is needed. The Tamil title duplicates plural inflection.",
+          "chosen_treatment": "Correct the heading. Start with arbitrary input and distinguish the closed and open outcomes using the proved bound.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "The final false-p child already cites the correct false-conjunction rule. Both three-world countermodels and all six tree stages are preserved.",
+          "reader_summary_ta": "தீர்மானச் செயல்முறையின் இரு முடிவுகளும் தெளிவாக உள்ளன.",
+          "reader_label_ta": "திறந்த முழுமையான கிளை",
+          "reader_question_ta": "எதிர்மாதிரி பெற திறந்த முழுமையான கிளை இருக்க வேண்டுமா?",
+          "precise_review_question": "எதிர்மாதிரி பெற திறந்த முழுமையான கிளை இருக்க வேண்டுமா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-227",
+          "expected_missing_math": [
+            "$\\Entails/!A$",
+            "$\\Log{K}$",
+            "$\\sFmla{S}{!A}[\\sigma]$",
+            "$\\TRule{\\False}{\\Box}$",
+            "$\\TRule{\\True}{\\Diamond}$",
+            "$\\TRule{\\True}{\\Box}$",
+            "$\\TRule{\\False}{\\Diamond}$"
+          ],
+          "expected_extra_math": [
+            "$!A$",
+            "$!A$",
+            "$!A$",
+            "$\\sFmla{\\False}{!A}[1]$"
+          ],
+          "expected_missing_commands": [
+            "\\usetoken",
+            "\\Entails",
+            "\\Log",
+            "\\sigma",
+            "\\iftag",
+            "\\iftag",
+            "\\iftag",
+            "\\iftag",
+            "\\iftag",
+            "\\iftag",
+            "\\iftag",
+            "\\iftag",
+            "\\TRule",
+            "\\TRule",
+            "\\TRule",
+            "\\TRule",
+            "\\False",
+            "\\Box",
+            "\\Box",
+            "\\True",
+            "\\True",
+            "\\Diamond",
+            "\\Diamond"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [
+            "tableau",
+            "tableau",
+            "tableau",
+            "formula"
+          ],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "c47ac240cc48f6e82093505895045e59de1a1f034b7e377086c5b53944d744bd",
+          "before_translation_sha256": "aa7ffba6728bafa72bf781f4c0bca3f1fd6c8b30a751215ac0197f23e21b71d0",
+          "after_translation_sha256": "a22270d0645579397f816d4ab67287f7f8b96feb1726b2bc0fab050a7db4913f"
         }
       ],
+      "missing_tokens": [
+        "tableau",
+        "tableau",
+        "tableau",
+        "formula"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
+        "\\usetoken",
+        "\\Entails",
+        "\\Log",
+        "\\sigma",
+        "\\iftag",
+        "\\iftag",
+        "\\iftag",
+        "\\iftag",
+        "\\iftag",
+        "\\iftag",
+        "\\iftag",
+        "\\iftag",
+        "\\TRule",
+        "\\TRule",
+        "\\TRule",
+        "\\TRule",
+        "\\Box",
+        "\\Box",
         "\\True",
-        "\\True"
+        "\\True",
+        "\\True",
+        "\\True",
+        "\\Diamond",
+        "\\Diamond"
       ],
       "extra_commands": [
-        "\\False",
         "\\False"
       ],
       "command_parity_or_audited_correction": true
@@ -169,7 +294,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

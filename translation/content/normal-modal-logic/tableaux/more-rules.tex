@@ -96,8 +96,16 @@
   \ollabel{tab:more-rules}
 \end{table}
 
+% SOURCE CORRECTION TA-REAUDIT-223: upward rules use an existing parent.
+$B\Box$, $B\Diamond$, $4r\Box$, $4r\Diamond$ ஆகிய விதிகளில் முடிவுரையின்
+முன்னொட்டு $\sigma$ கிளையில் ஏற்கெனவே இடம்பெற்றிருக்க வேண்டும்.
+ஆகவே $\sigma$ வுக்கும் $\sigma.n$ க்கும் இடையிலான அணுகுறவு
+பொருள்கோளில் ஏற்கெனவே உள்ளது.
+
 இந்த விதிகளைச் சேர்ப்பதால் \olref{tab:logics-rules} இல் கொடுக்கப்பட்ட
 தருக்கங்களுக்கு சரியானதும் நிறைவானதுமான முறைமைகள் கிடைக்கின்றன.
+சரித்தன்மைக்கு \olref[msn]{cor:soundness-logics} ஐயும் நிறைவுக்கு
+\olref[cpl]{prop:extended-completeness} ஐயும் காண்க.
 
 \begin{table}
   \begin{center}
@@ -160,6 +168,7 @@
 
 \begin{ex}
   % SOURCE CORRECTION TA-NML-044: the displayed proof establishes the shown S5 theorem, not Ax5.
+  இரு வாய்ப்புநிலைச் செய்குறிகளுக்கான விதிகளையும் பயன்படுத்தி,
   $\Log{S5} \Proves \Box!A \lif \Box\Diamond!A$ என்பதைக் காட்டும் ஒரு
   மூடிய அட்டவணை மரத்தைக் கொடுக்கிறோம்.
   \begin{oltableau}
@@ -186,7 +195,7 @@
 \end{ex}
 
 \begin{prob}
-பின்வருவனவற்றைக் காட்டும் மூடிய !!{tableau}s ஐக் கொடுக்க:
+பின்வருவனவற்றைக் காட்டும் மூடிய !!{tableau}s[acck] கொடுக்க:
   \begin{enumerate}
   \item $\Log{KT5} \Proves \Ax{B}$;
   \item $\Log{KT5} \Proves \Ax{4}$;

@@ -7,6 +7,7 @@
 \begin{document}
 
 % SEGMENT OLP-0166-S01
+% TA-REAUDIT-141: semantic terminology and assignment-independent closed terms.
 
 \olfileid{fol}{syn}{sem}
 \olsection{பொருண்மையியல் கருத்துகள்}
@@ -39,11 +40,11 @@ $\Sat{M}{!A}$ அப்போதும் அப்போது மட்டு�
 \end{defn}
 
 
-\begin{defn}[நிறைவுசெய்யத்தக்க தன்மை]
+\begin{defn}[நிறைவுறுத்தத்தக்க தன்மை]
 ஏதேனும் ஒரு !!{structure}~$\Struct M$ க்கு $\Sat{M}{\Gamma}$ எனில்,
-வாக்கியங்களின் தொகுப்பு~$\Gamma$ \emph{நிறைவுசெய்யத்தக்கது}.
-$\Gamma$ நிறைவுசெய்யத்தக்கதல்ல எனில், அது
-\emph{நிறைவுசெய்யத்தக்கதல்லாதது} எனப்படுகிறது.
+வாக்கியங்களின் தொகுப்பு~$\Gamma$ \emph{நிறைவுறுத்தத்தக்கது}.
+$\Gamma$ நிறைவுறுத்தத்தக்கதல்ல எனில், அது
+\emph{நிறைவுறுத்தத்தக்கதல்லாதது} எனப்படுகிறது.
 \end{defn}
 
 \begin{prop}
@@ -68,7 +69,7 @@ $\Sat{M}{\Gamma}$. ஆகவே, $\Sat{M}{\Gamma}$ ஆனால் $\Sat/{M}{!A}
 \begin{prop}
 \ollabel{prop:entails-unsat}
 $\Gamma \Entails !A$ அப்போதும் அப்போது மட்டுமே $\Gamma \cup \{\lnot !A\}$
-நிறைவுசெய்யத்தக்கதல்ல.
+நிறைவுறுத்தத்தக்கதல்ல.
 \end{prop}
 
 \begin{proof}
@@ -80,10 +81,10 @@ $\Sat{M}{!A}$. மேலும் $\Sat{M}{\Gamma\cup \{ \lnot !A \}}$ என்
 $\Sat{M}{\lnot !A}$; எனவே $\Sat{M}{!A}$ மற்றும் $\Sat/{M}{!A}$ இரண்டுமே
 கிடைக்கின்றன; இது ஒரு முரண்பாடு. ஆகவே, அத்தகைய !!{structure}~$\Struct M$
 இருக்க முடியாது; எனவே $\Gamma \cup \{ \lnot !A \}$
-நிறைவுசெய்யத்தக்கதல்ல.
+நிறைவுறுத்தத்தக்கதல்ல.
 
 பின்னோக்கு திசைக்கு, $\Gamma \cup \{ \lnot !A \}$
-நிறைவுசெய்யத்தக்கதல்ல என்க. எனவே ஒவ்வொரு
+நிறைவுறுத்தத்தக்கதல்ல என்க. எனவே ஒவ்வொரு
 !!{structure}~$\Struct M$ க்கும் $\Sat/{M}{\Gamma}$ அல்லது
 $\Sat{M}{!A}$. ஆகவே $\Sat{M}{\Gamma}$ ஆகும் ஒவ்வொரு !!{structure}
 $\Struct M$ க்கும் $\Sat{M}{!A}$; எனவே $\Gamma \Entails !A$.
@@ -91,7 +92,7 @@ $\Struct M$ க்கும் $\Sat{M}{!A}$; எனவே $\Gamma \Entails !A$.
 
 \begin{prob}
 \begin{enumerate}
-\item $\Gamma \Entails \bot$ அப்போதும் அப்போது மட்டுமே $\Gamma$ நிறைவுசெய்யத்தக்கதல்ல என்று
+\item $\Gamma \Entails \bot$ அப்போதும் அப்போது மட்டுமே $\Gamma$ நிறைவுறுத்தத்தக்கதல்ல என்று
   காட்டுக.
 \item $\Gamma \cup \{!A\} \Entails \bot$ அப்போதும் அப்போது மட்டுமே
   $\Gamma \Entails \lnot !A$ என்று காட்டுக.
@@ -115,7 +116,7 @@ $\Sat{M}{!A}$; எனவே $\Gamma' \Entails !A$.
 \end{proof}
 
 
-\begin{thm}[பொருண்மை நிறுவல் தேற்றம்]
+\begin{thm}[பொருண்மையியல் வருவித்தல் தேற்றம்]
 \ollabel{thm:sem-deduction}
 $\Gamma \cup \{!A\} \Entails !B$ அப்போதும் அப்போது மட்டுமே $\Gamma \Entails !A \lif !B$.
 \end{thm}
@@ -137,9 +138,10 @@ $\Sat{M}{!B}$; எனவே $\Gamma \cup \{ !A \} \Entails !B$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:quant-terms}
-  $\Struct{M}$ ஒரு !!a{structure} ஆகவும், $!A(x)$ ஆனது ஒரே கட்டற்ற
+  $\Struct{M}$ !!a{structure} ஆகவும், $!A(x)$ ஆனது ஒரே கட்டற்ற
   மாறி~$x$ ஐக் கொண்ட !!a{formula} ஆகவும், $t$ ஒரு மூடிய சொல்லாகவும்
-  இருக்கட்டும். அப்போது:
+  இருக்கட்டும். மூடிய சொல்லின் மதிப்பு மாறி ஒதுக்கீட்டைச் சார்ந்ததல்ல;
+  எனவே இங்கே அதன் மதிப்பை ஒதுக்கீட்டைக் குறிப்பிடாமல் எழுதுகிறோம். அப்போது:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$!A(t) \Entails \lexists[x][!A(x)]$}{}
     \tagitem{prvAll}{$\lforall[x][!A(x)] \Entails !A(t)$}{}
@@ -151,9 +153,9 @@ $\Sat{M}{!B}$; எனவே $\Gamma \cup \{ !A \} \Entails !B$.
     \tagitem{prvEx}{%
       \iftag{probEx}{பயிற்சி.}{$\Sat{M}{!A(t)}$ என்க.
         $s(x) = \Value{t}{M}$ ஆகும் மாறி ஒதுக்கீடு $s$ ஒன்றை எடுத்துக்கொள்க.
-        $!A(t)$ ஒரு !!a{sentence} என்பதால் $\Sat{M}{!A(t)}[s]$.
+        $!A(t)$ !!a{sentence} என்பதால் $\Sat{M}{!A(t)}[s]$.
         \olref[ext]{prop:ext-formulas} இன்படி $\Sat{M}{!A(x)}[s]$.
-        \olref[ass]{prop:sat-quant},
+        \olref[ass]{prop:sat-quant} இன்படி,
         $\Sat{M}{\lexists[x][!A(x)]}$.}}{}
     \tagitem{prvAll}{%
       \iftag{probAll}{பயிற்சி.}{
@@ -161,7 +163,7 @@ $\Sat{M}{!B}$; எனவே $\Gamma \cup \{ !A \} \Entails !B$.
         $s(x) = \Value{t}{M}$ ஆகும் மாறி ஒதுக்கீடு~$s$ ஒன்றை எடுத்துக்கொள்க.
         \olref[ass]{prop:sat-quant} இன்படி $\Sat{M}{!A(x)}[s]$.
         \olref[ext]{prop:ext-formulas} இன்படி $\Sat{M}{!A(t)}[s]$.
-        $!A(t)$ ஒரு !!a{sentence} என்பதால்
+        $!A(t)$ !!a{sentence} என்பதால்
         \olref[ass]{prop:sentence-sat-true} இன்படி $\Sat{M}{!A(t)}$.}}{}
   \end{tagenumerate}
 \end{proof}

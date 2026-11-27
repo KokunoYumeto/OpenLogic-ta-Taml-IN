@@ -13,6 +13,13 @@
 \olfileid{fol}{com}{mcs}
 \olsection{அதிகபட்ச முரணற்ற \usetoken{P}{sentence}-கணங்கள்}
 
+\iftag{prvIff}{%
+\ifcsname TAUseMainReference\endcsname
+  \TAUseMainReference{fol:seq:ppr:prop:provability-liff}%
+  \TAUseMainReference{fol:ntd:ppr:prop:provability-liff}%
+\fi
+}{}
+
 \begin{defn}[அதிகபட்ச முரணற்ற கணம்]
 \ollabel{mcs}
 !!{sentence}s கொண்ட கணம்~$\Gamma$, பின்வரும் இரண்டு நிபந்தனைகளும்
@@ -76,6 +83,10 @@ $\Gamma$ அதிகபட்ச முரணற்றது என்க. அ�
 
 \tagitem{prvIf}{\ollabel{prop:mcs-if} $(!A \lif !B) \in \Gamma$
   அப்போதும் அப்போது மட்டுமே $!A \notin \Gamma$ அல்லது $!B \in \Gamma$.}{}
+
+\tagitem{prvIff}{\ollabel{prop:mcs-iff} $(!A \liff !B) \in \Gamma$
+அப்போதும் அப்போது மட்டுமே $!A$, $!B$ இரண்டும் $\Gamma$ வில் உள்ளன
+அல்லது இரண்டுமே $\Gamma$ வில் இல்லை.}{}
 \end{enumerate}
 \end{prop}
 
@@ -179,6 +190,16 @@ $\Gamma \Proves !B$. பின்வரும் மேற்கோளின்�
 $\Gamma \Proves !A \lif !B$. \olref{prop:mcs-prov-in} படி,
 $(!A \lif
 !B) \in \Gamma$.}}
+
+\tagitem{prvIff}{%
+$!D$ என்பது $(!A \lif !B) \land (!B \lif !A)$ என்க.
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-liff},prfND/{fol:ntd:ppr:prop:provability-liff}}
+படி, $!A \liff !B$ இலிருந்து $!D$ ஐயும், $!D$ இலிருந்து
+$!A \liff !B$ ஐயும் வருவிக்கலாம். \olref{prop:mcs-prov-in} படி,
+ஒன்று $\Gamma$ வில் உள்ளபோதும் அப்போது மட்டுமே மற்றதும் அதில் உள்ளது.
+இணையலுக்கும் நிபந்தனைக்கும் உரிய உருப்படிகளின்படி $!D$ கணத்தில்
+இருப்பது, $!A$, $!B$ இரண்டும் கணத்தில் இருப்பதற்கு அல்லது இரண்டுமே
+கணத்தில் இல்லாதிருப்பதற்கு நிகர்.}{}
 \end{enumerate}
 \end{proof}
 

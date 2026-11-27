@@ -11,8 +11,8 @@ $V_\alpha$-களின் வரையறையின் அடித்தள 
 தொடங்குகிறோம்:\footnote{``ஆற்றலுடைய'' என்பதற்குத் தரநிலையான சொல்வழக்கு
 எதுவுமில்லை; இது \citet{ButtonLT1} பயன்படுத்தும் பெயர்.}
 \begin{defn}
-	$\forall x((\exists y \in A)x \subseteq y \lif x \in A)$ எனில்,
-	எனில் மட்டுமே, கணம் $A$ \emph{ஆற்றலுடையது}.
+	$\forall x((\exists y \in A)x \subseteq y \lif x \in A)$ பொருந்தும்போது,
+	அப்போதும் அப்போது மட்டுமே, கணம் $A$ \emph{ஆற்றலுடையது}.
 \end{defn}
 \begin{lem}\ollabel{Valphabasicprops}
 ஒவ்வொரு வரிசையெண் $\alpha$ க்கும்:
@@ -33,8 +33,10 @@ $V_\alpha$-களின் வரையறையின் அடித்தள 
 $\alpha = \emptyset$ என்ற நேர்வு எளிதானது.
 
 $\alpha = \ordsucc{\beta}$ என்க. \olref{Valphacum} ஐக் காட்ட,
-$\gamma \in \alpha$ எனில், கருதுகோளின்படி $V_\gamma \subseteq
-V_\beta$; ஆகவே $V_\gamma \in \Pow{V_\beta} = V_\alpha$.
+$\gamma \in \alpha$ எனில், $\gamma=\beta$ அல்லது $\gamma\in\beta$.
+முதல் நேர்வில் $V_\gamma \subseteq V_\beta$ என்பது தற்சுட்டு உட்கண
+உறவு. இரண்டாம் நேர்வில் அது தொகுத்தறிதல் கருதுகோளால் கிடைக்கிறது.
+இரு நேர்வுகளிலும் $V_\gamma \in \Pow{V_\beta} = V_\alpha$.
 \olref{Valphapotent} ஐக் காட்ட, $A \subseteq B \in V_\alpha$,
 அதாவது $A \subseteq B \subseteq V_\beta$, எனக் கொள்க; அப்போது
 $A \subseteq V_\beta$, எனவே $A \in V_\alpha$. \olref{Valphatrans}
@@ -63,21 +65,22 @@ $V_{\ordsucc{\alpha}} \in V_{\ordsucc{\alpha}} = \Pow{V_\alpha}$
 எனில், $V_{\ordsucc{\alpha}} \subseteq V_\alpha$; மேலும்
 \olref{Valphabasicprops} இன்படி $V_\alpha \in
 V_{\ordsucc{\alpha}}$ என்பதால் $V_\alpha \in V_\alpha$.
-மறுதிசையில்: $V_\alpha \notin V_\alpha$ எனில்
-$V_{\ordsucc{\alpha}} \notin V_{\ordsucc{\alpha}}$.
+எனவே எதிர்மறைநேர்மாற்றின்படி, தொகுத்தறிதல் கருதுகோளான
+$V_\alpha \notin V_\alpha$ இலிருந்து
+$V_{\ordsucc{\alpha}} \notin V_{\ordsucc{\alpha}}$ கிடைக்கிறது.
 
 $\alpha$ ஓர் எல்லை என்றும் $V_\alpha \in V_\alpha =
 \bigcup_{\beta \in \alpha}V_\beta$ என்றும் கொள்க. அப்போது ஏதோ ஒரு
 $\beta \in \alpha$ க்கு $V_\alpha \in V_\beta$; ஆனால்
-\olref{Valphabasicprops} ஐ (இருமுறை) பயன்படுத்தினால்
-$V_\beta \in V_\alpha$ உம், ஆகவே $V_\beta \in V_\beta$ உம்.
-மறுதிசையில், எல்லா $\beta \in \alpha$ க்கும் $V_\beta \notin
+\olref{Valphabasicprops} இன்படி $V_\beta \in V_\alpha$.
+எனவே $V_\beta \in V_\alpha \in V_\beta$; $V_\beta$ கடப்புப்
+பண்புடையதால் $V_\beta \in V_\beta$. எதிர்மறைநேர்மாற்றின்படி, எல்லா $\beta \in \alpha$ க்கும் $V_\beta \notin
 V_\beta$ எனில், $V_\alpha \notin V_\alpha$.
 \end{proof}
 
 \begin{cor}
 எந்த வரிசையெண்கள் $\alpha, \beta$ க்கும்:
-$\alpha \in \beta$ எனில், எனில் மட்டுமே, $V_\alpha \in V_\beta$.
+$\alpha \in \beta$ அப்போதும் அப்போது மட்டுமே $V_\alpha \in V_\beta$.
 \end{cor}
 
 \begin{proof}

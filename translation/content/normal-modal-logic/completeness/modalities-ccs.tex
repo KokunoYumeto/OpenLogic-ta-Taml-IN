@@ -21,12 +21,13 @@ $\Sigma$-முரணற்ற கணங்கள்~$\Delta$ வை உலக�
 (ஒதுக்கீடு~$V^\Sigma)$ ஐயும் வரையறுக்க விரும்புகிறோம். இதை எவ்வாறு செய்வது?
 
 அணுகல்தன்மைத் தொடர்பு வரையறுக்கப்பட்டவுடன், ஓர் உலகில் மெய்மை என்பதன்
-வரையறை, \iftag{prvBox}{$R^\Sigma\Delta\Delta'$ ஆக இருக்கும் எல்லா
-$\Delta'$ க்கும் $\mSat{M^\Sigma}{!A}[\Delta']$ எனில், எனில் மட்டுமே,
-$\mSat{M^\Sigma}{\Box!A}[\Delta]$}{$R^\Sigma\Delta\Delta'$ ஆக இருக்கும்
-குறைந்தது ஒரு~$\Delta'$ க்கு $\mSat{M^\Sigma}{!A}[\Delta']$ எனில்,
-எனில் மட்டுமே, $\mSat{M^\Sigma}{\Diamond!A}[\Delta]$} என்பதை
-உறுதிசெய்கிறது. $\mSat{M^\Sigma}{!A}[\Delta]$ என்பது, அப்போதும் அப்போது
+வரையறை பின்வரும் நிகர்மையைத் தருகிறது.
+\iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ என்பதும்,
+$R^\Sigma\Delta\Delta'$ ஆக இருக்கும் ஒவ்வொரு $\Delta'$ க்கும்
+$\mSat{M^\Sigma}{!A}[\Delta']$ என்பதும் நிகரானவை.}
+{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ என்பதும்,
+$R^\Sigma\Delta\Delta'$ ஆக இருக்கும் குறைந்தது ஒரு~$\Delta'$ க்கு
+$\mSat{M^\Sigma}{!A}[\Delta']$ என்பதும் நிகரானவை.} $\mSat{M^\Sigma}{!A}[\Delta]$ என்பது, அப்போதும் அப்போது
 மட்டுமே, $!A \in \Delta$ என்பதற்கான நிறுவல், குறிப்பாக வாய்ப்புநிலைச்
 செய்குறியுடன் தொடங்கும் !!{formula}s க்கும் இது உண்மையாக இருக்க வேண்டும்
 எனக் கோருகிறது; அதாவது, \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$
@@ -37,9 +38,11 @@ $\Diamond !A \in \Delta$}. இக்கோரிக்கையை, \iftag{prvBo
 பின்வருவது கிடைக்கிறது:
 \[
 \iftag{prvBox}{%
-  \Box!A \in \Delta \text{ எனில், எனில் மட்டுமே, } !A \in \Delta' \text{
-    ஆக இருக்கும் எல்லா $\Delta'$ க்கும் } R^\Sigma\Delta\Delta'}{%
-  \Diamond!A \in \Delta \text{ எனில், எனில் மட்டுமே, } !A \in \Delta'
+  % SOURCE CORRECTION TA-REAUDIT-206: accessibility restricts the universally quantified worlds; membership is the required conclusion.
+  \Box!A \in \Delta \text{ அப்போதும் அப்போது மட்டுமே, }
+  R^\Sigma\Delta\Delta' \text{ ஆக இருக்கும் எல்லா $\Delta'$ க்கும் }
+  !A \in \Delta'}{%
+  \Diamond!A \in \Delta \text{ அப்போதும் அப்போது மட்டுமே, } !A \in \Delta'
     \text{ ஆக இருக்கும் குறைந்தது ஒரு } \Delta' \text{ க்கு } R^\Sigma\Delta\Delta'}
 \]
 \iftag{prvBox}{இடமிருந்து வலமான திசையைக் கருதுக: $\Box !A \in \Delta$
@@ -47,14 +50,14 @@ $\Diamond !A \in \Delta$}. இக்கோரிக்கையை, \iftag{prvBo
   $\Delta'$ க்கும் $!A \in \Delta'$ என்று அது கூறுகிறது.
   $R^\Sigma\Delta\Delta'$ என்பது, $!A \in \Delta'$ என்று
   $\Box!A \in \Delta$ ஆக இருக்கும் எல்லா வாய்பாடுகளுக்கும் இருந்தால்,
-  இது செல்லுபடியாகும். “எனில், எனில் மட்டுமே” என்பதன் வலப்புற நிபந்தனையைச்
+  இது செல்லுபடியாகும். இந்நிகர்மையின் வலப்புற நிபந்தனையைச்
   சுருக்கமாக $\Setabs{!A}{\Box!A \in \Delta} \subseteq \Delta'$ என
   எழுதலாம்.}{வலமிருந்து இடமான திசையைக் கருதுக: $!A \in \Delta'$ எனில்,
   எந்த~$!A$ க்கும் $R^\Sigma\Delta\Delta'$ ஆக இருக்கும் எந்த~$\Delta'$
-  க்கும் $\Diamond!A \in \Delta$ என்று அது கூறுகிறது. $!A \in \Delta'$
-  ஆக இருக்கும் எல்லா வாய்பாடுகளுக்கும் $\Diamond!A \in \Delta$ ஆகும்போதெல்லாம்
-  $R^\Sigma\Delta\Delta'$ என்று விதித்தால் இது செல்லுபடியாகும்.
-  “எனில், எனில் மட்டுமே” என்பதன் வலப்புற நிபந்தனையைச் சுருக்கமாக
+  க்கும் $\Diamond!A \in \Delta$ என்று அது கூறுகிறது. $R^\Sigma\Delta\Delta'$ என்பது, $!A \in \Delta'$
+  ஆக இருக்கும் எல்லா வாய்பாடுகளுக்கும் $\Diamond!A \in \Delta$ ஆகும்போது,
+  அப்போது மட்டுமே, அமையும் என்று விதித்தால் இது செல்லுபடியாகும்.
+  இந்நிகர்மையின் வலப்புற நிபந்தனையைச் சுருக்கமாக
   $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$ என எழுதலாம்.}
 
 ஆகவே கேள்வி இதுதான்: $R^\Sigma$ இன் இவ்வரையறை உண்மையில்
@@ -78,7 +81,7 @@ $\Diamond !A \in \Delta$}. இக்கோரிக்கையை, \iftag{prvBo
 \end{defn}
 
 வேறு சொற்களில், $\Box\Gamma$ என்பது~$\Gamma$ விலுள்ள ஒவ்வொரு
-!!a{formula} க்கும் முன்னால்~$\Box$ சேர்க்கப்பட்ட~$\Gamma$;
+!!{formula} க்கும் முன்னால்~$\Box$ சேர்க்கப்பட்ட~$\Gamma$;
 $\Box^{-1}\Gamma$ என்பது~$\Gamma$ விலுள்ள~$\Box$ சேர்க்கப்பட்ட எல்லா
 !!{formula}s இன் தொடக்க~$\Box$ கள் நீக்கப்பட்ட கணம். இவ்வரையறை தனியே
 மிக முக்கியமானது அல்ல; ஆனால் குறியீட்டை மிகவும் எளிதாக்கும்.
@@ -133,12 +136,12 @@ $\Box\Box^{-1}\Gamma \subseteq \Gamma$ என்பதைக் கவனிக�
 \end{prop}
 
 \begin{proof}
-  $\Gamma$ நிறைவான $\Sigma$-முரணற்ற கணம் என்க. “எனில்” திசை எளிது:
+  $\Gamma$ நிறைவான $\Sigma$-முரணற்ற கணம் என்க. இடமிருந்து வலமான திசை எளிது:
   $\Box !A \in \Gamma$, $\Box^{-1}\Gamma \subseteq \Delta$ என்க.
   $\Box!A \in \Gamma$ என்பதால், $!A \in \Box^{-1}\Gamma \subseteq
   \Delta$; ஆகவே $!A \in \Delta$.
 
-  “மட்டுமே எனில்” திசைக்கு, எதிர்நிலைமாற்றத்தை நிறுவுகிறோம்:
+  வலமிருந்து இடமான திசைக்கு, எதிர்நிலைமாற்றத்தை நிறுவுகிறோம்:
   $\Box!A \notin \Gamma$ என்க. $\Gamma$ நிறைவான $\Sigma$-முரணற்ற
   கணம் என்பதால், அது வருவித்தலின் கீழ் மூடப்பட்டுள்ளது; எனவே $\Gamma
   \Proves/[\Sigma] \Box !A$. \olref{lem:box2} படி,

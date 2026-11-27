@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0482",
       "source_sha256": "12674717c3c51628c4a275e5c34b38b66e2ec1eb7bbffea7bf08629d68489834",
-      "translation_sha256": "537b80367098cda7b1d43518194fd53601ee22b0acc8580095f3b099d9ad0e63",
+      "translation_sha256": "3fea1074295c799aeabafa8006fff8ce9b851ef6ee4d3fe920adf6c9a45b8596",
       "source_bytes": 765,
-      "translation_bytes": 1590,
+      "translation_bytes": 1442,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -14,10 +14,14 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "Aldo",
+        "Antonelli",
+        "Audrey",
+        "Yap",
         "chapter",
         "include",
         "logic",
@@ -43,18 +47,68 @@
           "alternatives_considered": "Preserving the part-ending hook in a chapter driver.",
           "rationale": "The document class, opening macro and eight imported sections unambiguously identify this file as a chapter driver.",
           "precise_review_question": "Does the epistemic-logic driver now end with the chapter hook while preserving all eight imports?",
-          "location_needle": "SOURCE CORRECTION TA-AML-003"
+          "location_needle": "SOURCE CORRECTION TA-AML-003",
+          "review_receipt": "sol6-reaudit/MODAL-EPISTEMIC-REVIEW.json",
+          "reviewed_utc": "2026-11-06T12:12:08.562467+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-500",
+          "unit_id": "OLP-0482",
+          "segment_id": "OLP-0482-S01",
+          "kind": "reader-source-attribution",
+          "action": "மூலக் குறிப்புகளுக்கும் அவற்றின் ஆசிரியர்களுக்கும் உரிய பங்கு குறிப்பிடப்படுகிறது.",
+          "chosen_treatment": "மூலக் குறிப்புகளுக்கும் அவற்றின் ஆசிரியர்களுக்கும் உரிய பங்கு குறிப்பிடப்படுகிறது.",
+          "source_issue_or_choice": "Carry the inherited contribution credit including Audrey Yap into ordinary reader prose. Preserve the original driver structure and frozen upstream editorial text.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the inherited contribution credit including Audrey Yap into ordinary reader prose. Preserve the original driver structure and frozen upstream editorial text.",
+          "reader_summary_ta": "மூலக் குறிப்புகளுக்கும் அவற்றின் ஆசிரியர்களுக்கும் உரிய பங்கு குறிப்பிடப்படுகிறது.",
+          "reader_label_ta": "மூல ஆசிரியர் குறிப்பு",
+          "reader_question_ta": "அறிவுநிலைத் தருக்க அத்தியாயத்தை யார் மீண்டும் எழுதினார்?",
+          "precise_review_question": "அறிவுநிலைத் தருக்க அத்தியாயத்தை யார் மீண்டும் எழுதினார்?",
+          "location_needle": "(Audrey Yap)",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FRAME-ATTRIBUTION-METATHEORY-REVIEW.json",
+          "source_sha256": "12674717c3c51628c4a275e5c34b38b66e2ec1eb7bbffea7bf08629d68489834",
+          "before_translation_sha256": "537b80367098cda7b1d43518194fd53601ee22b0acc8580095f3b099d9ad0e63",
+          "after_translation_sha256": "3fea1074295c799aeabafa8006fff8ce9b851ef6ee4d3fe920adf6c9a45b8596",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
+        "\\begin",
+        "\\end",
         "\\OLEndPartHook"
       ],
       "extra_commands": [
@@ -65,9 +119,9 @@
     {
       "unit_id": "OLP-0483",
       "source_sha256": "b2c3d1cfca757032d8e89e4f17207aa4f37248926fa4f1a3057ef724407c09d9",
-      "translation_sha256": "df8263f7ca03de32d098033decf272abc59d2be51b6a93b76f56dcb44732ca08",
+      "translation_sha256": "175ccf4a834b3b40ec4a2e6f8325fb36f13b879c8af191b0d52471ba3d5b9baf",
       "source_bytes": 2025,
-      "translation_bytes": 5800,
+      "translation_bytes": 5951,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -79,23 +133,70 @@
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "Belief",
+        "Cornell",
+        "Hintikka",
+        "Jaakko",
+        "Knowledge",
+        "Press",
+        "University",
+        "and",
         "include",
         "logic",
         "open",
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-238",
+          "unit_id": "OLP-0483",
+          "segment_id": "OLP-0483-S01",
+          "kind": "epistemic-source-bibliography-and-pronoun",
+          "action": "Identify the original book and name exactly and state that the class is Audrey’s.",
+          "source_issue_or_choice": "The inherited English spelling of Hintikka is wrong and the Tamil class example can obscure whose class is meant.",
+          "chosen_treatment": "Identify the original book and name exactly and state that the class is Audrey’s.",
+          "alternatives_considered": "Keep the inherited wording and implicit path and update clauses. The repair preserves the examples and computes the exact relevant relations and worlds.",
+          "rationale": "The Finnish national-library record identifies the author and the original 1962 Cornell University Press edition. The four examples and two agents remain.",
+          "reader_summary_ta": "நூலாசிரியரின் பெயரும் ஆட்ரியின் வகுப்பைக் குறிக்கும் எடுத்துக்காட்டும் தெளிவாக உள்ளன.",
+          "reader_label_ta": "அறிவும் நம்பிக்கையும் நூலின் அடையாளம்",
+          "reader_question_ta": "நூலாசிரியரின் பெயரும் உட்பொதிந்த அறிவுக் கூற்றின் முகவரும் சரியாக உள்ளனவா?",
+          "precise_review_question": "நூலாசிரியரின் பெயரும் உட்பொதிந்த அறிவுக் கூற்றின் முகவரும் சரியாக உள்ளனவா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-238",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\emph"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-EPISTEMIC-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "b2c3d1cfca757032d8e89e4f17207aa4f37248926fa4f1a3057ef724407c09d9",
+          "before_translation_sha256": "df8263f7ca03de32d098033decf272abc59d2be51b6a93b76f56dcb44732ca08",
+          "after_translation_sha256": "175ccf4a834b3b40ec4a2e6f8325fb36f13b879c8af191b0d52471ba3d5b9baf"
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\emph"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -103,7 +204,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

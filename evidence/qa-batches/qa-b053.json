@@ -4,43 +4,108 @@
     {
       "unit_id": "OLP-0112",
       "source_sha256": "82b05cdab523aa9e7581b305adc4b065f01cb042bced407a85e776e0f3895382",
-      "translation_sha256": "f8fed74c9923b38044762359acf29870343bb7f776814a8033aead6376a6585c",
+      "translation_sha256": "9198c9afa7c527730b209227945e528ed7021c5c9b6156e7a27432b1957d8b2f",
       "source_bytes": 1214,
-      "translation_bytes": 2176,
+      "translation_bytes": 1769,
       "source_coverage_complete": true,
       "segments": 3,
-      "math_multiset_parity": true,
-      "missing_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\liff$"
+      ],
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
-        "FOL",
         "chapter",
         "include",
         "logic",
         "open"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-418",
+          "unit_id": "OLP-0112",
+          "segment_id": "OLP-0112-S02",
+          "kind": "axiomatic-chapter-mathematical-scope",
+          "action": "கூற்று அடிகோள்களும் மோடஸ் போனென்ஸும் வருவித்தலின் அடிப்படை.",
+          "chosen_treatment": "கூற்று அடிகோள்களும் மோடஸ் போனென்ஸும் வருவித்தலின் அடிப்படை.",
+          "source_issue_or_choice": "The inherited editorial note assumes a defined biconditional. State the actual chapter scope after extending the axioms and keep the FOL and PL branches.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The inherited editorial note assumes a defined biconditional. State the actual chapter scope after extending the axioms and keep the FOL and PL branches.",
+          "reader_summary_ta": "கூற்று அடிகோள்களும் மோடஸ் போனென்ஸும் வருவித்தலின் அடிப்படை.",
+          "reader_label_ta": "அடிகோள் வருவித்தலின் வரம்பு",
+          "reader_question_ta": "முதல்தர வடிவத்தில் எந்த அடிகோள்களும் விதிகளும் சேர்கின்றன?",
+          "precise_review_question": "முதல்தர வடிவத்தில் எந்த அடிகோள்களும் விதிகளும் சேர்கின்றன?",
+          "location_needle": "இந்த அதிகாரத்தில் கூற்று இணைப்புகளுக்கான அடிகோள் வடிவங்களையும்",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SC-AX-COMPLETENESS-REVIEW.json",
+          "source_sha256": "82b05cdab523aa9e7581b305adc4b065f01cb042bced407a85e776e0f3895382",
+          "before_translation_sha256": "f8fed74c9923b38044762359acf29870343bb7f776814a8033aead6376a6585c",
+          "after_translation_sha256": "9198c9afa7c527730b209227945e528ed7021c5c9b6156e7a27432b1957d8b2f",
+          "expected_missing_math": [
+            "$\\liff$"
+          ],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\liff"
+          ],
+          "expected_extra_commands": [
+            "\\iftag",
+            "\\iftag"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [
+            "\\begin{explain}",
+            "\\end{explain}"
+          ],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [
+        "\\begin{explain}",
+        "\\end{explain}"
+      ],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\liff"
+      ],
+      "extra_commands": [
+        "\\iftag",
+        "\\iftag"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0113",
       "source_sha256": "8b5cf02fabe434821d3a74db8fa803d25c772e38254c391edf03186b3dc23257",
-      "translation_sha256": "5e6d162bc60b07d0b670a84a3b15bb8b09df60e9d96b3c841f68580b31705005",
+      "translation_sha256": "ad020e7cbbbb0a83869f3fc5b0061cefa97f67b042f3c005f010693765fa6eaf",
       "source_bytes": 3572,
-      "translation_bytes": 7657,
+      "translation_bytes": 7702,
       "source_coverage_complete": true,
       "segments": 11,
       "math_multiset_parity": true,
@@ -58,9 +123,81 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-594",
+          "unit_id": "OLP-0113",
+          "segment_id": "OLP-0113-S02",
+          "kind": "axiomatic-derivation-hypotheses",
+          "action": "முடிவுறு வருவித்தலில் எடுகோள்களும் அடிகோள்களும் முன்னைய வரிகளிலிருந்து பெறும் படிகளும் இடம்பெறலாம்.",
+          "chosen_treatment": "முடிவுறு வருவித்தலில் எடுகோள்களும் அடிகோள்களும் முன்னைய வரிகளிலிருந்து பெறும் படிகளும் இடம்பெறலாம்.",
+          "source_issue_or_choice": "The informal account omits hypotheses even though they are admitted by the definition. State the finite sequence and all three ways to justify a line.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The informal account omits hypotheses even though they are admitted by the definition. State the finite sequence and all three ways to justify a line.",
+          "reader_summary_ta": "முடிவுறு வருவித்தலில் எடுகோள்களும் அடிகோள்களும் முன்னைய வரிகளிலிருந்து பெறும் படிகளும் இடம்பெறலாம்.",
+          "reader_label_ta": "அடிகோள் வருவித்தலின் படிகள்",
+          "reader_question_ta": "வருவித்தலில் ஒரு வரியை எந்த மூன்று வழிகளில் நியாயப்படுத்தலாம்?",
+          "precise_review_question": "வருவித்தலில் ஒரு வரியை எந்த மூன்று வழிகளில் நியாயப்படுத்தலாம்?",
+          "location_needle": "முடிவுறு தொடரிலுள்ள ஒவ்வொரு",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FIRST-ORDER-FINAL-DEPENDENCIES-REVIEW.json",
+          "source_sha256": "8b5cf02fabe434821d3a74db8fa803d25c772e38254c391edf03186b3dc23257",
+          "before_translation_sha256": "5e6d162bc60b07d0b670a84a3b15bb8b09df60e9d96b3c841f68580b31705005",
+          "after_translation_sha256": "ca1b7c6673fba58574d8e4ab1097f86323fa5263f06a97aa0592ba43a8d37998",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-1041",
+          "unit_id": "OLP-0113",
+          "segment_id": "OLP-0113-S04",
+          "kind": "translation-syntax",
+          "action": "அனுமான விதியும் ஓருறுப்பு வருவித்தலும்",
+          "chosen_treatment": "அனுமான விதியும் ஓருறுப்பு வருவித்தலும்",
+          "source_issue_or_choice": "Restore the conditional characterization of an inference rule and make A the sole entry of the sequence, with membership in Gamma as the hypothesis.",
+          "rationale": "Restore the conditional characterization of an inference rule and make A the sole entry of the sequence, with membership in Gamma as the hypothesis.",
+          "reader_summary_ta": "அனுமான விதியும் ஓருறுப்பு வருவித்தலும்",
+          "reader_label_ta": "அனுமான விதியும் ஓருறுப்பு வருவித்தலும்",
+          "reader_question_ta": "ஓருறுப்பு வருவித்தலின் ஒரே உறுப்பு எது?",
+          "precise_review_question": "Restore the conditional characterization of an inference rule and make A the sole entry of the sequence, with membership in Gamma as the hypothesis.",
+          "location_needle": "$!A \\in \\Gamma$ எனில் $!A$ என்ற ஓருறுப்புத் தொடரே",
+          "alternatives_considered": "Use sentence entailment at the theorem boundary and keep the original exercise and chapter structure.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/AXIOMATIC-INFERENCE-AND-SOUNDNESS-CORRECTION-722.json",
+          "source_sha256": "8b5cf02fabe434821d3a74db8fa803d25c772e38254c391edf03186b3dc23257",
+          "before_translation_sha256": "ca1b7c6673fba58574d8e4ab1097f86323fa5263f06a97aa0592ba43a8d37998",
+          "after_translation_sha256": "ad020e7cbbbb0a83869f3fc5b0061cefa97f67b042f3c005f010693765fa6eaf",
+          "identifier_replacements": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -71,17 +208,19 @@
     {
       "unit_id": "OLP-0114",
       "source_sha256": "c6332d0af2635bb1c79d1f0e418f26472cdf1022ed23818ca51e9e1226889810",
-      "translation_sha256": "d6a33875e0a9f7797b296f0a8fbb9784fe61c66a378b72578b1f224096a9d753",
+      "translation_sha256": "2b76773bf0e487477c9f4da1d79e305b796a7a60cea7b9162fc1452907440f6d",
       "source_bytes": 1469,
-      "translation_bytes": 2077,
+      "translation_bytes": 2450,
       "source_coverage_complete": true,
       "segments": 4,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "\\begin{align}&(!A\\liff!B)\\lif((!A\\lif!B)\\land(!B\\lif!A))\\ollabel{ax:liff1}\\\\&((!A\\lif!B)\\land(!B\\lif!A))\\lif(!A\\liff!B)\\ollabel{ax:liff2}\\end{align}"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
-      "environment_parity": true,
+      "identifier_parity": false,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -91,30 +230,120 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-419",
+          "unit_id": "OLP-0114",
+          "segment_id": "OLP-0114-S02",
+          "kind": "axiomatic-primitive-biconditional",
+          "action": "இரு அடிகோள்கள் இருநிபந்தனையையும் நிபந்தனை இணையலையும் இணைக்கின்றன.",
+          "chosen_treatment": "இரு அடிகோள்கள் இருநிபந்தனையையும் நிபந்தனை இணையலையும் இணைக்கின்றன.",
+          "source_issue_or_choice": "The active language has a primitive biconditional. Include both implication schemata in the propositional axiom set under the matching tag.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The active language has a primitive biconditional. Include both implication schemata in the propositional axiom set under the matching tag.",
+          "reader_summary_ta": "இரு அடிகோள்கள் இருநிபந்தனையையும் நிபந்தனை இணையலையும் இணைக்கின்றன.",
+          "reader_label_ta": "இருநிபந்தனை அடிகோள்கள்",
+          "reader_question_ta": "இருநிபந்தனைக்கான இரண்டு அடிகோள் வடிவங்கள் எவை?",
+          "precise_review_question": "இருநிபந்தனைக்கான இரண்டு அடிகோள் வடிவங்கள் எவை?",
+          "location_needle": "\\ollabel{ax:liff1}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SC-AX-COMPLETENESS-REVIEW.json",
+          "source_sha256": "c6332d0af2635bb1c79d1f0e418f26472cdf1022ed23818ca51e9e1226889810",
+          "before_translation_sha256": "d6a33875e0a9f7797b296f0a8fbb9784fe61c66a378b72578b1f224096a9d753",
+          "after_translation_sha256": "2b76773bf0e487477c9f4da1d79e305b796a7a60cea7b9162fc1452907440f6d",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "\\begin{align}&(!A\\liff!B)\\lif((!A\\lif!B)\\land(!B\\lif!A))\\ollabel{ax:liff1}\\\\&((!A\\lif!B)\\land(!B\\lif!A))\\lif(!A\\liff!B)\\ollabel{ax:liff2}\\end{align}"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\begin",
+            "\\iftag",
+            "\\land",
+            "\\land",
+            "\\lif",
+            "\\lif",
+            "\\lif",
+            "\\lif",
+            "\\lif",
+            "\\lif",
+            "\\ollabel",
+            "\\ollabel",
+            "\\end",
+            "\\liff",
+            "\\liff"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [
+            "\\begin{align}",
+            "\\end{align}"
+          ],
+          "expected_extra_identifiers": [
+            "\\ollabel{ax:liff1}",
+            "\\ollabel{ax:liff2}"
+          ]
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\ollabel{ax:liff1}",
+        "\\ollabel{ax:liff2}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [
+        "\\begin{align}",
+        "\\end{align}"
+      ],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\begin",
+        "\\iftag",
+        "\\land",
+        "\\land",
+        "\\lif",
+        "\\lif",
+        "\\lif",
+        "\\lif",
+        "\\lif",
+        "\\lif",
+        "\\ollabel",
+        "\\ollabel",
+        "\\end",
+        "\\liff",
+        "\\liff"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0115",
       "source_sha256": "fa0af48f98b58f2c7b5df8aa80cf2e4981936e237594ddce342e826bbca2ddc8",
-      "translation_sha256": "d4f2575f3d0896c5862b5f9546001dfb6cbb62bdd38069f51b02b5fb215951a3",
+      "translation_sha256": "a58d863dbb40295fe33639fa256a670b07aa2e414beb554ee1f85e3672a49f47",
       "source_bytes": 973,
-      "translation_bytes": 1795,
+      "translation_bytes": 2091,
       "source_coverage_complete": true,
       "segments": 4,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\Gamma$",
+        "$!A(x)$",
+        "$!A(x)$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -124,14 +353,73 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-430",
+          "unit_id": "OLP-0115",
+          "segment_id": "OLP-0115-S03",
+          "kind": "axiomatic-quantifier-eigenconstant",
+          "action": "அளவையடை அனுமானத்தின் புதிய மாறிலி உட்கூற்றிலும் பக்க வாய்பாட்டிலும் பயன்படுத்திய கருதுகோள்களிலும் வராது.",
+          "chosen_treatment": "அளவையடை அனுமானத்தின் புதிய மாறிலி உட்கூற்றிலும் பக்க வாய்பாட்டிலும் பயன்படுத்திய கருதுகோள்களிலும் வராது.",
+          "source_issue_or_choice": "Both QR rules allow the eigenconstant to occur in the matrix in the inherited formulation. Two-element countermodels show that each rule is unsound without this restriction. Identify the finite used assumptions and the closed term.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Both QR rules allow the eigenconstant to occur in the matrix in the inherited formulation. Two-element countermodels show that each rule is unsound without this restriction. Identify the finite used assumptions and the closed term.",
+          "reader_summary_ta": "அளவையடை அனுமானத்தின் புதிய மாறிலி உட்கூற்றிலும் பக்க வாய்பாட்டிலும் பயன்படுத்திய கருதுகோள்களிலும் வராது.",
+          "reader_label_ta": "அளவையடை விதியின் புதிய மாறிலி",
+          "reader_question_ta": "புதிய மாறிலி உட்கூற்றில் வந்தால் விதி ஏன் சரியல்ல?",
+          "precise_review_question": "புதிய மாறிலி உட்கூற்றில் வந்தால் விதி ஏன் சரியல்ல?",
+          "location_needle": "வாய்பாடுகளின் கணம்.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/AXIOMATIC-AND-LS-REVIEW.json",
+          "source_sha256": "fa0af48f98b58f2c7b5df8aa80cf2e4981936e237594ddce342e826bbca2ddc8",
+          "before_translation_sha256": "d4f2575f3d0896c5862b5f9546001dfb6cbb62bdd38069f51b02b5fb215951a3",
+          "after_translation_sha256": "a58d863dbb40295fe33639fa256a670b07aa2e414beb554ee1f85e3672a49f47",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Gamma$",
+            "$!A(x)$",
+            "$!A(x)$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\begin",
+            "\\end",
+            "\\Gamma"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [
+            "\\begin{enumerate}",
+            "\\end{enumerate}"
+          ],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [
+        "\\begin{enumerate}",
+        "\\end{enumerate}"
+      ],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\begin",
+        "\\end",
+        "\\Gamma"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -139,7 +427,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

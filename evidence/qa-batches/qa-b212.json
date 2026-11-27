@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0473",
       "source_sha256": "62589ae78eea5962800114b6fdfffa1923072dfb10c85746d042c4d5dc7f4c30",
-      "translation_sha256": "80f1ef1f1573d0adb091df9005e8851e8e9f13d83abd94c4760b2ad39e3a496e",
+      "translation_sha256": "1e552708342054ccfb204c60194a483947a13fbefa55d5bdc7a49bc7174ee02d",
       "source_bytes": 4093,
-      "translation_bytes": 4450,
+      "translation_bytes": 4750,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -26,14 +26,64 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-230",
+          "unit_id": "OLP-0473",
+          "segment_id": "OLP-0473-S01",
+          "kind": "duality-left-negation-labels",
+          "action": "Give both inferences the left-negation label. State the biconditional convention for the final conjunction step.",
+          "source_issue_or_choice": "Two negation inferences moving a succedent formula to the antecedent are labelled right negation.",
+          "chosen_treatment": "Give both inferences the left-negation label. State the biconditional convention for the final conjunction step.",
+          "alternatives_considered": "Keep the inherited wording and proof labels. The repair preserves all worked examples and exercises with explicit scope.",
+          "rationale": "The formula contexts, inference order, two distribution derivations and four exercises are preserved. Both one-premise right disjunction steps match the LK rules.",
+          "reader_summary_ta": "இருமைக்கான நிறுவலில் இரு இடப்பக்க மறுப்பு விதிகளும் சரியாகக் குறிக்கப்பட்டுள்ளன.",
+          "reader_label_ta": "இடப்பக்க மறுப்பு",
+          "reader_question_ta": "வலப்பக்க வாய்பாட்டின் மறுப்பு இடப்பக்கத்தில் சேர்க்கப்படுகிறதா?",
+          "precise_review_question": "வலப்பக்க வாய்பாட்டின் மறுப்பு இடப்பக்கத்தில் சேர்க்கப்படுகிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-230",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\RightR",
+            "\\RightR"
+          ],
+          "expected_extra_commands": [
+            "\\LeftR",
+            "\\LeftR"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-SEQUENT-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "62589ae78eea5962800114b6fdfffa1923072dfb10c85746d042c4d5dc7f4c30",
+          "before_translation_sha256": "80f1ef1f1573d0adb091df9005e8851e8e9f13d83abd94c4760b2ad39e3a496e",
+          "after_translation_sha256": "1e552708342054ccfb204c60194a483947a13fbefa55d5bdc7a49bc7174ee02d"
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\RightR",
+        "\\RightR"
+      ],
+      "extra_commands": [
+        "\\LeftR",
+        "\\LeftR"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -41,7 +91,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

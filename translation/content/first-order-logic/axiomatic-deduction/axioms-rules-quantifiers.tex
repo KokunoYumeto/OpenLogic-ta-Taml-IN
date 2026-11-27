@@ -19,17 +19,21 @@
 \ollabel{ax:q1} & \lforall[x][!B] \lif !B(t), \\
 \ollabel{ax:q2} & !B(t) \lif \lexists[x][!B].
 \end{align}
-இங்கு $t$ எந்த மூடிய உறுப்பாகவும் இருக்கலாம்.
+இங்கு $t$ எந்த மூடிய சொல்லாகவும் இருக்கலாம்.
 \end{defn}
 
 % SEGMENT OLP-0115-S03
 \begin{defn}[அளவையடைகளுக்கான விதிகள்]
+இங்கு $\Gamma$ என்பது வருவித்தலில் கருதுகோள்களாகப் பயன்படுத்தப்படும்
+வாய்பாடுகளின் கணம்.
+\begin{enumerate}
 \item $!B \lif !A(a)$ ஏற்கெனவே !!{derivation} இல் வந்து, $a$ ஆனது
-  $\Gamma$ அல்லது~$!B$ இல் வரவில்லை எனில், $!B \lif
+  $\Gamma$, $!B$, $!A(x)$ ஆகிய எதிலும் வரவில்லை எனில், $!B \lif
   \lforall[x][!A(x)]$ ஒரு சரியான அனுமானப் படி.
 \item $!A(a) \lif !B$ ஏற்கெனவே !!{derivation} இல் வந்து, $a$ ஆனது
-  $\Gamma$ அல்லது~$!B$ இல் வரவில்லை எனில், $\lexists[x][!A(x)] \lif
+  $\Gamma$, $!B$, $!A(x)$ ஆகிய எதிலும் வரவில்லை எனில், $\lexists[x][!A(x)] \lif
   !B$ ஒரு சரியான அனுமானப் படி.
+\end{enumerate}
 \end{defn}
 
 % SEGMENT OLP-0115-S04

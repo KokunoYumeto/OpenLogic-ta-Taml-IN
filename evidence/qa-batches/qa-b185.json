@@ -4,14 +4,20 @@
     {
       "unit_id": "OLP-0411",
       "source_sha256": "c06b8018d76c34c2242503d94f209cc4c6c731542e9eab27a099b2e794fa30ff",
-      "translation_sha256": "7df87a264971c866e50aee3e3887465f675f57fcb2adcc4ec8080bcd8835d424",
+      "translation_sha256": "77eafbfcf2f7cc1ef1181d1ec881df71aeec4b34fdc0e6e3267146ad7af80a0a",
       "source_bytes": 4710,
-      "translation_bytes": 6748,
+      "translation_bytes": 6922,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{align*}\\Diamond(p_2\\lifp_3)&\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Boxp_1)$\\SSubst{!A}{\\subst{!D_2}{p_1},\\subst{!D_1}{p_2}}$\\lnot\\Boxp_1&\\lif\\Box(\\lnot\\Boxp_1\\land\\Diamond(p_2\\lifp_3))$\\SSubst{!A}{\\subst{!D_1}{p_1},\\subst{!D_2}{p_2}}$$\\Subst{(\\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$\\Diamond(p_2\\lifp_3)&\\Subst{\\lif\\Box(\\Diamond(p_2\\lifp_3)\\landp_2)}{\\lnot\\Boxp_1}{p_2},\\\\\\Diamond(\\lnot\\Boxp_1\\lifp_3)&\\lif\\Box(\\Diamond(\\lnot\\Boxp_1\\lifp_3)\\land\\lnot\\Boxp_1)\\\\$\\Subst{(\\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$p_1&\\lif\\Subst{\\Box(p_1\\land\\lnot\\Boxp_1)}{\\Diamond(p_2\\lifp_3)}{p_1},\\\\\\Diamond(p_2\\lifp_3)&\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Box\\Diamond(p_2\\lifp_3)).\\end{align*}"
+      ],
+      "extra_math": [
+        "$p_1$",
+        "$p_n$",
+        "\\begin{align*}\\Diamond(p_2\\lifp_3)&\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Boxp_1)$\\SSubst{!A}{\\subst{!D_2}{p_1},\\subst{!D_1}{p_2}}$\\lnot\\Boxp_1&\\lif\\Box(\\lnot\\Boxp_1\\land\\Diamond(p_2\\lifp_3))$\\SSubst{!A}{\\subst{!D_1}{p_1},\\subst{!D_2}{p_2}}$$\\Subst{(\\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$&\\Subst{(\\Diamond(p_2\\lifp_3)\\lif\\Box(\\Diamond(p_2\\lifp_3)\\landp_2))}{\\lnot\\Boxp_1}{p_2}\\\\&\\quad=\\Diamond(\\lnot\\Boxp_1\\lifp_3)\\lif\\Box(\\Diamond(\\lnot\\Boxp_1\\lifp_3)\\land\\lnot\\Boxp_1)\\\\$\\Subst{(\\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$&\\Subst{(p_1\\lif\\Box(p_1\\land\\lnot\\Boxp_1))}{\\Diamond(p_2\\lifp_3)}{p_1}\\\\&\\quad=\\Diamond(p_2\\lifp_3)\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Box\\Diamond(p_2\\lifp_3)).\\end{align*}"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -50,23 +56,113 @@
           "rationale": "The displayed formula uses liff throughout, and the stable language definition already identifies biconditionals with prvIff.",
           "precise_review_question": "Is the simultaneous-substitution biconditional case now enabled exactly with the biconditional feature?",
           "location_needle": "SOURCE CORRECTION TA-NML-004"
+        },
+        {
+          "audit_id": "TA-REAUDIT-485",
+          "unit_id": "OLP-0411",
+          "segment_id": "OLP-0411-S01",
+          "kind": "modal-substitution-scope",
+          "action": "அடுத்தடுத்த பதிலீட்டின் இரண்டாம் படி இடைநிலை வாய்பாடு முழுவதற்கும் பொருந்துகிறது.",
+          "chosen_treatment": "அடுத்தடுத்த பதிலீட்டின் இரண்டாம் படி இடைநிலை வாய்பாடு முழுவதற்கும் பொருந்துகிறது.",
+          "source_issue_or_choice": "In both sequential examples put the substitution on the whole intermediate formula. The uncorrected first line of each example omits the outer antecedent from its scope. Guard the primitive Box rule and state the distinct-variable convention.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "In both sequential examples put the substitution on the whole intermediate formula. The uncorrected first line of each example omits the outer antecedent from its scope. Guard the primitive Box rule and state the distinct-variable convention.",
+          "reader_summary_ta": "அடுத்தடுத்த பதிலீட்டின் இரண்டாம் படி இடைநிலை வாய்பாடு முழுவதற்கும் பொருந்துகிறது.",
+          "reader_label_ta": "ஒரேநேரமும் அடுத்தடுத்த பதிலீடும்",
+          "reader_question_ta": "இரண்டாம் பதிலீடு முன்கூற்றுக்கும் ஏன் பொருந்த வேண்டும்?",
+          "precise_review_question": "இரண்டாம் பதிலீடு முன்கூற்றுக்கும் ஏன் பொருந்த வேண்டும்?",
+          "location_needle": "மேலும் இதைப் பின்வரும்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "c06b8018d76c34c2242503d94f209cc4c6c731542e9eab27a099b2e794fa30ff",
+          "before_translation_sha256": "7df87a264971c866e50aee3e3887465f675f57fcb2adcc4ec8080bcd8835d424",
+          "after_translation_sha256": "957b7d1f1d140c63a992db6d806d75d685abd1c25839fcd84a96d790715eb4be",
+          "expected_missing_math": [
+            "\\begin{align*}\\Diamond(p_2\\lifp_3)&\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Boxp_1)$\\SSubst{!A}{\\subst{!D_2}{p_1},\\subst{!D_1}{p_2}}$\\lnot\\Boxp_1&\\lif\\Box(\\lnot\\Boxp_1\\land\\Diamond(p_2\\lifp_3))$\\SSubst{!A}{\\subst{!D_1}{p_1},\\subst{!D_2}{p_2}}$$\\Subst{(\\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$\\Diamond(p_2\\lifp_3)&\\Subst{\\lif\\Box(\\Diamond(p_2\\lifp_3)\\landp_2)}{\\lnot\\Boxp_1}{p_2},\\\\\\Diamond(\\lnot\\Boxp_1\\lifp_3)&\\lif\\Box(\\Diamond(\\lnot\\Boxp_1\\lifp_3)\\land\\lnot\\Boxp_1)\\\\$\\Subst{(\\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$p_1&\\lif\\Subst{\\Box(p_1\\land\\lnot\\Boxp_1)}{\\Diamond(p_2\\lifp_3)}{p_1},\\\\\\Diamond(p_2\\lifp_3)&\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Box\\Diamond(p_2\\lifp_3)).\\end{align*}"
+          ],
+          "expected_extra_math": [
+            "$p_1$",
+            "$p_n$",
+            "\\begin{align*}\\Diamond(p_2\\lifp_3)&\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Boxp_1)$\\SSubst{!A}{\\subst{!D_2}{p_1},\\subst{!D_1}{p_2}}$\\lnot\\Boxp_1&\\lif\\Box(\\lnot\\Boxp_1\\land\\Diamond(p_2\\lifp_3))$\\SSubst{!A}{\\subst{!D_1}{p_1},\\subst{!D_2}{p_2}}$$\\Subst{(\\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$&\\Subst{(\\Diamond(p_2\\lifp_3)\\lif\\Box(\\Diamond(p_2\\lifp_3)\\landp_2))}{\\lnot\\Boxp_1}{p_2}\\\\&\\quad=\\Diamond(\\lnot\\Boxp_1\\lifp_3)\\lif\\Box(\\Diamond(\\lnot\\Boxp_1\\lifp_3)\\land\\lnot\\Boxp_1)\\\\$\\Subst{(\\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$&\\Subst{(p_1\\lif\\Box(p_1\\land\\lnot\\Boxp_1))}{\\Diamond(p_2\\lifp_3)}{p_1}\\\\&\\quad=\\Diamond(p_2\\lifp_3)\\lif\\Box(\\Diamond(p_2\\lifp_3)\\land\\lnot\\Box\\Diamond(p_2\\lifp_3)).\\end{align*}"
+          ],
+          "expected_missing_commands": [
+            "\\item"
+          ],
+          "expected_extra_commands": [
+            "\\dots",
+            "\\tagitem",
+            "\\quad",
+            "\\quad"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-952",
+          "unit_id": "OLP-0411",
+          "segment_id": "OLP-0411-S01",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "!!a{formula}~$!A$ இன் ஒரு \\emph{பதிலீட்டு நிகழ்வு} என்பது, $!A$ இல் வரும் ஒவ்வொரு",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "c06b8018d76c34c2242503d94f209cc4c6c731542e9eab27a099b2e794fa30ff",
+          "before_translation_sha256": "957b7d1f1d140c63a992db6d806d75d685abd1c25839fcd84a96d790715eb4be",
+          "after_translation_sha256": "77eafbfcf2f7cc1ef1181d1ec881df71aeec4b34fdc0e6e3267146ad7af80a0a",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\item"
+      ],
+      "extra_commands": [
+        "\\dots",
+        "\\tagitem",
+        "\\quad",
+        "\\quad"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0412",
       "source_sha256": "e8bc152c0c35fa129babf11ba07aa8a42fc867905526c126d93bb50ea2cfc2cf",
-      "translation_sha256": "aa10823247de9b11138952d884d125e6595490e45b7ffcbcbf616554ee48fb6b",
+      "translation_sha256": "c7e24ff7a58475caa9c09bf4c4af787064f71eb1b73d10bf49ea3ecff0d1528f",
       "source_bytes": 2104,
-      "translation_bytes": 4074,
+      "translation_bytes": 4097,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -94,9 +190,49 @@
         "world"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-486",
+          "unit_id": "OLP-0412",
+          "segment_id": "OLP-0412-S01",
+          "kind": "accessibility-diagram-biconditional",
+          "action": "அம்பின் தொடக்க முனையிலிருந்து அதன் இறுதி முனையை அணுகலாம்.",
+          "chosen_treatment": "அம்பின் தொடக்க முனையிலிருந்து அதன் இறுதி முனையை அணுகலாம்.",
+          "source_issue_or_choice": "Rewrite the malformed biconditional about diagram arrows and accessibility in Tamil order, preserving endpoints, labels and model components.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Rewrite the malformed biconditional about diagram arrows and accessibility in Tamil order, preserving endpoints, labels and model components.",
+          "reader_summary_ta": "அம்பின் தொடக்க முனையிலிருந்து அதன் இறுதி முனையை அணுகலாம்.",
+          "reader_label_ta": "அணுகுறவின் வரைபடம்",
+          "reader_question_ta": "ஒரு முனையிலிருந்து மற்றொன்றுக்கு அணுகல் இருப்பதை எது குறிக்கிறது?",
+          "precise_review_question": "ஒரு முனையிலிருந்து மற்றொன்றுக்கு அணுகல் இருப்பதை எது குறிக்கிறது?",
+          "location_needle": "அம்பு இருக்கும்போதும் அப்போது மட்டுமே",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "e8bc152c0c35fa129babf11ba07aa8a42fc867905526c126d93bb50ea2cfc2cf",
+          "before_translation_sha256": "aa10823247de9b11138952d884d125e6595490e45b7ffcbcbf616554ee48fb6b",
+          "after_translation_sha256": "c7e24ff7a58475caa9c09bf4c4af787064f71eb1b73d10bf49ea3ecff0d1528f",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -107,9 +243,9 @@
     {
       "unit_id": "OLP-0413",
       "source_sha256": "4c1ea773c2dd5106ceba1ec676dfadbbae432fc9d56b528a4a6b00f2c270fd50",
-      "translation_sha256": "36f4a74814ace635e83d846882f5bbcda78bb8153667a667d6490be06f139562",
+      "translation_sha256": "71c3c4552035818fc931f26740e33b17258aeb0b5cae1eeedc5993391c3a6881",
       "source_bytes": 5218,
-      "translation_bytes": 9861,
+      "translation_bytes": 10889,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -117,6 +253,8 @@
         "$\\mSat/{M}{\\Box\\lnot!A}$"
       ],
       "extra_math": [
+        "$\\Box$",
+        "$\\Diamond$",
         "$\\mSat/{M}{\\Box\\lnot!A}[w]$"
       ],
       "token_key_parity": true,
@@ -158,28 +296,78 @@
           "rationale": "The proposition concerns truth at a world, and the following equivalence immediately expands box-not-A at that same world.",
           "precise_review_question": "Does the repaired equivalence consistently compare both formulas at world w?",
           "location_needle": "SOURCE CORRECTION TA-NML-005"
+        },
+        {
+          "audit_id": "TA-REAUDIT-487",
+          "unit_id": "OLP-0413",
+          "segment_id": "OLP-0413-S01",
+          "kind": "world-truth-and-duality-wording",
+          "action": "ஓர் உலகில் கட்டாயமும் கூடுதன்மையும் அணுகக்கூடிய உலகங்களின் மெய்மையால் தீர்மானிக்கப்படுகின்றன.",
+          "chosen_treatment": "ஓர் உலகில் கட்டாயமும் கூடுதன்மையும் அணுகக்கூடிய உலகங்களின் மெய்மையால் தீர்மானிக்கப்படுகின்றன.",
+          "source_issue_or_choice": "Remove the repeated conditional construction in all 26 biconditionals. Explain that the modal truth clause for a defined operator follows from its abbreviation. Preserve the world argument and both proof branches.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Remove the repeated conditional construction in all 26 biconditionals. Explain that the modal truth clause for a defined operator follows from its abbreviation. Preserve the world argument and both proof branches.",
+          "reader_summary_ta": "ஓர் உலகில் கட்டாயமும் கூடுதன்மையும் அணுகக்கூடிய உலகங்களின் மெய்மையால் தீர்மானிக்கப்படுகின்றன.",
+          "reader_label_ta": "ஓர் உலகில் மெய்மையும் இருமைத்தன்மையும்",
+          "reader_question_ta": "அணுகக்கூடிய உலகம் எதுவும் இல்லாவிட்டால் கட்டாயமும் கூடுதன்மையும் எவ்வாறு மதிப்பிடப்படுகின்றன?",
+          "precise_review_question": "அணுகக்கூடிய உலகம் எதுவும் இல்லாவிட்டால் கட்டாயமும் கூடுதன்மையும் எவ்வாறு மதிப்பிடப்படுகின்றன?",
+          "location_needle": "அவ்விரு செயலிகளின் மெய்மை நிபந்தனைகளும்",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "4c1ea773c2dd5106ceba1ec676dfadbbae432fc9d56b528a4a6b00f2c270fd50",
+          "before_translation_sha256": "36f4a74814ace635e83d846882f5bbcda78bb8153667a667d6490be06f139562",
+          "after_translation_sha256": "71c3c4552035818fc931f26740e33b17258aeb0b5cae1eeedc5993391c3a6881",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Box$",
+            "$\\Diamond$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Box",
+            "\\Diamond"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Box",
+        "\\Diamond"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0414",
       "source_sha256": "12c305069df324d6b4346d4cf1d7ef7e1ee8c6f44479959de738f8a76323cbd6",
-      "translation_sha256": "a98385542037f1001b37af23faaf36af1cc2f317f39d3f77d7e047527a31b7d8",
+      "translation_sha256": "e6d93fc0a033cdba1b8578ba5a07794d0a439dbf68ea0645b36ac5cdf288c9f4",
       "source_bytes": 3160,
-      "translation_bytes": 5798,
+      "translation_bytes": 5971,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\mSat{M}{!A\\lif!B}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -220,15 +408,66 @@
           "rationale": "The repair makes this unit's nonexecuting metadata consistent with every neighboring section without changing content or identifiers.",
           "precise_review_question": "Do the restored header fields agree with the file path and nml/syn/tru id?",
           "location_needle": "SOURCE CORRECTION TA-NML-006"
+        },
+        {
+          "audit_id": "TA-REAUDIT-488",
+          "unit_id": "OLP-0414",
+          "segment_id": "OLP-0414-S01",
+          "kind": "model-truth-implication-direction",
+          "action": "நிபந்தனை வாய்பாடும் அதன் முன்கூறும் மாதிரியில் மெய்யானால் பின்கூறும் மாதிரியில் மெய்யாகும்.",
+          "chosen_treatment": "நிபந்தனை வாய்பாடும் அதன் முன்கூறும் மாதிரியில் மெய்யானால் பின்கூறும் மாதிரியில் மெய்யாகும்.",
+          "source_issue_or_choice": "State the direction of model-level modus ponens and its converse counterexample with the antecedent as the hypothesis. The previous Tamil wording had the only-if clause in the wrong order relative to the accompanying vacuity argument.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "State the direction of model-level modus ponens and its converse counterexample with the antecedent as the hypothesis. The previous Tamil wording had the only-if clause in the wrong order relative to the accompanying vacuity argument.",
+          "reader_summary_ta": "நிபந்தனை வாய்பாடும் அதன் முன்கூறும் மாதிரியில் மெய்யானால் பின்கூறும் மாதிரியில் மெய்யாகும்.",
+          "reader_label_ta": "மாதிரியில் மெய்மையும் நிபந்தனையும்",
+          "reader_question_ta": "முன்கூறு மாதிரி முழுவதும் மெய்யாகாதபோதும் உள்ளூர் நிபந்தனை ஏன் பொய்யாகலாம்?",
+          "precise_review_question": "முன்கூறு மாதிரி முழுவதும் மெய்யாகாதபோதும் உள்ளூர் நிபந்தனை ஏன் பொய்யாகலாம்?",
+          "location_needle": "இந்த நிபந்தனையிலிருந்து",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "12c305069df324d6b4346d4cf1d7ef7e1ee8c6f44479959de738f8a76323cbd6",
+          "before_translation_sha256": "a98385542037f1001b37af23faaf36af1cc2f317f39d3f77d7e047527a31b7d8",
+          "after_translation_sha256": "e6d93fc0a033cdba1b8578ba5a07794d0a439dbf68ea0645b36ac5cdf288c9f4",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\mSat{M}{!A\\lif!B}$"
+          ],
+          "expected_missing_commands": [
+            "\\emph"
+          ],
+          "expected_extra_commands": [
+            "\\mSat",
+            "\\lif"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\emph"
+      ],
+      "extra_commands": [
+        "\\mSat",
+        "\\lif"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -236,7 +475,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

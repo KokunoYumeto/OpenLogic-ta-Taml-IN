@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0475",
       "source_sha256": "e4daecb067402048d5f0180f1ed05cc9260fc93d2442079ac5ddf7841327ef1e",
-      "translation_sha256": "5d1caf656c25ddcc7fa3ed63690fe82f759e9bd158eb1312981dbebf7e88f242",
+      "translation_sha256": "ee67fc02697de4aab60007e1a9c18ce7e902b7ffdb68b8a30a179ea185237147",
       "source_bytes": 416,
-      "translation_bytes": 811,
+      "translation_bytes": 361,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -14,7 +14,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -26,22 +26,74 @@
         "temporal"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-550",
+          "unit_id": "OLP-0475",
+          "segment_id": "OLP-0475-S01",
+          "kind": "reader-draft-instruction-removal",
+          "action": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "chosen_treatment": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "source_issue_or_choice": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "reader_summary_ta": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "reader_label_ta": "பாடப்பகுதியின் உள்ளடக்கம்",
+          "reader_question_ta": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "precise_review_question": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "location_needle": "\\olpart{aml}{பயன்பாட்டு வாய்ப்புநிலைத் தருக்கம்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "e4daecb067402048d5f0180f1ed05cc9260fc93d2442079ac5ddf7841327ef1e",
+          "before_translation_sha256": "5d1caf656c25ddcc7fa3ed63690fe82f759e9bd158eb1312981dbebf7e88f242",
+          "after_translation_sha256": "ee67fc02697de4aab60007e1a9c18ce7e902b7ffdb68b8a30a179ea185237147",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0476",
       "source_sha256": "002d60bc4f9fd0b84f7d062f1cf8a325563ce8f343c5d070e124e4f05c4115e4",
-      "translation_sha256": "59f9b669929e9862fe8eba9154cbb18ca6dcc83332ee45b1a5b3668ef87d26c9",
+      "translation_sha256": "99ff2de9866ef4c7c998cb4b215beb5157de2f7a4612eab70568cb7ecb859f5a",
       "source_bytes": 443,
-      "translation_bytes": 677,
+      "translation_bytes": 641,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -49,7 +101,7 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -78,15 +130,68 @@
           "alternatives_considered": "Preserving the part-ending hook in a chapter driver.",
           "rationale": "The document class, opening macro and imported sections unambiguously identify this file as a chapter driver.",
           "precise_review_question": "Does the temporal-logic driver now end with the chapter hook while preserving all five imports?",
-          "location_needle": "SOURCE CORRECTION TA-AML-001"
+          "location_needle": "SOURCE CORRECTION TA-AML-001",
+          "review_receipt": "sol6-reaudit/MODAL-TEMPORAL-REVIEW.json",
+          "reviewed_utc": "2026-11-06T11:31:19.197527+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-551",
+          "unit_id": "OLP-0476",
+          "segment_id": "OLP-0476-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olchapter{aml}{tl}{காலத் தருக்கங்கள்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "002d60bc4f9fd0b84f7d062f1cf8a325563ce8f343c5d070e124e4f05c4115e4",
+          "before_translation_sha256": "59f9b669929e9862fe8eba9154cbb18ca6dcc83332ee45b1a5b3668ef87d26c9",
+          "after_translation_sha256": "99ff2de9866ef4c7c998cb4b215beb5157de2f7a4612eab70568cb7ecb859f5a",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
+        "\\begin",
+        "\\end",
         "\\OLEndPartHook"
       ],
       "extra_commands": [
@@ -97,9 +202,9 @@
     {
       "unit_id": "OLP-0477",
       "source_sha256": "327c7c72f1b98905b0786413d23b688185ed185226419ff49bcd78aaeb3f76dd",
-      "translation_sha256": "f513880b87b73946282927aa35e4ab0963dd1350ccc2912bc0af5cf240f042e9",
+      "translation_sha256": "84b24b3b00135c8e2d99dd7f42903f47ec9b2ccafeb3733e1b4bd944b09beb04",
       "source_bytes": 2600,
-      "translation_bytes": 7411,
+      "translation_bytes": 7562,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -117,9 +222,48 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-232",
+          "unit_id": "OLP-0477",
+          "segment_id": "OLP-0477-S01",
+          "kind": "translation-of-future-contingency-and-model-commitments",
+          "action": "Express the possibility and necessity conditions directly and describe the structural assumptions built into the models.",
+          "source_issue_or_choice": "The Tamil wording makes impossibility sound like prohibition and renders philosophical commitments as obligations.",
+          "chosen_treatment": "Express the possibility and necessity conditions directly and describe the structural assumptions built into the models.",
+          "alternatives_considered": "Keep the inherited wording and state-only evaluation. The repair preserves the example formulas and makes their temporal scope exact.",
+          "rationale": "The Beezie inference, the determinism and open-future alternatives and all structural examples remain.",
+          "reader_summary_ta": "எதிர்கால நிகழ்வின் சாத்தியமும் மாதிரியின் முன்கருத்துகளும் தெளிவாக உள்ளன.",
+          "reader_label_ta": "எதிர்கால நிச்சயமற்ற கூற்று",
+          "reader_question_ta": "நிகழ இயலாமைக்கும் நிகழக் கூடாது என்பதற்கும் உள்ள வேறுபாடு காக்கப்படுகிறதா?",
+          "precise_review_question": "நிகழ இயலாமைக்கும் நிகழக் கூடாது என்பதற்கும் உள்ள வேறுபாடு காக்கப்படுகிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-232",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-TEMPORAL-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "327c7c72f1b98905b0786413d23b688185ed185226419ff49bcd78aaeb3f76dd",
+          "before_translation_sha256": "f513880b87b73946282927aa35e4ab0963dd1350ccc2912bc0af5cf240f042e9",
+          "after_translation_sha256": "84b24b3b00135c8e2d99dd7f42903f47ec9b2ccafeb3733e1b4bd944b09beb04",
+          "translation_error_verified": true
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -132,7 +276,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

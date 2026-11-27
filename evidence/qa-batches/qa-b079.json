@@ -4,14 +4,19 @@
     {
       "unit_id": "OLP-0165",
       "source_sha256": "50a329405f437b78605cafd811dbf3837efa0fde17069d1dee208bff49a20fda",
-      "translation_sha256": "f64a2aca190fdcc29a3a37a34a88c8fe85a6280a3e98238732864a8dab4b1d5b",
+      "translation_sha256": "aab395b7af99de79a5c1c2ea6d8f0bf97c3bfd4255efb0b9dd62febbba774eb0",
       "source_bytes": 5213,
-      "translation_bytes": 9202,
+      "translation_bytes": 10243,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{multline*}\\Value{\\Subst{t}{t'}{x}}{M}[s]=\\\\\\begin{aligned}[b]&=\\Value{\\Atom{f}{\\Subst{t_1}{t'}{x},\\dots,\\Subst{t_n}{t'}{x}}}{M}[s]\\\\&\\qquad$\\Subst{t}{t'}{x}$\\\\&=\\Assign{f}{M}(\\Value{\\Subst{t_1}{t'}{x}}{M}[s],\\dots,\\Value{\\Subst{t_n}{t'}{x}}{M}[s])\\\\&\\qquad$\\Value{\\Atom{f}{\\dots}}{M}[s]$\\\\&=\\Assign{f}{M}(\\Value{t_1}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}],\\dots,\\Value{t_n}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}])\\\\&\\qquad\\\\&=\\Value{t}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]$\\Value{\\Atom{f}{\\dots}}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]$\\end{aligned}\\end{multline*}"
+      ],
+      "extra_math": [
+        "$x$",
+        "\\begin{multline*}\\Value{\\Subst{t}{t'}{x}}{M}[s]\\\\\\begin{aligned}[b]&=\\Value{\\Atom{f}{\\Subst{t_1}{t'}{x},\\dots,\\Subst{t_n}{t'}{x}}}{M}[s]\\\\&\\qquad$\\Subst{t}{t'}{x}$\\\\&=\\Assign{f}{M}(\\Value{\\Subst{t_1}{t'}{x}}{M}[s],\\dots,\\Value{\\Subst{t_n}{t'}{x}}{M}[s])\\\\&\\qquad$\\Value{\\Atom{f}{\\dots}}{M}[s]$\\\\&=\\Assign{f}{M}(\\Value{t_1}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}],\\dots,\\Value{t_n}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}])\\\\&\\qquad\\\\&=\\Value{t}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]\\\\&\\qquad$\\Value{\\Atom{f}{\\dots}}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]$\\end{aligned}\\end{multline*}"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -32,20 +37,135 @@
         "terms"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-140",
+          "unit_id": "OLP-0165",
+          "kind": "extensionality-domain-and-substitution-scope",
+          "action": "Keep the actual domain rather than only its cardinality fixed; restrict the auxiliary term argument to interpreted symbols covered by the hypothesis; state the defined free-for substitution condition; remove the doubled equality and duplicate article wording.",
+          "reader_summary_ta": "விரிவுநிலையில் பொருட்களம் தானே நிலைப்படுத்தப்படுகிறது; கருதுகோளுக்குரிய சொற்களுக்கே துணைக் கூற்று வரையறுக்கப்படுகிறது; மாறிப்பிடிப்பைத் தவிர்க்கும் பதிலீட்டு நிபந்தனையும் தெளிவாக்கப்படுகிறது.",
+          "normalized_math_replacements": [
+            {
+              "from": "\\Value{\\Subst{t}{t'}{x}}{M}[s]=\\\\",
+              "to": "\\Value{\\Subst{t}{t'}{x}}{M}[s]\\\\",
+              "count": 1
+            }
+          ],
+          "segment_id": "OLP-0165-S01",
+          "source_issue_or_choice": "Keep the actual domain rather than only its cardinality fixed; restrict the auxiliary term argument to interpreted symbols covered by the hypothesis; state the defined free-for substitution condition; remove the doubled equality and duplicate article wording.",
+          "chosen_treatment": "Keep the actual domain rather than only its cardinality fixed; restrict the auxiliary term argument to interpreted symbols covered by the hypothesis; state the defined free-for substitution condition; remove the doubled equality and duplicate article wording.",
+          "alternatives_considered": "Retain the specifically verified error, overstate unprovided proof cases or inherit historical approval.",
+          "rationale": "Complete frozen/current comparison and the actual definitions justify the bounded treatment; exact details and limitations are in the linked review receipt.",
+          "precise_review_question": "Do the corrected current prose and exact displayed judgments agree with the recorded argument and preserve every declared invariant?",
+          "location_needle": "TA-REAUDIT-140",
+          "review_receipt": "sol6-reaudit/EARLIER-SEMANTICS-REVIEW.md",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-155",
+          "unit_id": "OLP-0165",
+          "kind": "reader-final-equation-explanation-row",
+          "action": "Put the final equality's mathematical explanation on a separate indented row so it cannot look like multiplication by the explanatory value. Preserve every operand, equality, prior scope repair, reference and exercise.",
+          "reader_summary_ta": "இறுதிச் சமத்துவமும் அதன் மதிப்புச் சார்பு விளக்கமும் தனித்தனி வரிகளில் அமைக்கப்பட்டன; கணிதப் படிகள் மாறவில்லை.",
+          "normalized_math_replacements": [
+            {
+              "from": "\\Value{t}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]$\\Value{\\Atom{f}{\\dots}}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]$",
+              "to": "\\Value{t}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]\\\\&\\qquad$\\Value{\\Atom{f}{\\dots}}{M}[\\Subst{s}{\\Value{t'}{M}[s]}{x}]$",
+              "count": 1
+            }
+          ],
+          "expected_extra_commands": [
+            "\\qquad"
+          ],
+          "segment_id": "OLP-0165-S01",
+          "source_issue_or_choice": "Put the final equality's mathematical explanation on a separate indented row so it cannot look like multiplication by the explanatory value. Preserve every operand, equality, prior scope repair, reference and exercise.",
+          "chosen_treatment": "Put the final equality's mathematical explanation on a separate indented row so it cannot look like multiplication by the explanatory value. Preserve every operand, equality, prior scope repair, reference and exercise.",
+          "alternatives_considered": "Retain the specifically verified error, overstate unprovided proof cases or inherit historical approval.",
+          "rationale": "Complete frozen/current comparison and the actual definitions justify the bounded treatment; exact details and limitations are in the linked review receipt.",
+          "precise_review_question": "Do the corrected current prose and exact displayed judgments agree with the recorded argument and preserve every declared invariant?",
+          "location_needle": "TA-REAUDIT-155",
+          "review_receipt": "sol6-reaudit/READER-EXTENSIONALITY-REVIEW.md",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-692",
+          "unit_id": "OLP-0165",
+          "segment_id": "OLP-0165-S01",
+          "kind": "formula-substitution-free-for-hypothesis",
+          "action": "பதிலீட்டின்போது பதிலிடும் சொல்லிலுள்ள மாறிகள் புதிதாகக் கட்டுணாதிருக்க வேண்டும்.",
+          "chosen_treatment": "பதிலீட்டின்போது பதிலிடும் சொல்லிலுள்ள மாறிகள் புதிதாகக் கட்டுணாதிருக்க வேண்டும்.",
+          "source_issue_or_choice": "The frozen proposition omits the free-for hypothesis on which formula substitution is defined. The previous Tamil first described the term as free in the formula, then correctly prohibited capture. The revised text declares the variable x and directly states that replacement must cause no variable capture.",
+          "rationale": "The frozen proposition omits the free-for hypothesis on which formula substitution is defined. The previous Tamil first described the term as free in the formula, then correctly prohibited capture. The revised text declares the variable x and directly states that replacement must cause no variable capture.",
+          "alternatives_considered": "The preceding definition permits formula substitution only when the replacement is free for the variable.",
+          "reader_summary_ta": "பதிலீட்டின்போது பதிலிடும் சொல்லிலுள்ள மாறிகள் புதிதாகக் கட்டுணாதிருக்க வேண்டும்.",
+          "reader_label_ta": "பதிலீட்டில் மாறிப்பிடிப்பு",
+          "reader_question_ta": "பதிலிடும் சொல்லின் மாறிகள் புதிதாகக் கட்டுண்ணும் நேர்வுக்கு இக்கூற்று பொருந்துமா?",
+          "precise_review_question": "பதிலிடும் சொல்லின் மாறிகள் புதிதாகக் கட்டுண்ணும் நேர்வுக்கு இக்கூற்று பொருந்துமா?",
+          "location_needle": "பதிலீட்டின்போது பதிலிடும் சொல்லிலுள்ள மாறிகள் எதுவும்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/EXTENSIONALITY-CAPTURE-CORRECTION-722.json",
+          "source_sha256": "50a329405f437b78605cafd811dbf3837efa0fde17069d1dee208bff49a20fda",
+          "before_translation_sha256": "29f84f316f1d1d4cd8269b7554a774116b0e153b3a468a10648cfe1a746ab02c",
+          "after_translation_sha256": "18deb0987c2189cd75a279a3fefbe1b200adee17942f8b5957c182570c9fc77e",
+          "expected_extra_math": [
+            "$x$"
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-932",
+          "unit_id": "OLP-0165",
+          "segment_id": "OLP-0165-S01",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "\\begin{prop}\\ollabel{prop:ext-formulas} $\\Struct M$ ஒரு",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "50a329405f437b78605cafd811dbf3837efa0fde17069d1dee208bff49a20fda",
+          "before_translation_sha256": "18deb0987c2189cd75a279a3fefbe1b200adee17942f8b5957c182570c9fc77e",
+          "after_translation_sha256": "aab395b7af99de79a5c1c2ea6d8f0bf97c3bfd4255efb0b9dd62febbba774eb0",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\qquad"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],

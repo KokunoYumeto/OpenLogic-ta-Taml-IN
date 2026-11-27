@@ -4,25 +4,32 @@
     {
       "unit_id": "OLP-0656",
       "source_sha256": "930858ac1885a22be7f561047de54c702127d914720572042917ed3c8cef3214",
-      "translation_sha256": "6849cb395e55fd9046b3735533d641624c613814cdca026184d11fd3b88fd60b",
+      "translation_sha256": "aa68a591e0c216885f71dd4b1ec384992eebda9599d56b7994ad0d44bc743ac5",
       "source_bytes": 22898,
-      "translation_bytes": 40691,
+      "translation_bytes": 43318,
       "source_coverage_complete": true,
       "segments": 15,
       "math_multiset_parity": false,
       "missing_math": [
         "$\\pi_2$",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$\\Gamma,\\Pi\\fCenter\\Delta',!D,\\Lambda,!A$\\AxiomC{}\\RightLabel{$\\pi_3'$}\\Deduce$!A,\\Gamma,\\Pi\\fCenter\\Delta',!D,\\Lambda$\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma,\\Pi\\fCenter\\Delta',!D,\\Lambda$\\RightLabel{$R$}\\UnaryInf$\\Gamma,\\fCenter\\Delta',!D,!D$\\DisplayProof\\]",
+        "\\[\\AxiomC{}\\RightLabel{$\\pi_1$}\\Deduce$\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta,!A$\\AxiomC{}\\RightLabel{$\\pi_3$}\\Deduce$!A,!B(c),\\Gamma'\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\lexists}$}\\UnaryInf$!A,\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta$\\RightSubproofLabel{$\\pi_2$}\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma'\\fCenter\\Delta$\\DisplayProof\\]",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1''$}\\Deduce$\\Gamma\\fCenter\\Delta,!B\\land!C,!C,!A$\\AxiomC{}\\RightLabel{$\\pi_4'$}\\Deduce$!A,\\Gamma\\fCenter\\Delta',!B\\land!C,!C$\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma\\fCenter\\Delta',!B\\land!C,!C$\\DisplayProof\\]",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_5$}\\Deduce$\\Gamma\\fCenter\\Delta',!B\\land!C,!B$\\AxiomC{}\\RightLabel{$\\pi_6$}\\Deduce$\\Gamma\\fCenter\\Delta',!B\\land!C,!C$\\RightLabel{\\RightR{\\land}}\\BinaryInf$\\Gamma\\fCenter\\Delta,!B\\land!C,!B\\land!C$\\DisplayProof\\]",
+        "\\[\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$!B,\\Gamma\\fCenter\\Delta,!C$\\AxiomC{}\\RightLabel{$\\pi_2''$}\\Deduce$!C,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}\\BinaryInf$!B,\\Gamma\\fCenter\\Delta$\\DisplayProof\\]",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_2'$}\\Deduce$\\Gamma\\fCenter\\Delta,!B$\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$!B,\\Gamma\\fCenter\\Delta,!C$\\AxiomC{}\\RightLabel{$\\pi_2''$}\\Deduce$!C,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}\\BinaryInf$!B,\\Gamma\\fCenter\\Delta$\\RightSubproofLabel{$\\pi_1''$}\\RightLabel{\\CutCS}\\BinaryInf$!B,\\Gamma\\fCenter\\Delta$\\DisplayProof\\]"
       ],
       "extra_math": [
         "$\\pi_1$",
+        "$!B$",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$\\Gamma,\\Pi\\fCenter\\Delta',!D,\\Lambda,!A$\\AxiomC{}\\RightLabel{$\\pi_3'$}\\Deduce$!A,\\Gamma,\\Pi\\fCenter\\Delta',!D,\\Lambda$\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma,\\Pi\\fCenter\\Delta',!D,\\Lambda$\\RightLabel{$R$}\\UnaryInf$\\Gamma\\fCenter\\Delta',!D,!D$\\DisplayProof\\]",
+        "\\[\\AxiomC{}\\RightLabel{$\\pi_1$}\\Deduce$\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta,!A$\\AxiomC{}\\RightLabel{$\\pi_3$}\\Deduce$!A,!B(c),\\Gamma'\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\lexists}$}\\UnaryInf$!A,\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta$\\RightSubproofLabel{$\\pi_2$}\\RightLabel{\\CutCS}\\BinaryInf$\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta$\\DisplayProof\\]",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_1''$}\\Deduce$\\Gamma\\fCenter\\Delta',!B\\land!C,!C,!A$\\AxiomC{}\\RightLabel{$\\pi_4'$}\\Deduce$!A,\\Gamma\\fCenter\\Delta',!B\\land!C,!C$\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma\\fCenter\\Delta',!B\\land!C,!C$\\DisplayProof\\]",
         "\\[\\AxiomC{}\\RightLabel{$\\pi_5$}\\Deduce$\\Gamma\\fCenter\\Delta',!B\\land!C,!B$\\AxiomC{}\\RightLabel{$\\pi_6$}\\Deduce$\\Gamma\\fCenter\\Delta',!B\\land!C,!C$\\RightLabel{\\RightR{\\land}}\\BinaryInf$\\Gamma\\fCenter\\Delta',!B\\land!C,!B\\land!C$\\DisplayProof\\]",
-        "\\[\\AxiomC{}\\RightLabel{$\\pi_2'$}\\Deduce$\\Gamma\\fCenter\\Delta,!B$\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$!B,\\Gamma\\fCenter\\Delta,!C$\\AxiomC{}\\RightLabel{$\\pi_2''$}\\Deduce$!C,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}\\BinaryInf$!B,\\Gamma\\fCenter\\Delta$\\RightSubproofLabel{$\\pi_1''$}\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma\\fCenter\\Delta$\\DisplayProof\\]"
+        "$\\pi_2'''$",
+        "$\\pi_2'''$",
+        "\\[\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$!B,\\Gamma\\fCenter\\Delta,!C$\\AxiomC{}\\RightLabel{$\\pi_2'''$}\\Deduce$!C,!B,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}\\BinaryInf$!B,\\Gamma\\fCenter\\Delta$\\DisplayProof\\]",
+        "\\[\\AxiomC{}\\RightLabel{$\\pi_2'$}\\Deduce$\\Gamma\\fCenter\\Delta,!B$\\AxiomC{}\\RightLabel{$\\pi_1'$}\\Deduce$!B,\\Gamma\\fCenter\\Delta,!C$\\AxiomC{}\\RightLabel{$\\pi_2'''$}\\Deduce$!C,!B,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}\\BinaryInf$!B,\\Gamma\\fCenter\\Delta$\\RightSubproofLabel{$\\pi_1''$}\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma\\fCenter\\Delta$\\DisplayProof\\]"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -123,19 +130,191 @@
           "alternatives_considered": "Preserve the erroneous frozen expression.",
           "rationale": "Cut eliminates the shared B and the following text identifies Gamma => Delta as the result.",
           "precise_review_question": "Does the outer cut conclude Gamma => Delta?",
-          "location_needle": "\\RightSubproofLabel{$\\pi_1''$}"
+          "location_needle": "\\RightSubproofLabel{$\\pi_1''$}",
+          "normalized_math_replacements": [
+            {
+              "from": "\\RightSubproofLabel{$\\pi_1''$}\\RightLabel{\\CutCS}\\BinaryInf$!B,\\Gamma\\fCenter\\Delta$",
+              "to": "\\RightSubproofLabel{$\\pi_1''$}\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma\\fCenter\\Delta$",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-047",
+          "unit_id": "OLP-0656",
+          "kind": "source-proof-shared-context-loss",
+          "action": "Retain the existential formula in the cut conclusion.",
+          "source_issue_or_choice": "The original nonprincipal existential cut conclusion omits a formula shared by both premises.",
+          "chosen_treatment": "Retain the existential formula in the cut conclusion.",
+          "alternatives_considered": "Retain the erroneous, abbreviated or ambiguous frozen-source presentation.",
+          "rationale": "CutCS removes its cut formula A and preserves the common existential antecedent.",
+          "precise_review_question": "Does this preserve the source argument while making the actual rule instance and induction obligation explicit?",
+          "location_needle": "TA-REAUDIT-047",
+          "segment_id": "OLP-0656-S07",
+          "expected_missing_math": [
+            "\\[\\AxiomC{}\\RightLabel{$\\pi_1$}\\Deduce$\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta,!A$\\AxiomC{}\\RightLabel{$\\pi_3$}\\Deduce$!A,!B(c),\\Gamma'\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\lexists}$}\\UnaryInf$!A,\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta$\\RightSubproofLabel{$\\pi_2$}\\RightLabel{\\CutCS}\\BinaryInf$\\Gamma'\\fCenter\\Delta$\\DisplayProof\\]"
+          ],
+          "expected_extra_math": [
+            "\\[\\AxiomC{}\\RightLabel{$\\pi_1$}\\Deduce$\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta,!A$\\AxiomC{}\\RightLabel{$\\pi_3$}\\Deduce$!A,!B(c),\\Gamma'\\fCenter\\Delta$\\RightLabel{$\\LeftR{\\lexists}$}\\UnaryInf$!A,\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta$\\RightSubproofLabel{$\\pi_2$}\\RightLabel{\\CutCS}\\BinaryInf$\\lexists[x][!B(x)],\\Gamma'\\fCenter\\Delta$\\DisplayProof\\]"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\lexists"
+          ],
+          "review_receipt": "sol6-reaudit/TOPMOST-CUT-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-048",
+          "unit_id": "OLP-0656",
+          "kind": "source-proof-case-coverage",
+          "action": "Use C–E in the positive-height case coverage.",
+          "source_issue_or_choice": "The introduction names C–D despite the principal-formula reductions in E.",
+          "chosen_treatment": "Use C–E in the positive-height case coverage.",
+          "alternatives_considered": "Retain the erroneous, abbreviated or ambiguous frozen-source presentation.",
+          "rationale": "Case E is required when both final inferences introduce the cut formula.",
+          "precise_review_question": "Does this preserve the source argument while making the actual rule instance and induction obligation explicit?",
+          "location_needle": "TA-REAUDIT-048",
+          "segment_id": "OLP-0656-S02",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/TOPMOST-CUT-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-049",
+          "unit_id": "OLP-0656",
+          "kind": "source-proof-implicit-weakening",
+          "action": "Explicitly weaken pi_2 double-prime with B on the left and use the resulting pi_2 triple-prime in both displays.",
+          "source_issue_or_choice": "The implication reductions display a right premise without B although CutCS requires the same context.",
+          "chosen_treatment": "Explicitly weaken pi_2 double-prime with B on the left and use the resulting pi_2 triple-prime in both displays.",
+          "alternatives_considered": "Retain the erroneous, abbreviated or ambiguous frozen-source presentation.",
+          "rationale": "Height-preserving weakening makes both cut premises share B,Gamma and leaves the cut-rank decrease intact.",
+          "precise_review_question": "Does this preserve the source argument while making the actual rule instance and induction obligation explicit?",
+          "location_needle": "TA-REAUDIT-049",
+          "segment_id": "OLP-0656-S11",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$!B$",
+            "$\\pi_2'''$",
+            "$\\pi_2'''$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\pi",
+            "\\pi"
+          ],
+          "review_receipt": "sol6-reaudit/TOPMOST-CUT-REVIEW.md",
+          "normalized_math_replacements": [
+            {
+              "from": "\\RightLabel{$\\pi_2''$}\\Deduce$!C,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}",
+              "to": "\\RightLabel{$\\pi_2'''$}\\Deduce$!C,!B,\\Gamma\\fCenter\\Delta$\\RightLabel{\\CutCS}",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-050",
+          "unit_id": "OLP-0656",
+          "kind": "source-exercise-wrong-case",
+          "action": "Assign the nonprincipal Left-forall exercise to one-premise Case C.",
+          "source_issue_or_choice": "The Left-forall exercise is assigned to two-premise Case D.",
+          "chosen_treatment": "Assign the nonprincipal Left-forall exercise to one-premise Case C.",
+          "alternatives_considered": "Retain the erroneous, abbreviated or ambiguous frozen-source presentation.",
+          "rationale": "The actual G3c Left-forall rule has one premise.",
+          "precise_review_question": "Does this preserve the source argument while making the actual rule instance and induction obligation explicit?",
+          "location_needle": "TA-REAUDIT-050",
+          "segment_id": "OLP-0656-S13",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/TOPMOST-CUT-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-051",
+          "unit_id": "OLP-0656",
+          "kind": "source-proof-induction-measure-clarification",
+          "action": "State rank-first induction and compare the height of the lower cut that uses pi_1 double-prime as its right premise.",
+          "source_issue_or_choice": "The initial double-induction order is implicit, and closing prose attributes cut height to a cut-free result proof.",
+          "chosen_treatment": "State rank-first induction and compare the height of the lower cut that uses pi_1 double-prime as its right premise.",
+          "alternatives_considered": "Retain the erroneous, abbreviated or ambiguous frozen-source presentation.",
+          "rationale": "The actual induction allows any height at a lower rank; cut height was defined for a proof ending in a cut.",
+          "precise_review_question": "Does this preserve the source argument while making the actual rule instance and induction obligation explicit?",
+          "location_needle": "TA-REAUDIT-051",
+          "segment_id": "OLP-0656-S02",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/TOPMOST-CUT-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-052",
+          "unit_id": "OLP-0656",
+          "kind": "source-proof-falsity-case-scope",
+          "action": "Clarify that scope and direct readers to the subsequent alternative A/B account for falsity.",
+          "source_issue_or_choice": "The first A/B exposition considers identity axioms and does not account for the separate falsity axiom.",
+          "chosen_treatment": "Clarify that scope and direct readers to the subsequent alternative A/B account for falsity.",
+          "alternatives_considered": "Retain the erroneous, abbreviated or ambiguous frozen-source presentation.",
+          "rationale": "The actual rule table has both identity and falsity axioms; the source already supplies a second account treating falsity.",
+          "precise_review_question": "Does this preserve the source argument while making the actual rule instance and induction obligation explicit?",
+          "location_needle": "TA-REAUDIT-052",
+          "segment_id": "OLP-0656-S03",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/TOPMOST-CUT-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-750",
+          "unit_id": "OLP-0656",
+          "segment_id": "OLP-0656-S04",
+          "kind": "source-mathematical-proof",
+          "action": "இறுதித் தொடரணியில் வெட்டுக்குரிய பொய்மை நிகழ்வையும் அதற்கு ஒத்த சூழல் நிகழ்வுகளையும் மட்டும் நீக்குகிறோம். இவ்வாறு அனுமானங்களின் செயல்படு வாய்பாடுகளும் அடிக்கோள்களும் காக்கப்படுகின்றன.",
+          "chosen_treatment": "இறுதித் தொடரணியில் வெட்டுக்குரிய பொய்மை நிகழ்வையும் அதற்கு ஒத்த சூழல் நிகழ்வுகளையும் மட்டும் நீக்குகிறோம். இவ்வாறு அனுமானங்களின் செயல்படு வாய்பாடுகளும் அடிக்கோள்களும் காக்கப்படுகின்றன.",
+          "source_issue_or_choice": "In the falsity-axiom branch, delete only the distinguished succedent falsity occurrence and its context ancestors. Other succedent falsity occurrences can be active in rules, for example as one of the disjuncts in right-disjunction. G3c has no right-falsity rule, so the marked context occurrence propagates through each premise. At an atomic identity leaf the marked falsity cannot be the identity atom unless falsity is on the left, in which case the leaf is still a falsity axiom.",
+          "rationale": "In the falsity-axiom branch, delete only the distinguished succedent falsity occurrence and its context ancestors. Other succedent falsity occurrences can be active in rules, for example as one of the disjuncts in right-disjunction. G3c has no right-falsity rule, so the marked context occurrence propagates through each premise. At an atomic identity leaf the marked falsity cannot be the identity atom unless falsity is on the left, in which case the leaf is still a falsity axiom.",
+          "reader_summary_ta": "இறுதித் தொடரணியில் வெட்டுக்குரிய பொய்மை நிகழ்வையும் அதற்கு ஒத்த சூழல் நிகழ்வுகளையும் மட்டும் நீக்குகிறோம். இவ்வாறு அனுமானங்களின் செயல்படு வாய்பாடுகளும் அடிக்கோள்களும் காக்கப்படுகின்றன.",
+          "reader_label_ta": "வலப்புறப் பொய்மை நிகழ்வின் நீக்கம்",
+          "reader_question_ta": "பொய்மையின் எந்த நிகழ்வுகளை நீக்கினால் அனுமானங்களும் அடிக்கோள்களும் காக்கப்படுகின்றன?",
+          "precise_review_question": "In the falsity-axiom branch, delete only the distinguished succedent falsity occurrence and its context ancestors. Other succedent falsity occurrences can be active in rules, for example as one of the disjuncts in right-disjunction. G3c has no right-falsity rule, so the marked context occurrence propagates through each premise. At an atomic identity leaf the marked falsity cannot be the identity atom unless falsity is on the left, in which case the leaf is still a falsity axiom.",
+          "location_needle": "$\\lfalse$ நிகழ்வைக் குறியிடுக. மேல்நோக்கிச் செல்லும்போது,",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TOPMOST-FALSITY-OCCURRENCE-CORRECTION-722.json",
+          "source_sha256": "930858ac1885a22be7f561047de54c702127d914720572042917ed3c8cef3214",
+          "before_translation_sha256": "da30f51b1c7e9ed9ba0fbede526ac12f76f773134f8fdf52ee3b8585e6060535",
+          "after_translation_sha256": "aa68a591e0c216885f71dd4b1ec384992eebda9599d56b7994ad0d44bc743ac5",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\pi",
+        "\\pi",
+        "\\lexists"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -143,7 +322,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

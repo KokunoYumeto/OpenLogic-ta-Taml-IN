@@ -1,68 +1,192 @@
 {
-  "schema": "openlogic-tamil-reader-copy-links/1",
-  "checked_utc": "2026-09-28T14:07:06.738958+00:00",
-  "result": "pass-with-math-order-limitation",
+  "schema": "openlogic-tamil-reader-copy-links/2",
+  "checked_utc": "2026-11-13T05:32:14.286125+00:00",
+  "result": "pass-with-observed-math-order-limitation",
+  "tamil_phrase_exact_copy_pass": true,
   "pdf_sha256": {
-    "tamil-complete.pdf": "b92e14376c897a2d2fda39c06317ea08b509395cc50cf05c6907dc6f7c3933ec",
-    "tamil-source-companion.pdf": "dcb173a7cfc84ba3cbd4ef94026dfb9b0fb2c6123c1c7a4e3b4fb1e550bdf4dd"
+    "tamil-complete.pdf": "da73d025d877fcdbda8dea458cd2e5036e5edc5b7e1ffed68606691c2d7113bf",
+    "tamil-source-companion.pdf": "7801a253f836bf70c48549a606a86c9ef3de639e6b9778a82c8c1ed12972b6d0"
   },
   "poppler_executable_sha256": "6f1f7d8db783bd2fac74043dca400a53f42d0a03c4e7f81b2c51ed436c13faeb",
+  "verified_snapshot_sha256": [
+    "7ad0a7929ba9a92d6a565e3bcb2984327017f9296900d3fbbb55cde7286a2b50",
+    "c9d1e61871eb83d6783e9f8164855e4bb7f1f9ac3999b23b4ec0b4084eb9352c"
+  ],
+  "input_snapshot_sha256": [
+    "eeeb74875a8bdf006f739d4061233e1063d60b09dc6546035c195ec8582efd1d",
+    "c91b1f0e5d02433efc4a1f32bd1db33311e1af0d8fccbbb37d9e0ca2e72d8027"
+  ],
   "tamil_phrase_checks": [
     {
       "pdf": "tamil-complete.pdf",
       "page": 1,
       "phrase": "திறந்த தருக்கவியல்",
-      "found": true
+      "located_after_whitespace_insensitive_search": true,
+      "exact_copy_match": true,
+      "all_matching_pages": [
+        1
+      ],
+      "extracted_excerpt": null
     },
     {
       "pdf": "tamil-complete.pdf",
-      "page": 553,
-      "phrase": "கணிக்கத்தக்க அடிகோள் கணம்",
-      "found": true
+      "page": 571,
+      "phrase": "கணிக்கத்தக்க அடிக்கோள் கணம்",
+      "located_after_whitespace_insensitive_search": true,
+      "exact_copy_match": true,
+      "all_matching_pages": [
+        571
+      ],
+      "extracted_excerpt": null
     },
     {
       "pdf": "tamil-complete.pdf",
-      "page": 665,
+      "page": 12,
       "phrase": "லூகாசியேவிச்",
-      "found": true
+      "located_after_whitespace_insensitive_search": true,
+      "exact_copy_match": true,
+      "all_matching_pages": [
+        12,
+        688,
+        689,
+        690,
+        691,
+        692,
+        695,
+        699,
+        700,
+        701,
+        702,
+        706,
+        707,
+        708
+      ],
+      "extracted_excerpt": null
     },
     {
       "pdf": "tamil-complete.pdf",
-      "page": 667,
+      "page": 12,
       "phrase": "Łukasiewicz",
-      "found": true
+      "located_after_whitespace_insensitive_search": true,
+      "exact_copy_match": true,
+      "all_matching_pages": [
+        12,
+        688,
+        689,
+        690,
+        691,
+        692,
+        695,
+        699,
+        700,
+        701,
+        702,
+        706,
+        707,
+        708
+      ],
+      "extracted_excerpt": null
     },
     {
       "pdf": "tamil-source-companion.pdf",
       "page": 1,
       "phrase": "மூல மாற்று வடிவங்களும்",
-      "found": true
+      "located_after_whitespace_insensitive_search": true,
+      "exact_copy_match": true,
+      "all_matching_pages": [
+        1
+      ],
+      "extracted_excerpt": null
     },
     {
       "pdf": "tamil-source-companion.pdf",
       "page": 7,
       "phrase": "மாறிலிக் குறிகளின் வலிமையான பொதுமைப்படுத்தல்",
-      "found": true
+      "located_after_whitespace_insensitive_search": true,
+      "exact_copy_match": true,
+      "all_matching_pages": [
+        7
+      ],
+      "extracted_excerpt": null
     },
     {
       "pdf": "tamil-source-companion.pdf",
-      "page": 49,
+      "page": 51,
       "phrase": "தொகுத்தறிதலின் அடுத்த படி",
-      "found": true
+      "located_after_whitespace_insensitive_search": true,
+      "exact_copy_match": true,
+      "all_matching_pages": [
+        51,
+        52
+      ],
+      "extracted_excerpt": null
     }
   ],
   "reciprocal_pdf_links": true,
-  "sample_companion_cross_pdf_links": 18,
-  "math_symbol_presence_page_10": [
-    "∉",
-    "∈",
-    "⊢"
-  ],
-  "math_copy_order_issue": "On companion page 10, Poppler extracts the composite not-in symbol after the neighbouring phi and Gamma; copying the whole line may reorder the formula even though the glyph is visually present.",
+  "sample_companion_cross_pdf_links": 25,
+  "math_symbol_sample": {
+    "page": 10,
+    "required_symbols": [
+      "∉",
+      "∈",
+      "⊢"
+    ],
+    "found": {
+      "∉": true,
+      "∈": true,
+      "⊢": true
+    },
+    "required_symbols_pass": true,
+    "all_symbol_pages": {
+      "∉": [
+        10,
+        11
+      ],
+      "∈": [
+        6,
+        9,
+        10,
+        11,
+        21,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        43,
+        44,
+        45,
+        49,
+        50,
+        53,
+        54
+      ],
+      "⊢": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        24,
+        25,
+        43,
+        44,
+        45
+      ]
+    }
+  },
+  "math_copy_order_issue_observed": true,
+  "math_copy_order_issue": "The selected actual page has the phi/Gamma followed by a separate not-in pattern; complete formula copy-order verification remains pending.",
   "all_page_visual_review_complete": false,
   "release_ready": false,
   "limitations": [
     "Selected phrase and link checks, not a complete text-extraction audit.",
-    "The explicit math-copy order defect requires disclosure or a reproducible correction before claiming accessible formula copying."
+    "Whitespace-insensitive search locates samples only; inserted spaces inside Tamil words fail the exact-copy gate.",
+    "Symbol presence and this narrow pattern check do not establish accessible formula copying; actual formula-order review remains required."
   ]
 }

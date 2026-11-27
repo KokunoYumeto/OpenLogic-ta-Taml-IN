@@ -4,14 +4,16 @@
     {
       "unit_id": "OLP-0666",
       "source_sha256": "a3109a0cde4f15f7f90482f4143b4ea73c890d36f085927499cc57396beaef02",
-      "translation_sha256": "758bc0371a1bb852fc4da5159af722f8f55bdf1d55de62d3ffec6606344675bf",
+      "translation_sha256": "b30ca0d4490b180baefb4df0f8d70f9244092f9851c2fbbddd0c30fcd4a2988c",
       "source_bytes": 2650,
-      "translation_bytes": 3114,
+      "translation_bytes": 3285,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$t$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -40,13 +42,38 @@
           "rationale": "The major premise and the minor derivation's end formula must be free of the eigenconstant, as must all undischarged open assumptions except the temporary A(a) occurrences the elimination discharges. This matches the displayed rule and the source-aligned natural-deduction quantifier section.",
           "precise_review_question": "Does the clarified caption state the N1 existential-elimination eigenvariable condition without excluding its necessary discharged assumption?",
           "location_needle": "விடுவிக்கப்படும் தற்காலிக"
+        },
+        {
+          "audit_id": "TA-REAUDIT-072",
+          "unit_id": "OLP-0666",
+          "kind": "source-closed-term-scope-and-caption-clarification",
+          "action": "Make the chapter closed-term convention explicit; align caption vocabulary where applicable.",
+          "source_issue_or_choice": "The substitution lemma and table captions do not restate the closed-term convention from the quantifier rule explanation.",
+          "chosen_treatment": "State that the substituting term contains no variables; retain all displayed rule formulas and existing eigenvariable corrections.",
+          "alternatives_considered": "Leave the convention implicit or assert an unsupported extension to variable-containing terms.",
+          "rationale": "Frozen rules-proofs.tex defines the existential witness as a closed term, and N1/N2 correspond under that convention.",
+          "precise_review_question": "Do the lemma and table side conditions explicitly preserve the chapter quantifier-rule convention?",
+          "location_needle": "TA-REAUDIT-072",
+          "segment_id": "OLP-0666-S01",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$t$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/NATURAL-QUANTIFIER-REVIEW.md",
+          "reader_summary_ta": "இந்த அத்தியாயத்தின் அளவையடை விதிகளில் பயன்படுத்தப்படும் சொல் மாறிகள் இல்லாத மூடிய சொல் என்பது வெளிப்படையாகக் கூறப்படுகிறது."
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -59,7 +86,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

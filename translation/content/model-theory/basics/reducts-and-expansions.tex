@@ -7,6 +7,7 @@
 \begin{document}
 
 % SEGMENT OLP-0184-S01
+% TA-REAUDIT-149: fixed-domain expansion, fresh predicate and visible prose.
 
 \olfileid{mod}{bas}{red}
 \section{குறைப்புகளும் விரிவாக்கங்களும்}
@@ -19,16 +20,15 @@
 கூடுதல் குறியீடுகளுக்குப் பொருள்கோள்களைச் சேர்த்தும், பொதுவான
 குறியீடுகளின் பொருள்கோள்களை மாற்றாமலும், ஓர் $\Lang{L}$-!!{structure}
 ~$\Struct{M}$ ஐ எப்போதும் ஓர் $\Lang{L'}$-!!{structure} ஆக
-விரிவாக்கலாம். மறுபுறம், $\Lang{L'}$-structure~$\Struct{M'}$
+விரிவாக்கலாம்; பொருட்களம் அதேதாக இருக்கும். மறுபுறம், $\Lang{L'}$-கட்டமைப்பு~$\Struct{M'}$
 ஒன்றிலிருந்து,~$\Lang{L}$ இல் இடம்பெறாத குறியீடுகளின் பொருள்கோள்களை
-``மறப்பதன்'' மூலம் ஓர் $\Lang{L}$-structure ஐப் பெறலாம்.
+``மறப்பதன்'' மூலம் ஓர் $\Lang{L}$-கட்டமைப்பைப் பெறலாம்.
 
 \begin{defn}
 \ollabel{defn:reduct}
 $\Lang L \subseteq \Lang L'$ என்றும், $\Struct M$ ஓர்
 $\Lang L$-!!{structure} என்றும், $\Struct M'$ ஓர்
-$\Lang L'$-!!{structure} என்றும் கொள்க. பின்வருபவை பொருந்தினால், எனில்
-மட்டுமே, $\Struct M$ என்பது $\Struct M'$ இன் $\Lang L$ க்கான
+$\Lang L'$-!!{structure} என்றும் கொள்க. பின்வருபவை பொருந்துவது அப்போதும் அப்போது மட்டுமே, $\Struct M$ என்பது $\Struct M'$ இன் $\Lang L$ க்கான
 \emph{குறைப்பு}; $\Struct M'$ என்பது $\Struct M$ இன் $\Lang L'$
 க்கான \emph{விரிவாக்கம்}:
 \begin{enumerate}
@@ -61,9 +61,9 @@ $\Lang{L'}$-!!{structure}~$\Struct{M'}$ இன் குறைப்பு எ�
 \end{prob}
 
 \begin{defn}
-ஓர் $\Lang{L}$-structure $\Struct{M}$ நம்மிடம் உள்ளது என்றும்,
+ஓர் $\Lang{L}$-கட்டமைப்பு $\Struct{M}$ நம்மிடம் உள்ளது என்றும்,
 $\Lang{L'} = \Lang{L} \cup \{P\}$ ஆனது ஒரே ஒரு $n$-இட
-!!{predicate}~$P$ ஐச் சேர்ப்பதால் பெறப்படும் $\Lang{L}$ இன்
+!!{predicate}~$P$ ஐப் புதிதாகச் சேர்ப்பதால் பெறப்படும் $\Lang{L}$ இன்
 விரிவாக்கம் என்றும், $R \subseteq \Domain{M}^n$ ஓர் $n$-இடத்
 தொடர்பு என்றும் கொள்க. அப்போது, $\Assign{P}{M'} = R$ ஆகுமாறு
 ~$\Struct{M}$ இன் விரிவாக்கம்~$\Struct{M'}$ ஐக் குறிக்க

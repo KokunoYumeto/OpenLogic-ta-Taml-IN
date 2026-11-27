@@ -164,7 +164,11 @@
 OpenAI Codex — GPT-5.6 Sol, Ultra சிந்தனை நிலையில் செய்யப்பட்டன.
 மீதமுள்ள 152 அலகுகளின் தமிழாக்கமும் பின்னைய பதிப்புத் திருத்தங்களும்
 OpenAI Codex — GPT-6 Sol, Ultra சிந்தனை நிலையில் செய்யப்பட்டன.
-சுயாதீனமான தாய்மொழி மதிப்புரை செய்யப்பட்டதாகக் கூறப்படவில்லை.
+இப்பதிப்பின் செயற்கை நுண்ணறிவு தயாரித்த திருத்தங்கள்:
+OpenAI Codex — GPT-6.1 Sol, Ultra சிந்தனை நிலை.
+இப்பதிப்பு தனித்த தாய்மொழி நிபுணரால் மதிப்பிடப்படவில்லை.
+இது திருத்தப்பட்ட தமிழ்ப் பதிப்பு. உறைந்த மூலமும் தமிழாக்கமும்
+திருத்தத்தக்க மூலத் தொகுப்பில் தனித்தனியாக உள்ளன.
 உறைந்த மூலத்திலுள்ள 722 அலகுகளுக்கும் தமிழாக்க மூலக் கோப்புகள் உள்ளன.
 முதன்மை நூலின் 695 அலகுகளும் மூலத் துணைநூலின் 27 அலகுகளும்
 சேர்ந்து உறைந்த மூலத்தின் 722 அலகுகளையும் கணக்கிடுகின்றன.
@@ -192,18 +196,13 @@ OpenAI Codex — GPT-6 Sol, Ultra சிந்தனை நிலையில்
 % This distinct chapter is absent from the frozen proof-theory driver.
 \subfile{../translation/content/proof-theory/proof-search/proof-search.tex}
 
-% Optional local study/source-correction notes stay visibly separate.
-\chapter*{தமிழ்ப் பதிப்பின் தனிக் குறிப்புகள்}
-\addcontentsline{toc}{chapter}{தமிழ்ப் பதிப்பின் தனிக் குறிப்புகள்}
+\chapter*{எண் கணங்களும் தொடர்புகளும்: மரபுகளும் குறியீடுகளும்}
+\addcontentsline{toc}{chapter}{எண் கணங்களும் தொடர்புகளும்: மரபுகளும் குறியீடுகளும்}
 \input{../translation/sets-notes.tex}
 \input{../translation/relations-notes.tex}
-\input{../translation/functions-notes.tex}
-\input{../translation/size-notes.tex}
-\input{../translation/arithmetization-notes.tex}
-\input{../translation/infinite-notes.tex}
 
 % Entries cited only from generated bibliography notes must be seeded before BibTeX.
 \nocite{Frege1953,Peter1967}
 \bibliographystyle{../upstream/bib/natbib-oup}
-\bibliography{../upstream/bib/open-logic}
+\bibliography{../upstream/bib/open-logic,../translation/tamil-bibliography}
 \end{document}

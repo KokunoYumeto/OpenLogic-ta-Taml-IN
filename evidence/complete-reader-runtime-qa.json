@@ -1,31 +1,35 @@
 {
-  "schema": "openlogic-tamil-complete-reader-runtime/1",
-  "checked_utc": "2026-09-28T14:02:51.199332+00:00",
+  "schema": "openlogic-tamil-complete-reader-runtime/2",
+  "checked_utc": "2026-11-13T05:31:57.830468+00:00",
   "result": "pass",
   "reader_input_units": 695,
   "english_content_inputs": [],
   "pdf": {
     "path": "build/tamil-complete.pdf",
-    "bytes": 7025554,
-    "sha256": "b92e14376c897a2d2fda39c06317ea08b509395cc50cf05c6907dc6f7c3933ec",
-    "pages": 1171
+    "bytes": 7472658,
+    "sha256": "da73d025d877fcdbda8dea458cd2e5036e5edc5b7e1ffed68606691c2d7113bf",
+    "pages": 1217
   },
-  "master_sha256": "f7f43ba3d17a804f334d42bec56050a2f5d90700bacbd81dc0cbebc926d92b56",
-  "assembly_qa_sha256": "008f8d88ca7ffa065fcd0d4bdf8e3d091bc20d43b2cf3a354213dbe29e931b3c",
-  "rendering_style_sha256": "2c9a7622527e7b43ba0e457cb7f404d3e40c2ca87952409a42294ab371a67f16",
-  "log_sha256": "1541d65b4f48a18928bd683cad8042fb02ceac876c26bac5bcb6bf305591642f",
+  "master_sha256": "f3b9d0c928fe4160b7d28bfb114f4f149c14665028c68896858b9bbcb1d0bbce",
+  "assembly_qa_sha256": "b008cce84187d0290e7ba165fa6823020cbd3a1b515715c6ac798a493fbc2c72",
+  "rendering_style_sha256": "deacbbaf8bc01cf394789640d0e0d9bae2acc266ecd7a5cc98b65e5daa4981b7",
+  "log_sha256": "09faa60bb10dace925dbda7a02a0f7def1049c6fdf2f1c38ccfc3328d1380ef2",
   "recorder": {
     "bytes": 398981,
-    "sha256": "a69a48504d4a2cccc5817232fd61bccde119586bde36ca656ff87a811a70210a"
+    "sha256": "92c1170294b0f410799a549fe4117915d85d97e243af0bda001d70755fab2812"
   },
-  "build_receipt_sha256": "6b568046a10cc166a6be960e36d3efcd56dfb07f8f33e5c04ad2d5142d1057b4",
+  "build_receipt_sha256": "d35647a7fab649a93dfe642aebda2a4c6e08335931f835faaacd9f45340c176f",
+  "verified_snapshot_sha256": "7ad0a7929ba9a92d6a565e3bcb2984327017f9296900d3fbbb55cde7286a2b50",
+  "input_snapshot_sha256": "eeeb74875a8bdf006f739d4061233e1063d60b09dc6546035c195ec8582efd1d",
   "remaining_log_findings": {
     "missing_characters": 0,
-    "overfull_boxes": 631,
-    "boxes_wider_than_10pt": 0,
-    "largest_box_overflow_pt": 9.39609,
+    "overfull_boxes": 636,
+    "boxes_wider_than_10pt": 3,
+    "largest_box_overflow_pt": 32.56934,
     "undefined_reference_warnings": 0,
-    "undefined_text_tokens": []
+    "undefined_text_tokens": [],
+    "multiply_defined_labels": [],
+    "multiply_defined_citations": []
   },
   "release_ready": false,
   "all_page_visual_review_complete": false,

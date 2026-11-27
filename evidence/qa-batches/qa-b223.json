@@ -4,32 +4,48 @@
     {
       "unit_id": "OLP-0495",
       "source_sha256": "4a23702a2d57e916ab50e764e61b76bb4e91d6287655d2db737ac71023176794",
-      "translation_sha256": "23d365a2a8ae545152c08cc57b4507dfe6f0055b1d88656efdf9a65620243153",
+      "translation_sha256": "b0f03ff3c671ed9abffa722c3f7a8003ed2a6d8772a9598fee64d9e08145f0ee",
       "source_bytes": 7723,
-      "translation_bytes": 16695,
+      "translation_bytes": 17112,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
+        "$M$",
+        "$!A$",
+        "$!B$",
         "$C$",
+        "$k_M$",
+        "$N$",
+        "$!B\\lif!C$",
         "$\\tuple{1,M_2}$"
       ],
       "extra_math": [
-        "$!C$",
+        "$2$",
+        "$f$",
+        "$p$",
+        "$p$",
+        "$p$",
+        "$\\lnotp$",
+        "$p\\lor\\lnotp$",
         "$\\tuple{1,M_1}$"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
-      "environment_parity": true,
+      "identifier_parity": false,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
         "BHK",
         "align",
         "include",
+        "int",
         "logic",
         "open",
-        "section"
+        "rel",
+        "section",
+        "sem",
+        "snd"
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [
@@ -54,7 +70,10 @@
           "alternatives_considered": "Treating C as an object-language atom in this one parenthetical explanation.",
           "rationale": "The passage explains the BHK construction for a schematic formula C, so the OpenLogic formula sigil is required.",
           "precise_review_question": "Does the parenthetical type of g use !C consistently with the displayed formula?",
-          "location_needle": "SOURCE CORRECTION TA-IL-001"
+          "location_needle": "SOURCE CORRECTION TA-IL-001",
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-OPENING-REVIEW.json",
+          "reviewed_utc": "2026-11-12T15:37:10.467624+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-IL-002",
@@ -77,19 +96,137 @@
           "alternatives_considered": "Renaming the declared input to M_2, which would collapse the distinction between the two injections.",
           "rationale": "The tag 1 selects the A disjunct and therefore must carry the supplied construction of A.",
           "precise_review_question": "Does h_1 inject M_1 while h_2 injects M_2?",
-          "location_needle": "SOURCE CORRECTION TA-IL-002"
+          "location_needle": "SOURCE CORRECTION TA-IL-002",
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-OPENING-REVIEW.json",
+          "reviewed_utc": "2026-11-12T15:37:10.467624+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-248",
+          "unit_id": "OLP-0495",
+          "segment_id": "OLP-0495-S01",
+          "kind": "bhk-currying-and-excluded-middle-nonderivability",
+          "action": "Type h_g(M) directly, retain the conjecture as an illustration, and use the two-world countermodel and soundness for nonderivability.",
+          "source_issue_or_choice": "The currying example assigns a further output to h_g(M), and an example about the current state of a conjecture does not prove nonderivability.",
+          "chosen_treatment": "Type h_g(M) directly, retain the conjecture as an illustration, and use the two-world countermodel and soundness for nonderivability.",
+          "alternatives_considered": "Retain the inherited exposition. The installed treatment supplies the proof, qualification or exact notation recorded for this location.",
+          "rationale": "Type h_g(M) directly, retain the conjecture as an illustration, and use the two-world countermodel and soundness for nonderivability.",
+          "reader_summary_ta": "BHK பொருள்கோள்",
+          "reader_label_ta": "BHK பொருள்கோள்",
+          "reader_question_ta": "எதிர்மாதிரி எதை நிறுவுகிறது?",
+          "precise_review_question": "எதிர்மாதிரி எதை நிறுவுகிறது?",
+          "location_needle": "$k_{g,M}(N)=g(\\tuple{M,N})$ என வரையறுக்கிறோம்.",
+          "expected_missing_math": [
+            "$M$",
+            "$!A$",
+            "$!B$",
+            "$!C$",
+            "$N$",
+            "$k_M$",
+            "$!B\\lif!C$"
+          ],
+          "expected_extra_math": [
+            "$2$",
+            "$f$",
+            "$p$",
+            "$p$",
+            "$p$",
+            "$\\lnotp$",
+            "$p\\lor\\lnotp$"
+          ],
+          "expected_missing_commands": [
+            "\\lif"
+          ],
+          "expected_extra_commands": [
+            "\\lor",
+            "\\lnot",
+            "\\lnot",
+            "\\olref",
+            "\\olref"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\olref[int][sem][rel]{defn:true-at-w}",
+            "\\olref[int][sc][snd]{thm:soundness}"
+          ],
+          "review_receipt": "sol6-reaudit/INTUITIONISTIC-OPENING-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "4a23702a2d57e916ab50e764e61b76bb4e91d6287655d2db737ac71023176794",
+          "before_translation_sha256": "23d365a2a8ae545152c08cc57b4507dfe6f0055b1d88656efdf9a65620243153",
+          "after_translation_sha256": "5c057e8dd53290045f34bf69fd264751ce428ed575287dafab4016a15a14bc03"
+        },
+        {
+          "audit_id": "TA-REAUDIT-552",
+          "unit_id": "OLP-0495",
+          "segment_id": "OLP-0495-S01",
+          "kind": "reader-draft-instruction-removal",
+          "action": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "chosen_treatment": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "source_issue_or_choice": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "reader_summary_ta": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "reader_label_ta": "பாடப்பகுதியின் உள்ளடக்கம்",
+          "reader_question_ta": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "precise_review_question": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "location_needle": "\\olsection{பிரௌவர்--ஹெய்ட்டிங்--கொல்மொகோரோவ் பொருள்கோள்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "4a23702a2d57e916ab50e764e61b76bb4e91d6287655d2db737ac71023176794",
+          "before_translation_sha256": "5c057e8dd53290045f34bf69fd264751ce428ed575287dafab4016a15a14bc03",
+          "after_translation_sha256": "b0f03ff3c671ed9abffa722c3f7a8003ed2a6d8772a9598fee64d9e08145f0ee",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[int][sem][rel]{defn:true-at-w}",
+        "\\olref[int][sc][snd]{thm:soundness}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end",
+        "\\lif"
+      ],
+      "extra_commands": [
+        "\\lor",
+        "\\lnot",
+        "\\lnot",
+        "\\olref",
+        "\\olref"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -97,7 +234,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

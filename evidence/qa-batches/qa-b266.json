@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0588",
       "source_sha256": "a606bab065a11c689b655ff8053e3e77894decb42b88e70605a981c129148da0",
-      "translation_sha256": "2a85b2d8d4fe23428a2cf8c2f702e10c6bcf4737052f4c7e1d0e5d9f99e31f79",
+      "translation_sha256": "500cbe9608b5cea59e31ebff043af5f0388d16e0798e7fdca9972e2038624c66",
       "source_bytes": 5779,
-      "translation_bytes": 10664,
+      "translation_bytes": 10765,
       "source_coverage_complete": true,
       "segments": 4,
       "math_multiset_parity": true,
@@ -57,7 +57,11 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -70,7 +74,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0706",
       "source_sha256": "893ca1fbed732661a22f9c3f1bb68c3d39e38174af37fb1a316fc20a62facb75",
-      "translation_sha256": "34cf1447afacc06f9b0a112bb28193261c02dd520343cf59be34927e96694186",
+      "translation_sha256": "238f978da9941b81fe04b3c1a479b6bbf5d4ce0a7aa4c346f9eaa82049780290",
       "source_bytes": 3322,
-      "translation_bytes": 3696,
+      "translation_bytes": 4129,
       "source_coverage_complete": true,
       "segments": 3,
       "math_multiset_parity": true,
@@ -24,12 +24,36 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-122",
+          "unit_id": "OLP-0706",
+          "segment_id": "OLP-0706-S01",
+          "kind": "table-core-language-and-retained-formal-repairs",
+          "action": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "source_issue_or_choice": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "chosen_treatment": "State recursive truth/iff expansion and absence of equality rules at this table; retain all independently checked historical rule and label corrections.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-122",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "அட்டவணையின் விரிக்கப்பட்ட மொழியும் சமத்துவ விதியின்மையும் குறிக்கப்பட்டன; செல்லுபடியான முந்தைய விதி மற்றும் சிட்டைத் திருத்தங்கள் தக்கவைக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -42,7 +66,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -4,14 +4,16 @@
     {
       "unit_id": "OLP-0716",
       "source_sha256": "49d9beabf33f0727dafafd28fb282489083c4b146bfaf1c66c01ac80dd8f7856",
-      "translation_sha256": "8ff252e13fc325ef1db25b40aa6c5eafc8686ef2ed27a5d8d3d6c6ab81f421ff",
+      "translation_sha256": "229133bd36352e2d3a21c3c43f9c91c280ce9ed7e7083f3df0a9345ec749414a",
       "source_bytes": 1707,
-      "translation_bytes": 3870,
+      "translation_bytes": 4939,
       "source_coverage_complete": true,
       "segments": 3,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$n$"
+      ],
       "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
@@ -47,6 +49,59 @@
           "rationale": "The existing singular sentence token has the correct Tamil plural form and the imported parallel passage supplies the exact intended key; no mathematical or syntactic claim changes.",
           "precise_review_question": "Does !!{sentence}s reproduce the source's intended plural without adding another token key or changing any second-order syntax?",
           "location_needle": "!!{sentence}s நிச்சயமாக உள்ளன"
+        },
+        {
+          "audit_id": "TA-REAUDIT-131",
+          "unit_id": "OLP-0716",
+          "segment_id": "OLP-0716-S01",
+          "kind": "second-order-terms-arities-and-assignments",
+          "action": "Distinguish syntactic terms from domain elements, state all function-variable arities and restrict the nonlogical-symbol replacement claim to matching free-variable assignments. Retain the plural token repair.",
+          "source_issue_or_choice": "Distinguish syntactic terms from domain elements, state all function-variable arities and restrict the nonlogical-symbol replacement claim to matching free-variable assignments. Retain the plural token repair.",
+          "chosen_treatment": "Distinguish syntactic terms from domain elements, state all function-variable arities and restrict the nonlogical-symbol replacement claim to matching free-variable assignments. Retain the plural token repair.",
+          "alternatives_considered": "Retain the verified semantic ambiguity or false scope generalization; replace independently valid historical repairs; claim absent full proof or lexical approval.",
+          "rationale": "Complete frozen/current comparison and the actual parallel definitions justify the bounded prose repairs. All mathematical spans and protected identities retain their independently verified treatment.",
+          "precise_review_question": "Do the current interpretation, induction scope and premise bookkeeping agree with the exact retained formulas?",
+          "location_needle": "TA-REAUDIT-131",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "சொற்கள் பொருள்களின் உறுப்புகளிலிருந்து வேறுபடுத்தப்பட்டன; ஒவ்வோர் சார்பு இட எண்ணிக்கையும் கட்டுறா மாறிகளுக்கான பொருள்விளக்கமும் தெளிவாக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/GENERAL-TAIL-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-771",
+          "unit_id": "OLP-0716",
+          "segment_id": "OLP-0716-S02",
+          "kind": "translation-scope-correction",
+          "action": "உறவு மாறிகளும் சார்பு மாறிகளும் ஒவ்வோர் இட எண்ணிக்கைக்கும் எண்ணிடத்தக்க கணமாக வழங்கப்படுகின்றன.",
+          "chosen_treatment": "உறவு மாறிகளும் சார்பு மாறிகளும் ஒவ்வோர் இட எண்ணிக்கைக்கும் எண்ணிடத்தக்க கணமாக வழங்கப்படுகின்றன.",
+          "source_issue_or_choice": "Use the singular denumerable glossary form for each set of variables, and explicitly bind the index n in the function-variable clause, as the preceding relation-variable clause does.",
+          "rationale": "Use the singular denumerable glossary form for each set of variables, and explicitly bind the index n in the function-variable clause, as the preceding relation-variable clause does.",
+          "reader_summary_ta": "உறவு மாறிகளும் சார்பு மாறிகளும் ஒவ்வோர் இட எண்ணிக்கைக்கும் எண்ணிடத்தக்க கணமாக வழங்கப்படுகின்றன.",
+          "reader_label_ta": "இரண்டாம்தர மாறிகளின் இட எண்ணிக்கை",
+          "reader_question_ta": "சார்பு மாறிகளுக்கான இட எண்ணிக்கை தெளிவாகக் குறிக்கப்படுகிறதா?",
+          "precise_review_question": "Use the singular denumerable glossary form for each set of variables, and explicitly bind the index n in the function-variable clause, as the preceding relation-variable clause does.",
+          "location_needle": "ஒவ்வோர் இட எண்ணிக்கை~$n$ க்கும் இரண்டாம்தரச் சார்பு",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SECOND-ORDER-VARIABLE-ARITY-CORRECTION-722.json",
+          "source_sha256": "49d9beabf33f0727dafafd28fb282489083c4b146bfaf1c66c01ac80dd8f7856",
+          "before_translation_sha256": "cb079d028c85c4540508ac0681f79821bc44abc869eb98dcf085748a885fd5ac",
+          "after_translation_sha256": "229133bd36352e2d3a21c3c43f9c91c280ce9ed7e7083f3df0a9345ec749414a",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$n$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [
@@ -57,6 +112,7 @@
       ],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
@@ -73,7 +129,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -84,7 +84,7 @@ $\sFmla{\False}{\Atom{\Obj P}{a,a}}$ ஐச் சரியாக அனும�
 % SEGMENT OLP-0101-S05
 \begin{explain}
 \TRule{\True}{\lforall}, \TRule{\False}{\lexists} ஆகியவற்றில்
-சொல்~$t$ மீது எந்தக் கட்டுப்பாடும் இல்லை. மறுபுறம்,
+$t$ ஒரு மூடிய சொல். அதற்குத் தனிமாறி நிபந்தனை இல்லை. மறுபுறம்,
 \TRule{\True}{\lexists}, \TRule{\False}{\lforall} விதிகளில்,
 அந்தந்த அனுமானத்திற்கு மேலுள்ள கிளைகளில் !!{constant}~$a$ எங்கும்
 இடம்பெறக்கூடாது என்று தனிமாறி நிபந்தனை கோருகிறது. முறைமை சரித்தன்மையுடையதாக
@@ -101,15 +101,19 @@ $\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$ க்குப�
         [\sFmla{\True}{\formula{A}(a)},
           just={\TRule{\True}{\lexists}[2]}
           [\sFmla{\False}{\formula{A}(a)},
-            just={\TRule{\False}{\lforall}[3]}, close]
+            just={\ensuremath{*}\TRule{\False}{\lforall}[3]}, close]
         ]
       ]
     ]
   ]
 \end{tableau}
 \end{center}
-ஆனால் $\lexists[x][\formula{A}(x)] \lif
-\lforall[x][\formula{A}(x)]$ செல்லுபடியாகாது.
+குறியிட்ட கடைசிப் படியில் $a$ ஏற்கெனவே கிளையில் இடம்பெற்றுள்ளது.
+எனவே அந்தப் படி செல்லாது. இரு உறுப்புகளுள்ள பொருட்களத்தில்
+$!A(x)$ ஓர் உறுப்பில் மட்டும் மெய்யானால், இருப்பு வாக்கியம்
+மெய்யாகவும் பொது வாக்கியம் பொய்யாகவும் அமையும். ஆகவே
+$\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$
+செல்லுபடியாகாது.
 \end{explain}
 
 \end{document}

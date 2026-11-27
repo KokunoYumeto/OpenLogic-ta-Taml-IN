@@ -36,7 +36,11 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -47,30 +51,38 @@
     {
       "unit_id": "OLP-0631",
       "source_sha256": "105de99d822a0dbb375d0d4bd8e3ed3847b7f77d1f1c4760f62cbcd0b7f2671b",
-      "translation_sha256": "01b7c22091089f472d133b2e1e2303718b43aa556dc55df2caf69abe2d54b3b1",
+      "translation_sha256": "997d7722d01a67033d290ee1d093c969e3b9a4293019c4593e23930b12163e0c",
       "source_bytes": 3617,
-      "translation_bytes": 10311,
+      "translation_bytes": 11379,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": true,
       "missing_math": [],
       "extra_math": [],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "Alan",
+        "Andrew",
+        "Bombe",
         "Breaking",
         "Code",
         "Death",
+        "Enigma",
         "Game",
+        "Hodges",
         "Imitation",
         "LEGO",
         "Life",
+        "Scrapbook",
         "Strange",
         "The",
         "Turing",
+        "War",
+        "Welchman",
         "and",
         "include",
         "logic",
@@ -79,25 +91,100 @@
         "the"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-030",
+          "unit_id": "OLP-0631",
+          "kind": "historical-bombe-technology",
+          "action": "Identify the Bombe as electromechanical, separating it from Colossus.",
+          "source_issue_or_choice": "The source attributes the Enigma Bombe mechanism to electronic machinery.",
+          "chosen_treatment": "Identify the Bombe as electromechanical, separating it from Colossus.",
+          "alternatives_considered": "Retain the literal source wording or its prior Tamil rendition.",
+          "rationale": "The museum's original-machine account identifies an electromechanical key-search device. Electronic Colossus served the different Lorenz cipher.",
+          "precise_review_question": "Does the current translation preserve the technical sense and exact historically supported scope?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-030",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\footnote",
+            "\\href"
+          ],
+          "human_sources": [
+            {
+              "author": "The National Museum of Computing",
+              "title": "The Turing-Welchman Bombe",
+              "url": "https://www.tnmoc.org/bombe",
+              "locus": "Opening electromechanical description and machine key-recovery explanation",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            }
+          ],
+          "expected_extra_identifiers": [
+            "\\href{https://www.tnmoc.org/bombe}{}"
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-031",
+          "unit_id": "OLP-0631",
+          "kind": "historical-turing-engagement-chronology",
+          "action": "Use 1941, immediate disclosure, and later dissolution that year.",
+          "source_issue_or_choice": "The source gives 1942 and places disclosure after ending the engagement.",
+          "chosen_treatment": "Use 1941, immediate disclosure, and later dissolution that year.",
+          "alternatives_considered": "Retain the literal source wording or its prior Tamil rendition.",
+          "rationale": "Hodges' biographical source dates these events to early 1941 and August 1941, in that order.",
+          "precise_review_question": "Does the current translation preserve the technical sense and exact historically supported scope?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-031",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\footnote",
+            "\\href"
+          ],
+          "human_sources": [
+            {
+              "author": "Andrew Hodges",
+              "title": "Alan Turing Scrapbook: The Enigma War",
+              "url": "https://www.turing.org.uk/scrapbook/ww2.html",
+              "locus": "Joan Clarke paragraph: early-1941 engagement, immediate disclosure, August dissolution",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            }
+          ],
+          "expected_extra_identifiers": [
+            "\\href{https://www.turing.org.uk/scrapbook/ww2.html}{}"
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\href{https://www.tnmoc.org/bombe}{}",
+        "\\href{https://www.turing.org.uk/scrapbook/ww2.html}{}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\footnote",
+        "\\footnote",
+        "\\href",
+        "\\href"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0632",
       "source_sha256": "2bf8bef1ebdfcadf3ae701be0416db71d1a24786269cec3b8e41a767f8499a41",
-      "translation_sha256": "b0acecc8e5f40766fee2eb1a14490e81ac4aba0d51f81a80ee2ecfab3885090d",
+      "translation_sha256": "4daf9c0ee87a2ee03950160733a473326aa3fdf12e263890c4e303da984a2a48",
       "source_bytes": 2644,
-      "translation_bytes": 7025,
+      "translation_bytes": 7163,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": true,
@@ -119,12 +206,34 @@
         "the"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-032",
+          "unit_id": "OLP-0632",
+          "kind": "translation-youth-referent",
+          "action": "Specify that Zermelo was young when his parents died.",
+          "source_issue_or_choice": "The Tamil makes the parents' young age the referent of young.",
+          "chosen_treatment": "Specify that Zermelo was young when his parents died.",
+          "alternatives_considered": "Retain the literal source wording or its prior Tamil rendition.",
+          "rationale": "The source refers to his age and immediately mentions being orphaned at seventeen.",
+          "precise_review_question": "Does the current translation preserve the technical sense and exact historically supported scope?",
+          "location_needle": "TRANSLATION CORRECTION TA-REAUDIT-032",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -137,7 +246,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

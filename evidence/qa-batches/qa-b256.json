@@ -4,22 +4,24 @@
     {
       "unit_id": "OLP-0576",
       "source_sha256": "e812adca016fb2b68daed98ef2bc27f45e48a57ceeeb27d244ad5c92a453a6e6",
-      "translation_sha256": "84c05f3c066e4cccc2c41a0839d81f1d7e604618cdebdf7b439d621459b05dbb",
+      "translation_sha256": "db415872e9e8b06a96c33ea46e2a7c8e1f5c7955f6106f481a6458cd99905f59",
       "source_bytes": 9309,
-      "translation_bytes": 17915,
+      "translation_bytes": 18258,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": false,
       "missing_math": [
+        "$\\Setabs{\\tuple{x,y}\\in\\alpha\\disjointsum\\beta}{x\\rlexlessy}$",
         "$\\alpha\\disjointsum1=(\\alpha\\times\\{0\\})\\disjointsum(\\{0\\}\\times\\{1\\})$",
         "\\begin{align*}\\alpha\\ordplus0&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(0\\times\\{1\\}),\\rlexless}\\\\&=\\ordtype{(\\alpha\\times\\{0\\})\\cup\\{0\\},\\rlexless}\\\\&=\\alpha\\\\\\alpha\\ordplus(\\beta\\ordplus1)%&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(\\ordtype{\\beta\\ordplus1}\\times\\{1\\}),\\rlexless}\\\\&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(\\ordsucc{\\beta}\\times\\{1\\}),\\rlexless}\\\\&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(\\beta\\times\\{1\\}),\\rlexless}\\ordplus1\\\\&=(\\alpha\\ordplus\\beta)\\ordplus1\\end{align*}"
       ],
       "extra_math": [
+        "$\\Setabs{\\tuple{x,y}\\in(\\alpha\\disjointsum\\beta)\\times(\\alpha\\disjointsum\\beta)}{x\\rlexlessy}$",
         "$\\alpha\\disjointsum1=(\\alpha\\times\\{0\\})\\cup(\\{0\\}\\times\\{1\\})$",
         "\\begin{align*}\\alpha\\ordplus0&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(0\\times\\{1\\}),\\rlexless}\\\\&=\\ordtype{\\alpha\\times\\{0\\},\\rlexless}\\\\&=\\alpha\\\\\\alpha\\ordplus(\\beta\\ordplus1)%&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(\\ordtype{\\beta\\ordplus1}\\times\\{1\\}),\\rlexless}\\\\&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(\\ordsucc{\\beta}\\times\\{1\\}),\\rlexless}\\\\&=\\ordtype{(\\alpha\\times\\{0\\})\\cup(\\beta\\times\\{1\\}),\\rlexless}\\ordplus1\\\\&=(\\alpha\\ordplus\\beta)\\ordplus1\\end{align*}"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -38,8 +40,10 @@
         "ord",
         "ordinals",
         "ordtype",
+        "recursion",
         "section",
         "sfr",
+        "spine",
         "sth"
       ],
       "visual_review_complete": false,
@@ -91,20 +95,107 @@
           "rationale": "The resulting tagged copy of alpha is order-isomorphic to alpha under the relation already defined.",
           "precise_review_question": "Does the base recursion calculation use 0-times-{1}=empty set?",
           "location_needle": "SOURCE CORRECTION TA-STH-024"
+        },
+        {
+          "audit_id": "TA-REAUDIT-001",
+          "unit_id": "OLP-0576",
+          "kind": "binary-relation-cartesian-square",
+          "action": "Corrected the explicit restricted reverse lexicographic relation to quantify ordered pairs in the carrier Cartesian square.",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\alpha",
+            "\\beta",
+            "\\disjointsum",
+            "\\times"
+          ],
+          "normalized_math_replacements": [
+            {
+              "from": "\\Setabs{\\tuple{x,y}\\in\\alpha\\disjointsum\\beta}{x\\rlexlessy}",
+              "to": "\\Setabs{\\tuple{x,y}\\in(\\alpha\\disjointsum\\beta)\\times(\\alpha\\disjointsum\\beta)}{x\\rlexlessy}",
+              "count": 1
+            }
+          ],
+          "source_issue_or_choice": "The source writes a pair <x,y> in alpha disjointsum beta rather than in its Cartesian square when specifying a binary relation on that carrier.",
+          "chosen_treatment": "இரும உறவின் இணைகள் அடிப்படைக் கணத்தின் கார்டீசியச் சதுரத்தில் அமையுமாறு திருத்தப்பட்டது.",
+          "alternatives_considered": "Retaining the ill-typed set-builder or introducing a separate carrier name; the explicit Cartesian square is the smallest correction.",
+          "rationale": "A binary relation on S is a subset of S times S; each x and y here is already a tagged carrier element.",
+          "precise_review_question": "Are both compared objects elements of the order-sum carrier?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-001"
+        },
+        {
+          "audit_id": "TA-REAUDIT-002",
+          "unit_id": "OLP-0576",
+          "kind": "recursion-uniqueness-theorem-locator",
+          "action": "Replaced the ordinal-representation citation in the recursion-uniqueness paragraph with the bounded-recursion uniqueness lemma and clarified that each input has a unique value.",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "identifier_replacements": [
+            {
+              "from": "For\r\n\\olref[ordinals][ordtype]{thmOrdinalRepresentation} guarantees",
+              "to": "For\r\n\\olref[spine][recursion]{transrecursionfun} guarantees",
+              "count": 1
+            }
+          ],
+          "source_issue_or_choice": "Ordinal representation identifies the ordinal for an existing well-order; it does not establish uniqueness of solutions to transfinite-recursion equations.",
+          "chosen_treatment": "மீள்வரையறை மதிப்பின் ஒருமைத்தன்மைக்கு எல்லைக்குட்பட்ட மீள்வரையறைத் தேற்றத்தின் ஒருமைத்தன்மைப் பகுதி மேற்கோள் காட்டப்படுகிறது.",
+          "alternatives_considered": "Keeping the unrelated theorem locator or merely deleting the citation.",
+          "rationale": "The directly read bounded-recursion proof establishes agreement of any two approximations on every common argument; this is the uniqueness needed here.",
+          "precise_review_question": "Does the cited theorem prove uniqueness for these recursive values rather than uniqueness of an order-type representation?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-002"
+        },
+        {
+          "audit_id": "TA-REAUDIT-820",
+          "unit_id": "OLP-0576",
+          "segment_id": "OLP-0576-S02",
+          "kind": "set-theory-biconditional-scope",
+          "action": "முதலில் இரண்டாம் கூறுகளை ஒப்பிடுகிறோம். அவை சமமாக இருக்கும்போது முதல் கூறுகளை ஒப்பிடுகிறோம்.",
+          "chosen_treatment": "முதலில் இரண்டாம் கூறுகளை ஒப்பிடுகிறோம். அவை சமமாக இருக்கும்போது முதல் கூறுகளை ஒப்பிடுகிறோம்.",
+          "source_issue_or_choice": "The reverse lexicographic comparison holds exactly when the second component is smaller or the second components are equal and the first component is smaller.",
+          "rationale": "The reverse lexicographic comparison holds exactly when the second component is smaller or the second components are equal and the first component is smaller.",
+          "reader_summary_ta": "முதலில் இரண்டாம் கூறுகளை ஒப்பிடுகிறோம். அவை சமமாக இருக்கும்போது முதல் கூறுகளை ஒப்பிடுகிறோம்.",
+          "reader_label_ta": "தலைகீழ் அகராதி வரிசை",
+          "reader_question_ta": "வரிசையெண் இணைகளைத் தலைகீழ் அகராதி வரிசையில் எவ்வாறு ஒப்பிடுகிறோம்?",
+          "precise_review_question": "The reverse lexicographic comparison holds exactly when the second component is smaller or the second components are equal and the first component is smaller.",
+          "location_needle": "\\rlexless \\tuple{\\beta_1, \\beta_2}\\text{ அப்போதும் அப்போது மட்டுமே }&",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SET-THEORY-BICONDITIONAL-CORRECTIONS-722.json",
+          "source_sha256": "e812adca016fb2b68daed98ef2bc27f45e48a57ceeeb27d244ad5c92a453a6e6",
+          "before_translation_sha256": "54ac397de4ba01abdd6a4e0b447e5cf4010cc981191eeca22ae47781d93fb80c",
+          "after_translation_sha256": "db415872e9e8b06a96c33ea46e2a7c8e1f5c7955f6106f481a6458cd99905f59",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
-      "missing_commands": [
-        "\\disjointsum"
+      "missing_commands": [],
+      "extra_commands": [
+        "\\alpha",
+        "\\beta",
+        "\\times"
       ],
-      "extra_commands": [],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -112,7 +203,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

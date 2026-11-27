@@ -1,723 +1,742 @@
 {
-  "schema": "openlogic-tamil-final-english-literals/1",
-  "checked_utc": "2026-09-28T01:54:23.605459+00:00",
-  "result": "pass",
+  "schema": "openlogic-tamil-final-english-literals/2",
+  "checked_utc": "2026-09-30T21:35:48.115229+00:00",
+  "result": "pending-exact-literal-review",
+  "manifest_sha256": "5a6fef5c16c15a5b2f90f874c268512cfd6ed2e846bdfa850a67304a4c05a155",
+  "approved_literals_sha256": null,
   "source_units_checked": 722,
-  "exceptions_by_detector": {
-    "three-word-latin-phrase": 70,
-    "environment-title": 4,
-    "math-text-literal": 27
-  },
-  "unclassified_candidates": [],
-  "classified_exceptions": [
+  "exceptions_by_detector": {},
+  "unclassified_candidates": [
     {
       "unit_id": "OLP-0001",
       "line": 2,
       "detector": "three-word-latin-phrase",
       "text": "Open Logic Project",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0001",
       "line": 3,
       "detector": "three-word-latin-phrase",
       "text": "Open Logic Project",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0001",
       "line": 5,
       "detector": "three-word-latin-phrase",
       "text": "Open Logic Text",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0001",
       "line": 28,
       "detector": "three-word-latin-phrase",
       "text": "Creative Commons Attribution",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0001",
       "line": 33,
       "detector": "three-word-latin-phrase",
       "text": "Open Logic Project",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0002",
       "line": 12,
       "detector": "three-word-latin-phrase",
       "text": "Open Logic Project",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0002",
       "line": 21,
       "detector": "three-word-latin-phrase",
       "text": "Open Logic Project",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0002",
       "line": 26,
       "detector": "three-word-latin-phrase",
       "text": "Open Logic Project",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0003",
       "line": 12,
       "detector": "three-word-latin-phrase",
       "text": "Open Set Theory",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0018",
       "line": 152,
       "detector": "environment-title",
       "text": "K\\H{o}nig இன் துணைத்தேற்றம்",
-      "category": "கணிதவியலாளரின் நிலையான பெயர்"
+      "suggested_category": "கணிதவியலாளரின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0027",
       "line": 47,
       "detector": "three-word-latin-phrase",
       "text": "Open Set Theory",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0041",
       "line": 14,
       "detector": "three-word-latin-phrase",
       "text": "Open Set Theory",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0049",
       "line": 13,
       "detector": "three-word-latin-phrase",
       "text": "Open Set Theory",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0108",
       "line": 38,
       "detector": "three-word-latin-phrase",
       "text": "not line numbering",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0108",
       "line": 45,
       "detector": "three-word-latin-phrase",
       "text": "not line numbering",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0200",
       "line": 42,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0200",
       "line": 43,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0200",
       "line": 44,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0200",
       "line": 45,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0206",
       "line": 109,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0206",
       "line": 110,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0206",
       "line": 111,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0206",
       "line": 112,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0206",
       "line": 113,
       "detector": "three-word-latin-phrase",
       "text": "path node at",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0207",
       "line": 52,
       "detector": "environment-title",
       "text": "Lindstr\\\"om தேற்றம்",
-      "category": "கணிதவியலாளரின் நிலையான பெயர்"
+      "suggested_category": "கணிதவியலாளரின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0258",
       "line": 109,
       "detector": "three-word-latin-phrase",
       "text": "above right of",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0260",
       "line": 65,
       "detector": "three-word-latin-phrase",
       "text": "below right of",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0260",
       "line": 66,
       "detector": "three-word-latin-phrase",
       "text": "below left of",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0261",
       "line": 100,
       "detector": "three-word-latin-phrase",
       "text": "below left of",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0261",
       "line": 101,
       "detector": "three-word-latin-phrase",
       "text": "below left of",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0261",
       "line": 125,
       "detector": "three-word-latin-phrase",
       "text": "below left of",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0261",
       "line": 126,
       "detector": "three-word-latin-phrase",
       "text": "below left of",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0321",
       "line": 124,
       "detector": "three-word-latin-phrase",
       "text": "Snow is white",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0321",
       "line": 124,
       "detector": "three-word-latin-phrase",
       "text": "snow is white",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0409",
       "line": 53,
       "detector": "three-word-latin-phrase",
       "text": "Meaning and Necessity",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0425",
       "line": 139,
       "detector": "three-word-latin-phrase",
       "text": "use as bounding box",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0459",
       "line": 63,
       "detector": "three-word-latin-phrase",
       "text": "every text node part",
-      "category": "TeX அல்லது TikZ நிரலின் சொல்"
+      "suggested_category": "TeX அல்லது TikZ நிரலின் சொல்"
     },
     {
       "unit_id": "OLP-0521",
       "line": 16,
       "detector": "three-word-latin-phrase",
       "text": "if it were the case that",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0521",
       "line": 16,
       "detector": "three-word-latin-phrase",
       "text": "dots then it would be the case that",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0521",
       "line": 21,
       "detector": "three-word-latin-phrase",
       "text": "if it is the case that",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0521",
       "line": 22,
       "detector": "three-word-latin-phrase",
       "text": "dots then it is the case that",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0536",
       "line": 37,
       "detector": "math-text-literal",
       "text": "df",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0536",
       "line": 50,
       "detector": "environment-title",
       "text": "\\emph{Grundgesetze} நூலில்",
-      "category": "மூல நூலின் நிலையான பெயர்"
+      "suggested_category": "மூல நூலின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0536",
       "line": 66,
       "detector": "environment-title",
       "text": "\\emph{Grundgesetze} நூலில்.",
-      "category": "மூல நூலின் நிலையான பெயர்"
+      "suggested_category": "மூல நூலின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0557",
       "line": 74,
       "detector": "three-word-latin-phrase",
       "text": "least strict upper bound",
-      "category": "தமிழ் விளக்கத்துடன் தரப்பட்ட lsub சுருக்கத்தின் ஆங்கில விரிவு"
+      "suggested_category": "தமிழ் விளக்கத்துடன் தரப்பட்ட lsub சுருக்கத்தின் ஆங்கில விரிவு"
     },
     {
       "unit_id": "OLP-0557",
       "line": 76,
       "detector": "math-text-literal",
       "text": "sup",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0557",
       "line": 77,
       "detector": "math-text-literal",
       "text": "sup",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 44,
       "detector": "math-text-literal",
       "text": "cl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 45,
       "detector": "math-text-literal",
       "text": "cl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 45,
       "detector": "math-text-literal",
       "text": "cl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 46,
       "detector": "math-text-literal",
       "text": "trcl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 46,
       "detector": "math-text-literal",
       "text": "cl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 48,
       "detector": "math-text-literal",
       "text": "trcl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 57,
       "detector": "math-text-literal",
       "text": "cl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 57,
       "detector": "math-text-literal",
       "text": "trcl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 59,
       "detector": "math-text-literal",
       "text": "cl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 59,
       "detector": "math-text-literal",
       "text": "cl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0562",
       "line": 60,
       "detector": "math-text-literal",
       "text": "trcl",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0579",
       "line": 17,
       "detector": "math-text-literal",
       "text": "finfun",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0579",
       "line": 21,
       "detector": "math-text-literal",
       "text": "finfun",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0579",
       "line": 24,
       "detector": "math-text-literal",
       "text": "max",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0579",
       "line": 26,
       "detector": "math-text-literal",
       "text": "finfun",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0579",
       "line": 42,
       "detector": "math-text-literal",
       "text": "finfun",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0579",
-      "line": 71,
+      "line": 72,
       "detector": "math-text-literal",
       "text": "finfun",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0588",
       "line": 95,
       "detector": "math-text-literal",
       "text": "Seg",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0588",
       "line": 102,
       "detector": "math-text-literal",
       "text": "Seg",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0588",
       "line": 130,
       "detector": "math-text-literal",
       "text": "max",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0590",
-      "line": 123,
+      "line": 130,
       "detector": "math-text-literal",
       "text": "GCH",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0590",
-      "line": 134,
+      "line": 141,
       "detector": "math-text-literal",
       "text": "CH",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0594",
-      "line": 67,
+      "line": 75,
       "detector": "math-text-literal",
       "text": "tsc",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
     },
     {
       "unit_id": "OLP-0594",
-      "line": 84,
+      "line": 98,
       "detector": "math-text-literal",
       "text": "tso",
-      "category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+      "suggested_category": "கணிதச் செயலி அல்லது கோட்பாட்டின் நிலையான குறியீடு"
+    },
+    {
+      "unit_id": "OLP-0600",
+      "line": 283,
+      "detector": "three-word-latin-phrase",
+      "text": "Geometric Group Theory",
+      "suggested_category": null
     },
     {
       "unit_id": "OLP-0612",
       "line": 15,
       "detector": "three-word-latin-phrase",
       "text": "How to Read and do Proofs",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0612",
       "line": 15,
       "detector": "three-word-latin-phrase",
       "text": "An Introduction to Mathematical Thought Processes",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0612",
       "line": 17,
       "detector": "three-word-latin-phrase",
       "text": "How to Prove It",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0612",
       "line": 19,
       "detector": "three-word-latin-phrase",
       "text": "Book of Proof",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0612",
       "line": 25,
       "detector": "three-word-latin-phrase",
       "text": "The Math you need to do Philosophy",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0612",
       "line": 31,
       "detector": "three-word-latin-phrase",
       "text": "Introduction to Mathematical Arguments",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0612",
       "line": 33,
       "detector": "three-word-latin-phrase",
       "text": "How to write proofs",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0622",
-      "line": 49,
+      "line": 51,
       "detector": "three-word-latin-phrase",
       "text": "Brief History of Mathematics",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0623",
-      "line": 52,
+      "line": 54,
       "detector": "three-word-latin-phrase",
       "text": "Journal of Symbolic Logic",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0624",
       "line": 33,
       "detector": "three-word-latin-phrase",
       "text": "ber das logische Schlie",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0625",
       "line": 19,
       "detector": "three-word-latin-phrase",
       "text": "Der kleine Herr Warum",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0626",
       "line": 76,
       "detector": "three-word-latin-phrase",
       "text": "Stuff You Missed in History Class",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0627",
       "line": 40,
       "detector": "three-word-latin-phrase",
       "text": "Journal of Symbolic Logic",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0627",
-      "line": 82,
+      "line": 89,
       "detector": "three-word-latin-phrase",
       "text": "Playing With Infinity",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0629",
-      "line": 75,
+      "line": 85,
       "detector": "three-word-latin-phrase",
       "text": "Introduction to Mathematical Philosophy",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0630",
       "line": 54,
       "detector": "three-word-latin-phrase",
       "text": "Life and Logic",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0631",
-      "line": 72,
+      "line": 61,
+      "detector": "three-word-latin-phrase",
+      "text": "Alan Turing Scrapbook",
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+    },
+    {
+      "unit_id": "OLP-0631",
+      "line": 62,
+      "detector": "three-word-latin-phrase",
+      "text": "The Enigma War",
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+    },
+    {
+      "unit_id": "OLP-0631",
+      "line": 82,
       "detector": "three-word-latin-phrase",
       "text": "Breaking the Code",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0631",
-      "line": 76,
+      "line": 86,
       "detector": "three-word-latin-phrase",
       "text": "The Imitation Game",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0631",
-      "line": 81,
+      "line": 91,
       "detector": "three-word-latin-phrase",
       "text": "The Strange Life and Death of Dr",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0632",
-      "line": 30,
+      "line": 32,
       "detector": "three-word-latin-phrase",
       "text": "Investigations in the Calculus of Variations",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0633",
       "line": 12,
       "detector": "three-word-latin-phrase",
       "text": "Open Set Theory",
-      "category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
+      "suggested_category": "திட்டம், உரிமம் அல்லது வெளியீட்டின் நிலையான பெயர்"
     },
     {
       "unit_id": "OLP-0634",
       "line": 96,
       "detector": "three-word-latin-phrase",
       "text": "in rebus mathematicis errores qu",
-      "category": "மூல இலத்தீன் மேற்கோள் அல்லது வெளியீட்டுப் பெயர்"
+      "suggested_category": "மூல இலத்தீன் மேற்கோள் அல்லது வெளியீட்டுப் பெயர்"
     },
     {
       "unit_id": "OLP-0634",
       "line": 96,
       "detector": "three-word-latin-phrase",
       "text": "minimi non sunt contemnendi",
-      "category": "மூல இலத்தீன் மேற்கோள் அல்லது வெளியீட்டுப் பெயர்"
+      "suggested_category": "மூல இலத்தீன் மேற்கோள் அல்லது வெளியீட்டுப் பெயர்"
     },
     {
       "unit_id": "OLP-0634",
       "line": 102,
       "detector": "three-word-latin-phrase",
       "text": "Quadrature of Curves",
-      "category": "மூல இலத்தீன் மேற்கோள் அல்லது வெளியீட்டுப் பெயர்"
+      "suggested_category": "மூல இலத்தீன் மேற்கோள் அல்லது வெளியீட்டுப் பெயர்"
     },
     {
       "unit_id": "OLP-0636",
       "line": 54,
       "detector": "three-word-latin-phrase",
       "text": "je le vois",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0636",
       "line": 54,
       "detector": "three-word-latin-phrase",
       "text": "mais je ne le crois pas",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0637",
       "line": 22,
       "detector": "three-word-latin-phrase",
       "text": "je le vois",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0637",
       "line": 22,
       "detector": "three-word-latin-phrase",
       "text": "mais je ne le crois pas",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0637",
       "line": 35,
       "detector": "three-word-latin-phrase",
       "text": "je le vois",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     },
     {
       "unit_id": "OLP-0637",
       "line": 35,
       "detector": "three-word-latin-phrase",
       "text": "mais je ne le crois pas",
-      "category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
+      "suggested_category": "மொழியைப் பற்றிய மூல எடுத்துக்காட்டு அல்லது நேரடி மேற்கோள்"
     }
   ],
+  "classified_exceptions": [],
   "translation_identities": [
     {
       "unit_id": "OLP-0001",
@@ -841,7 +860,7 @@
     },
     {
       "unit_id": "OLP-0031",
-      "translation_sha256": "4cd2e81a59cebc08b22485b5880c098137d437713a082d1af04e4c8ddf5c8518"
+      "translation_sha256": "496d3bae883fb5d8db94cd52bdd7542a76dfb87dbd27bbd9327f95c9f89ca2d0"
     },
     {
       "unit_id": "OLP-0032",
@@ -1257,7 +1276,7 @@
     },
     {
       "unit_id": "OLP-0135",
-      "translation_sha256": "e12cae15b3101a79e74e7a994e099e88457d70340b472f3d21d1230b8305a599"
+      "translation_sha256": "06952989dc2bf8436aab2aabeb38db633fb58c678db03f2b345e7bdb9900319e"
     },
     {
       "unit_id": "OLP-0136",
@@ -1325,15 +1344,15 @@
     },
     {
       "unit_id": "OLP-0152",
-      "translation_sha256": "bd2bb07454783d5b49d29da003f948ca39c1ef1775b3b96eb54c26418689b6ea"
+      "translation_sha256": "2ebb8840c62cd674cf07fe17330fa09bb3017862d9ad30a8d09e7cf8d268f25a"
     },
     {
       "unit_id": "OLP-0153",
-      "translation_sha256": "e794582ce6203a239a92ad75107fa2c8a90a869ebed91d28c1ed71033d4cc220"
+      "translation_sha256": "3c2394a7c9c879cf8eb7f462790daf712a2c286fc6fdabe37a14300de8327e5f"
     },
     {
       "unit_id": "OLP-0154",
-      "translation_sha256": "8e91ad1a8c0a406244344438f018ce41340c570b68192a2f3b38a810cec62392"
+      "translation_sha256": "d37b455f740cd7d4a08632e5d311888f27b7624deee35607b6d213d1b8a1e449"
     },
     {
       "unit_id": "OLP-0155",
@@ -1341,7 +1360,7 @@
     },
     {
       "unit_id": "OLP-0156",
-      "translation_sha256": "bb78d629fe93104364c5b509a229f7302a088d061831746a3d49669f16a6592a"
+      "translation_sha256": "e0721de17431226f62a9366efa96da1ac542d7124e5dca059ddb14a7cf075525"
     },
     {
       "unit_id": "OLP-0157",
@@ -1369,19 +1388,19 @@
     },
     {
       "unit_id": "OLP-0163",
-      "translation_sha256": "5a541bbb5244a7157ec907fe94ba32631fddb26d486e3e940b2ecb201e6b2609"
+      "translation_sha256": "777627afe66b15a105e1bccab9477885d9e0f689d9e50e0bacee0e021162e24f"
     },
     {
       "unit_id": "OLP-0164",
-      "translation_sha256": "8fed12a0187c06848cdf605dc6c21b807c876507e7f8b5e4d21ce4a42301de55"
+      "translation_sha256": "425dad333801da1cf774b4b09f924540a59f9bbeae9ca0813990194a10accf6e"
     },
     {
       "unit_id": "OLP-0165",
-      "translation_sha256": "f64a2aca190fdcc29a3a37a34a88c8fe85a6280a3e98238732864a8dab4b1d5b"
+      "translation_sha256": "29f84f316f1d1d4cd8269b7554a774116b0e153b3a468a10648cfe1a746ab02c"
     },
     {
       "unit_id": "OLP-0166",
-      "translation_sha256": "57325b030be351cd2c1a6c667fab2952f71e1bd10c98a63db997a91b49ba488c"
+      "translation_sha256": "21538dc903e7691e00cc4f502ab0d4484bb74b9259f6175a6e04176159414302"
     },
     {
       "unit_id": "OLP-0167",
@@ -1389,11 +1408,11 @@
     },
     {
       "unit_id": "OLP-0168",
-      "translation_sha256": "41093161ea1f31186289a6ab70a1e27964fdf93f7a77cef9b23095086d49cabf"
+      "translation_sha256": "85406249f2c461c4815fccc3804c58832d68c61b14d3e6c4953797c90b4c0bd4"
     },
     {
       "unit_id": "OLP-0169",
-      "translation_sha256": "6a850b70f32dd9357ff7ad01b3a20ab10d96b729ffdbb65291a26533caf6e0d8"
+      "translation_sha256": "8c12be58652ea1914ff7f9324e609c59f6a57f60463cc1bb6692e9947bc4d63e"
     },
     {
       "unit_id": "OLP-0170",
@@ -1401,15 +1420,15 @@
     },
     {
       "unit_id": "OLP-0171",
-      "translation_sha256": "9a478495a5f1f2204fad7582dd1d627eb19488995b5f367ab5ec00c84fe89c4f"
+      "translation_sha256": "819f645bcd4b76220e42a62a2d0a7b5e457617a749b3ee812ff9d6123280ad95"
     },
     {
       "unit_id": "OLP-0172",
-      "translation_sha256": "777cd114d92ecfdc19b5150176c3ee2ce9264afd807ca0da558f7fcf6b194da1"
+      "translation_sha256": "fe49db8236230a75e35970e942f344a5c21332beb5c362498bd259e8bcd1ac34"
     },
     {
       "unit_id": "OLP-0173",
-      "translation_sha256": "208bacb5be8d18ab16f4bae0f646f465f0696d0bee46f287fff99bff01778948"
+      "translation_sha256": "17a721aef7581be491b13f3eacb903189e4ea3f57f11c98585a4fbc649d4baf3"
     },
     {
       "unit_id": "OLP-0174",
@@ -1433,7 +1452,7 @@
     },
     {
       "unit_id": "OLP-0179",
-      "translation_sha256": "e1653a917f6c1f7b17b27597cb478f4aac02fc404833980bb3dd8dd87c433a32"
+      "translation_sha256": "b05ee1e6980fed6d0541e72bbb4620945ffb88b0ab46aa51db4e806df6eadc80"
     },
     {
       "unit_id": "OLP-0180",
@@ -1453,7 +1472,7 @@
     },
     {
       "unit_id": "OLP-0184",
-      "translation_sha256": "70790780cbe0327b085fbde49618c371c5b0afdb794c4c31d04231e885579c7e"
+      "translation_sha256": "835e4b20b5f3deb3b57ecf631d7cc8da3e1a00833f97447571c9c4f1a4b52474"
     },
     {
       "unit_id": "OLP-0185",
@@ -1465,7 +1484,7 @@
     },
     {
       "unit_id": "OLP-0187",
-      "translation_sha256": "12dd5e05f7b02218aca812d931a002cd48ce9c8abbeceedf256f627bcf0ecbab"
+      "translation_sha256": "6c66e7e1a877fd94b86d678354e14b8c00c128bf29ef10c1cc5cc9165f6767be"
     },
     {
       "unit_id": "OLP-0188",
@@ -1489,7 +1508,7 @@
     },
     {
       "unit_id": "OLP-0193",
-      "translation_sha256": "d6dbd9fde0323d223fcd273f9f174a033e83d700d4aba03602845ab71ce08c8e"
+      "translation_sha256": "e5eab7cf1f8f4826c0edeafd03b8e2f894b6a18deef2d1bc93d55730a12802ae"
     },
     {
       "unit_id": "OLP-0194",
@@ -1497,7 +1516,7 @@
     },
     {
       "unit_id": "OLP-0195",
-      "translation_sha256": "d6a8a158fa68d17351461fe2a3346cb84ee0ccdcbeed5c5abe306def504606d5"
+      "translation_sha256": "a0b2f0379926b3601f21b7ea30f3a7bea89f24bbed1ceb026c6682104cc98dbd"
     },
     {
       "unit_id": "OLP-0196",
@@ -1505,7 +1524,7 @@
     },
     {
       "unit_id": "OLP-0197",
-      "translation_sha256": "7a59d9c7ce1ef753932331e625978e7af061f77f18e174de219cc6176517f5f5"
+      "translation_sha256": "c8f8fb89366fe509d7dfe969bbd1e8c6f40cc2d9ef7281bbcdc89652eb33e33c"
     },
     {
       "unit_id": "OLP-0198",
@@ -1537,7 +1556,7 @@
     },
     {
       "unit_id": "OLP-0205",
-      "translation_sha256": "25728b29f71a65b8c07e14faffba0e2dc0052c462d3da82762367fba970df583"
+      "translation_sha256": "461b9cb9cc4bf1314ad1fc2d89bf0904644873e8698761c2853c3fb7cfbdee01"
     },
     {
       "unit_id": "OLP-0206",
@@ -1585,7 +1604,7 @@
     },
     {
       "unit_id": "OLP-0217",
-      "translation_sha256": "73f8db1af54e097752617b16df8cd800ed0a0a8a223e53de0bf1cbdc322ab5f4"
+      "translation_sha256": "1680539301fa8a978a5d86f303035d494254dd3edc5b86f0cbc0ee4a29e83a5f"
     },
     {
       "unit_id": "OLP-0218",
@@ -1597,7 +1616,7 @@
     },
     {
       "unit_id": "OLP-0220",
-      "translation_sha256": "2f8d19b08eb5d93c188c6f1502e01fc755d8ed68eb87635fbc24e5d8c499cdf9"
+      "translation_sha256": "623fd91f8380a4df44c746f3bd3cb56cae85cd176c2191766d532c6ed86fa05e"
     },
     {
       "unit_id": "OLP-0221",
@@ -1709,7 +1728,7 @@
     },
     {
       "unit_id": "OLP-0248",
-      "translation_sha256": "bf1361514496993f5a80201e1265b5b7ced11a8414e88b7f8a3534b4f714f45b"
+      "translation_sha256": "3ee4258a2a528a7bc9817c1a94632d7778d45842242225bc6d54a27a534eda95"
     },
     {
       "unit_id": "OLP-0249",
@@ -1853,7 +1872,7 @@
     },
     {
       "unit_id": "OLP-0284",
-      "translation_sha256": "f7ae8de906663f1d1cb6d8116e85858a5bec6ccfc54e8c713034ed611c989827"
+      "translation_sha256": "6611e0c1393963bde13dab4b4520f4212bc63fa39f2b71836df5bbbedc814a5f"
     },
     {
       "unit_id": "OLP-0285",
@@ -1905,7 +1924,7 @@
     },
     {
       "unit_id": "OLP-0297",
-      "translation_sha256": "ccd52d38b948ad1dc38087a7ad55791643f7dc5e7f77f945ba0f7da483596a43"
+      "translation_sha256": "f2bc92b29e1c08ba124f11994ee0d72c7972b1240715e9cf549012980c54b35b"
     },
     {
       "unit_id": "OLP-0298",
@@ -1929,7 +1948,7 @@
     },
     {
       "unit_id": "OLP-0303",
-      "translation_sha256": "4388e336347d0df31b6e57b699a10cca1b1135d1151940e1c047f40786205aeb"
+      "translation_sha256": "a1a43606c53490c1f5b8291386e1691a1014e568ddbb1edb65667c36efc1067c"
     },
     {
       "unit_id": "OLP-0304",
@@ -1941,11 +1960,11 @@
     },
     {
       "unit_id": "OLP-0306",
-      "translation_sha256": "e87697cf526a1ab61d27454af0a2a914ee64f9390a7863f8e750ea4bded457e8"
+      "translation_sha256": "6ea139e07ced6b9c86c942c6bddc15f9cd2b110e1f49e31252b041e0a5c3292d"
     },
     {
       "unit_id": "OLP-0307",
-      "translation_sha256": "96655ed59f5e0a9016fdd273a4a76327d57eb3fa6a1659f7c651bef5954bebc0"
+      "translation_sha256": "3025a8bd14571b666d781ad5f1c31d22a856abc69bb6c466a10abb713b76035e"
     },
     {
       "unit_id": "OLP-0308",
@@ -1993,11 +2012,11 @@
     },
     {
       "unit_id": "OLP-0319",
-      "translation_sha256": "429045bc62e3780b64747a2738e0a853c43dce977a6f98ce7f162cc3862d3666"
+      "translation_sha256": "f92660d30a6bdd6514dbce14f34918e223cadc90c97ddbd512ba7706c118680b"
     },
     {
       "unit_id": "OLP-0320",
-      "translation_sha256": "08d901d3cbf2e869c48d1bfabe6c7cb6609a1f7d991ad31f4ebfe3723985757a"
+      "translation_sha256": "5a802f110df02b6013e316249e980d32e6dab8176b0c86916037adb90dfa1950"
     },
     {
       "unit_id": "OLP-0321",
@@ -2017,7 +2036,7 @@
     },
     {
       "unit_id": "OLP-0325",
-      "translation_sha256": "60807132628c95be23ae0252aa0f63fda32a62d5a5f13b433776989ba788aab7"
+      "translation_sha256": "d530c6eb54ff923e9a50f2af9ed3ba48c0b1ea96e526380bf80b30730fb26a9f"
     },
     {
       "unit_id": "OLP-0326",
@@ -2045,7 +2064,7 @@
     },
     {
       "unit_id": "OLP-0332",
-      "translation_sha256": "73ef1eb29f348b85cb8a2ee4407ffab0de69b7805aeefabdc6ad661d61391e6b"
+      "translation_sha256": "b2f14f20a0ab6833ec00bf05f77fc976cdcc933e0d4920e36411ce5ca47340c7"
     },
     {
       "unit_id": "OLP-0333",
@@ -2201,7 +2220,7 @@
     },
     {
       "unit_id": "OLP-0371",
-      "translation_sha256": "0d096713fe515c6eadfaeadaa2ab6cfe133a2c8488d07e91aaa6c9deaaa40a75"
+      "translation_sha256": "8269eddb301c02816907848c959da2568aebc76aa0324be3dc48a41fee85b6c6"
     },
     {
       "unit_id": "OLP-0372",
@@ -3005,7 +3024,7 @@
     },
     {
       "unit_id": "OLP-0572",
-      "translation_sha256": "30ab2fcf35dba6ab0acb32f8ea2304074d6496378cb275f54656ef58e1d446fb"
+      "translation_sha256": "3a9c9899bf7c9d3e451ba40f064be22ba75b3b6e83397b9a811b8072735ebc8f"
     },
     {
       "unit_id": "OLP-0573",
@@ -3021,11 +3040,11 @@
     },
     {
       "unit_id": "OLP-0576",
-      "translation_sha256": "84c05f3c066e4cccc2c41a0839d81f1d7e604618cdebdf7b439d621459b05dbb"
+      "translation_sha256": "54ac397de4ba01abdd6a4e0b447e5cf4010cc981191eeca22ae47781d93fb80c"
     },
     {
       "unit_id": "OLP-0577",
-      "translation_sha256": "c1e8650169e0dad8067f1fdf90e8286b028bf2bdfb7f87af8b4efce36a9f2849"
+      "translation_sha256": "3dc389800c4a15adcc9b64607ad41b871038a4226b0047b6ecc095abf23c7e5b"
     },
     {
       "unit_id": "OLP-0578",
@@ -3033,7 +3052,7 @@
     },
     {
       "unit_id": "OLP-0579",
-      "translation_sha256": "4d1d22c30553087a073c67595b0d925d988f6d9cb69ac19c32dfb424494a1142"
+      "translation_sha256": "a2cab9b12debcb7345774f6e0c511ea55b3c6d8da8060656ee72ab91c5aa7f7a"
     },
     {
       "unit_id": "OLP-0580",
@@ -3045,7 +3064,7 @@
     },
     {
       "unit_id": "OLP-0582",
-      "translation_sha256": "9cc9af057d70b48edc5d0115199e2f5fd075640b76ec52cbdbc28c2155dfe88f"
+      "translation_sha256": "660e78d691db9250717be93fd22f1126af8a1fdbbb9e5e36daccd039d4f4e02e"
     },
     {
       "unit_id": "OLP-0583",
@@ -3053,11 +3072,11 @@
     },
     {
       "unit_id": "OLP-0584",
-      "translation_sha256": "2bfa5a6bece9b9f02ba7e101d06b3cec3a18ae3a65ef6e3c12e819dfbac0ecc8"
+      "translation_sha256": "0b0c5bf3efb14cdf8af634bf3d6a7515d425e0799a01dfeb2ac0a3d1b318c17d"
     },
     {
       "unit_id": "OLP-0585",
-      "translation_sha256": "05589ca0ece924e1572f750816d8ba4881a0aa0ea856c67e944ba04250d41d8b"
+      "translation_sha256": "c797f8c0cbfe5285c6ad8fce0fe635be72593f9c1b3d941064ac1aa363abd2ea"
     },
     {
       "unit_id": "OLP-0586",
@@ -3065,23 +3084,23 @@
     },
     {
       "unit_id": "OLP-0587",
-      "translation_sha256": "db44ceec1cc4b7b73909bc5850d444b48c662109ecd5bd49c9e6617a91036184"
+      "translation_sha256": "281eca2f89f50d272bf8c3c4019d3ef10b1ae56b4a7bd8a71e896c9899c6e0d9"
     },
     {
       "unit_id": "OLP-0588",
-      "translation_sha256": "2a85b2d8d4fe23428a2cf8c2f702e10c6bcf4737052f4c7e1d0e5d9f99e31f79"
+      "translation_sha256": "500cbe9608b5cea59e31ebff043af5f0388d16e0798e7fdca9972e2038624c66"
     },
     {
       "unit_id": "OLP-0589",
-      "translation_sha256": "5a90e782ea947c8fc322ea285255c50941c1909e711cb44c5b92b276616b9fcc"
+      "translation_sha256": "31443526c6fb6320989c6708ef7e0d41bede01c2b9a7eacbbff4ea41236ad07e"
     },
     {
       "unit_id": "OLP-0590",
-      "translation_sha256": "8b702696f3155c8fab107e8ef748539bfcbbc3ed54caca244b4f8734e669ff6b"
+      "translation_sha256": "d92b54db0409ed3236d98d97e7f544ee3e5273cee6704d087144f3e1e54ec627"
     },
     {
       "unit_id": "OLP-0591",
-      "translation_sha256": "98a3fbece15c0d78ec34847e0afdfda3fbcda2a800a74eb983cf1324bb2b0142"
+      "translation_sha256": "8aa1bb5d58004174fdf98f0c84e8fde5046b605a69d9c695efa7df0f9840ba32"
     },
     {
       "unit_id": "OLP-0592",
@@ -3093,31 +3112,31 @@
     },
     {
       "unit_id": "OLP-0594",
-      "translation_sha256": "d65209a7b064283ca8a700a2a751114f9cb7c559f3539713b3b03d05544f126d"
+      "translation_sha256": "46d4f8408dc60cb3ca02db2cf42fdc8dfc7bcf08214338c5545e05fb18692b91"
     },
     {
       "unit_id": "OLP-0595",
-      "translation_sha256": "7895c511b1215cf6493562676b1c02227f9181bd9b845d77008cf9b0424d77da"
+      "translation_sha256": "6ca0087adfbc1ebc83c55c889750b7127352f9c4930bf6c563c1b512fbd196f1"
     },
     {
       "unit_id": "OLP-0596",
-      "translation_sha256": "8e31500eb515cba5a146df6fcb03518b467e970224ed986e86710c0ac9f1f541"
+      "translation_sha256": "feb26a2ba80b679ac6690e237c248040de3fba4550dc5b64eba15a4e374f433a"
     },
     {
       "unit_id": "OLP-0597",
-      "translation_sha256": "7ad4707814a51c28ee51ca3249ebaaa989fa6855506236c79c6961cb16e5637e"
+      "translation_sha256": "f4bb015564e721a47fd028b565ccde649a5a96963a3e920d398813831c6ebc5f"
     },
     {
       "unit_id": "OLP-0598",
-      "translation_sha256": "9e8fe6169d6c7cde40888e8bdb4d5858eab7db7766689ed00f419de42cbde827"
+      "translation_sha256": "625ae6d5ae78d054be7bc774963cf0fed07e0e840de26921f3de57c8683b242f"
     },
     {
       "unit_id": "OLP-0599",
-      "translation_sha256": "b8fcb2eb4952103b86f4a2d132407d64df397e139c8d5260fbd40c3c07cf0bd1"
+      "translation_sha256": "bfde7df059bc5d852fa60a0eb40018c621a7951ebd60811bdca642ff20040568"
     },
     {
       "unit_id": "OLP-0600",
-      "translation_sha256": "33d84c4bc7d35a725924f2943bd105065b4aa1aea778bfaddd931d0e02ef828a"
+      "translation_sha256": "3f058c4c358111220a20be35d1a414f30d3c257ff12969c7a015c37e48505006"
     },
     {
       "unit_id": "OLP-0601",
@@ -3129,11 +3148,11 @@
     },
     {
       "unit_id": "OLP-0603",
-      "translation_sha256": "0bd5f3cb31955780fe5cda848436d060f852a50f34e9ab8ec10330e1a668e46a"
+      "translation_sha256": "8fab6d31c654d96f853df0d1a1949ca65dd1654a135d407046a04faec2481462"
     },
     {
       "unit_id": "OLP-0604",
-      "translation_sha256": "faec3b3da2a200f51dc085ee17e797f000bbc16885987761df63181150f19d01"
+      "translation_sha256": "f6cbdf3e329d6a4e90878af3ca2ef75c48be74827e1535d47d117ddb01700e5d"
     },
     {
       "unit_id": "OLP-0605",
@@ -3141,7 +3160,7 @@
     },
     {
       "unit_id": "OLP-0606",
-      "translation_sha256": "a9d5e362afafd63bb56f92fd096aa6bafa63fc8f046eb405e84721da955824ba"
+      "translation_sha256": "097f4ddead9a6edf2b3943a0b6afe4db8c0a82efff84ad38d83e8472e7133d09"
     },
     {
       "unit_id": "OLP-0607",
@@ -3177,11 +3196,11 @@
     },
     {
       "unit_id": "OLP-0615",
-      "translation_sha256": "90b2d6afca835ff48ad5c78142e4a0f485aa060b10e5bb0332c164bb4813e70c"
+      "translation_sha256": "feed8111d25ca8644d34db1ebd59dd1f686d2139f79cbc11a9bba852c0927061"
     },
     {
       "unit_id": "OLP-0616",
-      "translation_sha256": "00c085d2b6dffe670859c7f9cb59dda1479f206fcca3350db50cfa666a75b011"
+      "translation_sha256": "0861c21ad8e4dbff90e58f581c6161aa5f28253b38a56f52b1bdbfb9a0f2691f"
     },
     {
       "unit_id": "OLP-0617",
@@ -3189,11 +3208,11 @@
     },
     {
       "unit_id": "OLP-0618",
-      "translation_sha256": "58477ffb5e2ba04e88907f7ec7981edf60e986f304c87dc8eb82c743b2494a53"
+      "translation_sha256": "407810d8f955124e8bb3536c6a16bc387c95ac73b667ffee8c0c667e31753f60"
     },
     {
       "unit_id": "OLP-0619",
-      "translation_sha256": "938b928455b893df1295a6aed9520304568362bb42da6fd7716d374d3d844041"
+      "translation_sha256": "1dd0c64e21a9ddff61277986fb6e6131d18807b5deb9f720878098ea5b61ee26"
     },
     {
       "unit_id": "OLP-0620",
@@ -3205,15 +3224,15 @@
     },
     {
       "unit_id": "OLP-0622",
-      "translation_sha256": "e3b57d9b3e71ed60fc2b853105b5539ee90c0a8455758fc30e4e08b50e56946d"
+      "translation_sha256": "c1efd24730be621deefb9d6704acbd3ad9c430c27a71aa4ef2757dce141e44b3"
     },
     {
       "unit_id": "OLP-0623",
-      "translation_sha256": "d775c796d2166999f8424bf2c66f0c071705f1a13d380c00dfe1fe67c2bedb42"
+      "translation_sha256": "801042010c73899fe9a6f58e3f763335c90c72678238ad752718493b924b3932"
     },
     {
       "unit_id": "OLP-0624",
-      "translation_sha256": "94f72307607aceec60d62f115fed53e690209edd392eaea88dbad001e8aee732"
+      "translation_sha256": "0a63cfcd2b65d1737d1813327325de226786f35b96c964003719986b62c775ca"
     },
     {
       "unit_id": "OLP-0625",
@@ -3225,15 +3244,15 @@
     },
     {
       "unit_id": "OLP-0627",
-      "translation_sha256": "8d905d1a51f8b49215dbe289b6fd24a61a17deda8c533379adbf588ab9acdb82"
+      "translation_sha256": "872f207b813b76c32e0c1cc377d4725a0235ae9a64938a76c8d01c719541d341"
     },
     {
       "unit_id": "OLP-0628",
-      "translation_sha256": "2fb1a7ddf80c5b55ea6d026e3a52351755022ae876106dc5a243dc1a3ccf42a0"
+      "translation_sha256": "fe96c4cec93493299444f6fbdc088c9ca16d724bd3890fe175edc292680194c5"
     },
     {
       "unit_id": "OLP-0629",
-      "translation_sha256": "dcc51bfd86d584955b2573a2de57764b4feb6fdd0b7a93319ec962fe57f9bb29"
+      "translation_sha256": "9eef38e7ce7d57171b5540970a190923754d93e0814990dfd10b3e6c6d236af5"
     },
     {
       "unit_id": "OLP-0630",
@@ -3241,11 +3260,11 @@
     },
     {
       "unit_id": "OLP-0631",
-      "translation_sha256": "01b7c22091089f472d133b2e1e2303718b43aa556dc55df2caf69abe2d54b3b1"
+      "translation_sha256": "997d7722d01a67033d290ee1d093c969e3b9a4293019c4593e23930b12163e0c"
     },
     {
       "unit_id": "OLP-0632",
-      "translation_sha256": "b0acecc8e5f40766fee2eb1a14490e81ac4aba0d51f81a80ee2ecfab3885090d"
+      "translation_sha256": "4daf9c0ee87a2ee03950160733a473326aa3fdf12e263890c4e303da984a2a48"
     },
     {
       "unit_id": "OLP-0633",
@@ -3257,11 +3276,11 @@
     },
     {
       "unit_id": "OLP-0635",
-      "translation_sha256": "5b07801ab369cd653243391e1bcecba3a1a8abb66154687a5187d4a7e4658337"
+      "translation_sha256": "6826784358425acb904bceea8f560ef62da0a2d5ce59f69fe4595dd7e2cc3e4d"
     },
     {
       "unit_id": "OLP-0636",
-      "translation_sha256": "3c71f36174b82152dc2f104d18139b7bebfb88e89ef59e879933ec71090c6a18"
+      "translation_sha256": "2b2009d41d2f59703e7d77d1ee7466aac0320f3ae78d331f45e57a8e10ee32ec"
     },
     {
       "unit_id": "OLP-0637",
@@ -3269,15 +3288,15 @@
     },
     {
       "unit_id": "OLP-0638",
-      "translation_sha256": "61ec30056b960f11aee4160877e8fae8b6bc7fe6e9f6579e8465139bb9b0a245"
+      "translation_sha256": "fa7f59f888b8571aa519f6cea686059a6457e291af9ac1f94aa4ce4135cddf55"
     },
     {
       "unit_id": "OLP-0639",
-      "translation_sha256": "9ead4485db9a3fc6a83f04db65e6bf28064958d0645c86edc7b9cdde04a6ef94"
+      "translation_sha256": "a795f1e2ddfb1ad821c5f885660151864fc33b81adc43f12cecb75c5189ffce3"
     },
     {
       "unit_id": "OLP-0640",
-      "translation_sha256": "f3da3c094e37dcaacddfcef8523e4b9b6d9e1e8c758b9b6262eb02a0fd53e8e5"
+      "translation_sha256": "258ed743e75f1ded5fa7e152e3dbc813ea8f225f54d63481a688bb884ffb827b"
     },
     {
       "unit_id": "OLP-0641",
@@ -3289,7 +3308,7 @@
     },
     {
       "unit_id": "OLP-0643",
-      "translation_sha256": "3856cfa15db843b807b92faff65d6230a05253c2e4dc4aecd4e726b6b47a5eff"
+      "translation_sha256": "ac6320650e10132f731355d0421667ed5f2b1a565db1022434ad8b4412df20ef"
     },
     {
       "unit_id": "OLP-0644",
@@ -3297,7 +3316,7 @@
     },
     {
       "unit_id": "OLP-0645",
-      "translation_sha256": "a378bf53bd76cc2760151e8a96f14ce8d19cb70d00689ae781150bcc98ae6b4f"
+      "translation_sha256": "f48c9940d608c01807915e6f8749850930beaebdd53bef08bceb8d83cad3bec9"
     },
     {
       "unit_id": "OLP-0646",
@@ -3305,7 +3324,7 @@
     },
     {
       "unit_id": "OLP-0647",
-      "translation_sha256": "683a5b0e79cebf557b1117c44cf1465fb45b66c9fbf2afe503721fca666d444d"
+      "translation_sha256": "75a8b196daa0a858a4bcc0e6b55d9107df32de2fb1a1cb0f473a7b21fcd37493"
     },
     {
       "unit_id": "OLP-0648",
@@ -3329,7 +3348,7 @@
     },
     {
       "unit_id": "OLP-0653",
-      "translation_sha256": "deef6dbb3b24df8c026ddd938ca4787e31a10bceefe8e7cd0e18a20a22155461"
+      "translation_sha256": "33512cb5609b146bfb06b1e2fcef55f37096a9303fd0196fb2c6565634043fb0"
     },
     {
       "unit_id": "OLP-0654",
@@ -3337,11 +3356,11 @@
     },
     {
       "unit_id": "OLP-0655",
-      "translation_sha256": "acc2eab267a72aea9501ccfc2985f08e87e35aa670e9d9b9655b6aff10994d3f"
+      "translation_sha256": "ad324a534dd606f93e9fa7555d9bcace11b30ae549d2699388ac0b75ccca03fe"
     },
     {
       "unit_id": "OLP-0656",
-      "translation_sha256": "6849cb395e55fd9046b3735533d641624c613814cdca026184d11fd3b88fd60b"
+      "translation_sha256": "da30f51b1c7e9ed9ba0fbede526ac12f76f773134f8fdf52ee3b8585e6060535"
     },
     {
       "unit_id": "OLP-0657",
@@ -3349,27 +3368,27 @@
     },
     {
       "unit_id": "OLP-0658",
-      "translation_sha256": "f12499f6c008515e46b4d34ce818419d841a9be57265fe67cd811b3169fc2964"
+      "translation_sha256": "1142742cbdc82440a487b640b4ca648cf365b4c4e7e91f83c961b843d959ffdf"
     },
     {
       "unit_id": "OLP-0659",
-      "translation_sha256": "68f5d42bc727aa8d3ff84080667843753cc51164b8f299a117eafb86594502f3"
+      "translation_sha256": "9608115ce5c7dcf6d53751c104309dcde56e1e604c910b626f6eff8e8bc26b99"
     },
     {
       "unit_id": "OLP-0660",
-      "translation_sha256": "e6822abbd7974e758d369eefd1f3fff21e487f58c13a0e7d6aa45fa2a46f25e6"
+      "translation_sha256": "d2c6c2dfdb982c21b7d67fb156970119edeff4b86c2f71a18613fb8d564ed509"
     },
     {
       "unit_id": "OLP-0661",
-      "translation_sha256": "545ecd6e3f7df4a6083f3b70954160b4db8608c984ba4b4d9383295e8aae395c"
+      "translation_sha256": "ea72ef303c53b52691c7a805b594f23ec977687f39a4c222dd569839c84c86b0"
     },
     {
       "unit_id": "OLP-0662",
-      "translation_sha256": "3d92fb904acbbcdcaf2e2c71c957b50bb133771719b093e393bde040195fbe05"
+      "translation_sha256": "c94e33f40fddaeca0ebd89e72e80eddbc7eaa327556c8fbf94b900762fe0650f"
     },
     {
       "unit_id": "OLP-0663",
-      "translation_sha256": "312b0d355a24bfb1b2e3a724c23b8a82133411f53e8e43369ff1d64f5d055bb0"
+      "translation_sha256": "68cedd242f204c8e9019c94455f3e933647a4fc694ef6a534f22377c825835bf"
     },
     {
       "unit_id": "OLP-0664",
@@ -3377,39 +3396,39 @@
     },
     {
       "unit_id": "OLP-0665",
-      "translation_sha256": "116241ef4c8412d78808d4161b6dcc12b030a89b72a47166adfa7244465547dd"
+      "translation_sha256": "7aa24c809dbd80d9cedcb81053eb4aba82985732672fb7c8724a0ce656afd7bc"
     },
     {
       "unit_id": "OLP-0666",
-      "translation_sha256": "758bc0371a1bb852fc4da5159af722f8f55bdf1d55de62d3ffec6606344675bf"
+      "translation_sha256": "b30ca0d4490b180baefb4df0f8d70f9244092f9851c2fbbddd0c30fcd4a2988c"
     },
     {
       "unit_id": "OLP-0667",
-      "translation_sha256": "20a6bd1f4438b0dd041f5bf5012626dd3942cf6992ec4e4e1b302627166baac5"
+      "translation_sha256": "5b1e3024d8686aa10cf69f498fee19b5cb02612e5508a515ad683f9d22d4e1fb"
     },
     {
       "unit_id": "OLP-0668",
-      "translation_sha256": "02c156159b53c77c08242f6ecc47b50da619a42330d33859a4e511b8fdb837dd"
+      "translation_sha256": "f022ec6cc4749c742adeb5be841fca2f0e574923f65b1f609b52a19cb465a731"
     },
     {
       "unit_id": "OLP-0669",
-      "translation_sha256": "0669c6d9b35a91c6b0fd667d75d4428c60ec3a9f80c7337d15fdc67041a37ecb"
+      "translation_sha256": "8a859557f26001d7f106cb8c7aeeb6e12bd92294caeadf4f9c81ac370ee9bfc3"
     },
     {
       "unit_id": "OLP-0670",
-      "translation_sha256": "093eada6979d9c388a466d694fbd122e2be9220919dd8968ceafa5caacfa2852"
+      "translation_sha256": "deb4772c5f0f9b51c9b2a6fe53bf38638a59ec818d70a7c56fbd2db23413175a"
     },
     {
       "unit_id": "OLP-0671",
-      "translation_sha256": "0f2665f159110fedcd8a23328acd511042e3114ce0ac9bb05701c7c7967d5283"
+      "translation_sha256": "6fe7a883eceef46071e612f74010945d850640a3c3ea7156330bbf40ca683da6"
     },
     {
       "unit_id": "OLP-0672",
-      "translation_sha256": "9a9f6e82f9f95253d4eef8ae1975311bdb0bdd9d44169d7098c285555d0c0aa5"
+      "translation_sha256": "fd3df5d6c21bb91a23413c556a2fd895bfca05e4d8af69074367eec401e24e3b"
     },
     {
       "unit_id": "OLP-0673",
-      "translation_sha256": "61d05d7a33145314a944027221d593d073256cd09f8f5e0563b94086f6d90e79"
+      "translation_sha256": "246ee400e682a33faf29c18465f6dbd844ec5b918b858170194fd75be00593ef"
     },
     {
       "unit_id": "OLP-0674",
@@ -3417,27 +3436,27 @@
     },
     {
       "unit_id": "OLP-0675",
-      "translation_sha256": "fd82c502c1b274069e9fea53cb98cb48d66d77c26cedc0ac11ff44130c7e1e0c"
+      "translation_sha256": "0bd3ebe8f7f2d5ab66b8fc3fcc2143994cdcec05e9b81e261ee05e04a02c568b"
     },
     {
       "unit_id": "OLP-0676",
-      "translation_sha256": "a018fa28e7aea88b890645e12f1e730dd874f5a13796c368df0a07b307a210cc"
+      "translation_sha256": "21e9a90bf24d4f80a9a12a3cab3413f122bf655d01fc67b333135710926934d2"
     },
     {
       "unit_id": "OLP-0677",
-      "translation_sha256": "0a9d4b9152b33be753137d9443f43d3ffc781c45dcb1a15019f4fd8e18490572"
+      "translation_sha256": "4f2367c54593c432a146116884f979ad73a809dba1bd981075ac5ba39a1973ea"
     },
     {
       "unit_id": "OLP-0678",
-      "translation_sha256": "089aea230682c9ad798bba0edb01e749c0bcaffd7b712b3c33d147380fa6c09f"
+      "translation_sha256": "446a5b5cfa9588835fa991c28e338fb120264cf9159518b38d0e707e71dd0eca"
     },
     {
       "unit_id": "OLP-0679",
-      "translation_sha256": "f447b86a577cc70d3c31a7ddd6339d4e06d35cac73b9fffcc871bbbba7058c18"
+      "translation_sha256": "76d5aa449cdf6b292dc352f86bfc481d1ed1d046cf47ac1677f65fd35398d0e3"
     },
     {
       "unit_id": "OLP-0680",
-      "translation_sha256": "2b6fd2fff4d14313174f68649865718b9dbf67b2a46163a45db9e98ba925f2ea"
+      "translation_sha256": "bfbb3810bc61f6c3f07fb6863375e8139834e3df9b6965c5bf7a44c11d2e346e"
     },
     {
       "unit_id": "OLP-0681",
@@ -3445,123 +3464,123 @@
     },
     {
       "unit_id": "OLP-0682",
-      "translation_sha256": "b9713978e234aa1a89d9dc4de0f90c0d294273b16b5c54b39c1e8a1977352d4a"
+      "translation_sha256": "4ca9fe729888d8b95c0fdf7b2f22b9c8882b5f337c4d3dffb345ad01ff5b3d50"
     },
     {
       "unit_id": "OLP-0683",
-      "translation_sha256": "ec8a44a1c596998bc4d0ad273692c95c06d40fcd8a0f7c6e3de7e6813841577a"
+      "translation_sha256": "5ae3edc9c4c4f949632f569fa2e1c88c8c2c3d5a96ba81e33bee2ba930604275"
     },
     {
       "unit_id": "OLP-0684",
-      "translation_sha256": "f50460add6a4ad14a2922e2fcaf46be451d7870cebb49de65d1ebcc1fc243559"
+      "translation_sha256": "583e0ba6be084767d628f41707272d69fdcb1c9db3a0737f7091866b8bcb9d7e"
     },
     {
       "unit_id": "OLP-0685",
-      "translation_sha256": "02e2f90ee156e7273bccfe81b61527b9d8f725164d282474149504e793b8fde2"
+      "translation_sha256": "30e2fac4de97d57a585d2341fe7baad42b1b5762b053f57ea89d0a1300a0aa4d"
     },
     {
       "unit_id": "OLP-0686",
-      "translation_sha256": "2ce57020d5bb9251530ed3f9205ef2fc4314968c210db03c6f8db040e23ba4b7"
+      "translation_sha256": "8356c94c469a55e4bfff8715c6b9a435ed5e94aebd92cfaa412f8dc1aed00714"
     },
     {
       "unit_id": "OLP-0687",
-      "translation_sha256": "8f24f1c38496bfb7a46266683fec698ccf391bd3c188751bc5e31581bc91c956"
+      "translation_sha256": "2c76a8de10b49248937d292c2232e98ecbaa8ac4c1714b66c9bcc35080951b5d"
     },
     {
       "unit_id": "OLP-0688",
-      "translation_sha256": "8e5be18ad5e449f882f885cfc9776c18e7d4e2a4de3a70d8b34deb71536b4794"
+      "translation_sha256": "983bdcd283e10cf81fd31d877815e49f0b59715b1a98b491ff60e5eea61e5c11"
     },
     {
       "unit_id": "OLP-0689",
-      "translation_sha256": "8087f8ecd6124dd34e3d928c4bc3eb7c717028fb122f17eaa1cba69da5e12085"
+      "translation_sha256": "88f7c750831510ee77d8f582604784cb3be3aa5fa7fc4e362a7bbc3e26525db1"
     },
     {
       "unit_id": "OLP-0690",
-      "translation_sha256": "dc01ded4107978aeed8c7f774b5aa6875976c592ce75a38f34088bbe0458ccfe"
+      "translation_sha256": "4f5c67f0dbf259f5c43c3272304374f77ee8198f98a5d443dbd1d8fc194f5c57"
     },
     {
       "unit_id": "OLP-0691",
-      "translation_sha256": "83ba0509a3d03e1e20a6d85ada5158221a9ea8d18fb1f84edf3687203d0aa263"
+      "translation_sha256": "f40ff75d9dcf3e1524c5d40fe1d9057e573488052b8653d56d68e39a1c280c77"
     },
     {
       "unit_id": "OLP-0692",
-      "translation_sha256": "e9e8cdde19367a8bb2611b591304447f40e4a7efc9050aae058dd5ca40554e5f"
+      "translation_sha256": "384481018ab9cfd57b7e53732c14182980cfc6358038cdd8f505fc63d888d38b"
     },
     {
       "unit_id": "OLP-0693",
-      "translation_sha256": "d32f8350903f16f0d3f0c3b82d5b454e6b32c9f4c19bac4a4eaf3c365fb6a912"
+      "translation_sha256": "88aec152ad0c7c64a664573a3e4a02d1b0450814c30163c659dd356760d602db"
     },
     {
       "unit_id": "OLP-0694",
-      "translation_sha256": "84ef6aa6702713458859311804d63e0738a850a4c4c0eebad0cd446664cc3641"
+      "translation_sha256": "3bb8df5f6189e31a94ea492965b1ad35e3c5dd80ad0516d7fdd5a2b0db5c95c6"
     },
     {
       "unit_id": "OLP-0695",
-      "translation_sha256": "3807149d53a73fae3d803d72ae81ca904fecd19fd44524687e1fcd49f04a9cfd"
+      "translation_sha256": "62b8bdd615d7db73b65de03cabe40e8d3ff8b701388710b32bdf82528e9d5bad"
     },
     {
       "unit_id": "OLP-0696",
-      "translation_sha256": "d1d16b7bd846e7f4c74e4ceda8e18f7bb9683a4188c6b61732ad66a48bb39c92"
+      "translation_sha256": "589cf58950f978016d5dd7a633bfca869a2a35c40d1bd8a26826ee22b0487869"
     },
     {
       "unit_id": "OLP-0697",
-      "translation_sha256": "823d85d08c572babd43082e6c35f1b9ff42c37a904a586ff20c6b7a83e14bbec"
+      "translation_sha256": "bd469509a34245cc2b1c9f55ea77d2b4c56cd64a822ad67ee951bf7cfbdf1fda"
     },
     {
       "unit_id": "OLP-0698",
-      "translation_sha256": "381b77d9df74eaa3ac11be20c73a1b222788125b659fc6cd0fbb2ab529daddaf"
+      "translation_sha256": "24b183a075640729b23edc73ca2574874c2280bdf520e537c60eb2b6042b5fe3"
     },
     {
       "unit_id": "OLP-0699",
-      "translation_sha256": "a9d229bac370ab6e5476882410fe3c0aab6ef29bce99ab7704de6488c253d0aa"
+      "translation_sha256": "ad79bdaf42adeffb8d60fa0bd40eadda73b09da9cd79938096cb4fb4373c1c50"
     },
     {
       "unit_id": "OLP-0700",
-      "translation_sha256": "6c8b4e753f06b0bea6f950004c3c4760716c7b20c4154197ad315313b0377eab"
+      "translation_sha256": "e976adb6824e693600222d467ea08f63e04eb5c76c43b673bdf846b1d39e2dc6"
     },
     {
       "unit_id": "OLP-0701",
-      "translation_sha256": "92c9bb44523b6bc9ea5d17310bc2eee9c8cda95b15ebf0a4d9fb39ec0bdf6073"
+      "translation_sha256": "6ff4b0369703edeb718295e0aa9acaf535a92e0697b581cebf8ad81a3ddf8c2b"
     },
     {
       "unit_id": "OLP-0702",
-      "translation_sha256": "043c5801eae55d822a9b1064e05d998ca4fd71a2d1395e9cf16692328746e440"
+      "translation_sha256": "020fab7131061e2c83bb0d47e14dfb86de442bd56dd2547efe92782e7c32598f"
     },
     {
       "unit_id": "OLP-0703",
-      "translation_sha256": "8c9106b31a66827c2fc45ef25475ac5bd8cb66a91f2846d2548150dea42b9866"
+      "translation_sha256": "a38d2879212acbabe67e73759a811c848c0759c20471c1bea279b80f4a4df61a"
     },
     {
       "unit_id": "OLP-0704",
-      "translation_sha256": "e192ed43c74c066447cc64f0b457d34783caef45118b76a37d66fff578e4068e"
+      "translation_sha256": "7d1164e1fa4672a238c7d943ab5c1335499d69ee5a1c85df3ecbed9987c5cfa0"
     },
     {
       "unit_id": "OLP-0705",
-      "translation_sha256": "6a52040593872550089ff34972ffe1e78a694fb7c06cb3742d254cdd694fac4f"
+      "translation_sha256": "eb2974b01dba843c9255e2c0eec3277fe84c4b7f8339095bfa5667a6f273365f"
     },
     {
       "unit_id": "OLP-0706",
-      "translation_sha256": "34cf1447afacc06f9b0a112bb28193261c02dd520343cf59be34927e96694186"
+      "translation_sha256": "238f978da9941b81fe04b3c1a479b6bbf5d4ce0a7aa4c346f9eaa82049780290"
     },
     {
       "unit_id": "OLP-0707",
-      "translation_sha256": "93863bb2d2191e90d699c5474bb6d95abf61e93b13252b85d3ccb65510183c03"
+      "translation_sha256": "055f59dafe2646ca0e6c0355044e6fa0cd8b56e8f161f3df1fed00341fe645e3"
     },
     {
       "unit_id": "OLP-0708",
-      "translation_sha256": "e7d819fc86f53ea95a692d5c5eca5f403d8739c448316a4f74ac8dca3d81602f"
+      "translation_sha256": "97f0f8b2790097a470a9644a00d6ce8393f885b66f942187ad7c1aaaa7168cbe"
     },
     {
       "unit_id": "OLP-0709",
-      "translation_sha256": "135f0f89418bb735382e65ecff8ad426a268b1d97c891f360ec37946f050c226"
+      "translation_sha256": "3dad6f9ec081b010f2a913b477dc8ae48b4dca60d43334a695a0ac9c22fd0c28"
     },
     {
       "unit_id": "OLP-0710",
-      "translation_sha256": "9800548758f58b99f905996abe4f623cf564beb2b7f6601972137b98997dbc5e"
+      "translation_sha256": "37eefc3f453b06ca87e5c29d93e5f9e5e19d699961feb936457b295eca22462c"
     },
     {
       "unit_id": "OLP-0711",
-      "translation_sha256": "9bc6dd096ee5dacca38bda26348aa147c5e41847f21ba2d093dba953e63347d0"
+      "translation_sha256": "d7fa13c6c882885a6b976d80e9464384cde6e5dc4339c870aaf54302c47d5168"
     },
     {
       "unit_id": "OLP-0712",
@@ -3569,19 +3588,19 @@
     },
     {
       "unit_id": "OLP-0713",
-      "translation_sha256": "6fb039d818220f91413ff26396803275130cb39404167bf203842b45d39af5bf"
+      "translation_sha256": "97eceff3a58f61c4b70f517e05b086b99392f667dcc871acb12cc76aef461be9"
     },
     {
       "unit_id": "OLP-0714",
-      "translation_sha256": "fa8d05f37caf7da9861d769a04caa3e3e7ed6f35c711cbf16edfc5d043c164a0"
+      "translation_sha256": "8656963888eec24ebf4921800b4c13f866fb668965f339bd5241c4f698278ec7"
     },
     {
       "unit_id": "OLP-0715",
-      "translation_sha256": "d0bd58391df12477c251b31194d5b081cd7fd39c49d8288d8f930af717b559b1"
+      "translation_sha256": "dcf66dc953db7b16d4c5f7889f90b2437cb967ec59667e909527fc3201b7003f"
     },
     {
       "unit_id": "OLP-0716",
-      "translation_sha256": "8ff252e13fc325ef1db25b40aa6c5eafc8686ef2ed27a5d8d3d6c6ab81f421ff"
+      "translation_sha256": "cb079d028c85c4540508ac0681f79821bc44abc869eb98dcf085748a885fd5ac"
     },
     {
       "unit_id": "OLP-0717",
@@ -3589,7 +3608,7 @@
     },
     {
       "unit_id": "OLP-0718",
-      "translation_sha256": "4a13308fd2b322051cebdb0d26346b99a2f6d4e0fd4f211a0b4eaea940179ccd"
+      "translation_sha256": "c66af9864959a8209644c897f9800d4ed667caca7ce6220913ecf9f47d1f120c"
     },
     {
       "unit_id": "OLP-0719",
@@ -3612,6 +3631,7 @@
   "limitations": [
     "இந்த ஆய்வு மூன்று சொற்கள் கொண்ட இலத்தீன் தொடர்கள், கணித இடைஉரை மற்றும் சூழல் தலைப்புகளைச் சோதிக்கிறது.",
     "இது எல்லா காணக்கூடிய சொற்களுக்குமான முழுமையான TeX விரிவாக்கமோ முழுப் பொருள் மதிப்புரையோ அல்ல.",
-    "முழு நூலின் உரை எடுப்பு, பக்க ஆய்வு மற்றும் சொல்லமைப்புச் சரிபார்ப்பு இன்னும் தேவை."
+    "முழு நூலின் உரை எடுப்பு, பக்க ஆய்வு மற்றும் சொல்லமைப்புச் சரிபார்ப்பு இன்னும் தேவை.",
+    "Unit-based suggested categories do not approve literals. Exact current source/target-bound literal retention review is required; this does not authenticate quotations or certify rendering."
   ]
 }

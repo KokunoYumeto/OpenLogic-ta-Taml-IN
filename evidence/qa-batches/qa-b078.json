@@ -4,15 +4,25 @@
     {
       "unit_id": "OLP-0164",
       "source_sha256": "761e28eb126777a36e0be833eff8e34c09452a07991be2427ded51d765d919e1",
-      "translation_sha256": "8fed12a0187c06848cdf605dc6c21b807c876507e7f8b5e4d21ce4a42301de55",
+      "translation_sha256": "1dd4f927aeea2776548be15c5114d815f7edf1af7e0c6101ac5e9b45995c377f",
       "source_bytes": 14133,
-      "translation_bytes": 26316,
+      "translation_bytes": 27735,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\langle\\Value{t_i}{M}[s_2],\\ldots,\\Value{t_k}{M}[s_2]\\rangle\\in\\Assign{R}{M}$",
+        "$s_1'=\\Subst{s}{m}{x}$",
+        "$s_2'=\\Subst{s}{m}{x}$"
+      ],
+      "extra_math": [
+        "$\\langle\\Value{t_1}{M}[s_2],\\ldots,\\Value{t_k}{M}[s_2]\\rangle\\in\\Assign{R}{M}$",
+        "$s_1'=\\Subst{s_1}{m}{x}$",
+        "$s_2'=\\Subst{s_2}{m}{x}$",
+        "$x_i\\nex$",
+        "$x_i\\nex$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -37,20 +47,138 @@
         "syn"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
-      "missing_tokens": [],
-      "extra_tokens": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-139",
+          "unit_id": "OLP-0164",
+          "kind": "assignment-independence-uniform-induction",
+          "action": "Restore the first tuple component and both indexed universal variants; use uniform assignment induction and separate the overwritten-variable case; clarify distinct fresh constants, unary capture-safe Skolem exercise and visible subformula/article wording.",
+          "reader_summary_ta": "ஒதுக்கீடுகளின் தொகுத்தறிதல் எல்லா பொருந்தும் ஒதுக்கீடுகளுக்கும் பொதுவாக்கப்பட்டது; இரு பொது-அளவையடை மாறுபாடுகளும் சரியான ஒதுக்கீடுகளிலிருந்து உருவாக்கப்பட்டன; புதுமாறிலிகளும் பிடிப்பைத் தவிர்க்கும் பதிலீடும் தெளிவாக்கப்பட்டன.",
+          "normalized_math_replacements": [
+            {
+              "from": "\\langle\\Value{t_i}{M}[s_2],",
+              "to": "\\langle\\Value{t_1}{M}[s_2],",
+              "count": 1
+            },
+            {
+              "from": "s_1'=\\Subst{s}{m}{x}",
+              "to": "s_1'=\\Subst{s_1}{m}{x}",
+              "count": 1
+            },
+            {
+              "from": "s_2'=\\Subst{s}{m}{x}",
+              "to": "s_2'=\\Subst{s_2}{m}{x}",
+              "count": 1
+            }
+          ],
+          "expected_extra_math": [
+            "$x_i\\nex$",
+            "$x_i\\nex$"
+          ],
+          "expected_extra_commands": [
+            "\\ne",
+            "\\ne"
+          ],
+          "expected_missing_tokens": [
+            "formula"
+          ],
+          "expected_extra_tokens": [
+            "subformula"
+          ],
+          "segment_id": "OLP-0164-S01",
+          "source_issue_or_choice": "Restore the first tuple component and both indexed universal variants; use uniform assignment induction and separate the overwritten-variable case; clarify distinct fresh constants, unary capture-safe Skolem exercise and visible subformula/article wording.",
+          "chosen_treatment": "Restore the first tuple component and both indexed universal variants; use uniform assignment induction and separate the overwritten-variable case; clarify distinct fresh constants, unary capture-safe Skolem exercise and visible subformula/article wording.",
+          "alternatives_considered": "Retain the specifically verified error, overstate unprovided proof cases or inherit historical approval.",
+          "rationale": "Complete frozen/current comparison and the actual definitions justify the bounded treatment; exact details and limitations are in the linked review receipt.",
+          "precise_review_question": "Do the corrected current prose and exact displayed judgments agree with the recorded argument and preserve every declared invariant?",
+          "location_needle": "TA-REAUDIT-139",
+          "review_receipt": "sol6-reaudit/EARLIER-SEMANTICS-REVIEW.md",
+          "expected_missing_math": [],
+          "expected_missing_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-793",
+          "unit_id": "OLP-0164",
+          "segment_id": "OLP-0164-S01",
+          "kind": "quantifier-headword-consistency",
+          "action": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "chosen_treatment": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "source_issue_or_choice": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "rationale": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "reader_summary_ta": "அளவையிடும் தருக்கச் செயலிகளுக்கு அளவையடை என்ற சொல்லைப் பயன்படுத்துகிறோம்.",
+          "reader_label_ta": "அளவையடைகள்",
+          "reader_question_ta": "இந்தப் பகுதியில் அளவையடைகள் எவ்வாறு பயன்படுத்தப்படுகின்றன?",
+          "precise_review_question": "The frozen English uses quantifier in the same formal sense as the first-order syntax and satisfaction chapters. TA-T096 selects அளவையடை; this wording follows the established headword with the local inflections.",
+          "location_needle": "சமச்சீரானது. அளவையடைகளுக்கான நிலைகளைத் தவிர மற்ற எல்லா",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/QUANTIFIER-HEADWORD-CORRECTION-722.json",
+          "source_sha256": "761e28eb126777a36e0be833eff8e34c09452a07991be2427ded51d765d919e1",
+          "before_translation_sha256": "425dad333801da1cf774b4b09f924540a59f9bbeae9ca0813990194a10accf6e",
+          "after_translation_sha256": "f5d00c5b4ef16a3edf56735073e05da52ea5a92f2c9ac44b0c8fe899efff3a58",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-931",
+          "unit_id": "OLP-0164",
+          "segment_id": "OLP-0164-S01",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "இப்போது நிரூபித்த கூற்றின்படி, ஒரு மாறி ஒதுக்கீட்டைச் சார்ந்து ஒரு",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "761e28eb126777a36e0be833eff8e34c09452a07991be2427ded51d765d919e1",
+          "before_translation_sha256": "f5d00c5b4ef16a3edf56735073e05da52ea5a92f2c9ac44b0c8fe899efff3a58",
+          "after_translation_sha256": "1dd4f927aeea2776548be15c5114d815f7edf1af7e0c6101ac5e9b45995c377f",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
+        }
+      ],
+      "missing_tokens": [
+        "formula"
+      ],
+      "extra_tokens": [
+        "subformula"
+      ],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\ne",
+        "\\ne"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],

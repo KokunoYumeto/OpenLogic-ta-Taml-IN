@@ -45,6 +45,8 @@ $(\forall A \neq \emptyset)(\exists B \in A)A \cap B = \emptyset$.
 	\text{cl}_{n+1}(A) &= \bigcup \text{cl}_n(A),\\
 	\text{trcl}(A) &= \bigcup_{n < \omega} \text{cl}_{n}(A).
 \end{align*}
+இயல் எண் மீள்வரையறையால் பெறும் $\text{cl}_n(A)$ களை
+மாற்றீட்டால் ஒரு கணமாகத் தொகுக்கலாம்; எனவே அவற்றின் சேர்ப்பு உள்ளது.
 $\text{trcl}(A)$ ஐ $A$ இன் \emph{கடப்பு மூடல்} என்று அழைக்கிறோம்.
 \end{defn}
 \noindent
@@ -57,11 +59,15 @@ $A \subseteq \trcl{A}$ மற்றும் $\trcl{A}$ ஒரு கடப்�
 $A = \text{cl}_0(A) \subseteq \text{trcl}(A)$ என்பது தெளிவு.
 மேலும் $x \in b \in \trcl{A}$ எனில், ஏதோ ஒரு $n$ க்கு
 $b \in \text{cl}_n(A)$; ஆகவே $x \in \text{cl}_{n+1}(A)
-\subseteq \text{trcl}(A)$.
+\subseteq \text{trcl}(A)$. மேலும், $A$ ஐ உள்ளடக்கிய கடப்புப்
+பண்புடைய எந்தக் கணமும் இயல் எண் தொகுத்தறிதலால் ஒவ்வொரு
+$\text{cl}_n(A)$ ஐயும் உள்ளடக்கும். எனவே இது $A$ ஐ உள்ளடக்கிய
+மீச்சிறு கடப்புக் கணம்.
 \end{proof}
 
 \begin{lem}\ollabel{lem:TransitiveWellFounded}
-$A$ ஒரு கடப்புப் பண்புடைய கணம் எனில், $A \subseteq V_\alpha$ ஆக
+அடித்தளத்தை எடுகோளாகக் கொள்வோம். $A$ ஒரு கடப்புப் பண்புடைய
+கணம் எனில், $A \subseteq V_\alpha$ ஆக
 அமையும் ஏதோ ஓர் $\alpha$ உள்ளது.
 \end{lem}
 
@@ -76,9 +82,15 @@ $A$ ஒரு கடப்புப் பண்புடைய கணம் எ
 $D = \emptyset$ என்க. எனவே $x \in A$ எனில், $x \subseteq
 V_\delta$ ஆக அமையும் ஏதோ ஒரு $\delta$ உள்ளது; வரிசையெண்களின் நன்கு
 வரிசைப்படுத்தலால் $(\forall \gamma \in \delta)x \nsubseteq
-V_\gamma$ ஆகவும் தேர்ந்தெடுக்கலாம். இதனால் $\delta \in \alpha$;
-எனவே \olref[spine][Valphabasic]{Valphabasicprops} இன்படி
-$x \in V_\alpha$. ஆகவே தேவைப்பட்டவாறு $A \subseteq V_{\alpha}$.
+V_\gamma$ ஆகவும் தேர்ந்தெடுக்கலாம். பொதுவாக, $A\setminus D$ இன்
+ஒவ்வோர் உறுப்புக்கும் இத்தகைய மீச்சிறு $\delta$ ஒரே ஒன்றுதான்.
+மாற்றீட்டால் அவற்றின் கணம் உள்ளது. $\alpha$ அதன் கண்டிப்பான
+மீச்சிறு மேல்வரம்பு. எனவே $x\in A\setminus D$ எனில்,
+$x\subseteq V_\delta$ மற்றும் $\delta<\alpha$. அடுக்குக்கண
+வரையறையால் $x\in V_{\ordsucc{\delta}}$. மேலும்
+$\ordsucc{\delta}\leq\alpha$ என்பதால்,
+\olref[spine][Valphabasic]{Valphabasicprops} இன்படி $x\in V_\alpha$.
+குறிப்பாக $D=\emptyset$ எனில் $A \subseteq V_\alpha$.
 
 எனவே $D = \emptyset$ என்று காட்டினால் போதும். முரண்பாட்டிற்காக,
 அவ்வாறு இல்லை என்க. அடித்தளத்தின்படி, $D \cap B = \emptyset$ ஆக
@@ -88,13 +100,15 @@ $\exists \delta\ x \subseteq V_\delta$. இப்போது
 \[
 	\beta = \supstrict\Setabs{\delta}{(\exists x \in B)(x \subseteq V_\delta \land (\forall \gamma < \delta)x \nsubseteq V_\gamma)}.
 \]
-முன்புபோலவே, $B \subseteq V_\beta$; இது $B \in D$ என்ற கூற்றுடன்
+இங்கும் மாற்றீடு $B$ இன் உறுப்புகளுக்கான மீச்சிறு சான்று
+வரிசையெண்களைத் தொகுக்கிறது. முந்திய வாதத்தின்படி $B \subseteq V_\beta$;
+இது $B \in D$ என்ற கூற்றுடன்
 முரண்படுகிறது.
 % SOURCE CORRECTION TA-STH-015: restore uppercase B in the defining set for beta.
 \end{proof}
 
 \begin{thm}\ollabel{zfentailsregularity}
-ஒழுங்குமை நிறைவேறுகிறது.
+$\ZFminus$ இல் அடித்தளத்தை ஏற்றால் ஒழுங்குமை நிறைவேறுகிறது.
 \end{thm}
 
 \begin{proof}

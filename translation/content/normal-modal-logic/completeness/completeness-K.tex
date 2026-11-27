@@ -17,13 +17,15 @@ $\Sigma$-!!{derivable} வாய்பாடுகளே என்ற உண்�
 இப்பண்புள்ள மாதிரிகள்~$\Sigma$ வை \emph{தீர்மானிக்கின்றன} எனப்படுகின்றன.
 
 \begin{defn}
-  எல்லா !!{formula}s~$!A$ க்கும், $\mSat{M}{!A}$ எனில், எனில் மட்டுமே,
-  $\Sigma \Proves !A$ ஆகும்போது துல்லியமாக, மாதிரி~$\mModel{M}$ ஓர்
+  எல்லா !!{formula}s~$!A$ க்கும், $\mSat{M}{!A}$ அப்போதும் அப்போது மட்டுமே
+  $\Sigma \Proves !A$ என்ற சமவுறவு பொருந்தும்போது, மாதிரி~$\mModel{M}$ ஓர்
   இயல்பான வாய்ப்புநிலைத் தருக்கம்~$\Sigma$ வை \emph{தீர்மானிக்கிறது}.
 \end{defn}
 
 \begin{thm}[தீர்மானிப்பு]\ollabel{thm:determination}
-   $\mSat{M^\Sigma}{!A}$ எனில், எனில் மட்டுமே, $\Sigma \Proves !A$.
+   % SOURCE CORRECTION TA-REAUDIT-209: determining nonempty canonical models use the consistent-normal-logic scope.
+   $\Sigma$ முரணற்ற இயல்பான வாய்ப்புநிலைத் தருக்கமாக இருக்கட்டும். அப்போது
+   $\mSat{M^\Sigma}{!A}$ அப்போதும் அப்போது மட்டுமே $\Sigma \Proves !A$.
 \end{thm}
 
 \begin{proof}

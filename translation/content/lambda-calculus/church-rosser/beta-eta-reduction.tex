@@ -19,9 +19,13 @@ $\beta\eta$-குறைத்தல் ($\bered$) சர்ச்--ரோசர
 
 \begin{proof}
   $M \beredone M'$ இன் !!{derivation} மீது தொகுத்தறிதல் முறையில் நிறுவுவோம்.
+  % SOURCE CORRECTION TA-REAUDIT-189: use parallel eta clause5 as well as reflexivity, and cover all inherited parallel-to-ordinary cases.
   $\eta$-மாற்றத்தால் $M \eredone M'$ எனில் (அதாவது,
-  \olref[syn][eta]{defn:beredone}), \olref[pbe]{thm:refl} ஐப்
-  பயன்படுத்துகிறோம். மற்ற நிகழ்வுகள் \olref[b]{lem:one-par} இல்
+  \olref[syn][eta]{defn:beredone}), $M$ என்பது $\lambd[x][Nx]$,
+  $M'$ என்பது $N$; இங்கு $x \notin \FV{N}$.
+  \olref[pbe]{thm:refl} இன்படி $N \beredpar N$; எனவே
+  \olref[pbe]{defn:beredpar5} இன்படி $M \beredpar M'$.
+  மற்ற நிகழ்வுகள் \olref[b]{lem:one-par} இல்
   உள்ளவற்றைப் போலவே.
   % SOURCE CORRECTION TA-LAM-032: the eta case uses eta contraction, not beta contraction; restore the FV macro later in the same proof sequence.
 \end{proof}
@@ -32,6 +36,15 @@ $\beta\eta$-குறைத்தல் ($\bered$) சர்ச்--ரோசர
 \end{lem}
 
 \begin{proof} $M \beredpar M'$ இன் !!{derivation} மீது தொகுத்தறிதல்.
+
+  முதல் விதியில் இரு சொற்களும் ஒரே மாறி; ஆகவே பூச்சிய குறைப்புகள் போதும்.
+  இரண்டாம் விதியில் உட்சொல்லுக்கான தொகுத்தறிதல் கருதுகோளை அருவமாக்கச்
+  சூழலில் பயன்படுத்துகிறோம். மூன்றாம் விதியில் இடது, வலது உட்சொற்களை
+  அவற்றுக்குரிய தொகுத்தறிதல் கருதுகோள்களின்படி வரிசையாகக் குறைக்கிறோம்.
+  நான்காம் விதியில் அருவத்தின் உட்சொல்லையும் உள்ளீட்டையும் முதலில் குறைத்து,
+  பின்னர் மூல $\beta$-ரெடெக்ஸைச் சுருக்குகிறோம். இந்நான்கு நேர்வுகளும்
+  \olref[b]{lem:par-red} இன் நிறுவலைப்போலவே; இசைவு விதிகள் இங்குள்ள
+  $\beta\eta$-குறைப்புக்கும் பொருந்துகின்றன.
 
   கடைசி விதி \olref[pbe]{defn:beredpar5} எனில், $M$ என்பது
   $\lambd[x][Nx]$; $M'$ என்பது ஏதோ $x$, $N$, $N'$ க்கான $N'$; இங்கு

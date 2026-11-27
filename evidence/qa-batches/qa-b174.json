@@ -44,11 +44,21 @@
           "alternatives_considered": "Transliterating the misspelling; treating it as a distinct reduction method.",
           "rationale": "The repair changes no strategy definition, redex choice or normalization claim.",
           "precise_review_question": "Does the Tamil sentence continue to say that the natural strategy is the default unless another strategy is specified?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-024"
+          "location_needle": "SOURCE CORRECTION TA-LAM-024",
+          "review_receipt": "sol6-reaudit/LAMBDA-REDUCTION-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T11:54:38.665202+00:00"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -59,21 +69,23 @@
     {
       "unit_id": "OLP-0366",
       "source_sha256": "a6027d321bb141166a89ae598a60f8cc559b5b74922b47f5932fe464a91eb978",
-      "translation_sha256": "26729830dc8bdb231545fcf25bc0db09650bec77eef7a9c6a0e02f9c597d3c52",
+      "translation_sha256": "340f974af7fb007eee1b2a31530f978d3632bbfa50688b65dc8ef002c8a7de5d",
       "source_bytes": 2962,
-      "translation_bytes": 6356,
+      "translation_bytes": 6532,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
         "\\[\\lambd[x][Mx]\\eredoneMx\\notinFV(M)\\]",
+        "\\[\\lambd[x][fx]\\equalf\\]",
         "$x\\notinFV(MN)$",
         "$ext$",
         "$\\equal[ext]$",
         "$x\\notinFV(M)$"
       ],
       "extra_math": [
-        "\\[\\lambd[x][Mx]\\eredoneMx\\notin\\FV{M}\\]",
+        "\\[x\\notin\\FV{M}\\lambd[x][Mx]\\eredoneM\\]",
+        "\\[x\\notin\\FV{M}\\lambd[x][Mx]\\equalM\\]",
         "$x\\notin\\FV{MN}$",
         "$\\equal[\\ext]$",
         "$\\ext$",
@@ -118,7 +130,10 @@
           "alternatives_considered": "Leaving bare italic letters; removing the macro from the earlier lambda-syntax sections.",
           "rationale": "Eta contraction and extensionality require exactly the absence of x from the displayed free-variable sets.",
           "precise_review_question": "Do the restored macros preserve the original M and MN arguments in all three freshness conditions?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-025"
+          "location_needle": "SOURCE CORRECTION TA-LAM-025",
+          "review_receipt": "sol6-reaudit/LAMBDA-REDUCTION-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T11:54:38.665202+00:00"
         },
         {
           "audit_id": "TA-LAM-026",
@@ -143,16 +158,69 @@
           "alternatives_considered": "Treating e, x and t as a product; renaming the rule everywhere to plain letters.",
           "rationale": "Both repaired occurrences explicitly refer back to the single extensionality rule just defined.",
           "precise_review_question": "Do both repaired symbols name the same extensionality extension used in the theorem?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-026"
+          "location_needle": "SOURCE CORRECTION TA-LAM-026",
+          "review_receipt": "sol6-reaudit/LAMBDA-REDUCTION-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T11:54:38.665202+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-185",
+          "unit_id": "OLP-0366",
+          "segment_id": "OLP-0366-S01",
+          "kind": "eta-Tamil-conditional-direction-and-explicit-schema-guard",
+          "action": "Place the freshness premise first in the contraction display; give the general eta equality schema with M and the same explicit freshness guard. Preserve both extensionality inclusions and all stable identifiers.",
+          "source_issue_or_choice": "The Tamil contraction display reads the contraction conclusion followed by enil and then the freshness condition, reversing the intended provided-condition reading. The equality extension uses f without making the general schematic term and its freshness side condition explicit.",
+          "chosen_treatment": "Place the freshness premise first in the contraction display; give the general eta equality schema with M and the same explicit freshness guard. Preserve both extensionality inclusions and all stable identifiers.",
+          "alternatives_considered": "Keep the reversed Tamil conditional or leave the general schematic guard implicit. The local correction aligns the Tamil rule with the intended English provided condition; no error is attributed to that English condition.",
+          "rationale": "Eta contraction applies to lambda x.fx with x not free in f; it does not apply to lambda x.xx. Both inclusion proofs use the fresh-variable guard. Church1 eta-contracts internally to identity although their beta normal forms differ, so numeric beta-definability is unchanged.",
+          "reader_summary_ta": "எட்டா சுருக்கலின் நிபந்தனை விளைவுக்கு முன் வைக்கப்பட்டதால் தமிழ் நிபந்தனையின் திசை சரிசெய்யப்பட்டது. பொதுச் சொல் M க்கான சமான விதியிலும் அதே கட்டற்ற மாறி தடுப்பு நிபந்தனை வெளிப்படையாகக் கூறப்பட்டது; விரிவுநிலை நிறுவலின் இரு திசைகளும் காக்கப்பட்டன.",
+          "reader_label_ta": "எட்டா மாற்றத்தின் நிபந்தனையின் திசை",
+          "reader_question_ta": "பிணைப்பு மாறி M இல் கட்டற்றதாக இல்லாதபோது மட்டுமே எட்டா விதி பொருந்துவது தெளிவாக உள்ளதா?",
+          "precise_review_question": "பிணைப்பு மாறி M இல் கட்டற்றதாக இல்லாதபோது மட்டுமே எட்டா விதி பொருந்துவது தெளிவாக உள்ளதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-185",
+          "expected_missing_math": [
+            "\\[\\lambd[x][Mx]\\eredoneMx\\notin\\FV{M}\\]",
+            "\\[\\lambd[x][fx]\\equalf\\]"
+          ],
+          "expected_extra_math": [
+            "\\[x\\notin\\FV{M}\\lambd[x][Mx]\\eredoneM\\]",
+            "\\[x\\notin\\FV{M}\\lambd[x][Mx]\\equalM\\]"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\notin",
+            "\\FV"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/LAMBDA-REDUCTION-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "a6027d321bb141166a89ae598a60f8cc559b5b74922b47f5932fe464a91eb978",
+          "before_translation_sha256": "26729830dc8bdb231545fcf25bc0db09650bec77eef7a9c6a0e02f9c597d3c52",
+          "after_translation_sha256": "340f974af7fb007eee1b2a31530f978d3632bbfa50688b65dc8ef002c8a7de5d",
+          "translation_error_verified": true,
+          "machine_formal_proof_completed": false
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [],
       "extra_commands": [
+        "\\notin",
+        "\\FV",
         "\\FV",
         "\\FV",
         "\\FV",
@@ -185,8 +253,15 @@
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -197,14 +272,21 @@
     {
       "unit_id": "OLP-0368",
       "source_sha256": "8f2880db2bb1ecb7dc07bf844e6da844d82b48289a5f36270d20588d826deb6f",
-      "translation_sha256": "d81ea5c607353efdbbfe46db4dc2576c0e06311f91198a9fd544111982a5bce9",
+      "translation_sha256": "6e29b2391e4bbfb0fb7410cc0a9363ac285fbb6c51a8ed6aae266d272e18892f",
       "source_bytes": 3491,
-      "translation_bytes": 7758,
+      "translation_bytes": 8994,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{align*}N_{0,0}&=M\\\\N_{i,0}&=P_i&&1\\lei\\lem\\\\N_{0,j}&=Q_j&&1\\lej\\len\\\\N_{i,j}&=R\\end{align*}"
+      ],
+      "extra_math": [
+        "$P=P_m$",
+        "$Q=Q_n$",
+        "\\begin{align*}N_{0,0}&=M\\\\N_{i,0}&=P_i&&$1\\lei\\lem$\\\\N_{0,j}&=Q_j&&$1\\lej\\len$\\\\N_{i,j}&=R\\end{align*}",
+        "$N_{i-1,j-1}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -233,11 +315,59 @@
           "alternatives_considered": "Preserving broken agreement; reading the extra verbs as additional mathematical predicates.",
           "rationale": "These repairs change no relation, grid dimension or reduction path.",
           "precise_review_question": "Does the Tamil explanation still derive unique normal forms from the exact Church–Rosser diamond stated in the definition?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-027"
+          "location_needle": "SOURCE CORRECTION TA-LAM-027",
+          "review_receipt": "sol6-reaudit/LAMBDA-CONFLUENCE-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T12:11:29.876716+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-186",
+          "unit_id": "OLP-0368",
+          "segment_id": "OLP-0368-S01",
+          "kind": "conditional-normal-form-uniqueness-and-grid-premises",
+          "action": "State at most one normal-form value, put each range before enil, identify P=P-m and Q=Q-n, and explain row-order filling using the previously constructed diagonal predecessor.",
+          "source_issue_or_choice": "The computational prose can be read as guaranteeing a normal form, though the following paragraph correctly says if any. Two Tamil grid annotations reverse the readable order of if and its range; the path endpoints and common predecessor are implicit.",
+          "chosen_treatment": "State at most one normal-form value, put each range before enil, identify P=P-m and Q=Q-n, and explain row-order filling using the previously constructed diagonal predecessor.",
+          "alternatives_considered": "Leave the uniqueness premise and conventional grid bookkeeping implicit. Explicit clarification is used; the valid general grid theorem is unchanged.",
+          "rationale": "Omega has no normal form while confluence remains true. A four-interior-cell finite join grid preserves both directed edges; the general grid uses the diamond on its two successors of N-(i-1,j-1).",
+          "reader_summary_ta": "இயல்புவடிவம் இருந்தால் மட்டுமே அது தனித்தது என்று கணக்கீட்டு விளக்கம் கூறுகிறது. கட்டத்தின் வரம்பு நிபந்தனைகள் சரியான திசையில் வைக்கப்பட்டு, பாதை முடிவுகளும் இரண்டு அடுத்த சொற்களின் பொதுவான முந்தைய சொல்லும் தெளிவாக்கப்பட்டன.",
+          "reader_label_ta": "ஒன்றுகூடலில் இயல்புவடிவம் இருந்தால் அதன் தனித்தன்மை",
+          "reader_question_ta": "இயல்புவடிவ இருப்பைத் தனித்தன்மையுடன் குழப்பாமல், ஒவ்வொரு உட்புறக் கட்டத்திற்கும் பொதுவான முந்தைய சொல் நிறுவப்பட்டுள்ளதா?",
+          "precise_review_question": "இயல்புவடிவ இருப்பைத் தனித்தன்மையுடன் குழப்பாமல், ஒவ்வொரு உட்புறக் கட்டத்திற்கும் பொதுவான முந்தைய சொல் நிறுவப்பட்டுள்ளதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-186",
+          "expected_missing_math": [
+            "\\begin{align*}N_{0,0}&=M\\\\N_{i,0}&=P_i&&1\\lei\\lem\\\\N_{0,j}&=Q_j&&1\\lej\\len\\\\N_{i,j}&=R\\end{align*}"
+          ],
+          "expected_extra_math": [
+            "$P=P_m$",
+            "$Q=Q_n$",
+            "\\begin{align*}N_{0,0}&=M\\\\N_{i,0}&=P_i&&$1\\lei\\lem$\\\\N_{0,j}&=Q_j&&$1\\lej\\len$\\\\N_{i,j}&=R\\end{align*}",
+            "$N_{i-1,j-1}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/LAMBDA-CONFLUENCE-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "8f2880db2bb1ecb7dc07bf844e6da844d82b48289a5f36270d20588d826deb6f",
+          "before_translation_sha256": "d81ea5c607353efdbbfe46db4dc2576c0e06311f91198a9fd544111982a5bce9",
+          "after_translation_sha256": "6e29b2391e4bbfb0fb7410cc0a9363ac285fbb6c51a8ed6aae266d272e18892f",
+          "translation_error_verified": true
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -248,23 +378,27 @@
     {
       "unit_id": "OLP-0369",
       "source_sha256": "37905b8d25e97bb2554d4df43321bbcefd55816a7d89fe85279c4119a7871f52",
-      "translation_sha256": "9fb17b10567dedaf83ffed66f3e689e8fbf1433b3f0301d8abc1941023afdae1",
+      "translation_sha256": "1fc24bc14bc0968e7a48f97b4059c116b80ad598221d34aca6cc7591c4384d5d",
       "source_bytes": 6191,
-      "translation_bytes": 11039,
+      "translation_bytes": 11480,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
         "$N\\xrightarrow{\\beta}N'$",
+        "$\\lambd$",
         "$\\lambd[x][\\Subst{N}{R}{y}]\\bredpar\\lambd[x][\\Subst{N'}{R}{y}]$"
       ],
       "extra_math": [
         "$N\\bredparN'$",
+        "$x$",
+        "$x\\neqy$",
+        "$x\\notin\\FV{R}\\cup\\FV{R'}$",
         "$\\lambd[x][\\Subst{N}{R}{y}]\\bredpar\\lambd[x][\\Subst{N'}{R'}{y}]$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -299,7 +433,10 @@
           "alternatives_considered": "Changing every later proof invocation to the unrelated arrow; defining a new arrow only for this clause.",
           "rationale": "Reflexivity and both induction proofs require abstraction closure for parallel reduction itself, uniquely fixing the intended premise.",
           "precise_review_question": "Does N bredpar N' make clause 2 support exactly the abstraction cases used later?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-028"
+          "location_needle": "SOURCE CORRECTION TA-LAM-028",
+          "review_receipt": "sol6-reaudit/LAMBDA-CONFLUENCE-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T12:11:29.876716+00:00"
         },
         {
           "audit_id": "TA-LAM-029",
@@ -319,40 +456,150 @@
           "alternatives_considered": "Dropping the premise R parallel-reduces to R'; changing the lemma conclusion to retain R.",
           "rationale": "Unfolding substitution under the abstraction changes only its presentation and must retain the same R' argument as the preceding formula.",
           "precise_review_question": "Does the corrected unfolded target follow directly from the induction hypothesis and abstraction closure?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-029"
+          "location_needle": "SOURCE CORRECTION TA-LAM-029",
+          "review_receipt": "sol6-reaudit/LAMBDA-CONFLUENCE-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T12:11:29.876716+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-187",
+          "unit_id": "OLP-0369",
+          "segment_id": "OLP-0369-S01",
+          "kind": "parallel-substitution-composition-binder-freshness-clarification",
+          "action": "State the finite binder freshness conditions before the induction cases and retain all corrected parallel rules, development equations, exercises and editorial limitation.",
+          "source_issue_or_choice": "The literal substitution-order unfolding in the parallel compatibility proof needs the abstraction binder distinct from the substituted variable and fresh for both replacements. The earlier quotient-representative convention supplies this implicitly.",
+          "chosen_treatment": "State the finite binder freshness conditions before the induction cases and retain all corrected parallel rules, development equations, exercises and editorial limitation.",
+          "alternatives_considered": "Rely on the preceding class-representative convention without restating it. The explicit condition clarifies the literal displayed calculation; it does not refute the class-valued lemma.",
+          "rationale": "Without x fresh for R-prime, N-prime=y,R-prime=x,Q-prime=z makes the two substitution orders return x and z. With a fresh replacement variable both orders agree. Finite parallel/complete-development controls operate modulo capture-avoiding alpha classes.",
+          "reader_summary_ta": "இணைநிலை இடைநிறுத்தல் நிறுவலில் அருவமாக்கத்தின் பிணைப்பு மாறி இரண்டு மாற்றீட்டுச் சொற்களின் கட்டற்ற மாறிகளிலும் வராதவாறு பிரதிநிதிகள் தேரப்படுவது வெளிப்படையாகக் கூறப்பட்டது. இதனால் இடைநிறுத்தல் வரிசை மாற்றம் பிடிப்பின்றி செல்லுபடியாகிறது.",
+          "reader_label_ta": "இணைநிலை இடைநிறுத்தலில் பிணைப்பு மாறியின் புதுமை",
+          "reader_question_ta": "பிணைப்பு மாறி இடைநிறுத்தப்படும் மாறியிலிருந்தும் இரண்டு மாற்றீடுகளின் கட்டற்ற மாறிகளிலிருந்தும் தவிர்க்கப்பட்டுள்ளதா?",
+          "precise_review_question": "பிணைப்பு மாறி இடைநிறுத்தப்படும் மாறியிலிருந்தும் இரண்டு மாற்றீடுகளின் கட்டற்ற மாறிகளிலிருந்தும் தவிர்க்கப்பட்டுள்ளதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-187",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$x$",
+            "$x\\neqy$",
+            "$x\\notin\\FV{R}\\cup\\FV{R'}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\neq",
+            "\\notin",
+            "\\FV",
+            "\\FV",
+            "\\cup"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/LAMBDA-CONFLUENCE-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "37905b8d25e97bb2554d4df43321bbcefd55816a7d89fe85279c4119a7871f52",
+          "before_translation_sha256": "9fb17b10567dedaf83ffed66f3e689e8fbf1433b3f0301d8abc1941023afdae1",
+          "after_translation_sha256": "52f6c3076d4a6fe2339515c8aea4fb0cc86326e3c127d24b101d6e59d86dcf28"
+        },
+        {
+          "audit_id": "TA-REAUDIT-540",
+          "unit_id": "OLP-0369",
+          "segment_id": "OLP-0369-S01",
+          "kind": "reader-draft-instruction-removal",
+          "action": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "chosen_treatment": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "source_issue_or_choice": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Remove an inherited draft instruction after checking that the section body still carries its mathematical content and navigation.",
+          "reader_summary_ta": "இப்பகுதியின் வரையறைகளும் முடிவுகளும் பாடவுரையில் தரப்பட்டுள்ளன.",
+          "reader_label_ta": "பாடப்பகுதியின் உள்ளடக்கம்",
+          "reader_question_ta": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "precise_review_question": "இப்பகுதி எந்த வரையறைகளையும் முடிவுகளையும் தருகிறது?",
+          "location_needle": "$(\\lambd[y][y])x$ ஆகும்.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "37905b8d25e97bb2554d4df43321bbcefd55816a7d89fe85279c4119a7871f52",
+          "before_translation_sha256": "52f6c3076d4a6fe2339515c8aea4fb0cc86326e3c127d24b101d6e59d86dcf28",
+          "after_translation_sha256": "1fc24bc14bc0968e7a48f97b4059c116b80ad598221d34aca6cc7591c4384d5d",
+          "expected_missing_math": [
+            "$\\lambd$"
+          ],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\lambd",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
+        "\\begin",
         "\\beta",
-        "\\xrightarrow"
+        "\\xrightarrow",
+        "\\lambd",
+        "\\end"
       ],
       "extra_commands": [
-        "\\bredpar"
+        "\\bredpar",
+        "\\neq",
+        "\\notin",
+        "\\FV",
+        "\\FV",
+        "\\cup"
       ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0370",
       "source_sha256": "c51e50d16a675080277053003c33dc22951be9a43bb9910cc1bf1dff6e05f361",
-      "translation_sha256": "7f0fbf277ec52e4587bb700489797e16c571b071548074b25dd1ba7281017439",
+      "translation_sha256": "1b0befc3578c337d202a15719058029fdd475e75a6457203c4c922efa21f1ffe",
       "source_bytes": 2941,
-      "translation_bytes": 4839,
+      "translation_bytes": 6931,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
+        "$M\\bredoneM'$",
         "$M'$"
       ],
       "extra_math": [
-        "$N'$"
+        "$A\\bredoneA'$",
+        "$A\\bredparA'$",
+        "$\\lambd[x][A]\\bredpar\\lambd[x][A']$",
+        "$N'$",
+        "$\\xred$",
+        "$M\\identM'$",
+        "$M\\bredparM$",
+        "$M\\xredM$"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -383,16 +630,100 @@
           "alternatives_considered": "Leaving N' undeclared; renaming every N' in the case to M'.",
           "rationale": "The parallel-reduction premise N bredpar N' and the contractum Subst(N',Q',x) uniquely identify the missing component name.",
           "precise_review_question": "Does replacing only the repeated list entry introduce every variable used by the case without changing its conclusion?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-030"
+          "location_needle": "SOURCE CORRECTION TA-LAM-030",
+          "review_receipt": "sol6-reaudit/LAMBDA-CONFLUENCE-REVIEW.json",
+          "review_status": "Valid lexical repair retained; numeric and operational proof-sketch follow-ups recorded separately",
+          "reviewed_utc": "2026-10-01T12:11:29.876716+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-188",
+          "unit_id": "OLP-0370",
+          "segment_id": "OLP-0370-S01",
+          "kind": "one-step-parallel-inclusion-contextual-proof-gap",
+          "action": "Induct on one-step derivations and add abstraction, left application and right application cases using parallel closure and reflexivity. Cover zero ordinary contractions via a reflexive parallel step; retain TA-LAM030 and all later containment chains.",
+          "source_issue_or_choice": "The one-step inclusion proof wrongly treats every compatible beta contraction as a root redex; abstraction and both application contexts are missing. The transitive-closure inclusion also leaves the zero ordinary-contraction case implicit.",
+          "chosen_treatment": "Induct on one-step derivations and add abstraction, left application and right application cases using parallel closure and reflexivity. Cover zero ordinary contractions via a reflexive parallel step; retain TA-LAM030 and all later containment chains.",
+          "alternatives_considered": "Leave the incorrect unrestricted inference or weaken the general partial-function statement. Neither is adopted.",
+          "rationale": "Lambda z.((lambda x.x)y) contracts contextually to lambda z.y but is not a root application redex.192 all-position finite beta controls are included in parallel reduction, and701 finite parallel reducts reach complete development; these are bounded controls, not a formal whole theorem.",
+          "reader_summary_ta": "ஒற்றைப்படி பீட்டா குறைப்பின் நிறுவல் நேரடி ரெடெக்ஸுடன் அருவமாக்கச் சூழலையும் செயல்படுத்தலின் இரு சூழல்களையும் உள்ளடக்குமாறு நிறைவுசெய்யப்பட்டது. பூச்சிய சுருக்கல்கள் கொண்ட பாதை இணைநிலைக் குறைப்பின் தற்சுட்டுத்தன்மையால் தனியாகக் கையாளப்பட்டது.",
+          "reader_label_ta": "ஒற்றைப்படி குறைப்பின் சூழல் நேர்வுகள்",
+          "reader_question_ta": "நேரடி ரெடெக்ஸ், அருவமாக்கம் மற்றும் செயல்படுத்தலின் இரு சூழல்களும் பூச்சிய நீளப் பாதையும் நிறுவலில் கையாளப்பட்டுள்ளனவா?",
+          "precise_review_question": "நேரடி ரெடெக்ஸ், அருவமாக்கம் மற்றும் செயல்படுத்தலின் இரு சூழல்களும் பூச்சிய நீளப் பாதையும் நிறுவலில் கையாளப்பட்டுள்ளனவா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-188",
+          "expected_missing_math": [
+            "$M\\bredoneM'$"
+          ],
+          "expected_extra_math": [
+            "$A\\bredoneA'$",
+            "$A\\bredparA'$",
+            "$\\lambd[x][A]\\bredpar\\lambd[x][A']$",
+            "$\\xred$",
+            "$M\\identM'$",
+            "$M\\bredparM$",
+            "$M\\xredM$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\bredpar",
+            "\\bredpar",
+            "\\bredpar",
+            "\\lambd",
+            "\\lambd",
+            "\\olref",
+            "\\olref",
+            "\\olref",
+            "\\xred",
+            "\\xred",
+            "\\ident"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\olref[pb]{thm:refl}",
+            "\\olref[pb]{defn:bredpar2}",
+            "\\olref[pb]{defn:bredpar3}"
+          ],
+          "review_receipt": "sol6-reaudit/LAMBDA-CONFLUENCE-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "c51e50d16a675080277053003c33dc22951be9a43bb9910cc1bf1dff6e05f361",
+          "before_translation_sha256": "7f0fbf277ec52e4587bb700489797e16c571b071548074b25dd1ba7281017439",
+          "after_translation_sha256": "1b0befc3578c337d202a15719058029fdd475e75a6457203c4c922efa21f1ffe",
+          "machine_formal_proof_completed": false,
+          "declaration_followup": "Repeated pre-existing protected reference counted with its extra multiplicity; source content unchanged."
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[pb]{thm:refl}",
+        "\\olref[pb]{defn:bredpar2}",
+        "\\olref[pb]{defn:bredpar3}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\bredpar",
+        "\\bredpar",
+        "\\bredpar",
+        "\\lambd",
+        "\\lambd",
+        "\\olref",
+        "\\olref",
+        "\\olref",
+        "\\xred",
+        "\\xred",
+        "\\ident"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -400,7 +731,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

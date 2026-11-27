@@ -4,19 +4,27 @@
     {
       "unit_id": "OLP-0296",
       "source_sha256": "396bbd36dbb04280e2521c9fb1af6b07ef3084e0205917c22eb308362f035e94",
-      "translation_sha256": "6a74980668a6081d2eb92ed695169fec9b9a958b914f7947644ef63a6713e415",
+      "translation_sha256": "126838d09db5cbfcabfbd5a5edda87ca0b8b9d2f089d35ece78e7f3c15915fbd",
       "source_bytes": 9799,
-      "translation_bytes": 18967,
+      "translation_bytes": 20263,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
         "\\begin{align}\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a'+\\numn)']\\quad$!Q_5$\\ollabel{step5}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a+\\numn')']\\quad\\ollabel{step6}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn)'][(a+\\numn')']\\quad\\notag\\end{align}",
-        "$c'$"
+        "$c'$",
+        "\\begin{align}\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0)\\land\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\notag$!A_g(x,z,y)$$g(x,z)$$g(m,n)=0$$f(n)=m$\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0).\\notag$f(n)=m$$k<m$$g(k,n)\\neq0$\\Th{Q}&\\Proves\\lnot!A_g(\\num{k},\\num{n},\\Obj0).\\notag\\Th{Q}&\\Proves\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\ollabel{rep-less}\\end{align}"
       ],
       "extra_math": [
-        "\\begin{align}\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a'+\\numn)']\\quad$!Q_5$\\ollabel{step5}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn)'][(a+\\numn')']\\quad\\ollabel{step6}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a+\\numn')']\\quad\\notag\\end{align}",
-        "$c$"
+        "$z$",
+        "$g(x,z)=0$",
+        "$x$",
+        "$g$",
+        "\\begin{align}\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a'+\\numn)']\\quad$!Q_5$\\ollabel{step5}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn)'][(a+\\numn')']\\quad$!Q_5$\\ollabel{step6}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a+\\numn')']\\quad\\notag\\end{align}",
+        "$c$",
+        "$b$",
+        "$\\eq[b][\\num{m}]$",
+        "\\begin{align}\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0)\\land\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\notag$!A_g(x,z,y)$$g(x,z)$$g(m,n)=0$$f(n)=m$\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0).\\notag$f(n)=m$$k<m$$g(k,n)=r\\ne0$$!A_g$$\\numr$$\\Th{Q}$\\Th{Q}&\\Proves\\lnot!A_g(\\num{k},\\num{n},\\Obj0).\\notag\\Th{Q}&\\Proves\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\ollabel{rep-less}\\end{align}"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -82,15 +90,83 @@
           "rationale": "The syntactic substitution instance of the existential formula uniquely identifies c as the witness term.",
           "precise_review_question": "Does existential introduction now substitute c for u so that u-prime reproduces the established c-prime term?",
           "location_needle": "SOURCE CORRECTION TA-INC-021"
+        },
+        {
+          "audit_id": "TA-REAUDIT-468",
+          "unit_id": "OLP-0296",
+          "segment_id": "OLP-0296-S01",
+          "kind": "regular-minimization-and-numeral-separation",
+          "action": "குறைந்தபட்சச் சுழியத்துக்கு முந்தைய மதிப்புகள் சுழியமல்ல என்பது நிறுவப்படுகிறது.",
+          "chosen_treatment": "குறைந்தபட்சச் சுழியத்துக்கு முந்தைய மதிப்புகள் சுழியமல்ல என்பது நிறுவப்படுகிறது.",
+          "source_issue_or_choice": "The proposition omits regularity and the proof skips how representability rules out earlier zeros. Supply the total search condition, output uniqueness and the final generalization.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The proposition omits regularity and the proof skips how representability rules out earlier zeros. Supply the total search condition, output uniqueness and the final generalization.",
+          "reader_summary_ta": "குறைந்தபட்சச் சுழியத்துக்கு முந்தைய மதிப்புகள் சுழியமல்ல என்பது நிறுவப்படுகிறது.",
+          "reader_label_ta": "ஒழுங்கான சிறுமமாக்கல்",
+          "reader_question_ta": "முந்தைய மதிப்புகள் ஏன் சுழியமாக முடியாது?",
+          "precise_review_question": "முந்தைய மதிப்புகள் ஏன் சுழியமாக முடியாது?",
+          "location_needle": "வெவ்வேறு எண்ணுருக்களை வேறுபடுத்துவதால்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/ROBINSON-ARITHMETIC-REVIEW.json",
+          "source_sha256": "396bbd36dbb04280e2521c9fb1af6b07ef3084e0205917c22eb308362f035e94",
+          "before_translation_sha256": "6a74980668a6081d2eb92ed695169fec9b9a958b914f7947644ef63a6713e415",
+          "after_translation_sha256": "126838d09db5cbfcabfbd5a5edda87ca0b8b9d2f089d35ece78e7f3c15915fbd",
+          "expected_missing_math": [
+            "\\begin{align}\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a'+\\numn)']\\quad$!Q_5$\\ollabel{step5}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn)'][(a+\\numn')']\\quad\\ollabel{step6}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a+\\numn')']\\quad\\notag\\end{align}",
+            "\\begin{align}\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0)\\land\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\notag$!A_g(x,z,y)$$g(x,z)$$g(m,n)=0$$f(n)=m$\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0).\\notag$f(n)=m$$k<m$$g(k,n)\\neq0$\\Th{Q}&\\Proves\\lnot!A_g(\\num{k},\\num{n},\\Obj0).\\notag\\Th{Q}&\\Proves\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\ollabel{rep-less}\\end{align}"
+          ],
+          "expected_extra_math": [
+            "$z$",
+            "$g(x,z)=0$",
+            "$x$",
+            "$g$",
+            "\\begin{align}\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a'+\\numn)']\\quad$!Q_5$\\ollabel{step5}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn)'][(a+\\numn')']\\quad$!Q_5$\\ollabel{step6}\\\\\\Th{Q}&\\Proves\\eq[(a'+\\numn')][(a+\\numn')']\\quad\\notag\\end{align}",
+            "$b$",
+            "$\\eq[b][\\num{m}]$",
+            "\\begin{align}\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0)\\land\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\notag$!A_g(x,z,y)$$g(x,z)$$g(m,n)=0$$f(n)=m$\\Th{Q}&\\Proves!A_g(\\num{m},\\num{n},\\Obj0).\\notag$f(n)=m$$k<m$$g(k,n)=r\\ne0$$!A_g$$\\numr$$\\Th{Q}$\\Th{Q}&\\Proves\\lnot!A_g(\\num{k},\\num{n},\\Obj0).\\notag\\Th{Q}&\\Proves\\lforall[w][(w<\\num{m}\\lif\\lnot!A_g(w,\\num{n},\\Obj0))].\\ollabel{rep-less}\\end{align}"
+          ],
+          "expected_missing_commands": [
+            "\\neq"
+          ],
+          "expected_extra_commands": [
+            "\\Th",
+            "\\eq",
+            "\\num",
+            "\\num",
+            "\\ne"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\neq"
+      ],
+      "extra_commands": [
+        "\\Th",
+        "\\eq",
+        "\\num",
+        "\\num",
+        "\\ne"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -98,7 +174,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

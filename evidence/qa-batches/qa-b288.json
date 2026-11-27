@@ -4,14 +4,18 @@
     {
       "unit_id": "OLP-0615",
       "source_sha256": "30a7fe3bf67517b5744d826eeb819782d399cf28a018313f5a7eff12843fe222",
-      "translation_sha256": "90b2d6afca835ff48ad5c78142e4a0f485aa060b10e5bb0332c164bb4813e70c",
+      "translation_sha256": "feed8111d25ca8644d34db1ebd59dd1f686d2139f79cbc11a9bba852c0927061",
       "source_bytes": 5829,
-      "translation_bytes": 13583,
+      "translation_bytes": 13657,
       "source_coverage_complete": true,
       "segments": 8,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$n$"
+      ],
+      "extra_math": [
+        "$k$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -25,12 +29,37 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-021",
+          "unit_id": "OLP-0615",
+          "kind": "editorial-induction-substitution-variable",
+          "action": "Use k as the variable of the cited second premise.",
+          "source_issue_or_choice": "The displayed second induction premise binds k, but the following prose substitutes 1 for n.",
+          "chosen_treatment": "Use k as the variable of the cited second premise.",
+          "alternatives_considered": "Leave the source convention or literal Tamil unstated.",
+          "rationale": "This is a local notation clarification, preserving the same universal substitution and modus-ponens argument.",
+          "precise_review_question": "Does the correction respect the quantifier domain, empty case and downstream dependency?",
+          "location_needle": "EDITORIAL NOTATION REPAIR TA-REAUDIT-021",
+          "expected_missing_math": [
+            "$n$"
+          ],
+          "expected_extra_math": [
+            "$k$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -43,7 +72,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

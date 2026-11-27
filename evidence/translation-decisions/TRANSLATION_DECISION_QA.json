@@ -1,18 +1,18 @@
 {
   "schema": "openlogic-translation-decision-qa/1.0.0",
-  "generated_utc": "2026-09-29T22:55:13.191630+00:00",
+  "generated_utc": "2026-11-14T04:25:11.919502+00:00",
   "status": "PASS",
   "edition_id": "openlogic-ta-Taml-IN",
   "coverage_state": "complete",
   "counts": {
-    "decisions": 742,
-    "occurrences": 38855,
+    "decisions": 1617,
+    "occurrences": 44351,
     "source_units": 722,
-    "decision_occurrence_units": 701,
-    "localized_decisions": 13,
-    "reader_units_with_mapped_pages": 49,
-    "available_reader_occurrences": 3291,
-    "pending_reader_occurrences": 35564
+    "decision_occurrence_units": 703,
+    "localized_decisions": 858,
+    "reader_units_with_mapped_pages": 658,
+    "available_reader_occurrences": 40388,
+    "pending_reader_occurrences": 3963
   },
   "normative_schema": {
     "bytes": 10787,
@@ -30,6 +30,7 @@
     "all_source_target_spans_available": true,
     "accepted_terminology_links_term_and_canon_use": true,
     "all_textual_batch_qa_passes": true,
+    "all_textual_batch_bindings_current": true,
     "formula_parity_or_audited_source_correction": true,
     "citation_identifier_link_parity_or_audited_correction": true,
     "tex_command_parity_or_audited_correction": true,
@@ -38,7 +39,7 @@
     "script_and_bidi_profile_consistent": true,
     "tamil_script_present_in_every_chosen_rendering": true,
     "markdown_csv_json_projection_counts_agree": true,
-    "state_public_byte_identity": true,
+    "staged_projections_present": true,
     "canonical_schema_byte_identity": true,
     "compressed_decisions_exact_roundtrip": true,
     "pending_reader_pages_are_explicit": true
@@ -46,32 +47,32 @@
   "schema_errors": [],
   "surfaces": {
     "START_HERE.md": {
-      "bytes": 5392,
-      "sha256": "4076d17c050244a7e278fd4a45ff060192b0f8c5e158bb0c19541253f289c9cf"
+      "bytes": 6475,
+      "sha256": "a656033ef131321961b6eed0865a0f1b46970b9e64bb4d06c5cf34486978e4bc"
     },
     "TRANSLATION_DECISIONS_TAMIL.md": {
-      "bytes": 1259045,
-      "sha256": "fc4c731c7050e2dd5e6e1a04fee3b2549f4ac257bd439f1a144345b1fc109adc"
+      "bytes": 2680465,
+      "sha256": "80b2fd2c2ac7ca94d9fd69dab28a2af6bbccf861c1522c4d2d07154b2883cd27"
     },
     "TRANSLATION_DECISIONS_FULL.md": {
-      "bytes": 11406558,
-      "sha256": "0a6cb35e950a4662295382703a514347c5747966b067504f4335d96241a6cfc0"
+      "bytes": 13981065,
+      "sha256": "f7ceb235a7067ae2f41529bcd46e7743f83b16080ec86e79979c3ed6257fd0b2"
     },
     "PRIORITY_REVIEW.md": {
-      "bytes": 7381186,
-      "sha256": "227dc6ee218a43d5df61d0da2ca82bfdf1cbd53bfe25456c9af5f5682613386a"
+      "bytes": 9597002,
+      "sha256": "0c1a5f5445a18008907577f6d1dcba6e4b3997a699102dd584b6f8787a895b68"
     },
     "DECISION_OCCURRENCES.csv": {
-      "bytes": 32000646,
-      "sha256": "0f548a545daf433e2dbb765642e1d6861b59573716e4e150076b3e95a129eb17"
+      "bytes": 42218482,
+      "sha256": "6a937e7881787fef99daead14a1d405dce0ea64831f815e406f7f02a114b20d9"
     },
     "DECISIONS.json": {
-      "bytes": 129577024,
-      "sha256": "f435b5ee2a457fc70aba07c7cb61e6bd3bc4d5b8fec4f511dd8e6f0efc775442"
+      "bytes": 157000940,
+      "sha256": "84fa1551f2126a94b94d51380c8994ee624b23632e946d6edfaf3f5b4c762d2c"
     },
     "DECISIONS.json.gz": {
-      "bytes": 4351243,
-      "sha256": "5a26e8f83880ef1c570644ab116b113f120a93917dc4ba7b96ac7e4c021f2971"
+      "bytes": 5376575,
+      "sha256": "8c78183bdd9b83d33c2c24a2e77888d82a44dd2542f094d06ea5f6d276965620"
     },
     "translation-decision.schema.json": {
       "bytes": 10787,
@@ -87,11 +88,13 @@
     }
   },
   "limitations": [
-    "The translation corpus is complete; distinct decision occurrences are recorded in 701 of its 722 units, since a separate decision is not required for every unit.",
-    "Tamil explanations and review questions have been individually localized for 13 decisions; the other 729 remain explicitly marked pending in the Tamil-first view.",
+    "The translation corpus is complete; distinct decision occurrences are recorded in 703 of its 722 units, since a separate decision is not required for every unit.",
+    "Tamil explanations and review questions have been individually localized for 858 decisions; the other 759 remain explicitly marked pending in the Tamil-first view.",
+    "870 historical localization entries are retained in their input ledger. Only exact current decision hash bindings receive current localization credit.",
     "Pending reader pages are explicitly recorded rather than inferred from other PDFs.",
     "Source spans marked as a segment-boundary fallback identify the exact audited semantic segment when a source lexeme cannot be paired mechanically.",
-    "Historical batch QA snapshots retain the superseded TA-STH-041 source-error rationale; the current decision and supersession note retract that one classification without changing the Tamil mathematics.",
+    "Historical released evidence is preserved. Current classifications use the correction ledger; TA-STH-025/036/041/050 and TA-PT-030 are editorial choices rather than asserted source defects.",
+    "The full GPT-6 Sol retrospective audit remains active. Structural coverage and projection QA do not certify fresh canon reading, the complete mathematics, or release readiness.",
     "No independent Tamil specialist review is claimed."
   ]
 }

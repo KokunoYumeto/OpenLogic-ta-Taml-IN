@@ -4,26 +4,35 @@
     {
       "unit_id": "OLP-0679",
       "source_sha256": "4ae649a8588a1ae4f82c22b142fa67690bfd8615cada1499b02d1d62db87a665",
-      "translation_sha256": "f447b86a577cc70d3c31a7ddd6339d4e06d35cac73b9fffcc871bbbba7058c18",
+      "translation_sha256": "7d5a3a3b1a628d2a474ce7b7f2ee76d59fb2f3bb9c5f634b9f2b84665d518a42",
       "source_bytes": 8998,
-      "translation_bytes": 19844,
+      "translation_bytes": 23262,
       "source_coverage_complete": true,
       "segments": 8,
       "math_multiset_parity": false,
       "missing_math": [
         "$!\\in\\Delta$",
+        "$C_n$",
         "$\\Pi_n\\Sequent\\Delta_n$",
+        "$c\\in\\Domain{M}$",
         "$\\Assign{f}{M}(t_1,\\dots,t_m)=f(t_1,\\dots,t_n)$",
         "$\\Assign{R}{M}=\\Setabs{\\tuple{t_1,\\dots,t_m}\\in\\Domain{M}^n}{R(t_1,\\dots,t_n)\\in\\Theta}$",
         "$\\Sat{M}{R(t_1,\\dots,t_n)}$",
-        "$R(t_1,\\dots,t_n)\\in\\Theta$"
+        "$R(t_1,\\dots,t_n)\\in\\Theta$",
+        "$\\lexists[x][!B(x)]$"
       ],
       "extra_math": [
         "$!A\\in\\Delta$",
+        "$c\\inC$",
         "$\\Assign{f}{M}(t_1,\\dots,t_m)=f(t_1,\\dots,t_m)$",
         "$\\Assign{R}{M}=\\Setabs{\\tuple{t_1,\\dots,t_m}\\in\\Domain{M}^m}{R(t_1,\\dots,t_m)\\in\\Theta}$",
         "$\\Sat{M}{R(t_1,\\dots,t_m)}$",
-        "$R(t_1,\\dots,t_m)\\in\\Theta$"
+        "$R(t_1,\\dots,t_m)\\in\\Theta$",
+        "$t$",
+        "$t$",
+        "$t$",
+        "$t$",
+        "$t$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -73,20 +82,107 @@
           "rationale": "The opening immediately quantifies formulas A on both sides of the starting sequent. Failure branches were defined as Pi_n Sequent Lambda_n. An m-place interpretation takes m arguments and is a subset of Domain^m. The adjacent search-algorithm section chooses the least indexed non-atomic formula; selecting an already maximal index for a new formula does not guarantee increasing chosen indices, whereas fresh indices above the old maximum do.",
           "precise_review_question": "Are the model interpretations uniformly m-ary and the proof's fairness step supported by the index assignment used in the later algorithm section?",
           "location_needle": "முந்தைய மிகப் பெரிய எண்ணைவிடப் பெரியதாக"
+        },
+        {
+          "audit_id": "TA-REAUDIT-089",
+          "unit_id": "OLP-0679",
+          "segment_id": "OLP-0679-S02",
+          "kind": "finite-failure-branch-and-current-fair-index-binding",
+          "action": "Restrict successor obligations and unions to the finite branch extent; replace the obsolete future-repair note with the actual maximum-plus-one index definition and its bounded fairness argument.",
+          "source_issue_or_choice": "A finite terminal failure sequent has no successor. The current adjacent algorithm already repairs fresh indices.",
+          "chosen_treatment": "Restrict successor obligations and unions to the finite branch extent; replace the obsolete future-repair note with the actual maximum-plus-one index definition and its bounded fairness argument.",
+          "alternatives_considered": "Retain the inherited omitted case or unqualified termination/model claim.",
+          "rationale": "The branch definitions, ground-term model and displayed rule side conditions require these exact invariant and saturation conditions.",
+          "precise_review_question": "Do the stated branch, constant-set and saturation conditions actually support the claimed proof or countermodel without a total-decision claim?",
+          "location_needle": "TA-REAUDIT-089",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PROOF-SEARCH-REVIEW.md",
+          "reader_summary_ta": "முடிவுள்ள தோல்விக் கிளையின் இறுதி வரம்பும் தற்போதைய புதிய குறியீட்டு நிபந்தனையும் தெளிவாக்கப்பட்டன; பழைய நிலுவைக் குறிப்பு திருத்தப்பட்டது."
+        },
+        {
+          "audit_id": "TA-REAUDIT-118",
+          "unit_id": "OLP-0679",
+          "segment_id": "OLP-0679-S01",
+          "kind": "truth-lemma-core-atom-scope",
+          "action": "The truth-lemma atomic base uses expanded equality-free inputs; it never asserts that primitive truth may be false.",
+          "source_issue_or_choice": "The truth-lemma atomic base uses expanded equality-free inputs; it never asserts that primitive truth may be false.",
+          "chosen_treatment": "The truth-lemma atomic base uses expanded equality-free inputs; it never asserts that primitive truth may be false.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-118",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "மெய்மைத் துணைத்தேற்றத்தின் அணு தொடக்க நேர்வு விரிக்கப்பட்ட சமத்துவமற்ற மொழிக்கே பொருந்துவது தெளிவாக்கப்பட்டது.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-758",
+          "unit_id": "OLP-0679",
+          "segment_id": "OLP-0679-S07",
+          "kind": "source-mathematical-proof",
+          "action": "ஒரு சொல்லின் மாறாக் குறிகள் அனைத்தும் கிளையில் சேர்ந்த பின் அந்தச் சொல் தேர்வுக்குரியது. நிலையான எண்ணிடலில் அதற்கு முன் முடிவுறு சொற்களே உள்ளதால், மீண்டும் மீண்டும் குறைக்கும்போது அது தேர்ந்தெடுக்கப்படுகிறது.",
+          "chosen_treatment": "ஒரு சொல்லின் மாறாக் குறிகள் அனைத்தும் கிளையில் சேர்ந்த பின் அந்தச் சொல் தேர்வுக்குரியது. நிலையான எண்ணிடலில் அதற்கு முன் முடிவுறு சொற்களே உள்ளதால், மீண்டும் மீண்டும் குறைக்கும்போது அது தேர்ந்தெடுக்கப்படுகிறது.",
+          "source_issue_or_choice": "Make the fair term-selection argument explicit. Once every constant in a fixed ground term has appeared, the term remains eligible until used. Its natural-number index has finitely many predecessors in the fixed enumeration, even when a later stage introduces new constants. Every reduction that passes it by uses a distinct preceding term, so infinitely many reductions must eventually choose it. Scope the ground-term interpretation to constant symbols and remove workflow prose from the preceding fresh-index argument.",
+          "rationale": "Make the fair term-selection argument explicit. Once every constant in a fixed ground term has appeared, the term remains eligible until used. Its natural-number index has finitely many predecessors in the fixed enumeration, even when a later stage introduces new constants. Every reduction that passes it by uses a distinct preceding term, so infinitely many reductions must eventually choose it. Scope the ground-term interpretation to constant symbols and remove workflow prose from the preceding fresh-index argument.",
+          "reader_summary_ta": "ஒரு சொல்லின் மாறாக் குறிகள் அனைத்தும் கிளையில் சேர்ந்த பின் அந்தச் சொல் தேர்வுக்குரியது. நிலையான எண்ணிடலில் அதற்கு முன் முடிவுறு சொற்களே உள்ளதால், மீண்டும் மீண்டும் குறைக்கும்போது அது தேர்ந்தெடுக்கப்படுகிறது.",
+          "reader_label_ta": "சொல் தேர்வின் நியாயம்",
+          "reader_question_ta": "புதிய மாறாக் குறிகள் சேர்ந்தாலும் ஒரு குறிப்பிட்ட மூடிய சொல்லின் தேர்வு ஏன் முடிவின்றித் தள்ளிப்போகாது?",
+          "precise_review_question": "Make the fair term-selection argument explicit. Once every constant in a fixed ground term has appeared, the term remains eligible until used. Its natural-number index has finitely many predecessors in the fixed enumeration, even when a later stage introduces new constants. Every reduction that passes it by uses a distinct preceding term, so infinitely many reductions must eventually choose it. Scope the ground-term interpretation to constant symbols and remove workflow prose from the preceding fresh-index argument.",
+          "location_needle": "$t \\in \\Domain{M}$ என்க. அதில் முடிவுறு எண்ணிக்கையிலான\n  மாறாக் குறிகளே இருப்பதால், ஏதோ ஓர் கட்டத்திலிருந்து அவை\n  அனைத்தும் இணைக்கப்பட்ட மாறாக் குறிகளின் கணத்தில் இருக்கும்.\n  அதன்பின் தேர்ந்தெடுக்கப்படும்வரை $t$ பயன்படுத்தத்தக்கது.\n  நிலையான எண்ணிடலில் $t$ க்கு முன் முடிவுறு எண்ணிக்கையிலான\n  சொற்களே உள்ளன. $t$ இன்னும் பயன்படுத்தப்படாமல் இருக்கும்போது,\n  ஒவ்வொரு குறைப்பும் $t$ ஐயோ அதற்கு முன் இதுவரை\n  பயன்படுத்தப்படாத சொல்லையோ தேர்ந்தெடுக்கும். ஆகவே புதிய\n  மாறாக் குறிகள் பின்னர் சேர்ந்தாலும், குறைப்புகள் முடிவிலாமல்\n  தொடர்வதால் $t$ இறுதியில் தேர்ந்தெடுக்கப்படும்.",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/NORMALITY-AND-TERM-FAIRNESS-CORRECTION-722.json",
+          "source_sha256": "4ae649a8588a1ae4f82c22b142fa67690bfd8615cada1499b02d1d62db87a665",
+          "before_translation_sha256": "76d5aa449cdf6b292dc352f86bfc481d1ed1d046cf47ac1677f65fd35398d0e3",
+          "after_translation_sha256": "7d5a3a3b1a628d2a474ce7b7f2ee76d59fb2f3bb9c5f634b9f2b84665d518a42",
+          "expected_missing_math": [
+            "$C_n$",
+            "$c\\in\\Domain{M}$",
+            "$\\lexists[x][!B(x)]$"
+          ],
+          "expected_extra_math": [
+            "$c\\inC$",
+            "$t$",
+            "$t$",
+            "$t$",
+            "$t$",
+            "$t$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [
+            "\\Domain",
+            "\\lexists"
+          ],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
         "\\Sequent",
         "\\Delta",
-        "\\Pi"
+        "\\Pi",
+        "\\Domain",
+        "\\lexists"
       ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
@@ -96,7 +192,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

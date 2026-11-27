@@ -4,26 +4,33 @@
     {
       "unit_id": "OLP-0103",
       "source_sha256": "6940ff2f8466cfb9dc740a4e7aa2cf9551c9a3d3304aa8ebe93217d11e451e90",
-      "translation_sha256": "7a3194c266749e4f7983f9f7e4caa89e61d4ea7b8085be2f5319955ee6b965f7",
+      "translation_sha256": "fb1c039e0dda4d4815c61f15a2295d0403c495f81841cce4b86493db4c3cb7c8",
       "source_bytes": 18225,
-      "translation_bytes": 24683,
+      "translation_bytes": 24556,
       "source_coverage_complete": true,
       "segments": 13,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\sFmla{\\True}{!A\\lor!B,\\lnot!B},\\sFmla{\\False}{!A}$"
+      ],
+      "extra_math": [
+        "$\\sFmla{\\True}{!A\\lor!B},\\sFmla{\\True}{\\lnot!B},\\sFmla{\\False}{!A}$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "acck",
+        "accp",
         "checked",
         "close",
         "formula",
         "gen",
         "include",
         "just",
+        "locrel",
         "logic",
         "main",
         "move",
@@ -33,14 +40,130 @@
         "signed"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-440",
+          "unit_id": "OLP-0103",
+          "segment_id": "OLP-0103-S12",
+          "kind": "tableau-signed-exercise-assumptions",
+          "action": "பிரிவுக்கும் மறுப்புக்கும் தனித்தனியே மெய்க்குறிகள் இடப்படுகின்றன.",
+          "chosen_treatment": "பிரிவுக்கும் மறுப்புக்கும் தனித்தனியே மெய்க்குறிகள் இடப்படுகின்றன.",
+          "source_issue_or_choice": "The disjunctive syllogism exercise incorrectly signs a comma-separated list as one formula. Split the two true assumptions, retaining the false conclusion.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The disjunctive syllogism exercise incorrectly signs a comma-separated list as one formula. Split the two true assumptions, retaining the false conclusion.",
+          "reader_summary_ta": "பிரிவுக்கும் மறுப்புக்கும் தனித்தனியே மெய்க்குறிகள் இடப்படுகின்றன.",
+          "reader_label_ta": "பிரிவிலிருந்து வருவித்தல்",
+          "reader_question_ta": "எந்த மூன்று குறியிட்ட வாய்பாடுகள் எடுகோள்கள்?",
+          "precise_review_question": "எந்த மூன்று குறியிட்ட வாய்பாடுகள் எடுகோள்கள்?",
+          "location_needle": "\\sFmla{\\True}{!A \\lor !B}, \\sFmla{\\True}{\\lnot !B}",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TABLEAU-COMPOSITION-REVIEW.json",
+          "source_sha256": "6940ff2f8466cfb9dc740a4e7aa2cf9551c9a3d3304aa8ebe93217d11e451e90",
+          "before_translation_sha256": "7a3194c266749e4f7983f9f7e4caa89e61d4ea7b8085be2f5319955ee6b965f7",
+          "after_translation_sha256": "719dbbff57c643b5757891d89f844858d5c6f7cfa791772f63c2e9c003f4c765",
+          "expected_missing_math": [
+            "$\\sFmla{\\True}{!A\\lor!B,\\lnot!B},\\sFmla{\\False}{!A}$"
+          ],
+          "expected_extra_math": [
+            "$\\sFmla{\\True}{!A\\lor!B},\\sFmla{\\True}{\\lnot!B},\\sFmla{\\False}{!A}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\sFmla",
+            "\\True"
+          ],
+          "expected_missing_tokens": [
+            "signed formula"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        },
+        {
+          "audit_id": "TA-REAUDIT-923",
+          "unit_id": "OLP-0103",
+          "segment_id": "OLP-0103-S02",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "ஒரே ஓர் எடுகோள்தான் உள்ளது; ஆகவே ஒரு விதியைப் பயன்படுத்தக்கூடிய ஒரே",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "6940ff2f8466cfb9dc740a4e7aa2cf9551c9a3d3304aa8ebe93217d11e451e90",
+          "before_translation_sha256": "719dbbff57c643b5757891d89f844858d5c6f7cfa791772f63c2e9c003f4c765",
+          "after_translation_sha256": "215b72f7a47d7516bde8156785d6bf32d416127dd5bf18771ba1fe75166c3997",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
+        },
+        {
+          "audit_id": "TA-REAUDIT-1021",
+          "unit_id": "OLP-0103",
+          "segment_id": "OLP-0103-S02",
+          "kind": "tableau-glossary-case-form",
+          "action": "அட்டவணை மரம் என்ற சொல்லுக்கு உரிய வேற்றுமை வடிவம் பயன்படுத்தப்படுகிறது.",
+          "chosen_treatment": "அட்டவணை மரம் என்ற சொல்லுக்கு உரிய வேற்றுமை வடிவம் பயன்படுத்தப்படுகிறது.",
+          "source_issue_or_choice": "Use grammatical singular and plural inflection for the existing Tamil tableau headword through the established glossary case syntax. Preserve proof scope and formula content.",
+          "rationale": "Use grammatical singular and plural inflection for the existing Tamil tableau headword through the established glossary case syntax. Preserve proof scope and formula content.",
+          "reader_summary_ta": "அட்டவணை மரம் என்ற சொல்லுக்கு உரிய வேற்றுமை வடிவம் பயன்படுத்தப்படுகிறது.",
+          "reader_label_ta": "அட்டவணை மரத்தின் இலக்கண வடிவங்கள்",
+          "reader_question_ta": "அட்டவணை மரம் என்ற சொல் இவ்விடத்தில் எந்த வேற்றுமை வடிவம் பெறுகிறது?",
+          "precise_review_question": "Use grammatical singular and plural inflection for the existing Tamil tableau headword through the established glossary case syntax. Preserve proof scope and formula content.",
+          "location_needle": "அது ஒரே கிளை என்பதால் !!{tableau}[um] மூடியது. $(!A \\land !B) \\lif !A$",
+          "alternatives_considered": "Apply the established Tamil glossary mechanism for inflected nouns.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TABLEAU-CASE-FORM-CORRECTION-722.json",
+          "source_sha256": "6940ff2f8466cfb9dc740a4e7aa2cf9551c9a3d3304aa8ebe93217d11e451e90",
+          "before_translation_sha256": "215b72f7a47d7516bde8156785d6bf32d416127dd5bf18771ba1fe75166c3997",
+          "after_translation_sha256": "fb1c039e0dda4d4815c61f15a2295d0403c495f81841cce4b86493db4c3cb7c8",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        }
+      ],
+      "missing_tokens": [
+        "signed formula"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\sFmla",
+        "\\True"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -48,7 +171,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

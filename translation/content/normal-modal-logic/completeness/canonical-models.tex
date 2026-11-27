@@ -19,18 +19,27 @@
 வரையறுக்கப்படுகின்றன.
 
 \begin{defn}
-  $\Sigma$ ஓர் இயல்பான வாய்ப்புநிலைத் தருக்கமாக இருக்கட்டும்.
+  % SOURCE CORRECTION TA-REAUDIT-207: the canonical construction is a nonempty model for a consistent normal logic.
+  $\Sigma$ முரணற்ற ஓர் இயல்பான வாய்ப்புநிலைத் தருக்கமாக இருக்கட்டும்.
   $\Sigma$ க்கான \emph{நியம மாதிரி} $\mModel{M}^\Sigma =
   \tuple{W^\Sigma, R^\Sigma, V^\Sigma}$; இங்கு:
   \begin{enumerate}
   \item $W^\Sigma = \Setabs{ \Delta }{\Delta \text{ நிறைவான
       $\Sigma$-முரணற்ற கணம்} }$.
   \item \iftag{prvBox}{$\Box^{-1}\Delta \subseteq
-      \Delta'$}{$\Diamond\Delta' \subseteq \Delta$} எனில், எனில்
-      மட்டுமே, $R^\Sigma \Delta\Delta'$.
+      \Delta'$}{$\Diamond\Delta' \subseteq \Delta$} பொருந்தும்போது,
+      அப்போதும் அப்போது மட்டுமே, $R^\Sigma \Delta\Delta'$ பொருந்தும்.
   \item $V^\Sigma(p) = \Setabs{\Delta}{p \in \Delta}$.
   \end{enumerate}
 \end{defn}
+
+$\Sigma$ முரணற்றது என்பதால் வெற்றுக் கணம்~$\Sigma$-முரணற்றது.
+லிண்டன்பாமின் துணைத்தேற்றம் அதை ஒரு நிறைவான $\Sigma$-முரணற்ற கணமாக
+விரிவாக்குகிறது. ஆகவே $W^\Sigma$ காலியல்ல; இது மாதிரியின் வரையறைக்குத்
+தேவையான நிபந்தனை. இனிவரும் நியம மாதிரிக் கூற்றுகளில் இந்த முரணற்ற
+வரம்பைப் பயன்படுத்துகிறோம். $\Sigma$ முரணுடையதாக இருந்தால் அது எல்லா
+வாய்பாடுகளையும் நிறுவும்; அதற்கான நிறைவுக் கூற்று நேரடியானது, ஆனால்
+காலியான உலகக் கணத்தை இங்குள்ள பொருளில் ஒரு மாதிரி என்று அழைப்பதில்லை.
 
 
 \end{document}

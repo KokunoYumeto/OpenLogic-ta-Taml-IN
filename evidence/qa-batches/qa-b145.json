@@ -4,19 +4,22 @@
     {
       "unit_id": "OLP-0278",
       "source_sha256": "4391b197866deaf9b67d1aa3ab870d0d11eb9d30e73475e56ee757a4c0fef0a0",
-      "translation_sha256": "43d2af9638710d27790dc1ec2361ac5a0c40567b89a6202dbae5e1b93265e3ab",
+      "translation_sha256": "798cb7a5c8a7eab01f87e14eedceac35931d214ae6aa20a351e359d8513ab7a3",
       "source_bytes": 5312,
-      "translation_bytes": 13432,
+      "translation_bytes": 13653,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
-        "$\\Gamma)$"
+        "$\\Gamma)$",
+        "$!G_\\Gamma$",
+        "$!G_\\Gamma$"
       ],
       "extra_math": [
-        "$\\Gamma$"
+        "$\\Gamma$",
+        "$\\omega$"
       ],
-      "token_key_parity": true,
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -48,28 +51,135 @@
           "rationale": "Gamma alone is the mathematical object, while the parenthesis belongs to the surrounding prose phrase ‘of Gamma.’",
           "precise_review_question": "Does moving only the parenthesis preserve the definition of independence while restoring a well-formed inline formula?",
           "location_needle": "SOURCE CORRECTION TA-INC-001"
+        },
+        {
+          "audit_id": "TA-REAUDIT-660",
+          "unit_id": "OLP-0278",
+          "segment_id": "OLP-0278-S01",
+          "kind": "godel-rosser-and-second-theorem-scope",
+          "action": "கோடல் வாக்கியத்திற்கான மறுக்கவியலாமைக் கருதுகோளையும் ராசரின் மாற்றத்தையும் வேறுபடுத்துகிறோம்.",
+          "chosen_treatment": "கோடல் வாக்கியத்திற்கான மறுக்கவியலாமைக் கருதுகோளையும் ராசரின் மாற்றத்தையும் வேறுபடுத்துகிறோம்.",
+          "source_issue_or_choice": "Give the consistency versus omega-consistency distinction for Gödel and Rosser, and limit the second theorem to the required provability conditions.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Give the consistency versus omega-consistency distinction for Gödel and Rosser, and limit the second theorem to the required provability conditions.",
+          "reader_summary_ta": "கோடல் வாக்கியத்திற்கான மறுக்கவியலாமைக் கருதுகோளையும் ராசரின் மாற்றத்தையும் வேறுபடுத்துகிறோம்.",
+          "reader_label_ta": "கோடல் மற்றும் ராசர் வாக்கியங்கள்",
+          "reader_question_ta": "அசல் கோடல் வாதத்தில் மறுக்கவியலாமைக்கு எந்தக் கருதுகோள் பயன்படுகிறது?",
+          "precise_review_question": "அசல் கோடல் வாதத்தில் மறுக்கவியலாமைக்கு எந்தக் கருதுகோள் பயன்படுகிறது?",
+          "location_needle": "காட்டுவதற்கு $\\omega$-முரணின்மையைப் பயன்படுத்துகிறது.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/INCOMPLETENESS-OPENING-REVIEW-696.json",
+          "source_sha256": "4391b197866deaf9b67d1aa3ab870d0d11eb9d30e73475e56ee757a4c0fef0a0",
+          "before_translation_sha256": "43d2af9638710d27790dc1ec2361ac5a0c40567b89a6202dbae5e1b93265e3ab",
+          "after_translation_sha256": "939e544c10c3655b1e0a43009da64aa05815097cc7074d49c54f76e9bd4ed8dd",
+          "expected_missing_math": [
+            "$!G_\\Gamma$",
+            "$!G_\\Gamma$"
+          ],
+          "expected_extra_math": [
+            "$\\omega$"
+          ],
+          "expected_missing_commands": [
+            "\\emph",
+            "\\emph",
+            "\\Gamma",
+            "\\Gamma"
+          ],
+          "expected_extra_commands": [
+            "\\omega"
+          ],
+          "expected_missing_tokens": [
+            "sentence"
+          ],
+          "expected_extra_tokens": [
+            "axiomatizable"
+          ],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-944",
+          "unit_id": "OLP-0278",
+          "segment_id": "OLP-0278-S01",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "வெளிப்படுத்தும் வழி தேவை. ``$!A$ ஓர் !!{sentence},'' ``$\\delta$ என்பது",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "4391b197866deaf9b67d1aa3ab870d0d11eb9d30e73475e56ee757a4c0fef0a0",
+          "before_translation_sha256": "939e544c10c3655b1e0a43009da64aa05815097cc7074d49c54f76e9bd4ed8dd",
+          "after_translation_sha256": "798cb7a5c8a7eab01f87e14eedceac35931d214ae6aa20a351e359d8513ab7a3",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
         }
       ],
+      "missing_tokens": [
+        "sentence"
+      ],
+      "extra_tokens": [
+        "axiomatizable"
+      ],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\emph",
+        "\\emph",
+        "\\Gamma",
+        "\\Gamma"
+      ],
+      "extra_commands": [
+        "\\omega"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0279",
       "source_sha256": "ceeb4a161ad8064be0bd024febf2061d9fdfbf8b748293cb28c08c397cfa55f4",
-      "translation_sha256": "18886148fe5ecf87fbbd0a7faf33e98786adcef7c8a19759b2f51aa7923c0e39",
+      "translation_sha256": "00b93e8db3e4baea65e512895df14b67359aaae7e9a4ea0b9fcb377cea56da35",
       "source_bytes": 6006,
-      "translation_bytes": 13777,
+      "translation_bytes": 13848,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$!A(\\num{n})$",
+        "$\\lnot!A(\\num{n})\\in\\Gamma$"
+      ],
+      "extra_math": [
+        "$!A_n(\\num{n})$",
+        "$\\lnot!A_n(\\num{n})\\in\\Gamma$",
+        "$\\Th{Q}$",
+        "$\\Th{PA}$",
+        "$\\Th{TA}$",
+        "$!A$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -84,14 +194,72 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-661",
+          "unit_id": "OLP-0279",
+          "segment_id": "OLP-0279-S01",
+          "kind": "diagonal-index-and-consistent-extensions",
+          "action": "மூலைவிட்டச் சோதனையில் அதே சுட்டெண் பயன்படுகிறது. தீர்மானிக்கவியலாமைக்கான விளைவுக்கு முரணின்மை தேவை.",
+          "chosen_treatment": "மூலைவிட்டச் சோதனையில் அதே சுட்டெண் பயன்படுகிறது. தீர்மானிக்கவியலாமைக்கான விளைவுக்கு முரணின்மை தேவை.",
+          "source_issue_or_choice": "Keep the diagonal index in substitution and membership; apply the undecidability consequence only to consistent extensions of Q and name the sentence in the complete-theory argument.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Keep the diagonal index in substitution and membership; apply the undecidability consequence only to consistent extensions of Q and name the sentence in the complete-theory argument.",
+          "reader_summary_ta": "மூலைவிட்டச் சோதனையில் அதே சுட்டெண் பயன்படுகிறது. தீர்மானிக்கவியலாமைக்கான விளைவுக்கு முரணின்மை தேவை.",
+          "reader_label_ta": "மூலைவிட்டச் சோதனை",
+          "reader_question_ta": "மூலைவிட்ட வாக்கியத்தின் வாய்பாட்டுச் சுட்டெண் எது?",
+          "precise_review_question": "மூலைவிட்ட வாக்கியத்தின் வாய்பாட்டுச் சுட்டெண் எது?",
+          "location_needle": "$\\lnot !A_n(\\num{n}) \\in \\Gamma$",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/INCOMPLETENESS-OPENING-REVIEW-696.json",
+          "source_sha256": "ceeb4a161ad8064be0bd024febf2061d9fdfbf8b748293cb28c08c397cfa55f4",
+          "before_translation_sha256": "18886148fe5ecf87fbbd0a7faf33e98786adcef7c8a19759b2f51aa7923c0e39",
+          "after_translation_sha256": "00b93e8db3e4baea65e512895df14b67359aaae7e9a4ea0b9fcb377cea56da35",
+          "expected_missing_math": [
+            "$!A(\\num{n})$",
+            "$\\lnot!A(\\num{n})\\in\\Gamma$"
+          ],
+          "expected_extra_math": [
+            "$!A_n(\\num{n})$",
+            "$\\lnot!A_n(\\num{n})\\in\\Gamma$",
+            "$\\Th{Q}$",
+            "$\\Th{PA}$",
+            "$\\Th{TA}$",
+            "$!A$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Th",
+            "\\Th",
+            "\\Th"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Th",
+        "\\Th",
+        "\\Th"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -99,7 +267,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

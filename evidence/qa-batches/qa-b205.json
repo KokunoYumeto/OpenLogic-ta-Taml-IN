@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0464",
       "source_sha256": "337485e1de3eaba7bdffdc6dddd9e9b4e0fe569bc9eaed470f7af27088492100",
-      "translation_sha256": "da55d30b8c06f45e2799d1134fe2b055a71ffb972894e184388fae95f49839dc",
+      "translation_sha256": "4efb186006030b26e79c438459c29743e9e107fbac3af54154415523f89aec3d",
       "source_bytes": 12701,
-      "translation_bytes": 26272,
+      "translation_bytes": 26130,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -19,6 +19,9 @@
       ],
       "extra_math": [
         "$\\mSat/{M}{!A}[w]$",
+        "$\\sigma$",
+        "$\\sigma.n$",
+        "$\\sigma.n$",
         "$\\sFmla{\\False}{!B\\lor!C}[\\sigma]\\in\\Gamma$",
         "$\\sFmla{\\True}{!B}[\\sigma.n]$",
         "$\\sFmla{\\False}{!B}[\\sigma.n]$",
@@ -26,12 +29,19 @@
       ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "acc",
+        "accemph",
+        "acck",
+        "dat",
         "formula",
+        "gen",
         "include",
+        "loc",
+        "locum",
         "logic",
         "nml",
         "open",
@@ -60,7 +70,10 @@
           "alternatives_considered": "Retaining truth of A; changing the initial signed assumption from F A to T A.",
           "rationale": "A countermodel to B1,...,Bn entails A makes every Bi true and A false at the same world, exactly satisfying the tableau assumptions T Bi and F A.",
           "precise_review_question": "Does the contrapositive now assume all premises true and the conclusion false at w?",
-          "location_needle": "SOURCE CORRECTION TA-NML-039"
+          "location_needle": "SOURCE CORRECTION TA-NML-039",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-040",
@@ -80,7 +93,10 @@
           "alternatives_considered": "Changing every later occurrence and the premise to A; retaining an unexplained formula switch.",
           "rationale": "The false-box expansion preserves the operand B and introduces only a new successor prefix.",
           "precise_review_question": "Does every formula in the false-box case retain operand B?",
-          "location_needle": "SOURCE CORRECTION TA-NML-040"
+          "location_needle": "SOURCE CORRECTION TA-NML-040",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-041",
@@ -100,7 +116,10 @@
           "alternatives_considered": "Changing every later occurrence and the premise to A; retaining an unexplained formula switch.",
           "rationale": "The true-diamond expansion preserves the operand B and introduces only a new successor prefix.",
           "precise_review_question": "Does every formula in the true-diamond case retain operand B?",
-          "location_needle": "SOURCE CORRECTION TA-NML-041"
+          "location_needle": "SOURCE CORRECTION TA-NML-041",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-042",
@@ -122,7 +141,10 @@
           "alternatives_considered": "Leaving an unprefixed signed formula in a set explicitly defined to contain prefixed formulas.",
           "rationale": "The rule preserves one world prefix across the premise and its two conclusions.",
           "precise_review_question": "Does the false-disjunction premise now carry the same sigma prefix used by its rule?",
-          "location_needle": "SOURCE CORRECTION TA-NML-042"
+          "location_needle": "SOURCE CORRECTION TA-NML-042",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
         },
         {
           "audit_id": "TA-NML-043",
@@ -146,19 +168,176 @@
           "alternatives_considered": "Repeating the already assumed syntactic statement; changing the corollary itself.",
           "rationale": "Negating non-entailment yields entailment, completing the stated soundness corollary.",
           "precise_review_question": "Does the final sentence now conclude the semantic claim established by contradiction?",
-          "location_needle": "SOURCE CORRECTION TA-NML-043"
+          "location_needle": "SOURCE CORRECTION TA-NML-043",
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:54:04.853186+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-222",
+          "unit_id": "OLP-0464",
+          "segment_id": "OLP-0464-S01",
+          "kind": "soundness-fresh-witness-domain-and-diamond-proof-visibility",
+          "action": "Use the repaired fresh-prefix condition to justify the extension and let the declared modality tags control both complete cases.",
+          "source_issue_or_choice": "The witness extension proof omitted its only-new-edge justification, and an unconditional tagfalse suppressed the Diamond cases even for the Diamond rule configuration.",
+          "chosen_treatment": "Use the repaired fresh-prefix condition to justify the extension and let the declared modality tags control both complete cases.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "No old descendant can be an immediate successor of the new prefix. The existing Box-false and Diamond-true witnesses then establish exactly the new interpretation condition. Earlier premise, operand and entailment fixes remain.",
+          "reader_summary_ta": "புதிய சான்று உலகிற்கு வேண்டிய அணுகுறவு நிபந்தனை நிறுவப்படுகிறது. செய்குறித் தேர்வுக்கு உரிய நிறுவல் காட்டப்படுகிறது.",
+          "reader_label_ta": "புதிய உலகின் பொருள்கோள்",
+          "reader_question_ta": "பழைய முன்னொட்டுகளுக்கான எல்லா அணுகுறவு நிபந்தனைகளும் காக்கப்படுகின்றனவா?",
+          "precise_review_question": "பழைய முன்னொட்டுகளுக்கான எல்லா அணுகுறவு நிபந்தனைகளும் காக்கப்படுகின்றனவா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-222",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\sigma$",
+            "$\\sigma.n$",
+            "$\\sigma.n$"
+          ],
+          "expected_missing_commands": [
+            "\\tagfalse"
+          ],
+          "expected_extra_commands": [
+            "\\sigma",
+            "\\sigma",
+            "\\sigma"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-TABLEAUX-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "337485e1de3eaba7bdffdc6dddd9e9b4e0fe569bc9eaed470f7af27088492100",
+          "before_translation_sha256": "da55d30b8c06f45e2799d1134fe2b055a71ffb972894e184388fae95f49839dc",
+          "after_translation_sha256": "72731d3adeeb93d5e33ba9f45da5ae27d019974a0db3785adefe95899bae0888"
+        },
+        {
+          "audit_id": "TA-REAUDIT-548",
+          "unit_id": "OLP-0464",
+          "segment_id": "OLP-0464-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olsection{\\Log{K} க்கான சரித்தன்மை}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "337485e1de3eaba7bdffdc6dddd9e9b4e0fe569bc9eaed470f7af27088492100",
+          "before_translation_sha256": "72731d3adeeb93d5e33ba9f45da5ae27d019974a0db3785adefe95899bae0888",
+          "after_translation_sha256": "33f4dec1ba8c89d90f0b0e7e79363520c52a932ae998aeff215417bee53aca2b",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-847",
+          "unit_id": "OLP-0464",
+          "segment_id": "OLP-0464-S01",
+          "kind": "translation-biconditional-wording",
+          "action": "குறியிட்ட வாய்பாடுகளுக்கும் அவற்றின் கணம் அல்லது கிளைக்கும் நிறைவுறுதல் நிபந்தனைகள் இருதிசையிலும் பொருந்துகின்றன.",
+          "chosen_treatment": "குறியிட்ட வாய்பாடுகளுக்கும் அவற்றின் கணம் அல்லது கிளைக்கும் நிறைவுறுதல் நிபந்தனைகள் இருதிசையிலும் பொருந்துகின்றன.",
+          "source_issue_or_choice": "The sign clauses use the interpreted world. Satisfiability of a set requires a model and prefix interpretation, and branch satisfiability is the satisfiability of its signed formulas.",
+          "rationale": "The sign clauses use the interpreted world. Satisfiability of a set requires a model and prefix interpretation, and branch satisfiability is the satisfiability of its signed formulas.",
+          "reader_summary_ta": "குறியிட்ட வாய்பாடுகளுக்கும் அவற்றின் கணம் அல்லது கிளைக்கும் நிறைவுறுதல் நிபந்தனைகள் இருதிசையிலும் பொருந்துகின்றன.",
+          "reader_label_ta": "முன்னொட்டும் நிறைவுறுதலும்",
+          "reader_question_ta": "குறி, முன்னொட்டு, மாதிரி, கிளை ஆகியவற்றுக்கான நிபந்தனைகள் தெளிவா?",
+          "precise_review_question": "The sign clauses use the interpreted world. Satisfiability of a set requires a model and prefix interpretation, and branch satisfiability is the satisfiability of its signed formulas.",
+          "location_needle": "நிறைவுறத்தக்கதாக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, அந்தக் கிளையை நிறைவுறத்தக்கது",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/NORMAL-MODAL-EQUIVALENCE-CORRECTIONS-722.json",
+          "source_sha256": "337485e1de3eaba7bdffdc6dddd9e9b4e0fe569bc9eaed470f7af27088492100",
+          "before_translation_sha256": "33f4dec1ba8c89d90f0b0e7e79363520c52a932ae998aeff215417bee53aca2b",
+          "after_translation_sha256": "9eedfa2992b13d0885f037cb1f3866c11f85939c190abc4d717240449fcdb2e6",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-1032",
+          "unit_id": "OLP-0464",
+          "segment_id": "OLP-0464-S01",
+          "kind": "tableau-glossary-case-form",
+          "action": "அட்டவணை மரம் என்ற சொல்லுக்கு உரிய வேற்றுமை வடிவம் பயன்படுத்தப்படுகிறது.",
+          "chosen_treatment": "அட்டவணை மரம் என்ற சொல்லுக்கு உரிய வேற்றுமை வடிவம் பயன்படுத்தப்படுகிறது.",
+          "source_issue_or_choice": "Use grammatical singular and plural inflection for the existing Tamil tableau headword through the established glossary case syntax. Preserve proof scope and formula content.",
+          "rationale": "Use grammatical singular and plural inflection for the existing Tamil tableau headword through the established glossary case syntax. Preserve proof scope and formula content.",
+          "reader_summary_ta": "அட்டவணை மரம் என்ற சொல்லுக்கு உரிய வேற்றுமை வடிவம் பயன்படுத்தப்படுகிறது.",
+          "reader_label_ta": "அட்டவணை மரத்தின் இலக்கண வடிவங்கள்",
+          "reader_question_ta": "அட்டவணை மரம் என்ற சொல் இவ்விடத்தில் எந்த வேற்றுமை வடிவம் பெறுகிறது?",
+          "precise_review_question": "Use grammatical singular and plural inflection for the existing Tamil tableau headword through the established glossary case syntax. Preserve proof scope and formula content.",
+          "location_needle": "$\\mSat/{M}{!A}[w]$ எனில், எந்த !!{tableau}[um] மூட முடியாது. அத்தகைய",
+          "alternatives_considered": "Apply the established Tamil glossary mechanism for inflected nouns.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TABLEAU-CASE-FORM-CORRECTION-722.json",
+          "source_sha256": "337485e1de3eaba7bdffdc6dddd9e9b4e0fe569bc9eaed470f7af27088492100",
+          "before_translation_sha256": "9eedfa2992b13d0885f037cb1f3866c11f85939c190abc4d717240449fcdb2e6",
+          "after_translation_sha256": "4efb186006030b26e79c438459c29743e9e107fbac3af54154415523f89aec3d",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
+        "\\begin",
+        "\\end",
+        "\\tagfalse",
         "\\Proves"
       ],
       "extra_commands": [
         "\\Entails",
+        "\\sigma",
+        "\\sigma",
+        "\\sigma",
         "\\sigma"
       ],
       "command_parity_or_audited_correction": true
@@ -168,7 +347,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

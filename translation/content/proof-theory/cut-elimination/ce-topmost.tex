@@ -44,8 +44,10 @@ $\cutrank{\pi} = \depth{!A}$.
 \end{lem}
 
 \begin{proof}
-வெட்டு !!{height}, வெட்டுத் தரம் ஆகிய
-இரண்டின் மீது தொகுத்தறிந்து நிறுவுவோம்.
+% SOURCE CLARIFICATION TA-REAUDIT-051: rank is the primary induction measure.
+முதலில் வெட்டுத் தரத்தின் மீதும்,
+அதே தரத்தில் வெட்டு !!{height} மீதும்
+தொகுத்தறிந்து நிறுவுவோம்.
 !!{proof}~$\pi$ இவ்வாறு முடிகிறது:
 \[
 \AxiomC{}
@@ -103,10 +105,15 @@ $< \cutrank{\pi}$ ஆக இருந்தாலோ,
 நேர்வை, A மற்றும் B நேர்வுகள்
 உள்ளடக்குகின்றன.
 $\cheight{\pi} > 0$
-என்ற நேர்வுகளை C--D நேர்வுகள்
+% SOURCE CORRECTION TA-REAUDIT-048: the principal-formula case E is also required.
+என்ற நேர்வுகளை C--E நேர்வுகள்
 உள்ளடக்குகின்றன.
 
 % SEGMENT OLP-0656-S03
+% SOURCE CLARIFICATION TA-REAUDIT-052: the first A/B argument treats identity axioms.
+கீழ்வரும் முதல் A, B விவாதம் அடையாள அடிக்கோள்களைப் பற்றியது.
+பொய்மை அடிக்கோள் வரும் நேர்வுகளையும் உள்ளடக்க,
+அதற்குப் பின் கொடுக்கப்பட்டுள்ள மாற்று A, B விவாதத்தைப் பயன்படுத்த வேண்டும்.
 \paragraph{நேர்வு A:}
 ஏதோ ஒரு $!B$ ஆனது~$\Gamma$,
 ~$\Delta$ இரண்டிலும் வருகிறது.
@@ -227,15 +234,16 @@ $\Gamma \Sequent \Delta$
 என்பது
 $\Gamma \Sequent \Delta, \lfalse$
 இன் !!a{proof}.
-~$\pi_1$ இன் ஒவ்வொரு
-தொடரணியின் முடிவுப்பக்கத்திலிருந்தும்
-~$\lfalse$ இன் ஒரு
-நிகழ்வை நீக்கி,
-$\Gamma \Sequent \Delta$
-இன் !!a{proof} ஆக
-மாற்றலாம்.
-(பயிற்சி: ~$\pheight{\pi_1}$
-மீது தொகுத்தறிந்து
+~$\pi_1$ இன் இறுதித் தொடரணியில் வெட்டுக்குரிய வலப்புற
+$\lfalse$ நிகழ்வைக் குறியிடுக. மேல்நோக்கிச் செல்லும்போது,
+ஒவ்வோர் அனுமானத்தின் முன்கோள்களிலும் அதற்கு ஒத்த சூழல்
+நிகழ்வுகளை மட்டும் குறியிடுக. பொய்மைக்கான வலப்புற விதி
+இல்லாததால், குறியிட்ட நிகழ்வுகளை நீக்கிய பிறகும் அதே
+அனுமான விதிகள் பொருந்தும். குறியிட்ட நிகழ்வு ஓர் அடையாள
+அடிக்கோளைத் தாங்கியிருந்தால், அதன் இடப்புறத்தில் பொய்மை
+இருக்கும்; ஆகவே அது பொய்மை அடிக்கோளாகவே இருக்கும்.
+இதனால் $\Gamma \Sequent \Delta$ இன் !!a{proof} கிடைக்கும்.
+(பயிற்சி: ~$\pheight{\pi_1}$ மீது தொகுத்தறிந்து
 இதை உறுதிசெய்க.)
 
 % SEGMENT OLP-0656-S05
@@ -496,6 +504,7 @@ $\Gamma \Sequent \Delta$
 இப்போது~$\pi$
 பின்வருமாறு
 முடிகிறது என்க:
+% SOURCE CORRECTION TA-REAUDIT-047: retain the shared existential context.
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -507,7 +516,7 @@ $\Gamma \Sequent \Delta$
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma' \fCenter \Delta$
+\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 மீண்டும் பின்வரும்
@@ -863,12 +872,16 @@ $\Gamma \fCenter \Delta$
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2'''$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
+% SOURCE CORRECTION TA-REAUDIT-049: explicitly weaken the right premise.
+இங்கு வலப்புற முன்கோளின் முன்பக்கத்தில்~$!B$ ஐச் சேர்த்து,
+உயரம் மாறாத தளர்த்தல் மூலம்~$\pi_2''$ இலிருந்து
+~$\pi_2'''$ பெறப்படுகிறது.
 இதன் வெட்டுத்
 தரம்~$\pi$ இன்
 வெட்டுத் தரத்தைவிடக்
@@ -1063,7 +1076,8 @@ $\LeftR{\lif}$
 \begin{prob}
 \olref{lem:cut-adm-G3c}
 இன் நிறுவலில்
-D நேர்வின்
+% SOURCE CORRECTION TA-REAUDIT-050: Left-forall is a one-premise rule.
+C நேர்வின்
 ஒரு துணைநேர்வை
 உறுதிசெய்க:
 ~$\pi_1$ இன்
@@ -1130,8 +1144,8 @@ $!A \ident (!B \lif !C)$
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2'''$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
@@ -1139,8 +1153,9 @@ $!A \ident (!B \lif !C)$
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
+% SOURCE CORRECTION TA-REAUDIT-049: use the same weakened right subproof here.
 ~$\pi_1'$
-மற்றும்~$\pi_2''$
+மற்றும்~$\pi_2'''$
 இடையிலுள்ள
 மேலிருக்கும்~\CutCS{}
 இன் வெட்டுத்
@@ -1154,11 +1169,12 @@ $!A \ident (!B \lif !C)$
 கருதுகோளைப்
 பயன்படுத்திய
 விளைவான
+% SOURCE CLARIFICATION TA-REAUDIT-051: compare the height of the lower cut.
 !!{proof}~$\pi_1''$
-க்கு இனி~$\pi$
-ஐவிடக் குறைந்த
-வெட்டு !!{height}
-இருக்க வேண்டியதில்லை.
+ஐ வலப்புற முன்கோளாகக் கொண்ட
+கீழிருக்கும் வெட்டின் !!{height},
+~$\pi$ இன் வெட்டு உயரத்தைவிடக்
+குறைவாக இருக்க வேண்டியதில்லை.
 கீழிருக்கும்~\CutCS{}
 இன் வெட்டு
 !!{formula}~$!B$

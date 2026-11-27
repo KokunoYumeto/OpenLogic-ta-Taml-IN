@@ -4,14 +4,23 @@
     {
       "unit_id": "OLP-0454",
       "source_sha256": "8a20bbfcc005772b9166800bca81278de3b28c4b47f51d01dc07f69777c8a484",
-      "translation_sha256": "795d2bd43ca7a11f923813f2215b55074d187c8fdb9760d04cb48227e3b72007",
+      "translation_sha256": "624c763eaca6821619ce954b38cb2833127112c4f95ac98b2c82fdeee8f95ee2",
       "source_bytes": 9611,
-      "translation_bytes": 16165,
+      "translation_bytes": 16300,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\mModel{M}$",
+        "$V(p)=\\Setabs{2n}{n\\in\\Nat}$",
+        "$V(p)=\\Setabs{\\sigma0}{\\sigma\\in\\Bin^*}$",
+        "$V(q)=\\Setabs{\\sigma1}{\\sigma\\in\\Bin^*\\setminus\\{1\\}}$"
+      ],
+      "extra_math": [
+        "$V(p)=\\Setabs{2n}{n\\in\\PosInt}$",
+        "$V(p)=W\\cap\\Setabs{\\sigma0}{\\sigma\\in\\Bin^*}$",
+        "$V(q)=W\\cap\\Setabs{\\sigma1}{\\sigma\\in\\Bin^*\\setminus\\{1\\}}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -65,16 +74,97 @@
           "alternatives_considered": "Silently intersecting both valuations with W; changing the world set to all nonempty binary strings.",
           "rationale": "The diagram shows only the 0-rooted tree, but the exercise may be repaired in more than one formally plausible way; retaining the formulas avoids choosing an unstated repair.",
           "precise_review_question": "Should a future corrected source intersect both valuation sets with W while preserving the 0-rooted world set?",
-          "location_needle": "SOURCE ISSUE TA-NML-032"
+          "location_needle": "SOURCE ISSUE TA-NML-032",
+          "treatment_before_filtrations_reaudit": {
+            "audit_id": "TA-NML-032",
+            "unit_id": "OLP-0454",
+            "kind": "binary-tree-valuations-not-restricted-to-world-set-retained",
+            "action": "Retained the frozen valuation formulas and recorded that, as written, they include binary strings outside the displayed world set.",
+            "expected_missing_math": [],
+            "expected_extra_math": [],
+            "expected_missing_commands": [],
+            "expected_extra_commands": [],
+            "source_issue_or_choice": "The world set contains binary strings beginning with 0, while the stated V(p) and V(q) comprehensions range over all binary prefixes and therefore include strings beginning with 1.",
+            "chosen_treatment": "தமிழ் உடல் மூலத்தின் மூன்று கண-வரையறைகளையும் மாற்றாமல் வைத்துக் கொண்டு, மதிப்பீடுகளை W-க்கு உட்படுத்த வேண்டிய மூலச் சிக்கலைப் பதிப்புக் குறிப்பில் பதிவு செய்கிறது.",
+            "alternatives_considered": "Silently intersecting both valuations with W; changing the world set to all nonempty binary strings.",
+            "rationale": "The diagram shows only the 0-rooted tree, but the exercise may be repaired in more than one formally plausible way; retaining the formulas avoids choosing an unstated repair.",
+            "precise_review_question": "Should a future corrected source intersect both valuation sets with W while preserving the 0-rooted world set?",
+            "location_needle": "SOURCE ISSUE TA-NML-032"
+          },
+          "superseded_by": "TA-REAUDIT-213",
+          "review_status": "Verified domain defect repaired by213. The earlier unresolved treatment is preserved historically.",
+          "implemented_in_current_translation": false,
+          "source_error_verified": true,
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json"
+        },
+        {
+          "audit_id": "TA-REAUDIT-213",
+          "unit_id": "OLP-0454",
+          "segment_id": "OLP-0454-S01",
+          "kind": "filtration-examples-valuation-world-domains",
+          "action": "Use positive indices for the positive-integer example and intersect both tree valuations with W. Retain every displayed truth label and exercise question.",
+          "source_issue_or_choice": "The positive-integer example includes0 in V(p), and both binary valuations can contain strings outside the 0-rooted tree. The extremal filtrations need not be distinct.",
+          "chosen_treatment": "Use positive indices for the positive-integer example and intersect both tree valuations with W. Retain every displayed truth label and exercise question.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "The source Nat includes0. For the tree, 10 belongs to the old V(p) and 101 belongs to the old V(q), but neither starts with0. Intersecting with W preserves every valuation on W and each displayed node. One reflexive singleton gives the same finest and coarsest filtration.",
+          "reader_summary_ta": "இரு எடுத்துக்காட்டுகளிலும் மதிப்பீடுகள் உலகக் கணத்தின் உட்கணங்களாக வரையறுக்கப்படுகின்றன. படங்களின் உலகங்களும் மெய்மை மதிப்புகளும் காக்கப்பட்டுள்ளன.",
+          "reader_label_ta": "மதிப்பீட்டின் உலகக் கண வரம்பு",
+          "reader_question_ta": "ஒவ்வொரு மாறியின் மெய் உலகங்களும் மாதிரியின் உலகக் கணத்திலேயே உள்ளனவா?",
+          "precise_review_question": "ஒவ்வொரு மாறியின் மெய் உலகங்களும் மாதிரியின் உலகக் கணத்திலேயே உள்ளனவா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-213",
+          "expected_missing_math": [
+            "$\\mModel{M}$",
+            "$V(p)=\\Setabs{2n}{n\\in\\Nat}$",
+            "$V(p)=\\Setabs{\\sigma0}{\\sigma\\in\\Bin^*}$",
+            "$V(q)=\\Setabs{\\sigma1}{\\sigma\\in\\Bin^*\\setminus\\{1\\}}$"
+          ],
+          "expected_extra_math": [
+            "$V(p)=\\Setabs{2n}{n\\in\\PosInt}$",
+            "$V(p)=W\\cap\\Setabs{\\sigma0}{\\sigma\\in\\Bin^*}$",
+            "$V(q)=W\\cap\\Setabs{\\sigma1}{\\sigma\\in\\Bin^*\\setminus\\{1\\}}$"
+          ],
+          "expected_missing_commands": [
+            "\\mModel",
+            "\\Nat"
+          ],
+          "expected_extra_commands": [
+            "\\PosInt",
+            "\\cap",
+            "\\cap"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "8a20bbfcc005772b9166800bca81278de3b28c4b47f51d01dc07f69777c8a484",
+          "before_translation_sha256": "795d2bd43ca7a11f923813f2215b55074d187c8fdb9760d04cb48227e3b72007",
+          "after_translation_sha256": "624c763eaca6821619ce954b38cb2833127112c4f95ac98b2c82fdeee8f95ee2"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\mModel",
+        "\\Nat"
+      ],
+      "extra_commands": [
+        "\\PosInt",
+        "\\cap",
+        "\\cap"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
@@ -101,8 +191,15 @@
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -113,9 +210,9 @@
     {
       "unit_id": "OLP-0456",
       "source_sha256": "73dfbf706b0e5593dd2a012581fac25f80499260b6f0ac17001235860f4e356e",
-      "translation_sha256": "4618648f2690efc284857beb7e1a9560470eede51e0c747666c6e2a68ebf3669",
+      "translation_sha256": "fc32ab4707ffadf4b6f7dbe51c05ab1bc6cbce6fe4a980d72825669bc61e9561",
       "source_bytes": 3339,
-      "translation_bytes": 7950,
+      "translation_bytes": 8114,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -123,6 +220,7 @@
         "$\\mSat{M^*}{!A}[w]$"
       ],
       "extra_math": [
+        "$!A$",
         "$\\mSat{M^*}{!A}[{[w]}]$"
       ],
       "token_key_parity": true,
@@ -162,11 +260,54 @@
           "alternatives_considered": "Retaining a point that is generally not an element of W*; redefining W* to contain original worlds.",
           "rationale": "The preceding filtration definition sets W* to the set of classes [w], and the cited theorem states truth preservation exactly between w and [w].",
           "precise_review_question": "Does the corrected K proof evaluate A at the filtration world [w]?",
-          "location_needle": "SOURCE CORRECTION TA-NML-033"
+          "location_needle": "SOURCE CORRECTION TA-NML-033",
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "reviewed_utc": "2026-11-06T10:32:14.789754+00:00",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-214",
+          "unit_id": "OLP-0456",
+          "segment_id": "OLP-0456-S01",
+          "kind": "translation-not-every-filtration-and-finite-Gamma",
+          "action": "Correct the quantifier and state the exact finite set. Preserve the K and S5 proofs, prior033, and the two exercises.",
+          "source_issue_or_choice": "The Tamil can say that no filtration yields an L-model instead of saying that not every filtration does. The finite Gamma is the exact subformula set.",
+          "chosen_treatment": "Correct the quantifier and state the exact finite set. Preserve the K and S5 proofs, prior033, and the two exercises.",
+          "alternatives_considered": "Leave the domain defect or conventions implicit. The repair retains the theorem and construction with explicit scope.",
+          "rationale": "The following universal-model proof supplies filtrations which are L-models, so the strong none reading cannot be intended. A finite subformula set suffices without additional formulas.",
+          "reader_summary_ta": "சில வடிகட்டல்கள் வேண்டிய மாதிரி வகுப்பில் இருக்காமல் போகலாம். முடிவுறு கணம் துணைவாய்பாடுகளின் கணமாக எடுக்கப்படுகிறது.",
+          "reader_label_ta": "வடிகட்டலின் மாதிரி வகுப்பு",
+          "reader_question_ta": "சில வடிகட்டல்கள் மட்டும் வகுப்பிற்கு வெளியே செல்லலாம் என்ற பொருள் தெளிவா?",
+          "precise_review_question": "சில வடிகட்டல்கள் மட்டும் வகுப்பிற்கு வெளியே செல்லலாம் என்ற பொருள் தெளிவா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-214",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$!A$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/MODAL-FILTRATIONS-REVIEW.json",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "73dfbf706b0e5593dd2a012581fac25f80499260b6f0ac17001235860f4e356e",
+          "before_translation_sha256": "4618648f2690efc284857beb7e1a9560470eede51e0c747666c6e2a68ebf3669",
+          "after_translation_sha256": "fc32ab4707ffadf4b6f7dbe51c05ab1bc6cbce6fe4a980d72825669bc61e9561",
+          "translation_error_verified": true
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -179,7 +320,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

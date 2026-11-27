@@ -43,13 +43,13 @@ $\approx$ என்ற உறவு பின்வரும் பண்பு�
 \item $\approx$ தற்சுட்டானது.
 \item $\approx$ சமச்சீரானது.
 \item $\approx$ கடப்புநிலையானது.
-\item $t \approx t'$ எனவும், $f$ ஓர் !!a{function} எனவும், $t_1$, \dots,
+\item $t \approx t'$ எனவும், $f$ ஓர் !!{function} எனவும், $t_1$, \dots,
   $t_{i-1}$, $t_{i+1}$, \dots, $t_n$ ஆகியவை மூடிய சொற்கள் எனவும் இருந்தால்,
 \[
 \Atom{f}{t_1,\dots, t_{i-1}, t, t_{i+1}, \dots, t_n} \approx
 \Atom{f}{t_1,\dots, t_{i-1}, t', t_{i+1}, \dots, t_n}.
 \]
-\item $t \approx t'$ எனவும், $R$ ஓர் !!a{predicate} எனவும், $t_1$, \dots,
+\item $t \approx t'$ எனவும், $R$ ஓர் !!{predicate} எனவும், $t_1$, \dots,
   $t_{i-1}$, $t_{i+1}$, \dots, $t_n$ ஆகியவை மூடிய சொற்கள் எனவும் இருந்தால்,
 \begin{multline*}
 \Atom{R}{t_1,\dots, t_{i-1}, t, t_{i+1}, \dots, t_n} \in \Gamma^* \text{ அப்போதும் அப்போது மட்டுமே } \\
@@ -93,12 +93,13 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ க்கும் பொருந்து�
 % SEGMENT OLP-0133-S07
 \begin{defn}
 $\Gamma^*$ ஆனது~$\Lang L$ என்ற மொழியிலுள்ள முரணற்ற, !!{complete} கணம்
-எனவும், $t$ ஒரு மூடிய சொல் எனவும், $\approx$ முந்தைய வரையறையில்
-உள்ளவாறு எனவும் கொள்க. அப்போது:
+என்க. $\Lang L$ இன் மூடிய சொற்களின் கணத்தை $T$ என்று குறிப்போம்.
+$t \in T$ எனவும், $\approx$ முந்தைய வரையறையில் உள்ளவாறு எனவும் கொள்க.
+அப்போது:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T, t \approx t'}
 \]
-மேலும் $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
+மேலும் $\equivclass{T}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T}$.
 \end{defn}
 
 % SEGMENT OLP-0133-S08
@@ -108,7 +109,7 @@ $\Struct M = \Struct M(\Gamma^*)$ என்பது~\olref[mod]{defn:termmodel}
 தரப்பட்ட~$\Gamma^*$ இன் சொல் மாதிரி என்க. அப்போது
 $\Struct{\equivclass{M}{\approx}}$ என்பது பின்வரும் !!{structure}:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -121,7 +122,7 @@ $\Struct{\equivclass{M}{\approx}}$ என்பது பின்வரும�
 
 % SEGMENT OLP-0133-S09
 \begin{explain}
-$\equivclass{\Trm[L]}{\approx}$ இன் உறுப்புகளை
+$\equivclass{T}{\approx}$ இன் உறுப்புகளை
 $\equivrep{t}{\approx}$ என்று குறிப்பிட்டு, அதாவது
 $t \in \equivrep{t}{\approx}$ என்ற \emph{பிரதிநிதிகள்} வழியாக,
 $\Assign{f}{\equivclass{M}{\approx}}$ மற்றும்
@@ -134,7 +135,7 @@ $\Assign{R}{\equivclass{M}{\approx}}$ ஆகியவற்றை வரைய�
 கடைசி கூறின்படி $\equivrep{t}{\approx} \in
 \Assign{R}{\equivclass{M}{\approx}}$ அப்போதும் அப்போது மட்டுமே
 $\Sat{M}{\Atom{R}{t}}$. $t \approx t'$ ஆக இருக்கும் வேறொரு சொல்~$t'$ க்கு
-$\Sat/{M}{\Atom{R}{t}}$ எனில், வரையறை
+$\Sat/{M}{\Atom{R}{t'}}$ எனில், வரையறை
 $\equivrep{t'}{\approx} \notin \Assign{R}{\equivclass{M}{\approx}}$ ஐக்
 கோரிவிடும். $t \approx t'$ எனில், $\equivrep{t}{\approx} =
 \equivrep{t'}{\approx}$; ஆனால் $\equivrep{t}{\approx} \in
@@ -147,7 +148,7 @@ $\equivrep{t'}{\approx} \notin \Assign{R}{\equivclass{M}{\approx}}$ ஐக்
 \begin{prop}
 $\Struct{\equivclass{M}{\approx}}$ நன்கு வரையறுக்கப்பட்டுள்ளது. அதாவது,
 $t_1$, \dots, $t_n$, $t_1'$, \dots, $t_n'$ ஆகியவை மூடிய சொற்களாகவும்,
-$t_i \approx t_i'$ ஆகவும் இருந்தால்,
+ஒவ்வொரு $i$ க்கும் $t_i \approx t_i'$ ஆகவும் இருந்தால்,
 \begin{enumerate}
 \item $\equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx} =
     \equivrep{\Atom{f}{t_1',\dots, t_n'}}{\approx}$; அதாவது,
@@ -165,7 +166,14 @@ $t_i \approx t_i'$ ஆகவும் இருந்தால்,
 \end{prop}
 
 \begin{proof}
-$n$ மீதான தொகுத்தறிதலாலும்~\olref{prop:approx-equiv} இலிருந்தும் கிடைக்கிறது.
+$t_i \approx t_i'$ என்பது ஒவ்வொரு $i$ க்கும் பொருந்துவதாகக் கொள்க.
+முதலில் $t_1$ க்குப் பதிலாக $t_1'$ ஐ இடுகிறோம்; பின்னர் $t_2$ க்குப்
+பதிலாக $t_2'$ ஐ இடுகிறோம்; இப்படியே எல்லா இடங்களிலும் மாற்றுகிறோம்.
+ஒவ்வொரு மாற்றமும் \olref{prop:approx-equiv} படி சார்புச் சொல்லைச்
+சமானமான சொல்லாக மாற்றுகிறது. கடப்புப் பண்பால் தொடக்கச் சொல்லும்
+இறுதிச் சொல்லும் சமானம். அதே முன்மொழிவின்படி ஒவ்வொரு மாற்றத்திலும்
+அணு வாய்பாடு $\Gamma^*$ இல் இருக்கும் நிலை மாறுவதில்லை. $n=0$ எனில்
+மாற்ற வேண்டிய இடம் எதுவும் இல்லை; இரண்டு முடிவுகளும் நேரடியாகப் பொருந்தும்.
 \end{proof}
 
 % SEGMENT OLP-0133-S11
@@ -174,8 +182,8 @@ $n$ மீதான தொகுத்தறிதலாலும்~\olref{prop
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel-factored} $\Struct M = \Struct M
- (\Gamma^*)$ என்க. அப்போது $\Value{t}{\equivclass{M}{\approx}} = \equivrep{t}
- {\approx}$.
+ (\Gamma^*)$ என்க. அப்போது ஒவ்வொரு மூடிய சொல்~$t$ க்கும்
+$\Value{t}{\equivclass{M}{\approx}} = \equivrep{t}{\approx}$.
 \end{lem}
 \begin{proof}
 இந்த நிறுவல்~\olref[mod]{lem:val-in-termmodel} இன் நிறுவலை ஒத்தது.
@@ -188,26 +196,56 @@ $n$ மீதான தொகுத்தறிதலாலும்~\olref{prop
 % SEGMENT OLP-0133-S12
 \begin{lem}
 \ollabel{lem:truth}
-எல்லா வாக்கியங்கள்~$!A$ க்கும், $\Sat{\equivclass{M}{\approx}}{!A}$ அப்போதும்
+$\Gamma^*$ என்பது நிறைவான, முரணற்ற, செறிவுற்ற வாக்கியக் கணம் என்க.
+அதன் சொல் மாதிரியின் சமான வகுப்புகளைக் கொண்டு அமைக்கப்பட்ட
+கட்டமைப்பைக் கருதுகிறோம். எல்லா வாக்கியங்கள்~$!A$ க்கும்,
+$\Sat{\equivclass{M}{\approx}}{!A}$ அப்போதும்
 அப்போது மட்டுமே $!A \in \Gamma^*$.
 \end{lem}
 
 \begin{proof}
-\olref[mod]{lem:truth} இன் நிறுவலைப் போலவே,~$!A$ மீது தொகுத்தறிதலால்
-நிறுவுகிறோம். $!A \ident \eq[t][t']$ ஆக இருக்கும் நிலை மட்டுமே கூடுதல்
-கவனம் கோருகிறது.
+$!A$ இல் உள்ள இணைப்பிகள், அளவையடைகள் ஆகியவற்றின் மொத்த
+எண்ணிக்கையின் மீது தொகுத்தறிதல் செய்கிறோம். முதலில்,
+$!A \ident \eq[t][t']$ ஆக இருக்கும் நிலையைக் கருதுக.
+மூடிய சொற்களின் மதிப்புகள் அவற்றின் சமான வகுப்புகள்
+(\olref{lem:val-in-termmodel-factored}). எனவே
 \begin{align*}
 \Sat{\equivclass{M}{\approx}}{\eq[t][t']} & \text{ அப்போதும் அப்போது மட்டுமே } \equivrep{t}{\approx} = \equivrep{t'}{\approx}
 \text{ ($\Struct{\equivclass{M}{\approx}}$ இன் வரையறையால்)}\\
 & \text{ அப்போதும் அப்போது மட்டுமே } t \approx t' \text{ ($\equivrep{t}{\approx}$ இன் வரையறையால்)}\\
 & \text{ அப்போதும் அப்போது மட்டுமே } \eq[t][t'] \in \Gamma^* \text{ ($\approx$ இன் வரையறையால்).}
 \end{align*}
+
+$!A \ident \Atom{R}{t_1,\dots,t_n}$ எனில், அதன் நிறைவுறுத்தல்
+$\tuple{\equivrep{t_1}{\approx},\dots,\equivrep{t_n}{\approx}}$ ஆனது
+$R$ க்கு ஒதுக்கப்பட்ட உறவில் இருப்பதற்கு நிகர். அந்த உறவின்
+வரையறையால், இது $\Atom{R}{t_1,\dots,t_n} \in \Gamma^*$ என்பதற்கு நிகர்.
+
+அளவையடை நேர்வுகளுக்கு, பொருட்களத்தின் ஒவ்வொரு உறுப்பும் ஏதோ ஒரு
+மூடிய சொல்~$t$ இன் மதிப்பான $\equivrep{t}{\approx}$ ஆகும்.
+ஆகவே \olref[mod]{prop:quant-termmodel} இன் நிறுவலைப் போலவே, மூடிய
+சொற்களால் உருவாகும் வாக்கிய நிகழ்வுகளைப் பயன்படுத்தலாம். மாறி
+ஒதுக்கீட்டில் அளவையிடப்பட்ட மாறிக்கு ஒரு சமான வகுப்பை ஒதுக்குவதும்,
+அந்த வகுப்பைப் பிரதிநிதிக்கும் மூடிய சொல்லைப் பதிலிடுவதும் ஒரே
+மெய்மதிப்பைத் தரும். இங்கு பதிலீட்டுக்குப் பின் கிடைக்கும் வாக்கியத்தில்
+அளவையடைகள், இணைப்பிகள் ஆகியவற்றின் மொத்த எண்ணிக்கை, முதலில் இருந்த
+அளவையிட்ட வாக்கியத்தைவிடக் குறைவு. எனவே தொகுத்தறிதல் கருதுகோள்
+ஒவ்வொரு நிகழ்வுக்கும் பொருந்துகிறது. \olref[hen]{prop:saturated-instances}
+படி, அனைத்தளவை வாக்கியத்திற்கு எல்லா நிகழ்வுகளும் கணத்தில் இருக்க
+வேண்டும்; இருப்பளவை வாக்கியத்திற்குக் குறைந்தது ஒரு நிகழ்வு கணத்தில்
+இருந்தால் போதும். இவ்வாறு நிறைவுறுத்தலும் கணத்தின் உறுப்பாக இருப்பதும்
+இரு நேர்வுகளிலும் சமானம்.
+மெய்மை மாறிலிகளுக்கும் கூற்று இணைப்பிகளுக்கும்
+\olref[mod]{lem:truth} இன் அதே உறுப்புநிலைப் பண்புகளும் தொகுத்தறிதல்
+படிகளும் பொருந்துகின்றன.
 \end{proof}
 
 % SEGMENT OLP-0133-S13
 \begin{digress}
-$\Struct{M(\Gamma^*)}$ எப்போதும் !!{enumerable} ஆகவும் முடிவிலியாகவும்
-இருந்தாலும், $\Struct{\equivclass{M}{\approx}}$ இறுதிக்குட்பட்டதாக இருக்கலாம்
+எண்ணிடத்தக்க மொழியுடன் முடிவிலா எண்ணிக்கையிலான மாறிலிகளைச்
+சேர்த்து ஹென்கின் விரிவாக்கத்தை அமைத்தால், $\Struct{M(\Gamma^*)}$ இன்
+பொருட்களம் !!{enumerable} ஆகவும் முடிவிலியாகவும் இருக்கும். ஆனால்
+$\Struct{\equivclass{M}{\approx}}$ இறுதிக்குட்பட்டதாக இருக்கலாம்
 என்பதைக் கவனிக்க. ஏனெனில் $\equivrep{t}{\approx}$ என்ற வகுப்புகள்
 இறுதிக்குட்பட்ட எண்ணிக்கையில் மட்டுமே இருக்கலாம். இதுவே எதிர்பார்க்கத்தக்கது;
 ஏனெனில், அவை மெய்யாக இருக்கும் எந்த !!{structure} உம் இறுதிக்குட்பட்டதாக

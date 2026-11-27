@@ -20,7 +20,7 @@
 ஒரு வகை. எந்த நிறுவல்-கோட்பாட்டுப் பண்பைப் பற்றிக் கேட்கிறோம் என்பதைப் பொறுத்து,
 எடுத்துக்காட்டாகப் பின்வருவனவற்றை அறிய விரும்புகிறோம்:
 \begin{enumerate}
-\item ஒவ்வொரு !!{derivable} !!{sentence} உம் \iftag{FOL}{செல்லுபடியானது}{ஒரு மெய்மம்};
+\item $\Proves !A$ எனில், $!A$ \iftag{FOL}{செல்லுபடியானது}{ஒரு மெய்மம்};
 \item சிலவற்றிலிருந்து !!a{sentence} !!{derivable} எனில், அது அவற்றின்
   பின்விளைவும் ஆகும்;
 \item !!{sentence}s கொண்ட ஒரு கணம் முரணுடையது எனில், அது நிறைவுறத்தக்கதல்ல.
@@ -58,6 +58,14 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
 !!{undischarged} எடுகோள்களிலிருந்து பின்தொடர்கின்றன. முடிவு~$!A$ ஆனது முழு
 நிறுவலின் !!{undischarged} எடுகோள்களிலிருந்து பின்தொடர்கிறது என்று காட்ட
 வேண்டும்.
+
+கீழுள்ள மரங்களில் ஒரு கணம் குறிக்கப்பட்டால், அது அந்தக் கணத்திலிருந்து
+உண்மையில் பயன்படுத்தப்படும் திறந்த எடுகோள்களைக் குறிக்கிறது.
+விடுவிப்புக்கெனக் குறிக்கப்பட்ட எடுகோள் நிகழ்வுகள் இல்லாமலும் இருக்கலாம்.
+
+\iftag{prvTrue}{கடைசி அனுமானம் \Intro{\ltrue} எனில், அதற்கு
+முன்கோள்களும் எடுகோள்களும் இல்லை. அதன் முடிவு $\ltrue$ ஒவ்வொரு
+\iftag{FOL}{!!{structure} இலும்}{!!{valuation} இலும்} மெய்.}{}
 
 மிகக் கீழுள்ள அனுமானத்தின் வகைக்கேற்ப நேர்வுகளைப் பிரிக்கிறோம். முதலில் ஒரே
 முன்கோளைக் கொண்டிருக்கக்கூடிய அனுமானங்களைப் பார்ப்போம்.
@@ -99,8 +107,8 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   \end{prooftree}
   தொகுத்தறிதல் கருதுகோளால், $!A \land !B$ ஆனது~$\delta_1$ இன்
   !!{undischarged} எடுகோள்கள்~$\Gamma$ இலிருந்து பின்தொடர்கிறது.
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} என்ற !!a{structure} ஒன்றைக்
-  கருதுக. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ எனில்
+  \iftag{FOL}{$\Struct{M}$ என்ற !!a{structure}}{$\pAssign{v}$ என்ற
+  !!a{valuation}} ஒன்றைக் கருதுக. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ எனில்
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ என்று காட்ட வேண்டும்.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ என்க. தொகுத்தறிதல் கருதுகோளான
   $\Gamma \Entails !A \land !B$ படி,
@@ -176,6 +184,14 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
 
 \item கடைசி அனுமானம் \FalseCl: பயிற்சி.
 
+\iftag{prvIff}{%
+\item கடைசி அனுமானம் \Elim{\liff} என்க. முன்கோளான $!A \liff !B$ மெய்
+எனில், $!A$, $!B$ இரண்டும் ஒரே மெய்மதிப்பைக் கொண்டுள்ளன. ஆகவே
+$!A \lif !B$, $!B \lif !A$ ஆகிய இரண்டும் மெய். இந்த விதி எடுகோளை
+விடுவிக்காததால், முன்கோளின் பின்விளைவைப் பற்றிய தொகுத்தறிதல் கருதுகோள்
+முடிவுக்கும் போதுமானது.
+}{}
+
 % SEGMENT OLP-0095-S08
 \iftag{FOL}{
 \item கடைசி அனுமானம் \Intro{\lforall}. அப்போது $\delta$ பின்வரும் வடிவில்
@@ -192,27 +208,29 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   கட்டமைப்பு~$\Struct{M}$ ஐக் கருதுக. $\Sat{M}{\lforall[x][!A(x)]}$ என்று
   காட்ட வேண்டும். $\lforall[x][!A(x)]$ !!a{sentence} என்பதால், இதற்காக
   ஒவ்வொரு மாறி ஒதுக்கீடு~$s$ க்கும் $\Sat{M}{!A(x)}[s]$ என்று காட்ட வேண்டும்
-  (\oliflabeldef{syn:ass:prop:sat-quant}{\olref[syn][ass]{prop:sat-quant}}{அளவையடைகளுக்கான
+  (\oliflabeldef{fol:syn:ass:prop:sat-quant}{\olref[syn][ass]{prop:sat-quant}}{அளவையடைகளுக்கான
   நிறைவுறுத்தல் விதி}). $\Gamma$ முழுவதும் வாக்கியங்களைக் கொண்டுள்ளதால்,
   ஒவ்வொரு $!B \in \Gamma$ க்கும் $\Sat{M}{!B}[s]$ என்று
-  \oliflabeldef{syn:sat:defn:satisfaction}{\olref[syn][sat]{defn:satisfaction}}{வாக்கியக்
+  \oliflabeldef{fol:syn:ass:defn:sat}{\olref[syn][ass]{defn:sat}}{வாக்கியக்
   கணத்திற்கான நிறைவுறுத்தல் வரையறை} படி கிடைக்கிறது. $\Assign{a}{M'} = s(x)$
   என்பதைத்தவிர $\Struct{M}$ போலவே இருக்கும் கட்டமைப்பு~$\Struct{M'}$ ஐக்
   கொள்க. $a$ ஆனது~$\Gamma$ வில் இடம்பெறாததால்,
-  \oliflabeldef{syn:ext:cor:extensionality-sent}{\olref[syn][ext]{cor:extensionality-sent}}{ஒரு
+  \oliflabeldef{fol:syn:ext:cor:extensionality-sent}{\olref[syn][ext]{cor:extensionality-sent}}{ஒரு
   வாக்கியத்தின் மெய்மை அதில் வரும் குறிகளின் விளக்கங்களை மட்டுமே சாரும் என்ற
   துணைவிளைவு} படி $\Sat{M'}{\Gamma}$. $\Gamma \Entails !A(a)$ என்பதால்
   $\Sat{M'}{!A(a)}$. $!A(a)$ !!a{sentence} என்பதால்,
-  \oliflabeldef{syn:ass:prop:sentence-sat-true}{\olref[syn][ass]{prop:sentence-sat-true}}{ஒரு
+  \oliflabeldef{fol:syn:ass:prop:sentence-sat-true}{\olref[syn][ass]{prop:sentence-sat-true}}{ஒரு
   வாக்கியத்தின் நிறைவுறுத்தல் மாறி ஒதுக்கீட்டைச் சாராது என்ற முன்மொழிவு} படி
-  $\Sat{M'}{!A(a)}[s]$. $!A(a)$ என்பது $\Subst{!A(x)}{a}{x}$ மட்டுமே என்பதை
-  நினைவுகூர்க; ஆகவே
-  \oliflabeldef{syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
-  இடைநிறுத்தலுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} படி
+  $\Sat{M'}{!A(a)}[s]$. $!A(a)$ என்பது $\Subst{!A(x)}{a}{x}$.
+  மாறிலி $a$ இன் மதிப்பு $\Value{a}{M'}[s]=s(x)$. எனவே
+  $s$ தன்னுடைய $x$-மாறுபாடாகவே இருந்து, பதிலீட்டிற்குத் தேவையான
+  மதிப்பை $x$ க்கு ஒதுக்குகிறது. ஆகவே
+  \oliflabeldef{fol:syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
+  பதிலீட்டுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} படி
   $\Sat{M'}{!A(x)}[s]$ என்பது, அப்போதும் அப்போது மட்டுமே,
-  $\Sat{M'}{!A(a)}$. எனவே $\Sat{M'}{!A(x)}[s]$. $a$ ஆனது~$!A(x)$ இல்
+  $\Sat{M'}{!A(a)}[s]$. எனவே $\Sat{M'}{!A(x)}[s]$. $a$ ஆனது~$!A(x)$ இல்
   இடம்பெறாததால்,
-  \oliflabeldef{syn:ext:prop:extensionality}{\olref[syn][ext]{prop:extensionality}}{ஒரு
+  \oliflabeldef{fol:syn:ext:prop:extensionality}{\olref[syn][ext]{prop:extensionality}}{ஒரு
   வாய்பாட்டின் மெய்மை அதில் வரும் மொழிக் குறிகளின் விளக்கங்களை மட்டுமே சாரும்
   என்ற முன்மொழிவு} படி $\Sat{M}{!A(x)}[s]$. ஆனால் $s$ தன்னிச்சையான மாறி
   ஒதுக்கீடு; ஆகவே $\Sat{M}{\lforall[x][!A(x)]}$.
@@ -226,9 +244,8 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
 \end{enumerate}
 
 % SEGMENT OLP-0095-S10
-இப்போது பல முன்கோள்களைக் கொண்டிருக்கக்கூடிய அனுமானங்களைப் பார்ப்போம்:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, மற்றும்
-  \Elim{\lexists}}{மற்றும் \Elim{\lif}}.
+இப்போது இரண்டு அல்லது மூன்று முன்கோள்களைக் கொண்ட அனுமானங்களைப்
+பார்ப்போம்.
 \begin{enumerate}
 
 % SEGMENT OLP-0095-S11
@@ -259,6 +276,14 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
   
 % SEGMENT OLP-0095-S12
+\iftag{prvIff}{%
+\item கடைசி அனுமானம் \Intro{\liff} என்க. இரு துணை வருவித்தல்களின்
+திறந்த எடுகோள்களையும் நிறைவுறுத்தும் எந்தப் பொருள்படுத்தலிலும்,
+தொகுத்தறிதல் கருதுகோளால் $!A \lif !B$ உம் $!B \lif !A$ உம் மெய்.
+எனவே $!A$, $!B$ ஆகியவற்றின் மெய்மதிப்புகள் சமம். அதனால்
+$!A \liff !B$ மெய்.
+}{}
+
 \item கடைசி அனுமானம் \Elim{\lor}: பயிற்சி.
 
 % SEGMENT OLP-0095-S13

@@ -4,15 +4,24 @@
     {
       "unit_id": "OLP-0089",
       "source_sha256": "d39069643439c576cb5813ef635725ac09ef83257571e380b92dfa223a801ecc",
-      "translation_sha256": "282af3510f1ad7fff42c4302ae6dd249f828c5992a54ec8920bfcacfa013360a",
+      "translation_sha256": "8d013219bd33f55b12d113502153b8909749bf77af185098f3aa0972144abb81",
       "source_bytes": 11062,
-      "translation_bytes": 17432,
+      "translation_bytes": 17613,
       "source_coverage_complete": true,
       "segments": 14,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
-      "token_key_parity": true,
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$!A\\lor\\lnot!A$"
+      ],
+      "extra_math": [
+        "$!A$",
+        "$\\FalseCl$",
+        "$\\FalseCl$",
+        "$\\FalseCl$",
+        "$\\FalseInt$",
+        "$\\FalseInt$"
+      ],
+      "token_key_parity": false,
       "identifier_parity": true,
       "environment_parity": true,
       "unicode_nfc": true,
@@ -66,20 +75,80 @@
           "rationale": "The diagram contains a single root sentence, not a two-sided sequent. Final sentence preserves the intended operator-scope explanation without importing LK structure.",
           "precise_review_question": "Does final sentence identify the root expression precisely while preserving the claim that its first conditional is the main operator?",
           "location_needle": "SOURCE CORRECTION TA-ND-003"
+        },
+        {
+          "audit_id": "TA-REAUDIT-395",
+          "unit_id": "OLP-0089",
+          "segment_id": "OLP-0089-S07",
+          "kind": "worked-reductio-and-branch-description",
+          "action": "விலக்கப்பட்ட இடைநிலையின் பொதுவான வடிவம் மரபுவழி முரண்பாட்டு விதியால் வருவிக்கப்படுகிறது.",
+          "chosen_treatment": "விலக்கப்பட்ட இடைநிலையின் பொதுவான வடிவம் மரபுவழி முரண்பாட்டு விதியால் வருவிக்கப்படுகிறது.",
+          "source_issue_or_choice": "The B case is the right branch. State the relation between explosion and vacuous classical reductio, and qualify the impossibility of deriving either disjunct for a general excluded-middle scheme.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The B case is the right branch. State the relation between explosion and vacuous classical reductio, and qualify the impossibility of deriving either disjunct for a general excluded-middle scheme.",
+          "reader_summary_ta": "விலக்கப்பட்ட இடைநிலையின் பொதுவான வடிவம் மரபுவழி முரண்பாட்டு விதியால் வருவிக்கப்படுகிறது.",
+          "reader_label_ta": "விலக்கப்பட்ட இடைநிலையின் நிறுவல்",
+          "reader_question_ta": "பொதுவான வடிவத்தில் இறுதிப் படியாகப் பிரிப்பிணைவு அறிமுகத்தை ஏன் பயன்படுத்த முடியாது?",
+          "precise_review_question": "பொதுவான வடிவத்தில் இறுதிப் படியாகப் பிரிப்பிணைவு அறிமுகத்தை ஏன் பயன்படுத்த முடியாது?",
+          "location_needle": "$\\FalseCl$ விதியில் எடுகோள் எதையும் விடுவிக்காமல் பயன்படுத்தினால்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/NATURAL-DEDUCTION-OPENING-REVIEW.json",
+          "source_sha256": "d39069643439c576cb5813ef635725ac09ef83257571e380b92dfa223a801ecc",
+          "before_translation_sha256": "282af3510f1ad7fff42c4302ae6dd249f828c5992a54ec8920bfcacfa013360a",
+          "after_translation_sha256": "8d013219bd33f55b12d113502153b8909749bf77af185098f3aa0972144abb81",
+          "expected_missing_math": [
+            "$!A\\lor\\lnot!A$"
+          ],
+          "expected_extra_math": [
+            "$!A$",
+            "$\\FalseCl$",
+            "$\\FalseCl$",
+            "$\\FalseCl$",
+            "$\\FalseInt$",
+            "$\\FalseInt$"
+          ],
+          "expected_missing_commands": [
+            "\\lnot",
+            "\\lor",
+            "\\FalseInt"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [
+            "derive",
+            "derive"
+          ],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
         }
       ],
+      "missing_tokens": [
+        "derive",
+        "derive"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
       "missing_commands": [
         "\\Intro",
-        "\\lfalse"
+        "\\lor",
+        "\\lfalse",
+        "\\FalseInt"
       ],
       "extra_commands": [
-        "\\Elim",
-        "\\lnot"
+        "\\Elim"
       ],
       "command_parity_or_audited_correction": true
     }
@@ -88,7 +157,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

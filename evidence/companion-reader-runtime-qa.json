@@ -1,37 +1,44 @@
 {
-  "schema": "openlogic-tamil-companion-runtime/1",
-  "checked_utc": "2026-09-28T14:02:51.259812+00:00",
+  "schema": "openlogic-tamil-companion-runtime/2",
+  "checked_utc": "2026-11-13T05:32:01.251791+00:00",
   "result": "pass",
   "source_units_loaded": 27,
   "driver_metadata_units": 4,
   "english_content_inputs": [],
-  "verified_main_anchors": 18,
-  "main_pdf_sha256": "b92e14376c897a2d2fda39c06317ea08b509395cc50cf05c6907dc6f7c3933ec",
-  "master_sha256": "c597b56f6218e40babb6767a7f54f27671352286284fedd2a0452dc1a2716f71",
-  "assembly_qa_sha256": "008f8d88ca7ffa065fcd0d4bdf8e3d091bc20d43b2cf3a354213dbe29e931b3c",
-  "build_receipt_sha256": "082a81e4c50605766775b4151d2a351c7ab98870be4271f1da02751105b899c9",
+  "verified_main_anchors": 20,
+  "distinct_verified_main_anchor_keys": 16,
+  "main_pdf_sha256": "da73d025d877fcdbda8dea458cd2e5036e5edc5b7e1ffed68606691c2d7113bf",
+  "master_sha256": "16717a88539b0b91ca0f1ddb6b15932e807f49cc7d4f83ac4d3fab0d9a8274ff",
+  "assembly_qa_sha256": "b008cce84187d0290e7ba165fa6823020cbd3a1b515715c6ac798a493fbc2c72",
+  "build_receipt_sha256": "f9cdd193891a943fcff0f0eb0453727af25e020d3d5fb738999c8338f29a94e7",
+  "verified_snapshot_sha256": "c9d1e61871eb83d6783e9f8164855e4bb7f1f9ac3999b23b4ec0b4084eb9352c",
+  "input_snapshot_sha256": "c91b1f0e5d02433efc4a1f32bd1db33311e1af0d8fccbbb37d9e0ca2e72d8027",
+  "verified_main_snapshot_sha256": "7ad0a7929ba9a92d6a565e3bcb2984327017f9296900d3fbbb55cde7286a2b50",
   "pdf": {
     "path": "build/tamil-source-companion.pdf",
-    "bytes": 379023,
-    "sha256": "dcb173a7cfc84ba3cbd4ef94026dfb9b0fb2c6123c1c7a4e3b4fb1e550bdf4dd",
-    "pages": 56
+    "bytes": 389888,
+    "sha256": "7801a253f836bf70c48549a606a86c9ef3de639e6b9778a82c8c1ed12972b6d0",
+    "pages": 58
   },
   "recorder": {
     "bytes": 59031,
     "sha256": "ca03722668e45db582ca3035d8fc02ca04394102ec52850e28ce8e314b3a5f1b"
   },
-  "log_sha256": "1416b43b37fa09327d5897bbb0a6f204ecd32d61f9207deace8b79522c4d2a94",
+  "log_sha256": "ab8896dd6d8fd6da88b1f5b21cefc2da069e3f25fc1208f7d73c6671313662f4",
   "remaining_log_findings": {
     "missing_characters": 0,
     "undefined_references": 0,
     "undefined_text_tokens": 0,
+    "multiply_defined_labels": [],
+    "multiply_defined_citations": [],
     "boxes_wider_than_10pt": 0,
     "largest_box_overflow_pt": 0
   },
   "all_page_visual_review_complete": false,
   "release_ready": false,
   "limitations": [
-    "Runtime scope, resolved cross-references, and major TeX log defects checked.",
+    "Runtime scope, presence of every referenced main anchor and its cleveref binding, absence of undefined references and major TeX log defects checked.",
+    "Duplicate imported/local label and citation warnings are retained for separate collision review; anchor presence does not establish every reference target is correct.",
     "All-page visual QA, Tamil copy/search, direct-source equivalence, EPUB and public-byte verification remain."
   ]
 }

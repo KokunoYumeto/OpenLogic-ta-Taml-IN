@@ -4,14 +4,20 @@
     {
       "unit_id": "OLP-0197",
       "source_sha256": "f1c4b345068d3e682305016ad13ac443c498c95d0cae14dca0c07322ca970b89",
-      "translation_sha256": "7a59d9c7ce1ef753932331e625978e7af061f77f18e174de219cc6176517f5f5",
+      "translation_sha256": "11740dd4f8f76460cfcd1fadadaea94bfc3d027e32464080c9988f8ba901f2a0",
       "source_bytes": 4636,
-      "translation_bytes": 9235,
+      "translation_bytes": 9484,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{align*}\\Assign{\\Obj{0}}{K}&=0\\\\\\Assign{\\prime}{K}(x)&=\\begin{cases}x+1&$x\\in\\Nat$\\\\a&$x=a$\\end{cases}\\\\\\Assign{+}{K}(x,y)&=\\begin{cases}x+y&$x$$y\\in\\Nat$\\\\a&\\end{cases}\\\\\\Assign{\\times}{K}(x,y)&=\\begin{cases}xy&$x$$y\\in\\Nat$\\\\0&$x=0$$y=0$\\\\a&\\\\\\end{cases}\\\\\\Assign{<}{K}&=\\Setabs{\\tuple{x,y}}{x,y\\in\\Natx<y}\\cup\\Setabs{\\tuple{x,a}}{n\\in\\Domain{K}}\\end{align*}",
+        "$g(n)=n+1$"
+      ],
+      "extra_math": [
+        "\\begin{align*}\\Assign{\\Obj{0}}{K}&=0\\\\\\Assign{\\prime}{K}(x)&=\\begin{cases}x+1&$x\\in\\Nat$\\\\a&$x=a$\\end{cases}\\\\\\Assign{+}{K}(x,y)&=\\begin{cases}x+y&$x$$y\\in\\Nat$\\\\a&\\end{cases}\\\\\\Assign{\\times}{K}(x,y)&=\\begin{cases}xy&$x$$y\\in\\Nat$\\\\0&$x=0$$y=0$\\\\a&\\\\\\end{cases}\\\\\\Assign{<}{K}&=\\Setabs{\\tuple{x,y}}{x,y\\in\\Natx<y}\\cup\\Setabs{\\tuple{x,a}}{x\\in\\Domain{K}}\\end{align*}",
+        "$g(n)=n-1$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -28,11 +34,75 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-153",
+          "unit_id": "OLP-0197",
+          "kind": "computable-model-transport-and-isomorphism-scope",
+          "action": "Repair the non-bijective transport map and order set-builder variable, restrict countable transport to infinite domains and state computable-model uniqueness up to isomorphism; align reviewed terminology and retain the L-prime exercise.",
+          "reader_summary_ta": "புதிய மாதிரிக்கு எடுத்துச் செல்லும் இருபுற ஒருமைச்சார்பின் குறியீடும் வரிசை உறவின் மாறியும் திருத்தப்பட்டன; கணிக்கத்தக்க மாதிரியின் தனித்தன்மை ஓரினச்சார்பு வரை எனக் கூறப்பட்டது.",
+          "normalized_math_replacements": [
+            {
+              "from": "\\Setabs{\\tuple{x,a}}{n\\in\\Domain{K}}",
+              "to": "\\Setabs{\\tuple{x,a}}{x\\in\\Domain{K}}",
+              "count": 1
+            },
+            {
+              "from": "$g(n)=n+1$",
+              "to": "$g(n)=n-1$",
+              "count": 1
+            }
+          ],
+          "segment_id": "OLP-0197-S01",
+          "source_issue_or_choice": "Repair the non-bijective transport map and order set-builder variable, restrict countable transport to infinite domains and state computable-model uniqueness up to isomorphism; align reviewed terminology and retain the L-prime exercise.",
+          "chosen_treatment": "Repair the non-bijective transport map and order set-builder variable, restrict countable transport to infinite domains and state computable-model uniqueness up to isomorphism; align reviewed terminology and retain the L-prime exercise.",
+          "alternatives_considered": "Retain the specifically verified error, overstate unprovided proof cases or inherit historical approval.",
+          "rationale": "Complete frozen/current comparison and the actual definitions justify the bounded treatment; exact details and limitations are in the linked review receipt.",
+          "precise_review_question": "Do the corrected current prose and exact displayed judgments agree with the recorded argument and preserve every declared invariant?",
+          "location_needle": "TA-REAUDIT-153",
+          "review_receipt": "sol6-reaudit/EARLIER-ARITHMETIC-REVIEW.md",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-938",
+          "unit_id": "OLP-0197",
+          "segment_id": "OLP-0197-S01",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "$g\\colon \\Nat \\to \\Domain{K}$ ஓர் !!{bijection}. அதை,~$\\Th{Q}$ இன்",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "f1c4b345068d3e682305016ad13ac443c498c95d0cae14dca0c07322ca970b89",
+          "before_translation_sha256": "c8f8fb89366fe509d7dfe969bbd1e8c6f40cc2d9ef7281bbcdc89652eb33e33c",
+          "after_translation_sha256": "11740dd4f8f76460cfcd1fadadaea94bfc3d027e32464080c9988f8ba901f2a0",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],

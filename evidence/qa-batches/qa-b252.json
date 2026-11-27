@@ -4,16 +4,18 @@
     {
       "unit_id": "OLP-0568",
       "source_sha256": "004138bef28268b2a7f9547172634b404d5bcd15716839e7822f4cccc6126c30",
-      "translation_sha256": "ceb2866f9fb50ead934f482eb1fe35cdbdbebf2e28fb3e8106a08c91f5c24275",
+      "translation_sha256": "63430a509513f8d4f430a4b030eab163bd25ed90717a8237a3afa3109a36829e",
       "source_bytes": 5943,
-      "translation_bytes": 16307,
+      "translation_bytes": 16832,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\Zr$"
+      ],
       "extra_math": [],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -24,30 +26,89 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-312",
+          "unit_id": "OLP-0568",
+          "segment_id": "OLP-0568-S01",
+          "kind": "level-theory-rank-and-strength",
+          "action": "நிலைக் கோட்பாட்டுக்கும் தரநிலைக் கோட்பாட்டுக்கும் உரிய அடிகோள்களின் தொடர்பு குறிப்பிடப்படுகிறது.",
+          "chosen_treatment": "நிலைக் கோட்பாட்டுக்கும் தரநிலைக் கோட்பாட்டுக்கும் உரிய அடிகோள்களின் தொடர்பு குறிப்பிடப்படுகிறது.",
+          "source_issue_or_choice": "The rank-theory account omits why it extends the local Z, which includes Union and Foundation. Stratification gives the strict extension.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The rank-theory account omits why it extends the local Z, which includes Union and Foundation. Stratification gives the strict extension.",
+          "reader_summary_ta": "நிலைக் கோட்பாட்டுக்கும் தரநிலைக் கோட்பாட்டுக்கும் உரிய அடிகோள்களின் தொடர்பு குறிப்பிடப்படுகிறது.",
+          "reader_label_ta": "நிலைக் கோட்பாடும் தரநிலையும்",
+          "reader_question_ta": "தரநிலைக் கோட்பாடு எந்த அடிகோள்கள் வழியாக செர்மலோ கோட்பாட்டை உள்ளடக்குகிறது?",
+          "precise_review_question": "தரநிலைக் கோட்பாடு எந்த அடிகோள்கள் வழியாக செர்மலோ கோட்பாட்டை உள்ளடக்குகிறது?",
+          "location_needle": "\\citealt[முன்மொழிவு~7.1]{ButtonLT1}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/REPLACEMENT-REVIEW.json",
+          "source_sha256": "004138bef28268b2a7f9547172634b404d5bcd15716839e7822f4cccc6126c30",
+          "before_translation_sha256": "ceb2866f9fb50ead934f482eb1fe35cdbdbebf2e28fb3e8106a08c91f5c24275",
+          "after_translation_sha256": "63430a509513f8d4f430a4b030eab163bd25ed90717a8237a3afa3109a36829e",
+          "expected_missing_math": [
+            "$\\Zr$"
+          ],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\Zr"
+          ],
+          "expected_extra_commands": [
+            "\\citealt"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [
+            "\\citealt[முன்மொழிவு~7.1]{ButtonLT1}"
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\citealt[முன்மொழிவு~7.1]{ButtonLT1}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\Zr"
+      ],
+      "extra_commands": [
+        "\\citealt"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0569",
       "source_sha256": "579ce35979a90771bcf225ff54b688aa34c19a88bd46fd5b51256f5ab2e68d49",
-      "translation_sha256": "e4241ecdda5e5b59af537c9d9c8baae6b0fd8809202284007f56170390129e2a",
+      "translation_sha256": "902c054cb1f94b33bb455d1d79a802e34e9f12ac84acd6f8ada8c841e93d7b72",
       "source_bytes": 3221,
-      "translation_bytes": 8275,
+      "translation_bytes": 8952,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\funimage{\\tau}{A}$"
+      ],
+      "extra_math": [
+        "$A$",
+        "$A$",
+        "$A$",
+        "$\\tau$",
+        "$\\tau$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -78,19 +139,73 @@
           "alternatives_considered": "Preserving a duplicated grammatical subject.",
           "rationale": "The next sentence identifies the deeper conflict with stage formation, so no semantic qualification is lost.",
           "precise_review_question": "Does the transition say that prior silence is not the only issue?",
-          "location_needle": "SOURCE CORRECTION TA-STH-018"
+          "location_needle": "SOURCE CORRECTION TA-STH-018",
+          "review_receipt": "sol6-reaudit/REPLACEMENT-REVIEW.json",
+          "review_status": "Valid earlier repair retained after complete comparison"
+        },
+        {
+          "audit_id": "TA-REAUDIT-313",
+          "unit_id": "OLP-0569",
+          "segment_id": "OLP-0569-S01",
+          "kind": "size-limitation-and-choice",
+          "action": "பிம்பத்தின் அளவுக்கு, மேற்கோர்த்தலையும் ஒன்றுக்கொன்றான சார்பையும் வேறுபடுத்துகிறோம்.",
+          "chosen_treatment": "பிம்பத்தின் அளவுக்கு, மேற்கோர்த்தலையும் ஒன்றுக்கொன்றான சார்பையும் வேறுபடுத்துகிறோம்.",
+          "source_issue_or_choice": "A surjection onto the image does not supply an injection back without a choice of representatives. The limitation-of-size motivation can state a premise about the image class.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "A surjection onto the image does not supply an injection back without a choice of representatives. The limitation-of-size motivation can state a premise about the image class.",
+          "reader_summary_ta": "பிம்பத்தின் அளவுக்கு, மேற்கோர்த்தலையும் ஒன்றுக்கொன்றான சார்பையும் வேறுபடுத்துகிறோம்.",
+          "reader_label_ta": "பிம்ப அளவும் தேர்வும்",
+          "reader_question_ta": "தேர்வு இன்றி எந்த அளவுப் பொருளில் பிம்பம் மூலக் கணத்தால் வரம்பிடப்படுகிறது?",
+          "precise_review_question": "தேர்வு இன்றி எந்த அளவுப் பொருளில் பிம்பம் மூலக் கணத்தால் வரம்பிடப்படுகிறது?",
+          "location_needle": "பிம்பத்தின் மீது",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/REPLACEMENT-REVIEW.json",
+          "source_sha256": "579ce35979a90771bcf225ff54b688aa34c19a88bd46fd5b51256f5ab2e68d49",
+          "before_translation_sha256": "e4241ecdda5e5b59af537c9d9c8baae6b0fd8809202284007f56170390129e2a",
+          "after_translation_sha256": "902c054cb1f94b33bb455d1d79a802e34e9f12ac84acd6f8ada8c841e93d7b72",
+          "expected_missing_math": [
+            "$\\funimage{\\tau}{A}$"
+          ],
+          "expected_extra_math": [
+            "$A$",
+            "$A$",
+            "$A$",
+            "$\\tau$",
+            "$\\tau$"
+          ],
+          "expected_missing_commands": [
+            "\\funimage"
+          ],
+          "expected_extra_commands": [
+            "\\tau"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\funimage"
+      ],
+      "extra_commands": [
+        "\\tau"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -98,7 +213,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -59,16 +59,38 @@ $\Ratequiv$ இன் கீழ் கிடைக்கும் சமான �
 % SEGMENT OLP-0043-S04
 முழுக்களைப் போலவே, சில அடிப்படைச் செயல்களையும் வரையறுக்க விரும்புகிறோம்.
 $\equivrep{i,j}{\Ratequiv}$ என்பது $\tuple{i, j}$ ஐ ஓர்
-!!a{element} ஆகக் கொண்ட, $\Ratequiv$ இன் கீழான சமான வகுப்பாக
+!!{element} ஆகக் கொண்ட, $\Ratequiv$ இன் கீழான சமான வகுப்பாக
 இருக்கும்போது, பின்வருமாறு கூறுகிறோம்:
 \begin{align*}
 	\equivrep{a, b}{\Ratequiv} + \equivrep{c, d}{\Ratequiv} &= \equivrep{ad + bc,  bd}{\Ratequiv}\\
 	\equivrep{a, b}{\Ratequiv} \times \equivrep{c, d}{\Ratequiv} &= \equivrep{a  c, b d}{\Ratequiv}.
-\intertext{இந்த விகிதமுறு எண்கள் மீது $r \leq s$ என்பதை வரையறுக்க,
+\end{align*}
+கூட்டல் நேர்மாறும் கழித்தலும் பின்வருமாறு வரையறுக்கப்படுகின்றன:
+\[
+-\equivrep{a,b}{\Ratequiv}=\equivrep{-a,b}{\Ratequiv},
+\qquad r-s=r+(-s).
+\]
+$ad=bc$ எனில் $(-a)d=b(-c)$ என்பதால், கூட்டல் நேர்மாறு
+பிரதிநிதியின் தேர்வைச் சார்ந்ததல்ல. ஒரு விகிதமுறு எண்ணுடன் அதன்
+நேர்மாறைக் கூட்டினால் $\equivrep{0_\Int,b^2}{\Ratequiv}$,
+அதாவது விகிதமுறு பூச்சியம், கிடைக்கும்.
+
+$a\ne 0_\Int$ எனில்
+\[
+\bigl(\equivrep{a,b}{\Ratequiv}\bigr)^{-1}
+ =\equivrep{b,a}{\Ratequiv}.
+\]
+$ad=bc$ எனில் $bc=da$ என்பதால், இந்த வரையறையும்
+பிரதிநிதியின் தேர்வைச் சார்ந்ததல்ல. இரண்டையும் பெருக்கினால்
+$\equivrep{ab,ba}{\Ratequiv}$, அதாவது விகிதமுறு ஒன்று, கிடைக்கும்.
+$s$ பூச்சியமற்றதாக இருந்தால் $r/s=r\times s^{-1}$ என்கிறோம்.
+
+இந்த விகிதமுறு எண்கள் மீது $r \leq s$ என்பதை வரையறுக்க,
 $r \le s$ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே,
 $s - r$ எதிர்மமற்றது என்ற உண்மையைப் பயன்படுத்துகிறோம்;
 அதாவது, $s - r$ என்பதை $\nicefrac{i}{j}$ என்ற வடிவில் எழுதலாம்;
-இங்கு $i$ எதிர்மமற்றதும் $j$ நேர்மமானதும் ஆகும்:}
+இங்கு $i$ எதிர்மமற்றதும் $j$ நேர்மமானதும் ஆகும்:
+\begin{align*}
 	\equivrep{a, b}{\Ratequiv} \leq \equivrep{c, d}{\Ratequiv} &\text{ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, }
 	\equivrep{c, d}{\Ratequiv} - \equivrep{a, b}{\Ratequiv} =
 	\equivrep{i_\Int, j_\Int}{\Ratequiv}

@@ -16,7 +16,7 @@
 \end{prop}
 
 \begin{proof}
-தொடரிச் சார்பை !!{lambda define}s ஒரு சொல்
+தொடரிச் சார்பை !!{lambda define}[relative] சொல் பின்வருவது:
 \begin{align*}
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
   \intertext{நமது குறுக்கக் குறிமான மரபுகளின்படி, இது பின்வருவதன் சுருக்கம்:}
@@ -28,9 +28,11 @@
     குறைகிறது. பின்வருவதைக் கருதுக:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{உட்பொதிந்த சொல் $\num{n}fx$ ஒரு ரெடெக்ஸ்; ஏனெனில்
-     $\num{n}$ என்பது $\lambd[fx][f^nx]$. ஆகவே
-     $\num{n}fx \redone f^nx$; முழுச் சொல்லுக்கும்}
+   % SOURCE CORRECTION TA-REAUDIT-191: five abbreviated arrows denote multiple beta contractions; retain the three genuine Succ0 one-step arrows.
+   \intertext{உட்பொதிந்த சொல் $\num{n}fx$ ரெடெக்ஸ்களைக் கொண்டுள்ளது; ஏனெனில்
+     $\num{n}$ என்பது $\lambd[fx][f^nx]$. இரண்டு உள்ளீடுகளையும்
+     வரிசையாகச் சுருக்கிய பின் $\num{n}fx \red f^nx$;
+     முழுச் சொல்லுக்கும்}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
 அதாவது, $\num{n+1}$ கிடைக்கிறது.
@@ -53,7 +55,7 @@
   \begin{align*}
     \fn{Succ}' & \ident \lambd[{n}][\lambd[fx][{n} f (f x)]]
   \end{align*}
-  தொடரிச் சார்பை !!{lambda define}s. ஏன் என்று விளக்குக.
+  தொடரிச் சார்பை !!{lambda define}. ஏன் என்று விளக்குக.
 \end{prob}
 
 \begin{prop}
@@ -62,7 +64,7 @@
 \end{prop}
 
 \begin{proof}
-கூட்டலைப் பின்வரும் சொற்கள் !!{lambda define} செய்கின்றன:
+கூட்டலைப் பின்வரும் சொற்கள் !!{lambda define}s:
 \begin{align*}
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{அல்லது, மாற்றாக,}
@@ -73,19 +75,19 @@
   $\num{n}$, $\num{m}$ என்ற சர்ச் எண்ணுருக்களாக இருந்தால், இது
   $f^{n+m}(x)$ ஆகக் குறைகிறது; இது $f^{n}(f^{m}(x))$ குச் சர்வசமம்.
   படிப்படியாக எழுதினால்:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{கூட்டலின் இரண்டாம் பிரதிநிதித்துவமான $\fn{Add'}$ வேறுவிதமாகச்
   செயல்படுகிறது. $\num{n}$, $\num{m}$ என்ற இரண்டு சர்ச் எண்ணுருக்கள்மீது
   செயல்படுத்தினால்,}
 \fn{Add}' \num n \,\num m
-& \redone \num{n}\, \fn{Succ}\, \num{m}.
+& \red \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{ஆனால் $\num{n} f x$ எப்போதும் $f^n(x)$ ஆகக் குறைகிறது. ஆகவே,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
-$\fn{Succ}$ தொடரிச் சார்பை !!{lambda define}s என்பதாலும், தொடரிச் சார்பை
+$\fn{Succ}$ தொடரிச் சார்பை !!{lambda define} என்பதாலும், தொடரிச் சார்பை
 $m$ மீது $n$ முறை செயல்படுத்துவது $n+m$ ஐத் தருவதாலும், இது இறுதியில்
 ~$\num{n+m}$ ஆகக் குறைகிறது.
 \end{proof}
@@ -111,18 +113,18 @@ $m$ மீது $n$ முறை செயல்படுத்துவது 
   இயல்புவடிவம் சர்ச் எண்ணுரு $\num{nm}$ மட்டுமே.
 \end{proof}
 
-\begin{editorial}
-உண்மையில், $\eta$-குறைத்தலால் இச்சொல்லை மேலும் எளிமைப்படுத்தலாம்:
+$\eta$-குறைத்தலில், $x$ ஆனது $M$ இல் கட்டற்று இடம்பெறாவிட்டால்,
+$\lambd[x][M x]$ இலிருந்து $M$ ஐப் பெறலாம். எனவே பெருக்கலுக்கான
+மேலுள்ள சொல்லின் $\eta$-குறைக்கப்பட்ட வடிவம்
 \[
-  \fn{Mult} \ident \lambd[ab][\lambd[f][a (b f)]].
+  \fn{Mult}_{\eta} \ident \lambd[ab][\lambd[f][a (b f)]].
 \]
-
-ஆனால் அதற்கு முதலில் $\eta$-குறைத்தலை விளக்க வேண்டும்.
-\end{editorial}
+இந்தச் சமனாக்கம் $\eta$-குறைத்தலைப் பயன்படுத்துகிறது.
+மேலுள்ள நிறுவல் $\beta$-குறைத்தலுக்குரிய நீண்ட வடிவத்தைப் பயன்படுத்துகிறது.
 
 \begin{prob}
 % SOURCE CORRECTION TA-LAM-035: iterate addition of b a times; the frozen term repeats a and therefore ignores b.
-பின்வரும் சொல்லால் பெருக்கலை !!{lambda define} செய்யலாம்:
+பின்வரும் சொல்லால் பெருக்கலை !!{lambda define}[potential]:
 \[
   \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, b) \num{0}].
 \]
@@ -131,9 +133,17 @@ $m$ மீது $n$ முறை செயல்படுத்துவது 
 
 அடுக்கேற்றத்தின் $\lambd$-சொல் வரையறை வியக்கத்தக்க அளவுக்கு எளியது:
 \[
-  \fn{Exp} \ident \lambd[be][e b].
+  \fn{Exp} \ident \lambd[be][\lambd[fx][e b f x]].
 \]
-முதல் உள்ளீடு $b$ அடிமானம்; இரண்டாம் உள்ளீடு~$e$ அடுக்கு. எண்களுக்கான நமது
+முதல் உள்ளீடு $b$ அடிமானம்; இரண்டாம் உள்ளீடு~$e$ அடுக்கு.
+% SOURCE CORRECTION TA-REAUDIT-192: eta-expand the output so exponent0 returns Church1 under beta-only numeric definability.
+வெளியீட்டின் இரண்டு அருவமாக்கங்களும் பீட்டா இயல்புவடிவத்தைச் சர்ச்
+எண்ணுருவாக வைத்திருக்கின்றன. அவை இல்லாத சுருக்கமான சொல், அடுக்கு
+$\num{0}$ ஆக இருக்கும்போது $\lambd[z][z]$ ஆகக் குறையும்; அது
+$\num{1}$ அல்ல. மேலுள்ள விரிவாக்கத்தில் அதே நேர்வு
+$\lambd[fx][fx] \ident \num{1}$ ஆகக் குறைகிறது. பூச்சிய முறை
+மீள்செயல்படுத்தலின் மதிப்பாக அடுக்கேற்றம் இங்கு ஒன்றைத் தருகிறது.
+எண்களுக்கான நமது
 குறியாக்கத்தின்படி $e f$ என்பது உள்ளுணர்வில் $f^e$. இதைப் புரிந்துகொள்வது
 கடினமாக இருந்தால், மீள்செய்யப்பட்ட பெருக்கலால் அடுக்கேற்றத்தைப் பின்வருமாறும்
 வரையறுக்கலாம்:

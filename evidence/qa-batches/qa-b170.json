@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0347",
       "source_sha256": "218fab4af4b5c2a49ffe9e7d4ffdc6bb2dd1f88046b71dad2097b5de62b1f5f9",
-      "translation_sha256": "b61d03e4cc261c70ca32125a01418f690ad57db7dd98ae80f012788f488359a5",
+      "translation_sha256": "51162f33d42845b471767d60bbf090fbefbc82c3da38674242f2f7cad7202960",
       "source_bytes": 3104,
-      "translation_bytes": 6989,
+      "translation_bytes": 8037,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -14,6 +14,9 @@
         "\\begin{multline*}(\\lambd[x_1][\\lambd[x_2][\\ldots\\lambd[x_n][N]]])M_1\\dotsM_n\\bredone\\\\\\begin{aligned}\\bredone{}&(\\Subst{(\\lambd[x_2][\\ldots\\lambd[x_n][N]])}{M_1}{x_1})M_2\\dotsM_n\\\\\\eqs{}&(\\lambd[x_2][\\ldots\\lambd[x_n][\\Subst{N}{M_1}{x_1}]])M_2\\dotsM_n\\\\\\vdots&\\\\\\bredone{}&\\Subst{\\Subst{P}{M_1}{x_1}\\ldots}{M_n}{x_n}\\end{aligned}\\end{multline*}"
       ],
       "extra_math": [
+        "$y\\notin\\FV{M}$",
+        "$x_1$",
+        "$x_n$",
         "\\begin{multline*}(\\lambd[x_1][\\lambd[x_2][\\ldots\\lambd[x_n][N]]])M_1\\dotsM_n\\bredone\\\\\\begin{aligned}\\bredone{}&(\\Subst{(\\lambd[x_2][\\ldots\\lambd[x_n][N]])}{M_1}{x_1})M_2\\dotsM_n\\\\\\eqs{}&(\\lambd[x_2][\\ldots\\lambd[x_n][\\Subst{N}{M_1}{x_1}]])M_2\\dotsM_n\\\\\\vdots&\\\\\\bredone{}&\\Subst{\\Subst{N}{M_1}{x_1}\\ldots}{M_n}{x_n}\\end{aligned}\\end{multline*}"
       ],
       "token_key_parity": true,
@@ -51,33 +54,84 @@
           "chosen_treatment": "தமிழ் இறுதி இடைநிறுத்தல் கோவையில் முன் வரையறுக்கப்பட்ட உடல் N ஐத் தொடர்ந்து பயன்படுத்துகிறது.",
           "alternatives_considered": "Keeping the undeclared P; renaming every earlier occurrence of N to P.",
           "rationale": "The preceding abstraction, first substitution step and explanatory sentence uniquely identify N as the body receiving all substitutions.",
-          "precise_review_question": "Does replacing only P by N make the final iterated substitution the result of applying all n arguments to the displayed abstraction?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-003"
+          "precise_review_question": "Does the final substitution retain the declared bodyN, with the independently necessary bound-parameter freshness condition stated under TA-REAUDIT-170?",
+          "location_needle": "SOURCE CORRECTION TA-LAM-003",
+          "review_receipt": "sol6-reaudit/LAMBDA-ARITHMETIC-REVIEW.json",
+          "review_status": "Retained after fresh complete source/target comparison",
+          "reviewed_utc": "2026-10-01T10:09:00.006852+00:00",
+          "historical_precise_review_question": "Does replacing only P by N make the final iterated substitution the result of applying all n arguments to the displayed abstraction?",
+          "review_qualification": "The P-to-N correction is valid but is not sufficient by itself to justify the general substitution formula on arbitrary open arguments."
+        },
+        {
+          "audit_id": "TA-REAUDIT-170",
+          "unit_id": "OLP-0347",
+          "segment_id": "OLP-0347-S01",
+          "kind": "missing-bound-parameter-freshness",
+          "action": "State distinct fresh bound parameters before the first-projection and general iterated-substitution displays.",
+          "source_issue_or_choice": "With the displayed bound names left fixed, arbitrary open arguments can invalidate both the first-projection intermediate term and the claimed sequential substitution. The preceding alpha convention permits fresh representatives, but their needed relation to all argument free variables is unstated.",
+          "chosen_treatment": "Make the fresh-representative condition explicit; retain every existing display and the valid P-to-N correction.",
+          "alternatives_considered": "Leave the needed condition implicit; change the intended curried function or expand the text with an additional proof.",
+          "rationale": "The exact witness (lambda x.lambda y.x)y z reduces to free y; sequential x[y/x][z/y] gives z. Freshening bound parameters makes the displayed substitution steps valid without restricting the represented function.",
+          "reader_summary_ta": "கரியாக்கக் குறைப்புக்கு முன் பிணைக்கப்பட்ட அளவுருக்கள் ஒன்றுக்கொன்று வேறுபட்டவையாகவும் உள்ளீட்டுச் சொற்களின் கட்டற்ற மாறிகளில் வராதவையாகவும் பெயர்மாற்றம் செய்யப்படுகின்றன. இதனால் பின்னர் செய்யும் இடைநிறுத்தல்கள் முன்னர் சேர்த்த உள்ளீட்டின் கட்டற்ற மாறிகளை மாற்றுவதில்லை; உள்ள காட்சிக் கோவைகளும் உடல் N திருத்தமும் தக்கவைக்கப்படுகின்றன.",
+          "precise_review_question": "Are the distinct bound parameters fresh for the argument free variables, so the unchanged sequential-substitution display represents the actual curried application?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-170",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$y\\notin\\FV{M}$",
+            "$x_1$",
+            "$x_n$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\notin",
+            "\\FV",
+            "\\dots"
+          ],
+          "review_receipt": "sol6-reaudit/LAMBDA-ARITHMETIC-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "218fab4af4b5c2a49ffe9e7d4ffdc6bb2dd1f88046b71dad2097b5de62b1f5f9",
+          "before_translation_sha256": "b61d03e4cc261c70ca32125a01418f690ad57db7dd98ae80f012788f488359a5",
+          "after_translation_sha256": "51162f33d42845b471767d60bbf090fbefbc82c3da38674242f2f7cad7202960"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\notin",
+        "\\FV",
+        "\\dots"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0348",
       "source_sha256": "fefc26aa72359b62bcc486490e018cb534d6e24aad01cadde4672b5cd99b244a",
-      "translation_sha256": "56c5a264abc8ae77980fbdf0490049b769f65bb53cf28adee25c7a2bed76a64c",
+      "translation_sha256": "9aee0cae210e2a0f28779970c9b26c5e2f32495270106590ce72f03b4127168d",
       "source_bytes": 1892,
-      "translation_bytes": 4498,
+      "translation_bytes": 4499,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
         "$n$",
+        "$\\Nat$",
         "$F,\\num{n_0}\\,\\num{n_1}\\dots\\num{n_{k-1}}$"
       ],
       "extra_math": [
+        "$\\Nat^k$",
         "$k$",
         "$F\\,\\num{n_0}\\,\\num{n_1}\\dots\\num{n_{k-1}}$"
       ],
@@ -116,7 +170,10 @@
           "alternatives_considered": "Keeping undeclared n; changing every displayed k and k-1 to n and n-1.",
           "rationale": "The function signature, numeral sequence and reduction formula consistently use k, so the arity adjective is the isolated mismatch.",
           "precise_review_question": "Does k-place give f exactly the number of arguments displayed everywhere else in the definition?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-004"
+          "location_needle": "SOURCE CORRECTION TA-LAM-004",
+          "review_receipt": "sol6-reaudit/LAMBDA-ARITHMETIC-REVIEW.json",
+          "review_status": "Retained after fresh complete source/target comparison",
+          "reviewed_utc": "2026-10-01T10:09:00.006852+00:00"
         },
         {
           "audit_id": "TA-LAM-005",
@@ -136,11 +193,82 @@
           "alternatives_considered": "Keeping the comma as mathematical punctuation; inserting commas between all arguments.",
           "rationale": "The two cases must concern the same lambda term on the same input sequence, differing only in whether reduction reaches a numeral or lacks a normal form.",
           "precise_review_question": "Does the corrected undefined case test exactly the same application F num(n_0)...num(n_{k-1}) as the defined case?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-005"
+          "location_needle": "SOURCE CORRECTION TA-LAM-005",
+          "review_receipt": "sol6-reaudit/LAMBDA-ARITHMETIC-REVIEW.json",
+          "review_status": "Retained after fresh complete source/target comparison",
+          "reviewed_utc": "2026-10-01T10:09:00.006852+00:00"
+        },
+        {
+          "audit_id": "TA-REAUDIT-694",
+          "unit_id": "OLP-0348",
+          "segment_id": "OLP-0348-S01",
+          "kind": "lambda-definability-arity-domain",
+          "action": "இயல் எண்களின் k-உறுப்பு வரிசைகளே k-இட பகுதிச் சார்பின் உள்ளீடுகள்.",
+          "chosen_treatment": "இயல் எண்களின் k-உறுப்பு வரிசைகளே k-இட பகுதிச் சார்பின் உள்ளீடுகள்.",
+          "source_issue_or_choice": "The definition takes k natural-number arguments and returns a natural number where defined. The frozen source writes a unary domain. The existing Tamil corrected the arity to k but retained the unary domain. Write the domain as the Cartesian power of the naturals. This agrees with the formal lambda-definability chapter.",
+          "rationale": "The definition takes k natural-number arguments and returns a natural number where defined. The frozen source writes a unary domain. The existing Tamil corrected the arity to k but retained the unary domain. Write the domain as the Cartesian power of the naturals. This agrees with the formal lambda-definability chapter.",
+          "alternatives_considered": "Use the Cartesian power explicitly as in the formal definition.",
+          "reader_summary_ta": "இயல் எண்களின் k-உறுப்பு வரிசைகளே k-இட பகுதிச் சார்பின் உள்ளீடுகள்.",
+          "reader_label_ta": "பல உள்ளீடுகளுக்கான சார்பகம்",
+          "reader_question_ta": "பல இடங்கள் கொண்ட பகுதிச் சார்புக்கு எந்தச் சார்பகம் பொருந்தும்?",
+          "precise_review_question": "பல இடங்கள் கொண்ட பகுதிச் சார்புக்கு எந்தச் சார்பகம் பொருந்தும்?",
+          "location_needle": "$f(x_0, \\dots, x_{k-1})$ ஆனது $\\Nat^k$",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/LAMBDA-ARITY-CORRECTION-722.json",
+          "source_sha256": "fefc26aa72359b62bcc486490e018cb534d6e24aad01cadde4672b5cd99b244a",
+          "before_translation_sha256": "56c5a264abc8ae77980fbdf0490049b769f65bb53cf28adee25c7a2bed76a64c",
+          "after_translation_sha256": "9992f10fee297a89e76c1f3e72f30ed752f7c5a625350d7739b57a644082841b",
+          "expected_missing_math": [
+            "$\\Nat$"
+          ],
+          "expected_extra_math": [
+            "$\\Nat^k$"
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-885",
+          "unit_id": "OLP-0348",
+          "segment_id": "OLP-0348-S01",
+          "kind": "tamil-token-inflection",
+          "action": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "chosen_treatment": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "source_issue_or_choice": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "rationale": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "reader_summary_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "reader_label_ta": "லாம்டா-வரையறுத்தல்",
+          "reader_question_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினைவடிவம் வாக்கியத்துக்குப் பொருந்துகிறதா?",
+          "precise_review_question": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "location_needle": "\\emph{!!{lambda define}}",
+          "alternatives_considered": "Use the existing Tamil headword with an explicit inflection when the sentence requires a relative, infinitive, potential or passive form.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "primary_evidence": "Frozen OpenLogic source and exact Tamil token definition in translation/tamil-config.sty.",
+          "review_receipt": "sol6-reaudit/LAMBDA-DEFINE-INFLECTION-CORRECTIONS-722.json",
+          "source_sha256": "fefc26aa72359b62bcc486490e018cb534d6e24aad01cadde4672b5cd99b244a",
+          "before_translation_sha256": "9992f10fee297a89e76c1f3e72f30ed752f7c5a625350d7739b57a644082841b",
+          "after_translation_sha256": "9aee0cae210e2a0f28779970c9b26c5e2f32495270106590ce72f03b4127168d",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -205,11 +333,21 @@
           "alternatives_considered": "Leaving each subscript outside the numeral macro; removing braces from the later correct occurrence.",
           "rationale": "The proof searches reductions of X applied to the Church numerals of the complete input numbers, and the repeated formula supplies the exact intended grouping.",
           "precise_review_question": "Do the braces make both indexed inputs Church numerals of m_0 and m_{n-1}, matching the later search-sequence formula?",
-          "location_needle": "SOURCE CORRECTION TA-LAM-006"
+          "location_needle": "SOURCE CORRECTION TA-LAM-006",
+          "review_receipt": "sol6-reaudit/LAMBDA-ARITHMETIC-REVIEW.json",
+          "review_status": "Retained after fresh complete source/target comparison",
+          "reviewed_utc": "2026-10-01T10:09:00.006852+00:00"
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -220,20 +358,22 @@
     {
       "unit_id": "OLP-0350",
       "source_sha256": "dc8ed2fba6b292e6a4e46bd081300c14b388a8109cbe617cee7a4e513d73743c",
-      "translation_sha256": "9f03ddfbd5f22d8d9cffb26e723e108b4abecf514a4a8c74221536f7d610c143",
+      "translation_sha256": "2440374439d1df3906f46e2d6da4ea006207fe2cb8510d8174fb62c892445fb5",
       "source_bytes": 1704,
-      "translation_bytes": 3749,
+      "translation_bytes": 5994,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
       "missing_math": [],
       "extra_math": [],
-      "token_key_parity": true,
-      "identifier_parity": true,
+      "token_key_parity": false,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "Calculus",
+        "Lambda",
         "Mxyz",
         "definable",
         "defined",
@@ -244,27 +384,89 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-176",
+          "unit_id": "OLP-0350",
+          "segment_id": "OLP-0350-S01",
+          "kind": "computability-roadmap-dependency-and-proof-scope",
+          "action": "Specify the sufficient total primitive-recursive roadmap, retain the undefined-search proof obligation, and cite an independent computability characterization for the general partial closure arguments.",
+          "source_issue_or_choice": "The proof roadmap invokes full partial closure even though the displayed recipes do not establish it; using the same characterization to repair these recipes without declaring an independent dependency would be circular.",
+          "chosen_treatment": "Specify the sufficient total primitive-recursive roadmap, retain the undefined-search proof obligation, and cite an independent computability characterization for the general partial closure arguments.",
+          "alternatives_considered": "Leave the incorrect unrestricted inference or weaken the general partial-function statement. Neither is adopted.",
+          "rationale": "Kleene normal form uses total primitive-recursive tests; the independent theorem includes both numeral results and absence of beta normal form on undefined inputs. No internally circular claim or whole formal proof credit is retained.",
+          "reader_summary_ta": "க்ளீனி இயல்புவடிவத்துக்கான திட்டத்தில் முழு முதன்மை மீள்வரையறைச் சார்புகளின் கட்டமைப்புகள் போதும். பொதுப் பகுதிச் சார்பு மூடல் வாதங்கள் தனித்த மேற்கோளுள்ள பண்புருவாக்கத்தைச் சார்கின்றன; முடிவடையாத தேடலின் இயல்புவடிவமின்மை கடமை காட்சிச் சமன்பாடுகளால் முடிந்ததாகக் கூறப்படவில்லை.",
+          "reader_label_ta": "கணிப்புத்தன்மை நிறுவலின் சார்புகளைத் தெளிவாக்குதல்",
+          "reader_question_ta": "பொதுப் பகுதிச் சார்பு மூடலை அதே பண்புருவாக்கத்தின் நிறுவலுக்கு சுழற்சியான முன்கோளாகப் பயன்படுத்தாமல் இருக்கிறதா?",
+          "precise_review_question": "பொதுப் பகுதிச் சார்பு மூடலை அதே பண்புருவாக்கத்தின் நிறுவலுக்கு சுழற்சியான முன்கோளாகப் பயன்படுத்தாமல் இருக்கிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-176",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\footnote",
+            "\\href",
+            "\\emph"
+          ],
+          "expected_missing_tokens": [
+            "lambda definable",
+            "lambda definable",
+            "lambda defined"
+          ],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\href{https://www21.cs.tum.edu/teaching/lambda/WS23/assets/lecture-notes.pdf}"
+          ],
+          "review_receipt": "sol6-reaudit/LAMBDA-CLOSURE-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "dc8ed2fba6b292e6a4e46bd081300c14b388a8109cbe617cee7a4e513d73743c",
+          "before_translation_sha256": "9f03ddfbd5f22d8d9cffb26e723e108b4abecf514a4a8c74221536f7d610c143",
+          "after_translation_sha256": "2440374439d1df3906f46e2d6da4ea006207fe2cb8510d8174fb62c892445fb5"
+        }
+      ],
+      "missing_tokens": [
+        "lambda definable",
+        "lambda definable",
+        "lambda defined"
+      ],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\href{https://www21.cs.tum.edu/teaching/lambda/WS23/assets/lecture-notes.pdf}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\footnote",
+        "\\href",
+        "\\emph"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0351",
       "source_sha256": "a763e494e2c1d8863885e8a3f68cef4a9b9cfeb1c59d0de0c1f9a198fdaed862",
-      "translation_sha256": "8180f8a0a371b405d66453049a8cc58bbd4ab9804cb6a7ae31dbd41432b0c869",
+      "translation_sha256": "128ce8d6e132cc31c2c116b1620cd8366b4d3081a2264fb8361699551f6ccbea",
       "source_bytes": 996,
-      "translation_bytes": 1923,
+      "translation_bytes": 2216,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\lambd[x][\\lambd[y][y]]$"
+      ],
+      "extra_math": [
+        "$\\lambd[u][\\lambd[x][\\lambd[y][y]]]$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -280,29 +482,77 @@
         "uxy"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-171",
+          "unit_id": "OLP-0351",
+          "segment_id": "OLP-0351-S01",
+          "kind": "missing-unary-zero-argument-binder",
+          "action": "Prefix the Church0 term by an outer abstraction that discards the numerical input.",
+          "source_issue_or_choice": "The primitive-recursion chapter defines the unary function Zero(x)=0. The introductory lambda proof uses Church0 itself, which applied to numeral0 reduces to lambda y.y rather than numeral0.",
+          "chosen_treatment": "Use lambda u.lambda x.lambda y.y; preserve the successor and every projection expression.",
+          "alternatives_considered": "Retain the incorrect Church0 term or change the already-defined numerical zero function to a zero-place function.",
+          "rationale": "The frozen primitive-recursion definition fixes the unary arity, and the later lambda-definability chapter already supplies an equivalent correct outer argument binder. One beta contraction discards every input numeral and leaves Church0.",
+          "reader_summary_ta": "ஓரிடப் பூச்சியச் சார்பு தனது எண்ணுரு உள்ளீட்டை முதலில் விட்டுவிட்டு பூச்சிய எண்ணுருவைத் திருப்பித்தர வேண்டும். அதற்காக வெளியே ஒரு லாம்டா அருவமாக்கம் சேர்க்கப்பட்டது; அடுத்தெண் மற்றும் வீழ்த்தல் சார்புகளின் கோவைகள் மாறவில்லை.",
+          "precise_review_question": "Does applying the corrected unary term to every input numeral reduce to Church0 rather than the identity term?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-171",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\lambd"
+          ],
+          "normalized_math_replacements": [
+            {
+              "from": "\\lambd[x][\\lambd[y][y]]",
+              "to": "\\lambd[u][\\lambd[x][\\lambd[y][y]]]",
+              "count": 1
+            }
+          ],
+          "review_receipt": "sol6-reaudit/LAMBDA-ARITHMETIC-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "a763e494e2c1d8863885e8a3f68cef4a9b9cfeb1c59d0de0c1f9a198fdaed862",
+          "before_translation_sha256": "8180f8a0a371b405d66453049a8cc58bbd4ab9804cb6a7ae31dbd41432b0c869",
+          "after_translation_sha256": "128ce8d6e132cc31c2c116b1620cd8366b4d3081a2264fb8361699551f6ccbea"
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\lambd"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0352",
       "source_sha256": "cb8cd3db3bf994933f1de1eeb3a9f99e108b3699ea8d53f7218f9861ea3e2b61",
-      "translation_sha256": "ad64e6795263367a29ca5dab15916e23330ea9df2f880ee4aa8cc4d846056e7a",
+      "translation_sha256": "45a400e90bc28e9676fac4d3cf15df0db5458fb4a681b9c56d53198f419c5036",
       "source_bytes": 854,
-      "translation_bytes": 1574,
+      "translation_bytes": 3815,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$h$",
+        "$g_0$",
+        "$g_{k-1}$"
+      ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -311,20 +561,108 @@
         "define",
         "defined",
         "include",
+        "int",
+        "lam",
         "lambda",
         "logic",
         "open",
+        "relative",
+        "rep",
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-172",
+          "unit_id": "OLP-0352",
+          "segment_id": "OLP-0352-S01",
+          "kind": "strict-partial-composition-proof-gap",
+          "action": "Retain the full partial closure lemma and direct total construction; prove the general partial case through strict sequential computability and the independently cited characterization.",
+          "source_issue_or_choice": "The raw composite term may erase an undefined inner result and therefore need not define the strict partial composite.",
+          "chosen_treatment": "Retain the full partial closure lemma and direct total construction; prove the general partial case through strict sequential computability and the independently cited characterization.",
+          "alternatives_considered": "Leave the incorrect unrestricted inference or weaken the general partial-function statement. Neither is adopted.",
+          "rationale": "Unary constant zero erases an inner Omega realizer, returning Church0 on an input where strict partial composition is undefined.",
+          "reader_summary_ta": "நேரடிக் கோவை முழுச் சார்புகளுக்குப் பொருந்துகிறது. பகுதிச் சேர்ப்பில் அனைத்து உள் கணக்கீடுகளும் முடிந்த பின்னரே வெளிக் கணக்கீடு செய்யப்பட வேண்டும்; இந்தச் செயல்முறையும் தனித்த கணிப்புத்தன்மைப் பண்புருவாக்கமும் பொதுக் கூற்றை நிறுவுகின்றன.",
+          "reader_label_ta": "பகுதிச் சேர்ப்பின் வரையறுக்கப்படாத மதிப்புகளைப் பாதுகாத்தல்",
+          "reader_question_ta": "உள் கணக்கீடு முடிவடையாதபோது பகுதிச் சேர்ப்பும் முடிவடையாமல் இருக்கிறதா?",
+          "precise_review_question": "உள் கணக்கீடு முடிவடையாதபோது பகுதிச் சேர்ப்பும் முடிவடையாமல் இருக்கிறதா?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-172",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$h$",
+            "$g_0$",
+            "$g_{k-1}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\dots",
+            "\\olref"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\olref[lam][int][rep]{thm:lambda-def}"
+          ],
+          "review_receipt": "sol6-reaudit/LAMBDA-CLOSURE-REVIEW.json",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "source_sha256": "cb8cd3db3bf994933f1de1eeb3a9f99e108b3699ea8d53f7218f9861ea3e2b61",
+          "before_translation_sha256": "ad64e6795263367a29ca5dab15916e23330ea9df2f880ee4aa8cc4d846056e7a",
+          "after_translation_sha256": "20a7dc8d85dee96bfd291f36f9bac3a2661a47216612853da687225f896c18d4"
+        },
+        {
+          "audit_id": "TA-REAUDIT-886",
+          "unit_id": "OLP-0352",
+          "segment_id": "OLP-0352-S01",
+          "kind": "tamil-token-inflection",
+          "action": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "chosen_treatment": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "source_issue_or_choice": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "rationale": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "reader_summary_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினை, எழுவாய்க்கும் வாக்கிய அமைப்புக்கும் ஏற்ற வடிவில் அமைகிறது.",
+          "reader_label_ta": "லாம்டா-வரையறுத்தல்",
+          "reader_question_ta": "லாம்டா-வரையறுத்தலைக் குறிக்கும் வினைவடிவம் வாக்கியத்துக்குப் பொருந்துகிறதா?",
+          "precise_review_question": "Repair the inflection and surrounding syntax of the lambda-define token. Source formulas, references, section boundaries and token headwords remain identical.",
+          "location_needle": "எனக் கொண்டு, ~$f$ ஐ !!{lambda define}[relative] ஒரு சொல்~$F$ ஐக்",
+          "alternatives_considered": "Use the existing Tamil headword with an explicit inflection when the sentence requires a relative, infinitive, potential or passive form.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "primary_evidence": "Frozen OpenLogic source and exact Tamil token definition in translation/tamil-config.sty.",
+          "review_receipt": "sol6-reaudit/LAMBDA-DEFINE-INFLECTION-CORRECTIONS-722.json",
+          "source_sha256": "cb8cd3db3bf994933f1de1eeb3a9f99e108b3699ea8d53f7218f9861ea3e2b61",
+          "before_translation_sha256": "20a7dc8d85dee96bfd291f36f9bac3a2661a47216612853da687225f896c18d4",
+          "after_translation_sha256": "45a400e90bc28e9676fac4d3cf15df0db5458fb4a681b9c56d53198f419c5036",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[lam][int][rep]{thm:lambda-def}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\dots",
+        "\\olref"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -332,7 +670,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

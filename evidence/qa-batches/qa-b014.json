@@ -4,14 +4,18 @@
     {
       "unit_id": "OLP-0031",
       "source_sha256": "fb6cc1176e91e56cea5f5b9708723c59191813f8fe256aac8ed0457a0119a9bf",
-      "translation_sha256": "4cd2e81a59cebc08b22485b5880c098137d437713a082d1af04e4c8ddf5c8518",
+      "translation_sha256": "946525a1698f621eebdb38d89f1c7e1fa6d85837f117b6e0705134549dc62bf0",
       "source_bytes": 4056,
-      "translation_bytes": 10419,
+      "translation_bytes": 10922,
       "source_coverage_complete": true,
       "segments": 12,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$<k$"
+      ],
+      "extra_math": [
+        "$\\leqk$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -28,18 +32,22 @@
         {
           "audit_id": "TA-SIZ-LOCAL-001",
           "unit_id": "OLP-0031",
-          "kind": "source-wording-formula-inconsistency-retained",
-          "action": "Retained the frozen source's triangular-number wording and formula; documented that 'sum of naturals below k' would be k(k-1)/2 under the edition's zero-based convention.",
+          "kind": "triangular-number-prose-endpoint-repaired",
+          "action": "Correct the triangular-number prose to sum up to and including k, preserving k(k+1)/2 and the pairing formula; retain the earlier unchanged-error treatment in exact historical evidence.",
           "expected_missing_math": [],
           "expected_extra_math": [],
           "expected_missing_commands": [],
           "expected_extra_commands": [],
           "source_issue_or_choice": "The source calls k(k+1)/2 the sum of natural numbers below k although this edition starts naturals at zero.",
-          "chosen_treatment": "மூலச் சொற்றொடரும் வாய்பாடும் உடலில் வைக்கப்பட்டு, குறியீட்டு முரண்பாடு பதிப்புக் குறிப்பில் வெளிப்படையாகப் பதிவு செய்யப்படுகிறது.",
+          "chosen_treatment": "The target endpoint phrase is corrected by TA-REAUDIT-154; all pairing values and displays except the endpoint inequality remain unchanged.",
           "alternatives_considered": "வாய்பாட்டை k(k-1)/2 ஆக அமைதியாக மாற்றுதல்",
           "rationale": "The displayed sequence and pairing formula use the standard zero-based triangular-number indexing; silently changing the formula would alter the construction.",
           "precise_review_question": "Should a future corrected source revise the wording while preserving the displayed pairing formula?",
-          "location_needle": "TA-SIZ-LOCAL-001."
+          "location_needle": "TA-REAUDIT-154",
+          "historical_action": "Retained the frozen source's triangular-number wording and formula; documented that 'sum of naturals below k' would be k(k-1)/2 under the edition's zero-based convention.",
+          "historical_chosen_treatment": "மூலச் சொற்றொடரும் வாய்பாடும் உடலில் வைக்கப்பட்டு, குறியீட்டு முரண்பாடு பதிப்புக் குறிப்பில் வெளிப்படையாகப் பதிவு செய்யப்படுகிறது.",
+          "reaudit_reclassification": "TA-REAUDIT-154",
+          "review_receipt": "sol6-reaudit/PAIRING-REVIEW.md"
         },
         {
           "audit_id": "OLSIZ-002",
@@ -56,21 +64,84 @@
           "rationale": "The immediately following equivalence says Nat\\A is finite.",
           "precise_review_question": "Does the clarification agree exactly with the following equivalence?",
           "location_needle": "SOURCE CORRECTION OLSIZ-002"
+        },
+        {
+          "audit_id": "TA-REAUDIT-154",
+          "unit_id": "OLP-0031",
+          "kind": "pairing-triangular-endpoint-and-inverse-range",
+          "action": "Correct below-k to up-to-k while retaining the exact pairing formula; restrict the adjacent-column observation to positive columns and decoding to actual codes; repair the inverse exercise's domain without supplying its solution. Update the reader disclosure and preserve the former retained-error treatment.",
+          "reader_summary_ta": "முக்கோண எண்ணின் கூட்டுத்தொகை இறுதி எண்ணையும் உள்ளடக்குமாறு திருத்தப்பட்டது; ஜோடியாக்க நேர்மாறு அதன் வீச்சில் வரையறுக்கப்படுவது தெளிவாக்கப்பட்டது; பயிற்சி தீர்க்கப்படவில்லை.",
+          "normalized_math_replacements": [
+            {
+              "from": "$<k$",
+              "to": "$\\leqk$",
+              "count": 1
+            }
+          ],
+          "expected_extra_commands": [
+            "\\leq"
+          ],
+          "segment_id": "OLP-0031-S01",
+          "source_issue_or_choice": "Correct below-k to up-to-k while retaining the exact pairing formula; restrict the adjacent-column observation to positive columns and decoding to actual codes; repair the inverse exercise's domain without supplying its solution. Update the reader disclosure and preserve the former retained-error treatment.",
+          "chosen_treatment": "Correct below-k to up-to-k while retaining the exact pairing formula; restrict the adjacent-column observation to positive columns and decoding to actual codes; repair the inverse exercise's domain without supplying its solution. Update the reader disclosure and preserve the former retained-error treatment.",
+          "alternatives_considered": "Retain the specifically verified error, overstate unprovided proof cases or inherit historical approval.",
+          "rationale": "Complete frozen/current comparison and the actual definitions justify the bounded treatment; exact details and limitations are in the linked review receipt.",
+          "precise_review_question": "Do the corrected current prose and exact displayed judgments agree with the recorded argument and preserve every declared invariant?",
+          "location_needle": "TA-REAUDIT-154",
+          "review_receipt": "sol6-reaudit/PAIRING-REVIEW.md",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-343",
+          "unit_id": "OLP-0031",
+          "segment_id": "OLP-0031-S10",
+          "kind": "countable-union-choice-premise",
+          "action": "எண்ணத்தக்க தேர்வைக் கொண்டு கணங்களின் பட்டியலாக்கங்களை ஒருங்கே தேர்ந்தெடுக்கலாம். அப்போது அவற்றின் சேர்ப்பும் எண்ணிடத்தக்கது என்பதே பயிற்சி.",
+          "chosen_treatment": "எண்ணத்தக்க தேர்வைக் கொண்டு கணங்களின் பட்டியலாக்கங்களை ஒருங்கே தேர்ந்தெடுக்கலாம். அப்போது அவற்றின் சேர்ப்பும் எண்ணிடத்தக்கது என்பதே பயிற்சி.",
+          "source_issue_or_choice": "The general exercise needs the premise that the enumerations can be chosen simultaneously. State countable Choice explicitly for the general claim and retain the exercise.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The general exercise needs the premise that the enumerations can be chosen simultaneously. State countable Choice explicitly for the general claim and retain the exercise.",
+          "reader_summary_ta": "எண்ணத்தக்க தேர்வைக் கொண்டு கணங்களின் பட்டியலாக்கங்களை ஒருங்கே தேர்ந்தெடுக்கலாம். அப்போது அவற்றின் சேர்ப்பும் எண்ணிடத்தக்கது என்பதே பயிற்சி.",
+          "reader_label_ta": "எண்ணத்தக்க சேர்ப்பும் தேர்வும்",
+          "reader_question_ta": "கணங்கள் ஒவ்வொன்றுக்கும் பட்டியல் இருப்பதிலிருந்து பட்டியல்களின் தொடர் பெற எந்தக் கொள்கையைப் பயன்படுத்தலாம்?",
+          "precise_review_question": "கணங்கள் ஒவ்வொன்றுக்கும் பட்டியல் இருப்பதிலிருந்து பட்டியல்களின் தொடர் பெற எந்தக் கொள்கையைப் பயன்படுத்தலாம்?",
+          "location_needle": "எண்ணத்தக்க தேர்வைக் கொள்க.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SIZE-OPENING-REVIEW.json",
+          "source_sha256": "fb6cc1176e91e56cea5f5b9708723c59191813f8fe256aac8ed0457a0119a9bf",
+          "before_translation_sha256": "496d3bae883fb5d8db94cd52bdd7542a76dfb87dbd27bbd9327f95c9f89ca2d0",
+          "after_translation_sha256": "946525a1698f621eebdb38d89f1c7e1fa6d85837f117b6e0705134549dc62bf0",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\leq"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],

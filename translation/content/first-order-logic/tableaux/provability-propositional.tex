@@ -87,7 +87,7 @@
   \begin{enumerate}
   \item $\{\sFmla{\True}{!A \lor !B},
     \sFmla{\True}{\lnot !A}, \sFmla{\True}{\lnot !B}\}$ க்கான மூடிய
-    !!a{tableau}வைக் கொடுக்கிறோம்:
+    !!a{tableau}[acck] கொடுக்கிறோம்:
     \begin{oltableau}
       [\sFmla{\True}{\formula{A} \lor \formula{B}}, just = \TAss
         [\sFmla{\True}{\lnot \formula{A}}, just = \TAss
@@ -177,5 +177,44 @@
       \end{oltableau}
   \end{enumerate}
 \end{proof}
+
+
+\iftag{prvTrue}{%
+\begin{prop}
+\ollabel{prop:provability-ltrue}
+$\Proves \ltrue$.
+\end{prop}
+\begin{proof}
+$\sFmla{\False}{\ltrue}$ என்ற ஒரே எடுகோளைக் கொண்ட கிளை மூடியது.
+\end{proof}
+}{}
+
+\iftag{prvIff}{%
+\begin{prop}
+\ollabel{prop:provability-liff}
+\begin{enumerate}
+\item $!A \liff !B \Proves (!A \lif !B) \land (!B \lif !A)$.
+\item $(!A \lif !B) \land (!B \lif !A) \Proves !A \liff !B$.
+\end{enumerate}
+\end{prop}
+\begin{proof}
+\begin{enumerate}
+\item இருநிபந்தனைக்கு மெய்க்குறியும் இணையலுக்குப் பொய்க்குறியும்
+  இடுகிறோம். பொய்க்குறியிட்ட இணையலைப் பிரித்தால், ஒரு கிளையில்
+  $!A \lif !B$ உம் மற்றதில் $!B \lif !A$ உம் பொய்யாகின்றன.
+  முதற்கிளையில் $!A$ மெய், $!B$ பொய்; இரண்டாம் கிளையில் $!A$ பொய்,
+  $!B$ மெய். மெய்க்குறியிட்ட இருநிபந்தனையை ஒவ்வொரு கிளையிலும்
+  விரிவாக்கும்போது, உட்கூறுகள் இரண்டும் மெய் அல்லது இரண்டும் பொய்
+  என்ற இரு துணைக்கிளைகளும் முரண்பட்டு மூடுகின்றன.
+\item இணையலுக்கு மெய்க்குறியும் இருநிபந்தனைக்குப் பொய்க்குறியும்
+  இடுகிறோம். இணையல் இரு நிபந்தனைகளையும் மெய்யாக்குகிறது.
+  இருநிபந்தனையின் பொய்க்குறி உட்கூறுகளுக்கு வெவ்வேறு மெய்மதிப்புகளைத்
+  தரும் இரு கிளைகளைக் கொடுக்கிறது. $!A$ மெய், $!B$ பொய் என்ற
+  கிளையில் மெய்க்குறியிட்ட $!A \lif !B$ ஐ விரிவாக்குகிறோம்.
+  அதன் இரு துணைக்கிளைகளும் மூடுகின்றன. மற்ற கிளையில்
+  $!B \lif !A$ ஐ விரிவாக்கினால் இரு துணைக்கிளைகளும் மூடுகின்றன.
+\end{enumerate}
+\end{proof}
+}{}
 
 \end{document}

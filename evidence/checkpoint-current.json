@@ -1,7 +1,7 @@
 {
   "schema": "openlogic-tamil-checkpoint/4",
-  "date_utc": "2026-09-28T15:00:59.967549+00:00",
-  "previous_goal_turn_classification": "progress",
+  "date_utc": "2026-09-28T22:37:08Z",
+  "previous_goal_turn_classification": "complete",
   "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
   "source_verified": 722,
   "source_total": 722,
@@ -247,28 +247,31 @@
   "set_theory_spine_reader_qa": "set-theory-spine-render-qa.json",
   "set_theory_replacement_reader_build_qa": "tex-set-theory-replacement-receipt.json",
   "set_theory_replacement_reader_qa": "set-theory-replacement-render-qa.json",
-  "set_theory_ord_arithmetic_reader_build_qa": "../build/TEX-SET-THEORY-ORD-ARITHMETIC-RECEIPT.json",
+  "set_theory_ord_arithmetic_reader_build_qa": "build/TEX-SET-THEORY-ORD-ARITHMETIC-RECEIPT.json",
   "set_theory_ord_arithmetic_reader_qa": "set-theory-ord-arithmetic-render-qa.json",
-  "reference_alphabets_reader_build_qa": "TEX-REFERENCE-ALPHABETS-RECEIPT.json",
-  "reference_alphabets_reader_qa": "REFERENCE-ALPHABETS-RENDER-QA.json",
+  "reference_alphabets_reader_build_qa": "tex-reference-alphabets-receipt.json",
+  "reference_alphabets_reader_qa": "reference-alphabets-render-qa.json",
   "release_verified_units": 722,
   "published_source_units": 722,
-  "source_publication_readback": "publication-readback-complete-source-722.json",
-  "source_publication_commit": "fb5de0ed004498712b961b2f247cd2e82e46c950",
+  "source_publication_readback": "publication-readback-complete-722-v3.json",
+  "source_publication_commit": "205647e02bbf0140c11581deb4e6f9d00c45aad9",
   "current_source_published": true,
-  "edition_complete": false,
-  "complete_reader_static_assembly": "COMPLETE-READER-ASSEMBLY-QA.json",
-  "complete_direct_tex_qa": "COMPLETE-DIRECT-TEX-QA.json",
-  "final_visible_literal_qa": "FINAL-ENGLISH-LITERALS-QA.json",
-  "complete_reader_build_receipt": "TEX-COMPLETE-RECEIPT.json",
-  "companion_reader_build_receipt": "TEX-COMPANION-RECEIPT.json",
-  "complete_reader_runtime_qa": "COMPLETE-READER-RUNTIME-QA.json",
-  "companion_reader_runtime_qa": "COMPANION-READER-RUNTIME-QA.json",
-  "reader_copy_links_qa": "READER-COPY-LINKS-QA.json",
-  "complete_direct_build_receipt": "TEX-COMPLETE-DIRECT-RECEIPT.json",
-  "companion_direct_build_receipt": "TEX-COMPANION-DIRECT-RECEIPT.json",
-  "direct_render_equivalence_qa": "DIRECT-RENDER-EQUIVALENCE-QA.json",
-  "complete_reader_rendering_repairs": "COMPLETE-READER-RENDERING-REPAIRS.md",
+  "edition_complete": true,
+  "corrected_edition_version": "1.1.1",
+  "portable_source_replay_qa": "COMPLETE-722-PORTABLE-SOURCE-REPLAY-QA.json",
+  "complete_public_readback": "publication-readback-complete-722-v3.json",
+  "complete_reader_static_assembly": "complete-reader-assembly-qa.json",
+  "complete_direct_tex_qa": "complete-direct-tex-qa.json",
+  "final_visible_literal_qa": "final-english-literals-qa.json",
+  "complete_reader_build_receipt": "tex-complete-receipt.json",
+  "companion_reader_build_receipt": "tex-companion-receipt.json",
+  "complete_reader_runtime_qa": "complete-reader-runtime-qa.json",
+  "companion_reader_runtime_qa": "companion-reader-runtime-qa.json",
+  "reader_copy_links_qa": "reader-copy-links-qa.json",
+  "complete_direct_build_receipt": "tex-complete-direct-receipt.json",
+  "companion_direct_build_receipt": "tex-companion-direct-receipt.json",
+  "direct_render_equivalence_qa": "direct-render-equivalence-qa.json",
+  "complete_reader_rendering_repairs": "complete-reader-rendering-repairs.md",
   "unit_artifacts": [
     {
       "unit_id": "OLP-0001",
@@ -39834,7 +39837,7 @@
       "command_parity_or_audited_correction": true
     }
   ],
-  "state_hashes": {
+  "historical_v100_state_hashes": {
     "ALL-PAGE-LAYOUT-SCAN-QA.json": "9e68a01dd5f107739458c6b147588f9a12b1d14ed6023124f84a8e796e1a1508",
     "ALL-PAGE-VISUAL-REVIEW.md": "70900bf6fa7a6e9ea3a2c1dbcbc1cc33045a84963eba9d46b8966d2b5158bd9e",
     "AXIOMATIC-DEDUCTION-RENDER-QA.json": "6d3065c6941eaa7991ae53fc9c2a5d5d41980e3b8918fef7c03733a3c2f5fe1e",
@@ -40408,7 +40411,7 @@
     "prepare-final-literal-revision.py": "cba325a4daf5b877cbf27c48d0d472342a72c282526966fd9bacfa424dd119ec",
     "tex-guard.ps1": "1b50a5228aad71db343da57f126b2d80fc10c8e7b24a94ddc210cf865a019f88"
   },
-  "support_hashes": {
+  "historical_v100_support_hashes": {
     "build/tamil-batch001.tex": "b23f9575347629a3feeeb7f6f2e955f46383f8b70a6f8f98cc275b237b45aff7",
     "build/tamil-sfr.tex": "f3df10b5e0429a713fe6a3184b012e003c99b9c1e3ec254af286313903fc5654",
     "build/tamil-pl-syn.tex": "df8e5ed384b928598d78b70a79bc745c05684f42bf432fb6a2072d368455572b",
@@ -40482,14 +40485,12 @@
     "evidence/translation-decisions/VARIANT_ASSESSMENT.md": "652d94d14004f67915feee8bb2bb2096b7df58a7bbc7a1e4121cb6f986d89f36",
     "evidence/publication-readback-proof-systems-release.json": "6af3f7bb4263014103ad484aa09481c479366e34d99ee98a464f705a9508cd7c"
   },
-  "publication": "https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/tag/v1.0.0-complete",
+  "publication": "https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/tag/v1.1.1-complete-722",
+  "zenodo_record": "https://zenodo.org/records/23025099",
+  "zenodo_doi": "10.5281/zenodo.23025099",
   "current_release_published": true,
-  "release_verification_scope": "The v1.0.0-complete release covers 722 distinct units in the 1,171-page main and 56-page companion PDFs; the public source commit fb5de0ed004498712b961b2f247cd2e82e46c950 contains all 722 accepted translated units. All five GitHub and five Zenodo assets and all 2132 public commit-archive files were anonymously byte-verified.",
+  "release_verification_scope": "The corrected v1.1.1 release contains one 1227-page PDF, one full-text 722-unit TeX, portable source ZIP, combined EPUB and six component files. All ten assets from each host passed anonymous size/SHA256 checks. All 2823 PDF annotation targets and 718 original outline entries are checked; all page streams match the validated component PDFs. Extracted-source released-component PDF/EPUB replay reproduces the release bytes exactly. Fresh component TeX generation was not replayed because one bounded mutex attempt returned unavailable; no content or whole-language certification is implied.",
   "unresolved": [
-    "All 722 frozen source units pass batch textual and author semantic QA",
-    "Reflowable EPUB3 production, validation and publication remain in progress for the exact bounded readers",
-    "Advanced provisional terminology requires ongoing contextual canon consultation",
-    "The 722-unit main/companion PDFs, direct-source render equivalence, source ZIP, GitHub and Zenodo assets pass public-byte checks; EPUB publication remains",
-    "Manager-owned hub links to the Tamil repository but its public row still reports 561/722 units and the 203-unit reader"
+    "Independent human or native-speaker review is not claimed; provisional terms and review limits remain documented for future editorial work."
   ]
 }

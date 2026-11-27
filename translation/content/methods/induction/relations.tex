@@ -32,11 +32,10 @@ $t_1 \sqsubseteq t_2$ என்ற குறியைப்
   தொகுத்தறிதலால் பின்வருமாறு வரையறுக்கிறோம்:
   \begin{enumerate}
   \item $t_2$ ஓர் எழுத்தெனில்,
-    $t_1 \sqsubseteq t_2$ எனில், எனில்
-    மட்டுமே, $t_1 = t_2$.
+    $t_1 \sqsubseteq t_2$ அப்போதும் அப்போது மட்டுமே $t_1 = t_2$.
   \item $t_2$ என்பது $[s_1 \circ s_2]$
-    எனில், $t_1 \sqsubseteq t_2$ எனில்,
-    எனில் மட்டுமே, $t_1 = t_2$ அல்லது
+    எனில், $t_1 \sqsubseteq t_2$ அப்போதும் அப்போது மட்டுமே
+    $t_1 = t_2$ அல்லது
     $t_1 \sqsubseteq s_1$ அல்லது
     $t_1 \sqsubseteq s_2$.
   \end{enumerate}
@@ -47,8 +46,7 @@ $t_1 \sqsubseteq t_2$ என்ற குறியைப்
 $\mathrm{a} \sqsubseteq [\mathrm{b} \circ
 \mathrm{a}]$ என்று தெரிகிறது. ஏனெனில்
 (2) இன்படி $\mathrm{a} \sqsubseteq
-[\mathrm{b} \circ \mathrm{a}]$ எனில்,
-எனில் மட்டுமே, $\mathrm{a} = [\mathrm{b}
+[\mathrm{b} \circ \mathrm{a}]$ அப்போதும் அப்போது மட்டுமே $\mathrm{a} = [\mathrm{b}
 \circ \mathrm{a}]$ அல்லது
 $\mathrm{a} \sqsubseteq b$ அல்லது
 $\mathrm{a} \sqsubseteq \mathrm{a}$.
@@ -56,11 +54,11 @@ $\mathrm{a} \sqsubseteq \mathrm{a}$.
 $[\mathrm{b} \circ \mathrm{a}]$ உடன்
 ஒன்றல்ல; (1) இன்படி
 $\mathrm{a} \sqsubseteq \mathrm{b}$
-எனில், எனில் மட்டுமே,
+அப்போதும் அப்போது மட்டுமே
 $\mathrm{a} = \mathrm{b}$; இதுவும் பொய்.
 ஆனால் மீண்டும் (1) இன்படி
 $\mathrm{a} \sqsubseteq \mathrm{a}$
-எனில், எனில் மட்டுமே,
+அப்போதும் அப்போது மட்டுமே
 $\mathrm{a} = \mathrm{a}$; இது மெய்.
 
 % SEGMENT OLP-0619-S04
@@ -106,8 +104,8 @@ $\mathrm{b} \circ \mathrm{a} \circ \mathrm{b}$
 இரண்டாம் கூறு இவ்வாறு அமையும்:
 \begin{center}
   $t_2 = s_1 \circ s_2$ எனில்,
-  $t_1 \sqsubseteq t_2$ எனில், எனில்
-  மட்டுமே, $t_1 = t_2$ அல்லது
+  $t_1 \sqsubseteq t_2$ அப்போதும் அப்போது மட்டுமே
+  $t_1 = t_2$ அல்லது
   $t_1 \sqsubseteq s_1$ அல்லது
   $t_1 \sqsubseteq s_2$.
 \end{center}
@@ -161,7 +159,8 @@ $\mathrm{b} \circ \mathrm{a} \circ \mathrm{b}$
   $s_2 = r_2$ என்று காட்ட வேண்டும்.
   முதலில் $s_1$, $r_1$ ஒன்றாகவே இருக்க
   வேண்டும்; இல்லையெனில் ஒன்று மற்றொன்றின்
-  முறையான தொடக்கப் பகுதியாக இருக்கும்.
+  % EDITORIAL DEPENDENCY CLARIFICATION TA-REAUDIT-023: nice terms are nonempty, so the corrected prefix theorem applies.
+  காலியற்ற முறையான தொடக்கப் பகுதியாக இருக்கும்.
   ஆனால் \olref[sti]{prop:initial} இன்படி,
   $s_1$,~$r_1$ இரண்டும் ஒழுங்கான சொற்களாக
   இருக்கும்போது அது முடியாது. $s_1 = r_1$

@@ -21,7 +21,7 @@
 \end{lem}
 
 \begin{proof}
-அவற்றைப் பின்வரும் சொற்கள் !!{lambda define} செய்கின்றன:
+அவற்றைப் பின்வரும் சொற்கள் !!{lambda define}s:
 \begin{align*}
   \fn{Zero} & \ident \lambd[a][\lambd[fx][x]]\\
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f (a f x)]] \\
@@ -31,7 +31,8 @@
 
 \begin{lem}
   % SOURCE CORRECTION TA-LAM-039: the defining-term list ends at G_{k-1}, and the function h—not its representing term H—is lambda-definable.
-  \ollabel{lem:comp} $k$-இடச் சார்பு $f$, $n$-இடச் சார்புகள்
+  % SOURCE CORRECTION TA-REAUDIT-194: make the total-function and fresh displayed-binder scope explicit in both closure constructions.
+  \ollabel{lem:comp} $k$-இட முழுச் சார்பு $f$, $n$-இட முழுச் சார்புகள்
   $g_0, \dots, g_{k-1}$ ஆகியவை முறையே $F$, $G_0$, \dots, $G_{k-1}$
   என்ற சொற்களால் !!{lambda definable} என்றும், அவற்றிலிருந்து சேர்ப்பால்
   $h$ வரையறுக்கப்படுகிறது என்றும் கொள்க. அப்போது $h$ ஆனது
@@ -39,7 +40,11 @@
 \end{lem}
 
 \begin{proof}
-  $h$ ஐப் பின்வரும் சொல் !!{lambda define}s:
+  கீழுள்ள புதிய பிணைப்பு மாறிகளை, சார்புகளை வரையறுக்கும் சொற்களின்
+  கட்டற்ற மாறிகளில் வராதவாறு தேர்கிறோம். தேவையானால் காட்டப்படும்
+  பிணைப்பு மாறிகளின் பெயர்களை மாற்றுகிறோம். இந்த மரபு பின்வரும்
+  முதன்மை மீள்வரையறைக் கட்டமைப்புக்கும் பொருந்தும்.
+  $h$ ஐப் பின்வரும் சொல் !!{lambda define}:
   \[
   H \ident \lambd[x_0 \dots x_{n-1}][F\, (G_0 x_0 \dots
     x_{n-1}) \dots (G_{k-1} x_0 \dots x_{n-1})]
@@ -59,7 +64,7 @@ $f$, $g_0$, \dots,~$g_{k-1}$ ஆகியவை முதன்மை மீள�
 தேவைப்படுகிறது.
 
 \begin{lem}\ollabel{lem:prim}
-  $f$ ஓர் $n$-இடச் சார்பு என்றும், $g$ ஓர் $n+2$-இடச் சார்பு என்றும்,
+  $f$ ஓர் $n$-இட முழுச் சார்பு என்றும், $g$ ஓர் $n+2$-இட முழுச் சார்பு என்றும்,
   அவை முறையே $F$, $G$ என்ற சொற்களால் !!{lambda definable} என்றும்,
   $f$, $g$ ஆகியவற்றிலிருந்து முதன்மை மீள்வரையறையால் சார்பு~$h$
   வரையறுக்கப்படுகிறது என்றும் கொள்க. அப்போது $h$ உம்
@@ -79,7 +84,7 @@ $f$, $g_0$, \dots,~$g_{k-1}$ ஆகியவை முதன்மை மீள�
   வரையறையை நினைவூட்டுகிறது.
 
   எளிமைக்காக, $x$ என்ற ஒரே கூடுதல் உள்ளீட்டுக்கான வரையறையையும் நிறுவலையும்
-  தருகிறோம். சார்பு $h$ ஐப் பின்வருவது !!{lambda define}s:
+  தருகிறோம். சார்பு $h$ ஐப் பின்வருவது !!{lambda define}:
   \begin{align*}
     H \ident & \lambd[x][\lambd[y][\fn{Snd} (y
         D \tuple{\num{0}, F x})]]
@@ -104,7 +109,7 @@ $f$, $g_0$, \dots,~$g_{k-1}$ ஆகியவை முதன்மை மீள�
   \tuple{\num{0}, \num{h(n, 0)}}$ என்று வேண்டும். ஆனால்
   $D_n^0 \tuple{\num{0}, F\, \num{n}}$ என்பது
   $\tuple{\num{0}, F\, \num{n}}$ மட்டுமே. $F$ ஆனது~$f$ ஐ
-  !!{lambda define}s என்பதால், இது $\tuple{\num{0},
+  !!{lambda define} என்பதால், இது $\tuple{\num{0},
     \num{f(n)}}$ ஆகக் குறைகிறது. மேலும் $f(n) = h(n, 0)$ என்பதால்,
   இது $\tuple{\num{0}, \num{h(n,0)}}$.
 
@@ -152,7 +157,7 @@ $f$, $g_0$, \dots,~$g_{k-1}$ ஆகியவை முதன்மை மீள�
 \begin{proof}
   \olref{lem:basic} இன்படி, எல்லா அடிப்படைச் சார்புகளும்
   !!{lambda definable}. மேலும் \olref{lem:comp}, \olref{lem:prim}
-  ஆகியவற்றின்படி !!{lambda definable} சார்புகள் சேர்ப்பு, முதன்மை
+  ஆகியவற்றின்படி முழுமையான !!{lambda definable} சார்புகள் சேர்ப்பு, முதன்மை
   மீள்வரையறை ஆகியவற்றின் கீழ் மூடியவை.
 \end{proof}
 

@@ -25,6 +25,7 @@ $[w_2]$ மற்றும்~$[w_5]$ இடையேயும் இருத�
 ஆனது~$[w_5]$ இல் பொய்யாக உள்ளது.
 % SOURCE CORRECTION TA-NML-035: all endpoints and evaluations in the filtered model are classes.
 
+% SOURCE CORRECTION TA-REAUDIT-217: w2 loops in both the serial model and its quotient.
 \begin{figure}[htpb]
   \centering
   \begin{tikzpicture}[modal]
@@ -36,6 +37,7 @@ $[w_2]$ மற்றும்~$[w_5]$ இடையேயும் இருத�
             label = {below: $\mSat{{}}{\Box p}$},
             right=of w1] {$w_2$};
     \draw[->] (w1) to (w2);
+    \draw[reflexive above] (w2) to (w2);
     \node[world] (w3)
           [label={left: \mFalse{p}},
             label={below: $\mSat{{}}{\Box p}$},
@@ -70,6 +72,7 @@ $[w_2]$ மற்றும்~$[w_5]$ இடையேயும் இருத�
            label = {below: $\mSat{{}}{\Box p}$},
            right=of w1, yshift=1.5cm] {$[w_2]$};
     \draw[->] (w1) to (w2);
+    \draw[reflexive above] (w2) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},
            label={below: $\mSat/{{}}{\Box p}$},
@@ -90,10 +93,10 @@ $[w_2]$ மற்றும்~$[w_5]$ இடையேயும் இருத�
 
 குறிப்பாக, ஒரு யூக்ளிடிய வடிகட்டலைப் பெற, துணை-!!{formula}s இன் கீழ்
 மூடப்பட்ட தன்னிச்சையான $\Gamma$ களின் வழியான வடிகட்டல்களைக் கருதுவது
-போதாது. அதற்குப் பதிலாக, \emph{வாய்ப்புநிலையில் மூடப்பட்ட}
-$\Gamma$ கணங்களைக் கருத வேண்டும்
-(\olref[pre]{defn:modallyclosed} ஐக் காண்க). அத்தகைய வாக்கியக் கணங்கள்
-முடிவிலாவானவை; ஆகவே அவை தொடர்புடைய முறைமைக்கு ஒரு முடிவுறு மாதிரிப்
+போதாது. ஒரு போதுமான நிபந்தனை, $\Gamma$ ஆனது
+\emph{வாய்ப்புநிலையில் மூடப்பட்டிருப்பது}
+(\olref[pre]{defn:modallyclosed} ஐக் காண்க). காலியல்லாத அத்தகைய
+வாய்பாட்டுக் கணங்கள் முடிவிலாவானவை; ஆகவே அவை தொடர்புடைய முறைமைக்கு ஒரு முடிவுறு மாதிரிப்
 பண்பையோ தீர்மானிக்கத்தன்மையையோ உடனடியாகத் தருவதில்லை.
 
 \begin{thm}\ollabel{thm:modal-closed-filt}

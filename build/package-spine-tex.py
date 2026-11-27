@@ -4,15 +4,22 @@ from pathlib import Path, PurePosixPath
 import hashlib
 import json
 import re
-import subprocess
+import argparse
+from datetime import datetime, timezone
 
 
-REPO = Path(__file__).resolve().parents[1]
-STATE = Path(r"C:\interlanguage-task-state\openlogic-ta-Taml-IN")
+parser=argparse.ArgumentParser(description='Generate a current, byte-bound seven-unit editable subset; preserve historical releases and require separate render approval.')
+parser.add_argument('--repo',type=Path,default=Path(__file__).resolve().parents[1]);parser.add_argument('--state',type=Path);parser.add_argument('--output',type=Path)
+args=parser.parse_args()
+REPO = args.repo.resolve()
+STATE = (args.state or REPO/'build').resolve()
+STATE.mkdir(parents=True,exist_ok=True)
+(STATE/'SPINE-TEX-CURRENT-LAUNCH.json').write_text(json.dumps({'started_utc':datetime.now(timezone.utc).isoformat(),'critical':True,'memory_cap':None,'scope':'Current source subset assembly and exact source/support bindings only; no Git, TeX or publication.'},indent=2)+'\n',encoding='utf-8')
 SOURCE_COMMIT = "3d20aea0980eddfb823c4e4c9aedf84b4eaedbe3"
 ROOT = "translation/content/set-theory/spine/spine.tex"
 MASTER = "build/tamil-set-theory-spine.tex"
-OUTPUT = REPO / "release" / "openlogic-ta-Taml-IN-set-theory-stages-ranks-7-units.tex"
+OUTPUT = (args.output or REPO / 'build/working/openlogic-ta-Taml-IN-set-theory-stages-ranks-current-7-units.tex').resolve()
+if OUTPUT.is_relative_to((REPO/'readers').resolve()) or (OUTPUT.is_relative_to((REPO/'release').resolve()) and not OUTPUT.is_relative_to((REPO/'release/working').resolve())):raise RuntimeError('Current source output must preserve historical readers and releases')
 PDF = REPO / "readers" / "set-theory-stages-ranks-ta-Taml-IN.pdf"
 PDF_SHA256 = "a22bd7308a8c725f70eca6e1262401d43f5fda37743f9cc7f64fd6826bc0c58d"
 
@@ -38,8 +45,14 @@ IMPORT_RE = re.compile(
 )
 
 
-def git_blob(path: str) -> bytes:
-    return subprocess.check_output(["git", "show", f"{SOURCE_COMMIT}:{path}"], cwd=REPO)
+input_bindings={}
+def source_payload(path: str) -> bytes:
+    p=(REPO/path).resolve()
+    if not p.is_relative_to(REPO) or not p.is_file():raise RuntimeError('Missing or external source input: '+path)
+    data=p.read_bytes();digest=hashlib.sha256(data).hexdigest()
+    if path in input_bindings and input_bindings[path]!=digest:raise RuntimeError('Input changed during assembly: '+path)
+    input_bindings[path]=digest
+    return data
 
 
 def sha256(data: bytes) -> str:
@@ -67,7 +80,7 @@ manifest = {
     row["unit_id"]: row
     for row in (
         json.loads(line)
-        for line in git_blob("evidence/source-manifest.jsonl")
+        for line in source_payload("evidence/source-manifest.jsonl")
         .decode("utf-8-sig")
         .splitlines()
         if line.strip()
@@ -76,6 +89,8 @@ manifest = {
 manifest_by_path = {
     "translation/" + row["source_path"]: row for row in manifest.values()
 }
+assert sha256(source_payload('evidence/source-manifest.jsonl'))=='5a6fef5c16c15a5b2f90f874c268512cfd6ed2e846bdfa850a67304a4c05a155'
+for row in manifest.values():assert sha256(source_payload('upstream/'+row['source_path']))==row['source_sha256']
 translation_paths: set[str] = set()
 
 
@@ -84,7 +99,7 @@ def collect_translation(path: str) -> None:
     if path in translation_paths:
         return
     assert path in manifest_by_path, path
-    payload = git_blob(path)
+    payload = source_payload(path)
     translation_paths.add(path)
     parent = PurePosixPath(path).parent
     for match in IMPORT_RE.finditer(active_tex(payload.decode("utf-8"))):
@@ -120,7 +135,7 @@ support_replacements = {
 
 
 def rewritten_support(path: str) -> bytes:
-    text = git_blob(path).decode("utf-8")
+    text = source_payload(path).decode("utf-8")
     for source, target in support_replacements.items():
         text = text.replace(source, target)
     assert not re.search(
@@ -131,11 +146,11 @@ def rewritten_support(path: str) -> bytes:
 
 embedded: list[tuple[str, bytes, str, str]] = []
 for path, name in SUPPORT.items():
-    original = git_blob(path)
+    original = source_payload(path)
     data = rewritten_support(path) if path.endswith(".sty") else original
     embedded.append((name, data, path, sha256(original)))
 for path, name in sorted(unit_names.items()):
-    data = git_blob(path)
+    data = source_payload(path)
     embedded.append((name, data, path, sha256(data)))
 assert len({name for name, _, _, _ in embedded}) == len(embedded) == 21
 for name, data, path, _ in embedded:
@@ -145,16 +160,17 @@ for name, data, path, _ in embedded:
 
 lines = [
     "% திறந்த தருக்கவியல் — படிநிலைகளும் தரநிலைகளும்: முழு உரையுடன் ஒரே LaTeX கோப்பு.",
-    f"% ஏற்கப்பட்ட உறையவைக்கப்பட்ட மூலக் கமிட்: {SOURCE_COMMIT}",
+    "% உறையவைக்கப்பட்ட ஆங்கில மூலத் திருத்தம்: 9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
     "% உள்ளடக்கம்: OLP-0558 முதல் OLP-0564 வரை, அத்தியாயத்தின் ஏழு அலகுகளும்.",
-    "% கீழுள்ள ஒவ்வொரு தமிழ் அலகும் ஏற்கப்பட்ட Git மூலத்துடன் எழுத்துக்கு எழுத்து ஒத்தது.",
+    "% கீழுள்ள தமிழ் அலகுகள் தற்போதைய உள்ளக மூலக் கோப்புகளுடன் எழுத்துக்கு எழுத்து ஒத்தவை.",
+    "% இது தொகுக்கக்கூடிய மூலத் தொகுப்பு மட்டும்; தற்போதைய PDF அல்லது மனித மதிப்புரைக்கான ஒப்புதல் அல்ல.",
     "% இந்தக் கோப்பை .tex ஆகச் சேமித்து XeLaTeX, BibTeX, XeLaTeX இரு முறை இயக்குக.",
     "% பொதுவான TeX தொகுப்புகளும் Nirmala UI, Consolas எழுத்துருக்களும் தேவை.",
     "%",
 ]
 for unit_id in sorted(embedded_units):
     path = embedded_units[unit_id]
-    lines.append(f"% Reader-Unit: {unit_id} {path} {sha256(git_blob(path))}")
+    lines.append(f"% Reader-Unit: {unit_id} {path} {sha256(source_payload(path))}")
 lines.append("")
 for name, data, original_path, original_sha in embedded:
     lines.extend([
@@ -195,7 +211,7 @@ mapping_lines.extend([
 ])
 mapping = "\n".join(mapping_lines)
 
-master = git_blob(MASTER).decode("utf-8")
+master = source_payload(MASTER).decode("utf-8")
 master = master.replace(r"\newcommand{\olpath}{../upstream}", r"\newcommand{\olpath}{.}")
 master = master.replace(r"\input{\olpath/sty/open-logic.sty}", r"\input{olt-spine-open-logic.sty}")
 master = master.replace(r"\input{../translation/tamil-config.sty}", r"\input{olt-spine-tamil-config.sty}")
@@ -229,7 +245,8 @@ assert master.count(r"\TAIncludePath{content/set-theory/spine/spine.tex}") == 1
 assert "GPT-5.6 Sol" in master
 assert "../translation" not in master and "../upstream" not in master
 lines.extend([master.removesuffix("\n"), ""])
-OUTPUT.parent.mkdir(exist_ok=True)
+for name,digest in input_bindings.items():assert sha256((REPO/name).read_bytes())==digest,('Input changed before output',name)
+OUTPUT.parent.mkdir(parents=True,exist_ok=True)
 OUTPUT.write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
 artifact = OUTPUT.read_bytes()
@@ -240,24 +257,29 @@ for path, flat in unit_names.items():
     begin = f"\\begin{{filecontents*}}{{{flat}}}\n"
     start = artifact_text.index(begin) + len(begin)
     finish = artifact_text.index(r"\end{filecontents*}", start)
-    assert artifact_text[start:finish].encode("utf-8") == git_blob(path), path
+    assert artifact_text[start:finish].encode("utf-8") == source_payload(path), path
 assert PDF.stat().st_size == 153034 and sha256(PDF.read_bytes()) == PDF_SHA256
 
 receipt = {
-    "schema": "openlogic-tamil-spine-tex-source/1",
-    "source_commit": SOURCE_COMMIT,
+    "schema": "openlogic-tamil-spine-tex-source/2",
+    "mode": "current-source-only",
+    "historical_source_commit_reference": SOURCE_COMMIT,
+    "historical_commit_replayed": False,
+    "input_bindings": input_bindings,
+    "release_ready": False,
+    "reader_render_equivalence_verified": False,
     "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
     "scope": {
         "first_unit": "OLP-0558",
         "last_unit": "OLP-0564",
         "counted_reader_units": 7,
         "embedded_translation_files": 7,
-        "programme_accepted_units_at_source_commit": 561,
+        "source_identity_credit": "Current exact files only; no inherited acceptance/native review",
         "programme_total_units": 722,
-        "unaccepted_units_included": [],
+        "unaccounted_unit_ids": [],
     },
     "completeness": {
-        "exact_translation_blobs_verified": 7,
+        "exact_current_translation_payloads_verified": 7,
         "embedded_project_support_files": len(SUPPORT),
         "project_local_inputs_generated_by_asset": True,
         "external_requirements": "Standard TeX packages plus Nirmala UI and Consolas fonts",
@@ -268,14 +290,16 @@ receipt = {
         "path": PDF.relative_to(REPO).as_posix(),
         "bytes": PDF.stat().st_size,
         "sha256": PDF_SHA256,
+        "credit": "Exact historical PDF identity and preservation only; no current-source rendering equivalence",
     },
     "reader_master": {
         "source_path": MASTER,
-        "source_sha256": sha256(git_blob(MASTER)),
+        "source_sha256": sha256(source_payload(MASTER)),
         "assembled_executable_sha256": sha256(master.encode("utf-8")),
     },
     "asset": {
         "filename": OUTPUT.name,
+        "path": str(OUTPUT),
         "bytes": len(artifact),
         "sha256": sha256(artifact),
     },
@@ -283,7 +307,7 @@ receipt = {
         {
             "unit_id": unit_id,
             "source_path": embedded_units[unit_id],
-            "translation_sha256": sha256(git_blob(embedded_units[unit_id])),
+            "translation_sha256": sha256(source_payload(embedded_units[unit_id])),
         }
         for unit_id in sorted(embedded_units)
     ],
@@ -291,9 +315,9 @@ receipt = {
         {
             "source_path": path,
             "embedded_name": name,
-            "source_sha256": sha256(git_blob(path)),
+            "source_sha256": sha256(source_payload(path)),
             "embedded_sha256": sha256(
-                rewritten_support(path) if path.endswith(".sty") else git_blob(path)
+                rewritten_support(path) if path.endswith(".sty") else source_payload(path)
             ),
             "transformation": "project-local input path rewrite"
             if path.endswith(".sty")
@@ -302,7 +326,8 @@ receipt = {
         for path, name in SUPPORT.items()
     ],
 }
-(STATE / "SET-THEORY-SPINE-TEX-SOURCE.json").write_text(
+for name,digest in input_bindings.items():assert sha256((REPO/name).read_bytes())==digest,('Input changed after output',name)
+(STATE / "SET-THEORY-SPINE-TEX-SOURCE-CURRENT.json").write_text(
     json.dumps(receipt, ensure_ascii=False, indent=2) + "\n",
     encoding="utf-8",
     newline="\n",

@@ -4,16 +4,16 @@
     {
       "unit_id": "OLP-0627",
       "source_sha256": "cd1559c7f682712f7257c16abe9afa075178ba9aa6a587b035d7e466d3bf668f",
-      "translation_sha256": "8d905d1a51f8b49215dbe289b6fd24a61a17deda8c533379adbf588ab9acdb82",
+      "translation_sha256": "872f207b813b76c32e0c1cc377d4725a0235ae9a64938a76c8d01c719541d341",
       "source_bytes": 3680,
-      "translation_bytes": 9847,
+      "translation_bytes": 10817,
       "source_coverage_complete": true,
       "segments": 6,
       "math_multiset_parity": true,
       "missing_math": [],
       "extra_math": [],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -23,6 +23,7 @@
         "Infinity",
         "Journal",
         "Logic",
+        "Petra",
         "Playing",
         "Symbolic",
         "With",
@@ -32,32 +33,86 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-027",
+          "unit_id": "OLP-0627",
+          "kind": "historical-academy-distinction",
+          "action": "Specify the first woman mathematician and add checkable historical references.",
+          "source_issue_or_choice": "The source says Peter was the first woman elected to MTA.",
+          "chosen_treatment": "Specify the first woman mathematician and add checkable historical references.",
+          "alternatives_considered": "Retain the literal source wording or its prior Tamil rendition.",
+          "rationale": "MTA records three earlier women members; Orbán Petra expressly records the first woman mathematician distinction.",
+          "precise_review_question": "Does the current translation preserve the technical sense and exact historically supported scope?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-027",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\footnote",
+            "\\href",
+            "\\href",
+            "\\emph"
+          ],
+          "human_sources": [
+            {
+              "author": "Hungarian Academy of Sciences",
+              "title": "1973 election of four women members",
+              "url": "https://idovonal.mta.hu/category/mta200/page/4/",
+              "locus": "1973 entry: three earlier women, their names, and Peter election",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            },
+            {
+              "author": "Orbán Petra",
+              "title": "120 éve született Péter Rózsa",
+              "url": "https://ematlap.hu/portre-interju/120-eve-szuletett-peter-rozsa/",
+              "locus": "1972 nomination and 1973 election paragraph; expressly first woman mathematician",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            }
+          ],
+          "expected_extra_identifiers": [
+            "\\href{https://idovonal.mta.hu/category/mta200/page/4/}{}",
+            "\\href{https://ematlap.hu/portre-interju/120-eve-szuletett-peter-rozsa/}{}"
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\href{https://idovonal.mta.hu/category/mta200/page/4/}{}",
+        "\\href{https://ematlap.hu/portre-interju/120-eve-szuletett-peter-rozsa/}{}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\emph",
+        "\\footnote",
+        "\\href",
+        "\\href"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0628",
       "source_sha256": "bdc5d38306c267699a1e3bfa1fc136f93e0b83ebe03de1ac81987ae35f7b599d",
-      "translation_sha256": "2fb1a7ddf80c5b55ea6d026e3a52351755022ae876106dc5a243dc1a3ccf42a0",
+      "translation_sha256": "fe96c4cec93493299444f6fbdc088c9ca16d724bd3890fe175edc292680194c5",
       "source_bytes": 4769,
-      "translation_bytes": 12513,
+      "translation_bytes": 12719,
       "source_coverage_complete": true,
       "segments": 6,
       "math_multiset_parity": true,
       "missing_math": [],
       "extra_math": [],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -71,32 +126,71 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-028",
+          "unit_id": "OLP-0628",
+          "kind": "historical-nas-mathematics-section",
+          "action": "Specify its mathematics section and cite Feferman1994.",
+          "source_issue_or_choice": "The source calls Robinson the first woman elected to NAS.",
+          "chosen_treatment": "Specify its mathematics section and cite Feferman1994.",
+          "alternatives_considered": "Retain the literal source wording or its prior Tamil rendition.",
+          "rationale": "Feferman's NAS memoir explicitly gives the mathematics-section distinction; earlier women members make the broader claim false.",
+          "precise_review_question": "Does the current translation preserve the technical sense and exact historically supported scope?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-028",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\citep"
+          ],
+          "human_sources": [
+            {
+              "author": "Solomon Feferman",
+              "title": "Julia Bowman Robinson",
+              "url": "https://www.nationalacademies.org/read/4560/chapter/21",
+              "locus": "Opening paragraph, printed p.453, mathematics-section membership distinction",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            }
+          ],
+          "expected_extra_identifiers": [
+            "\\citep{Feferman1994}"
+          ]
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\citep{Feferman1994}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\citep"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0629",
       "source_sha256": "4b13fffaac861f87a7e36182296f5896a8be923bf21d19dfbcf1b0a7bb253bbd",
-      "translation_sha256": "dcc51bfd86d584955b2573a2de57764b4feb6fdd0b7a93319ec962fe57f9bb29",
+      "translation_sha256": "9eef38e7ce7d57171b5540970a190923754d93e0814990dfd10b3e6c6d236af5",
       "source_bytes": 3294,
-      "translation_bytes": 9056,
+      "translation_bytes": 10185,
       "source_coverage_complete": true,
       "segments": 5,
       "math_multiset_parity": true,
       "missing_math": [],
       "extra_math": [],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -113,17 +207,91 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-029",
+          "unit_id": "OLP-0629",
+          "kind": "historical-russell-pacifism",
+          "action": "State the important peace activism together with his support for resisting Hitler in the Second World War.",
+          "source_issue_or_choice": "The source says Russell remained a pacifist throughout life.",
+          "chosen_treatment": "State the important peace activism together with his support for resisting Hitler in the Second World War.",
+          "alternatives_considered": "Retain the literal source wording or its prior Tamil rendition.",
+          "rationale": "The archival research centre explicitly records his 1939 change, followed by postwar nuclear disarmament. This avoids an unconditional lifelong claim.",
+          "precise_review_question": "Does the current translation preserve the technical sense and exact historically supported scope?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-029",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\footnote",
+            "\\href"
+          ],
+          "human_sources": [
+            {
+              "author": "Bertrand Russell Research Centre, McMaster University",
+              "title": "Russell's Life",
+              "url": "https://russell.humanities.mcmaster.ca/about-russell/russells-life/",
+              "locus": "1918 imprisonment, 1939 change and postwar nuclear-disarmament paragraphs",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            }
+          ],
+          "expected_extra_identifiers": [
+            "\\href{https://russell.humanities.mcmaster.ca/about-russell/russells-life/}{}"
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-033",
+          "unit_id": "OLP-0629",
+          "kind": "editorial-prison-sentence-versus-duration",
+          "action": "State that he was sentenced to six months.",
+          "source_issue_or_choice": "The Tamil can assert six months actually spent in prison.",
+          "chosen_treatment": "State that he was sentenced to six months.",
+          "alternatives_considered": "Retain the literal source wording or its prior Tamil rendition.",
+          "rationale": "The Brixton archive records the six-month sentence; the research-centre biography reports five months served. The source wording allows the sentencing reading.",
+          "precise_review_question": "Does the current translation preserve the technical sense and exact historically supported scope?",
+          "location_needle": "EDITORIAL CLARIFICATION TA-REAUDIT-033",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "human_sources": [
+            {
+              "author": "McMaster University, The Brixton Letters",
+              "title": "Background",
+              "url": "https://russell-letters.mcmaster.ca/background",
+              "locus": "Opening account of February 1918 sentence of six months",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            },
+            {
+              "author": "Bertrand Russell Research Centre, McMaster University",
+              "title": "Russell's Life",
+              "url": "https://russell.humanities.mcmaster.ca/about-russell/russells-life/",
+              "locus": "1918 imprisonment, 1939 change and postwar nuclear-disarmament paragraphs",
+              "content_read_utc": "2026-09-30T03:36:18.213171+00:00"
+            }
+          ],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\href{https://russell.humanities.mcmaster.ca/about-russell/russells-life/}{}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\footnote",
+        "\\href"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -131,7 +299,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

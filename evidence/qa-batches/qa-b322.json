@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0662",
       "source_sha256": "a7157a4cffa4a4a862c3ccca068d1b57b190ac830bbc7ce53a2df999663fe519",
-      "translation_sha256": "3d92fb904acbbcdcaf2e2c71c957b50bb133771719b093e393bde040195fbe05",
+      "translation_sha256": "c94e33f40fddaeca0ebd89e72e80eddbc7eaa327556c8fbf94b900762fe0650f",
       "source_bytes": 3176,
-      "translation_bytes": 6515,
+      "translation_bytes": 11739,
       "source_coverage_complete": true,
       "segments": 4,
       "math_multiset_parity": false,
@@ -16,6 +16,7 @@
       ],
       "extra_math": [
         "\\[\\AxiomC{$\\Discharge{!B}{x}$}\\DeduceC{$!A$}\\DischargeRule{\\Intro{\\lif}}{x}\\UnaryInfC{$!B\\lif!A$}\\AxiomC{}\\DeduceC{$!B$}\\RightLabel{\\Elim{\\lif}}\\BinaryInfC{$!A$}\\DisplayProof\\]",
+        "$\\Gamma_1$",
         "$\\pheight{\\delta_1}$"
       ],
       "token_key_parity": true,
@@ -52,18 +53,85 @@
           "rationale": "The preceding prose explicitly states B implies A; the source introduction defines N2 as the sequent-style systems; and the host proof delta_1 is the structure traversed by grafting.",
           "precise_review_question": "Do the corrected consequent, N2 proof class, and height parameter match the intended grafting proposition?",
           "location_needle": "$\\pheight{\\delta_1}$"
+        },
+        {
+          "audit_id": "TA-REAUDIT-064",
+          "unit_id": "OLP-0662",
+          "kind": "translation-token-duplicated-title",
+          "action": "Use the existing proof token as the title noun.",
+          "source_issue_or_choice": "The Tamil title supplies proof twice, once literally and once through the plural proof token.",
+          "chosen_treatment": "Use the existing proof token as the title noun.",
+          "alternatives_considered": "Retain the duplicated title, incomplete context operation or label-capture ambiguity.",
+          "rationale": "tamil-config.sty maps the token to நிறுவல்கள்.",
+          "precise_review_question": "Do substitution, remaining open assumptions and discharge labels support the stated end context?",
+          "location_needle": "TA-REAUDIT-064",
+          "segment_id": "OLP-0662-S01",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/NATURAL-GRAFTING-REVIEW.md",
+          "reader_summary_ta": "நிறுவல்கள் என்ற குறிச்சொல் தலைப்பின் பெயர்ச்சொல்லை ஏற்கெனவே தருவதால், இரட்டைச் சொல் நீக்கப்பட்டது."
+        },
+        {
+          "audit_id": "TA-REAUDIT-065",
+          "unit_id": "OLP-0662",
+          "kind": "source-open-assumption-and-label-capture-clarification",
+          "action": "Remove the replaced open occurrences; require capture-free discharge labels and give a sufficient fresh renaming convention.",
+          "source_issue_or_choice": "The source retains replaced assumptions in its open-assumption description and only checks labels of different formulas.",
+          "chosen_treatment": "Remove the replaced open occurrences; require capture-free discharge labels and give a sufficient fresh renaming convention.",
+          "alternatives_considered": "Retain the duplicated title, incomplete context operation or label-capture ambiguity.",
+          "rationale": "An inserted open assumption with the same formula and a host discharge label can be accidentally discharged despite formula compatibility.",
+          "precise_review_question": "Do substitution, remaining open assumptions and discharge labels support the stated end context?",
+          "location_needle": "TA-REAUDIT-065",
+          "segment_id": "OLP-0662-S02",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/NATURAL-GRAFTING-REVIEW.md",
+          "reader_summary_ta": "ஒட்டுதலில் பதிலிடப்பட்ட நிகழ்வுகள் நீக்கப்படுகின்றன; புதிய எடுகோள்கள் தற்செயலாக விடுவிக்கப்படாதவாறு சிட்டைகள் பெயர்மாற்றப்படுகின்றன."
+        },
+        {
+          "audit_id": "TA-REAUDIT-066",
+          "unit_id": "OLP-0662",
+          "kind": "source-sequent-substitution-context-removal",
+          "action": "Replace final-open leaves only, freshen host discharge labels and recompute contexts by the rules; define Gamma_1 as the context with the selected assumption removed.",
+          "source_issue_or_choice": "The literal N2 construction only adds Gamma_2, replaces bound leaves indiscriminately, and leaves the substituted context assumption behind.",
+          "chosen_treatment": "Replace final-open leaves only, freshen host discharge labels and recompute contexts by the rules; define Gamma_1 as the context with the selected assumption removed.",
+          "alternatives_considered": "Retain the duplicated title, incomplete context operation or label-capture ambiguity.",
+          "rationale": "N2 contexts are sets of labelled open assumptions; unions and discharge determine the new context, allowing Gamma_2 to reintroduce the same labelled assumption.",
+          "precise_review_question": "Do substitution, remaining open assumptions and discharge labels support the stated end context?",
+          "location_needle": "TA-REAUDIT-066",
+          "segment_id": "OLP-0662-S03",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\Gamma_1$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Gamma"
+          ],
+          "review_receipt": "sol6-reaudit/NATURAL-GRAFTING-REVIEW.md",
+          "reader_summary_ta": "தொடரணி ஒட்டுதலில் திறந்த இலைகள் மட்டுமே பதிலிடப்படுகின்றன; பழைய எடுகோள் பங்களிப்பு நீக்கப்பட்டு சூழல்கள் விதிகளின்படி மீண்டும் அமைக்கப்படுகின்றன."
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Gamma"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -71,7 +139,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

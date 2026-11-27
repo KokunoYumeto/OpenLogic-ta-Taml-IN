@@ -5,6 +5,8 @@
 \newfontfamily\ollatinaccentfont{Times New Roman}
 \let\oloriginaldoubleacute\H
 \RenewDocumentCommand\H{m}{{\ollatinaccentfont\oloriginaldoubleacute{#1}}}
+% TA-RUNTIME-003: shared tableau justification labels are visible prose.
+\renewcommand\TAss{எடுகோள்}
 \settexttoken{element}{உறுப்பு}{உறுப்புகள்}[உறுப்பு][உறுப்புகள்]
 \settexttoken{formula}{வாய்பாடு}{வாய்பாடுகள்}[வாய்பாடு][வாய்பாடுகள்]
 \definetoken{p-gen}{formula}{வாய்பாடுகளின்}
@@ -63,7 +65,30 @@
 \settexttoken{derive}{வருவிக்க}{வருவிக்க}[வருவிக்க][வருவிக்க]
 \settexttoken{derivable}{வருவிக்கத்தக்க}{வருவிக்கத்தக்க}[வருவிக்கத்தக்க][வருவிக்கத்தக்க]
 \settexttoken{tableau}{அட்டவணை மரம்}{அட்டவணை மரங்கள்}[அட்டவணை மரம்][அட்டவணை மரங்கள்]
+\definetoken{s-acc}{tableau}{அட்டவணை மரத்தை}
+\definetoken{s-acck}{tableau}{அட்டவணை மரத்தைக்}
+\definetoken{s-acct}{tableau}{அட்டவணை மரத்தைத்}
+\definetoken{s-accp}{tableau}{அட்டவணை மரத்தைப்}
+\definetoken{s-accemph}{tableau}{அட்டவணை மரத்தையே}
 \definetoken{s-gen}{tableau}{அட்டவணை மரத்தின்}
+\definetoken{s-loc}{tableau}{அட்டவணை மரத்தில்}
+\definetoken{s-locum}{tableau}{அட்டவணை மரத்திலும்}
+\definetoken{s-locrel}{tableau}{அட்டவணை மரத்திலுள்ள}
+\definetoken{s-abl}{tableau}{அட்டவணை மரத்திலிருந்து}
+\definetoken{s-dat}{tableau}{அட்டவணை மரத்திற்கு}
+\definetoken{s-predk}{tableau}{அட்டவணை மரமாகக்}
+\definetoken{s-um}{tableau}{அட்டவணை மரமும்}
+\definetoken{s-emph}{tableau}{அட்டவணை மரமே}
+\definetoken{p-acc}{tableau}{அட்டவணை மரங்களை}
+\definetoken{p-acck}{tableau}{அட்டவணை மரங்களைக்}
+\definetoken{p-um}{tableau}{அட்டவணை மரங்களும்}
+\definetoken{p-gen}{tableau}{அட்டவணை மரங்களின்}
+\definetoken{p-loc}{tableau}{அட்டவணை மரங்களில்}
+\definetoken{p-locrel}{tableau}{அட்டவணை மரங்களிலுள்ள}
+\definetoken{p-datk}{tableau}{அட்டவணை மரங்களுக்குக்}
+\definetoken{p-datrel}{tableau}{அட்டவணை மரங்களுக்கான}
+\definetoken{p-datrelaccp}{tableau}{அட்டவணை மரங்களுக்கானதைப்}
+\definetoken{p-datrelpl}{tableau}{அட்டவணை மரங்களுக்கானவை}
 \settexttoken{signed formula}{குறியிட்ட வாய்பாடு}{குறியிட்ட வாய்பாடுகள்}[குறியிட்ட வாய்பாடு][குறியிட்ட வாய்பாடுகள்]
 \settexttoken{discharge}{விடுவித்தல்}{விடுவித்தல்கள்}[விடுவித்தல்][விடுவித்தல்கள்]
 \settexttoken{discharged}{விடுவிக்கப்பட்ட}{விடுவிக்கப்பட்ட}[விடுவிக்கப்பட்ட][விடுவிக்கப்பட்ட]
@@ -77,6 +102,10 @@
 \settexttoken{function}{சார்புக் குறி}{சார்புக் குறிகள்}[சார்புக் குறி][சார்புக் குறிகள்]
 \settexttoken{domain}{பொருட்களம்}{பொருட்களங்கள்}[பொருட்களம்][பொருட்களங்கள்]
 \settexttoken{value}{மதிப்பு}{மதிப்புகள்}[மதிப்பு][மதிப்புகள்]
+% Reader colour names retain the upstream colour keys and diagram colours.
+\settexttoken{colorC}{சிவப்பு}{சிவப்பு}[சிவப்பு][சிவப்பு]
+\settexttoken{colorD}{நீலம்}{நீலம்}[நீலம்][நீலம்]
+\settexttoken{colorE}{பச்சை}{பச்சை}[பச்சை][பச்சை]
 \settexttoken{main operator}{முதன்மைச் செயலி}{முதன்மைச் செயலிகள்}[முதன்மைச் செயலி][முதன்மைச் செயலிகள்]
 \definetoken{a}{main operator}{ஒரு}
 \definetoken{A}{main operator}{ஒரு}
@@ -96,7 +125,7 @@
 \settexttoken{structure}{கட்டமைப்பு}{கட்டமைப்புகள்}[கட்டமைப்பு][கட்டமைப்புகள்]
 \definetoken{p-loc}{structure}{கட்டமைப்புகளில்}
 \settexttoken{identity}{ஒன்றாதல்}{ஒன்றாதல்கள்}[ஒன்றாதல்][ஒன்றாதல்கள்]
-\settexttoken{denumerable}{எண்ணிடத்தக்க}{எண்ணிடத்தக்க}[எண்ணிடத்தக்க][எண்ணிடத்தக்க]
+\settexttoken{denumerable}{எண்ணிடத்தக்க முடிவிலி}{எண்ணிடத்தக்க முடிவிலி}[எண்ணிடத்தக்க முடிவிலி][எண்ணிடத்தக்க முடிவிலி]
 \definetoken{a}{denumerable}{ஓர்}
 \definetoken{A}{denumerable}{ஓர்}
 \definetoken{a}{propositional variable}{ஒரு}
@@ -159,6 +188,10 @@
 \settexttoken{represents}{பிரதிநிதித்துவப்படுத்துகிறது}{பிரதிநிதித்துவப்படுத்துகின்றன}[பிரதிநிதித்துவப்படுத்துகிறது][பிரதிநிதித்துவப்படுத்துகின்றன]
 \settexttoken{subformula}{உட்வாய்பாடு}{உட்வாய்பாடுகள்}[உட்வாய்பாடு][உட்வாய்பாடுகள்]
 \settexttoken{lambda define}{லாம்டா-வரையறுக்கிறது}{லாம்டா-வரையறுக்கின்றன}[லாம்டா-வரையறுக்கிறது][லாம்டா-வரையறுக்கின்றன]
+\definetoken{s-relative}{lambda define}{லாம்டா-வரையறுக்கும்}
+\definetoken{s-infinitive}{lambda define}{லாம்டா-வரையறுக்க}
+\definetoken{s-potential}{lambda define}{லாம்டா-வரையறுக்கலாம்}
+\definetoken{s-passive}{lambda define}{லாம்டா-வரையறுக்கப்பட்டு}
 \settexttoken{lambda defined}{லாம்டா-வரையறுக்கப்பட்ட}{லாம்டா-வரையறுக்கப்பட்ட}[லாம்டா-வரையறுக்கப்பட்ட]
 \settexttoken{lambda definable}{லாம்டா-வரையறுக்கத்தக்க}{லாம்டா-வரையறுக்கத்தக்க}[லாம்டா-வரையறுக்கத்தக்க]
 \definetoken{a}{lambda definable}{ஒரு}
@@ -207,4 +240,31 @@
   \IfBooleanT{#2}{\article{#3}~}%
   \printtoken{\TAForm}{#3}%
   \endgroup}
+\makeatother
+
+% Set a short credit beneath a memoir part title before its page break.
+% HTML and alternate headings keep the credit in normal reading order.
+\makeatletter
+\def\TA@partheading{part}
+\newcommand{\TAWithPartCredit}[2]{%
+  \ifdefined\HCode
+    #2\par #1\par
+  \else
+    \ifcsname partpageend\endcsname
+      \ifx\ol@partcs\TA@partheading
+        \let\TA@originalpartpageend\partpageend
+        \renewcommand*{\partpageend}{%
+          \par\bigskip
+          {\centering\normalfont\normalsize
+            \begin{minipage}{.82\textwidth}#1\end{minipage}\par}%
+          \TA@originalpartpageend}%
+        #2%
+        \let\partpageend\TA@originalpartpageend
+      \else
+        #2\par #1\par
+      \fi
+    \else
+      #2\par #1\par
+    \fi
+  \fi}
 \makeatother

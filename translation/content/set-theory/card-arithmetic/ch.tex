@@ -19,7 +19,7 @@
 \begin{defn}
 $\cardsucc{\cardfont{a}}$ என்பது $\cardfont{a}$ ஐவிடக்
 கண்டிப்பாகப் பெரிய மீச்சிறிய கண அளவெண் என்க. பின்வரும்
-இரண்டு முடிவிலித் தொடர்களை வரையறுக்கிறோம்:
+வரிசையெண்களால் குறியிடப்படும் பின்வரும் இரு தொடர்களை வரையறுக்கிறோம்:
 \begin{align*}
 	\aleph_{0} &\defis \omega &
 	\beth_{0} &\defis \omega\\
@@ -34,7 +34,7 @@ $\cardsucc{\cardfont{a}}$ இன் வரையறை செல்லுபட�
 ஏனெனில், ஒவ்வொரு கண அளவெண் $\cardfont{a}$ க்கும்
 $\cardfont{a}$ ஐவிடப் பெரிய ஒரு கண அளவெண் இருப்பதாக
 \olref[cardinals][classing]{lem:NoLargestCardinal} கூறுகிறது.
-% SOURCE CORRECTION TA-STH-036: இங்கு மீச்சிறியதைக் கொடுப்பது வரிசையெண்களின் நன்கு வரிசை.
+% EDITORIAL PRESENTATION TA-STH-036: well-ordering states leastness directly; transfinite induction also implies the least-witness principle.
 வரிசையெண்களின் நன்கு வரிசைப்படுத்தல் பண்பு
 $\cardfont{a}$ ஐவிடப் பெரியவற்றுள் ஒரு \emph{மீச்சிறிய}
 கண அளவெண் இருப்பதை உறுதிசெய்கிறது.
@@ -79,7 +79,11 @@ $\cardfont{a}$ ஒரு முடிவுறாத கண அளவெண் �
 
 \begin{proof}
 கண அளவெண்கள் மீது முடிவிலிக்கடந்த தொகுத்தறிதலைப்
-பயன்படுத்துவோம். $\cardfont{b} < \cardfont{a}$ எனில்
+பயன்படுத்துவோம். முதலில் $\cardfont{a} = \omega$ எனில்
+$\gamma = 0$ என்று கொள்ளலாம்.
+% SOURCE CORRECTION TA-REAUDIT-006: include the omega base case and restrict indexed predecessors to infinite cardinals.
+தொகுத்தறிதல் படிக்கு, $\cardfont{b} < \cardfont{a}$ ஆகும்
+ஒவ்வொரு முடிவுறாத கண அளவெண்ணுக்கும்
 $\cardfont{b} = \aleph_{\gamma_\cardfont{b}}$ எனக்
 கொள்வோம். ஏதேனும் $\cardfont{b}$ க்கு
 $\cardfont{a} = \cardsucc{\cardfont{b}}$ எனில்,
@@ -87,11 +91,13 @@ $\cardfont{a} = \cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
 \aleph_{\gamma_\cardfont{b}+1}$.
 $\cardfont{a}$ எந்தக் கண அளவெண்ணின் தொடர்ச்சியும் அல்ல எனில்,
 கண அளவெண்கள் வரிசையெண்கள் என்பதால்,
-$\cardfont{a} = \bigcup_{\cardfont{b} < \cardfont{a}} \cardfont{b} =
-\bigcup_{\cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$.
+$\cardfont{a} = \bigcup_{\omega \leq \cardfont{b} < \cardfont{a}} \cardfont{b} =
+\bigcup_{\omega \leq \cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$.
 ஆகவே $\gamma =
-\bigcup_{\cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$ எனில்,
+\bigcup_{\omega \leq \cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$ எனில்,
 $\cardfont{a} = \aleph_\gamma$.
+அலெஃப் தொடர் அதன் வரையறையின்படி கண்டிப்பாக ஏறுவதால்,
+இந்தக் குறியீடு ஒரேயொன்றாகும்.
 \end{proof}
 
 % SEGMENT OLP-0590-S03
@@ -107,7 +113,8 @@ $\cardfont{a} = \aleph_\gamma$.
 \end{defish}
 
 GCH உண்மையாக இருந்தால், கண அளவெண் அடுக்கேற்றத்தைப் பலவாறு
-எளிதாக்கலாம். குறிப்பாக $\cardfont{b} < \cardfont{a}$ எனில்,
+எளிதாக்கலாம். குறிப்பாக, கீழே வரும் இரு கண அளவெண்களும்
+முடிவுறாதவை எனக் கொண்டு, $\cardfont{b} < \cardfont{a}$ எனில்,
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ இன் மதிப்பு
 $\cardfont{a}\leq \cardexpo{\cardfont{a}}{\cardfont{b}} \leq
 \cardsucc{\cardfont{a}}$ என்ற எல்லைகளுக்குள் இருப்பதாகக்

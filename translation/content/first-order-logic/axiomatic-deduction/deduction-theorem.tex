@@ -52,9 +52,14 @@ $!A \Proves !B$ எனில் $\Gamma \Proves !B$ என்று
 
 % SEGMENT OLP-0119-S05
 \begin{thm}[கழித்தல் தேற்றம்]
-\ollabel{thm:deduction-thm} $\Gamma \cup \{!A\} \Proves !B$ எனில்,
-அப்போதும் அப்போது மட்டுமே $\Gamma \Proves !A \lif !B$.
+\ollabel{thm:deduction-thm}
+\iftag{FOL}{அளவையடை விதிகளைப் பயன்படுத்தாத வருவித்தல்களைக் கருதுக.}{}
+$\Gamma \cup \{!A\} \Proves !B$ அப்போதும் அப்போது மட்டுமே
+$\Gamma \Proves !A \lif !B$.
 \end{thm}
+
+\iftag{FOL}{அளவையடை விதிகளையும் பயன்படுத்தும் வருவித்தல்களுக்கு
+\olref[ddq]{thm:deduction-thm-q} பொருந்தும்.}{}
 
 % SEGMENT OLP-0119-S06
 \begin{proof}
@@ -69,12 +74,12 @@ $!A \Proves !B$ எனில் $\Gamma \Proves !B$ என்று
 தொகுத்தறிதல் அடிப்படையில், நீளம்~$1$ கொண்ட ஒவ்வொரு !!{derivation} க்கும்
 கூற்றை நிறுவுகிறோம். $\Gamma \cup \{!A\}$ இலிருந்து~$!B$ இன் நீளம்~$1$
 கொண்ட !!^a{derivation} ஆனது~$!B$ ஐ மட்டுமே கொண்டது; அது சரியானது எனில்
-$!B$ ஆனது~$\in \Gamma \cup \{!A\}$ அல்லது ஓர் அடிகோள். $!B \in \Gamma$
+$!B \in \Gamma \cup \{!A\}$ அல்லது அது ஓர் அடிகோள். $!B \in \Gamma$
 அல்லது அது ஓர் அடிகோள் எனில், $\Gamma \Proves !B$. மேலும்
 \olref[prp]{ax:lif1} படி $\Gamma \Proves !B \lif (!A \lif !B)$;
 \olref{prop:mp} ஆனது $\Gamma \Proves !A \lif !B$ ஐத் தருகிறது. $!B \in
 \{ !A\}$ எனில், $\Gamma \Proves !A \lif !B$; ஏனெனில் கடைசி
-!!{sentence}~$!A \lif !B$ ஆனது~$!A \lif !A$ க்கு ஒன்றே; இதனை
+!!{formula}~$!A \lif !B$ ஆனது~$!A \lif !A$ க்கு ஒன்றே; இதனை
 \olref[pro]{ex:identity} இல் நாம் ஏற்கெனவே !!{derive} செய்துள்ளோம்.
 
 தொகுத்தறிதல் படியில், $\Gamma \cup \{!A\}$ இலிருந்து~$!B$ இன்

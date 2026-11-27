@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0691",
       "source_sha256": "2235ecd6b10d70a165d30bcf4a2251fed13f8f75e896726caf210cbc97406215",
-      "translation_sha256": "83ba0509a3d03e1e20a6d85ada5158221a9ea8d18fb1f84edf3687203d0aa263",
+      "translation_sha256": "f40ff75d9dcf3e1524c5d40fe1d9057e573488052b8653d56d68e39a1c280c77",
       "source_bytes": 6249,
-      "translation_bytes": 11106,
+      "translation_bytes": 11898,
       "source_coverage_complete": true,
       "segments": 6,
       "math_multiset_parity": false,
@@ -72,13 +72,36 @@
           "rationale": "The local TeX definition is inj {o m m}, pair {m m}. The tN2ip left injection of N:A has superscript B and the right injection of N:B has superscript A, so a schematic i-injection into A1-or-A2 carries the other summand A_(3-i). The beta rule substitutes the scrutinee's term M for the discharged branch variable x_i in N_i. A schematic consecutive chain requires M3 after M2, while the zero-step case is separately stated for k=1.",
           "precise_review_question": "Do the pair and injection corrections agree with the actual macro arities and tN2ip typing table, and does the substitution gloss preserve the branch binder and reduct?",
           "location_needle": "\\inj[!A_{3-i}]{i}{M}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-100",
+          "unit_id": "OLP-0691",
+          "segment_id": "OLP-0691-S01",
+          "kind": "reduction-capture-and-surviving-assumption-bound",
+          "action": "Specify capture-avoiding reduction and the possibility of lost open dependencies; use natural-deduction/premise terminology consistently.",
+          "source_issue_or_choice": "Specify capture-avoiding reduction and the possibility of lost open dependencies; use natural-deduction/premise terminology consistently.",
+          "chosen_treatment": "Specify capture-avoiding reduction and the possibility of lost open dependencies; use natural-deduction/premise terminology consistently.",
+          "alternatives_considered": "Retain the inherited unqualified statement or incorrect lexical/formal convention.",
+          "rationale": "Full source/target and actual rule/macro comparison establishes the stated scope; missing source proofs remain explicitly uncompleted.",
+          "precise_review_question": "Do the stated typing, context and reduction conditions support the exact claim without an inherited existence or complete-proof overclaim?",
+          "location_needle": "TA-REAUDIT-100",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PTY-REVIEW.md",
+          "reader_summary_ta": "குறைப்பில் மாறிப் பிடிப்பு தவிர்க்கப்படுகிறது; சில திறந்த எடுகோள் சார்புகள் நீங்கலாம். இயற்கை வருவித்தல், முன்கோள் சொல்லாட்சியும் சீராக்கப்பட்டது."
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -91,7 +114,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

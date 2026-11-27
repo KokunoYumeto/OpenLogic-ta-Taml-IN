@@ -4,14 +4,20 @@
     {
       "unit_id": "OLP-0256",
       "source_sha256": "20d13655358fa780af8f9a2e4994c101c1495ecce098512c28a60293ee239a65",
-      "translation_sha256": "6e561386d9fccd7473f374e9e0135ea58b689d5d30c75df24a0b99b22bc95740",
+      "translation_sha256": "b5c03c30ac41b98d8a2a1a88f76e6becd86f20d5627ab3a8979673d1fa93c5a2",
       "source_bytes": 2356,
-      "translation_bytes": 4890,
+      "translation_bytes": 4988,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$\\delta(q,\\TMendtape)=\\tuple{q',\\TMendtape,x}$"
+      ],
+      "extra_math": [
+        "$\\tuple{q',\\TMendtape,d}$",
+        "$q'\\inQ$",
+        "$d\\in\\{\\TMleft,\\TMright,\\TMstay\\}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -25,30 +31,102 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-640",
+          "unit_id": "OLP-0256",
+          "segment_id": "OLP-0256-S01",
+          "kind": "end-marker-preservation-convention",
+          "action": "முனைக் குறியைப் பேணும் மரபில் நிலைமாற்றம் குறியை மாற்றாமல் ஒரு நகர்வுத் திசையைத் தரும்.",
+          "chosen_treatment": "முனைக் குறியைப் பேணும் மரபில் நிலைமாற்றம் குறியை மாற்றாமல் ஒரு நகர்வுத் திசையைத் தரும்.",
+          "source_issue_or_choice": "Compare the machine quadruple and even-machine transition table. Use a direction variable for the optional marker-preservation convention. The actual transition definition allows overwriting the left-end marker.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Compare the machine quadruple and even-machine transition table. Use a direction variable for the optional marker-preservation convention. The actual transition definition allows overwriting the left-end marker.",
+          "reader_summary_ta": "முனைக் குறியைப் பேணும் மரபில் நிலைமாற்றம் குறியை மாற்றாமல் ஒரு நகர்வுத் திசையைத் தரும்.",
+          "reader_label_ta": "முனைக் குறியைப் பேணும் மரபு",
+          "reader_question_ta": "முனைக் குறியைப் பேணும் மரபில் நிலைமாற்றத்தின் எந்த உறுப்பு கட்டுப்படுத்தப்படுகிறது?",
+          "precise_review_question": "முனைக் குறியைப் பேணும் மரபில் நிலைமாற்றத்தின் எந்த உறுப்பு கட்டுப்படுத்தப்படுகிறது?",
+          "location_needle": "அது $\\tuple{q',\\TMendtape,d}$ என்ற வடிவில் அமைய வேண்டும்; இங்கு",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TURING-MACHINES-FIRST-REVIEW-677.json",
+          "source_sha256": "20d13655358fa780af8f9a2e4994c101c1495ecce098512c28a60293ee239a65",
+          "before_translation_sha256": "6e561386d9fccd7473f374e9e0135ea58b689d5d30c75df24a0b99b22bc95740",
+          "after_translation_sha256": "b5c03c30ac41b98d8a2a1a88f76e6becd86f20d5627ab3a8979673d1fa93c5a2",
+          "expected_missing_math": [
+            "$\\delta(q,\\TMendtape)=\\tuple{q',\\TMendtape,x}$"
+          ],
+          "expected_extra_math": [
+            "$\\tuple{q',\\TMendtape,d}$",
+            "$q'\\inQ$",
+            "$d\\in\\{\\TMleft,\\TMright,\\TMstay\\}$"
+          ],
+          "expected_missing_commands": [
+            "\\delta",
+            "\\TMendtape"
+          ],
+          "expected_extra_commands": [
+            "\\in",
+            "\\in",
+            "\\TMleft",
+            "\\TMright",
+            "\\TMstay"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\delta",
+        "\\TMendtape"
+      ],
+      "extra_commands": [
+        "\\in",
+        "\\in",
+        "\\TMleft",
+        "\\TMright",
+        "\\TMstay"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0257",
       "source_sha256": "8596ba7be3af54cf8eff3993ca931ba11f3664431eb2378f7fda47a2cf446b0b",
-      "translation_sha256": "ab8460302fd087164fb3c84a085075cc48247f4e2de3c3851d92606cce147222",
+      "translation_sha256": "c9a9bf3fc4c7d5723cde839b0deba8a7300220d205d767b768fe8c3f982f4746",
       "source_bytes": 4110,
-      "translation_bytes": 8797,
+      "translation_bytes": 10096,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\[\\tuple{\\TMendtape\\frownI,1,q_0}.\\]"
+      ],
+      "extra_math": [
+        "$C$",
+        "$C$",
+        "$C$",
+        "\\[\\begin{cases}\\tuple{\\TMendtape\\frownI,1,q_0}&$I$\\\\\\tuple{\\TMendtape\\frown\\TMblank,1,q_0}&$I$\\end{cases}\\]",
+        "$m=0$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -58,14 +136,82 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-641",
+          "unit_id": "OLP-0257",
+          "segment_id": "OLP-0257-S01",
+          "kind": "initial-tape-and-run-output",
+          "action": "வெற்று உள்ளீட்டிலும் தலை வருடும் கட்டம் அமைவுநிலையில் உள்ளது. இடமுனையில் இடப்புற நகர்வு தலையை அங்கேயே வைக்கிறது.",
+          "chosen_treatment": "வெற்று உள்ளீட்டிலும் தலை வருடும் கட்டம் அமைவுநிலையில் உள்ளது. இடமுனையில் இடப்புற நகர்வு தலையை அங்கேயே வைக்கிறது.",
+          "source_issue_or_choice": "Resolve the empty initial tape prefix, the left-transition case scope and the run/output definitions. Distinguish halting from having a valid output when the end marker was overwritten, consistent with the transition definition that permits overwriting.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Resolve the empty initial tape prefix, the left-transition case scope and the run/output definitions. Distinguish halting from having a valid output when the end marker was overwritten, consistent with the transition definition that permits overwriting.",
+          "reader_summary_ta": "வெற்று உள்ளீட்டிலும் தலை வருடும் கட்டம் அமைவுநிலையில் உள்ளது. இடமுனையில் இடப்புற நகர்வு தலையை அங்கேயே வைக்கிறது.",
+          "reader_label_ta": "வெற்று உள்ளீடும் இடமுனையும்",
+          "reader_question_ta": "நிற்றல் எப்போதும் வெளியீட்டைத் தருமா?",
+          "precise_review_question": "நிற்றல் எப்போதும் வெளியீட்டைத் தருமா?",
+          "location_needle": "உள்ளீடு வெற்றுச் சரமாக இருந்தால் அந்தக் கட்டம்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/TURING-MACHINES-FIRST-REVIEW-677.json",
+          "source_sha256": "8596ba7be3af54cf8eff3993ca931ba11f3664431eb2378f7fda47a2cf446b0b",
+          "before_translation_sha256": "ab8460302fd087164fb3c84a085075cc48247f4e2de3c3851d92606cce147222",
+          "after_translation_sha256": "c9a9bf3fc4c7d5723cde839b0deba8a7300220d205d767b768fe8c3f982f4746",
+          "expected_missing_math": [
+            "\\[\\tuple{\\TMendtape\\frownI,1,q_0}.\\]"
+          ],
+          "expected_extra_math": [
+            "$C$",
+            "$C$",
+            "$C$",
+            "\\[\\begin{cases}\\tuple{\\TMendtape\\frownI,1,q_0}&$I$\\\\\\tuple{\\TMendtape\\frown\\TMblank,1,q_0}&$I$\\end{cases}\\]",
+            "$m=0$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\begin",
+            "\\end",
+            "\\tuple",
+            "\\TMendtape",
+            "\\frown",
+            "\\TMblank"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [
+            "\\begin{cases}",
+            "\\end{cases}"
+          ],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [
+        "\\begin{cases}",
+        "\\end{cases}"
+      ],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\begin",
+        "\\end",
+        "\\tuple",
+        "\\TMendtape",
+        "\\frown",
+        "\\TMblank"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -73,7 +219,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

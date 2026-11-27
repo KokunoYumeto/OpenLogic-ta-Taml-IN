@@ -29,7 +29,11 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -40,9 +44,9 @@
     {
       "unit_id": "OLP-0682",
       "source_sha256": "766ce01962f35ef9833f3be95a35250d13a9fca800100f15885dd9009cc74241",
-      "translation_sha256": "b9713978e234aa1a89d9dc4de0f90c0d294273b16b5c54b39c1e8a1977352d4a",
+      "translation_sha256": "4ca9fe729888d8b95c0fdf7b2f22b9c8882b5f337c4d3dffb345ad01ff5b3d50",
       "source_bytes": 2156,
-      "translation_bytes": 2443,
+      "translation_bytes": 2799,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -60,12 +64,36 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-092",
+          "unit_id": "OLP-0682",
+          "segment_id": "OLP-0682-S01",
+          "kind": "tableau-ground-instantiation-convention",
+          "action": "State the chapter ground-term convention in the Tc rule caption.",
+          "source_issue_or_choice": "The term-model construction and closed input convention require variable-free instantiation terms.",
+          "chosen_treatment": "State the chapter ground-term convention in the Tc rule caption.",
+          "alternatives_considered": "Retain the inherited omitted case or unqualified termination/model claim.",
+          "rationale": "The branch definitions, ground-term model and displayed rule side conditions require these exact invariant and saturation conditions.",
+          "precise_review_question": "Do the stated branch, constant-set and saturation conditions actually support the claimed proof or countermodel without a total-decision claim?",
+          "location_needle": "TA-REAUDIT-092",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PROOF-SEARCH-REVIEW.md",
+          "reader_summary_ta": "Tc அட்டவணையின் பதிலீட்டுச் சொற்களுக்கு மூடிய சொல் மரபு வெளிப்படையாகக் கூறப்பட்டது; விதிக் காட்சிகள் மாறவில்லை."
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -76,9 +104,9 @@
     {
       "unit_id": "OLP-0683",
       "source_sha256": "2ce7994ec2166ec4f50b3c3698d4767f49ff3fd4a39c942f79ba304ca9c1a8a2",
-      "translation_sha256": "ec8a44a1c596998bc4d0ad273692c95c06d40fcd8a0f7c6e3de7e6813841577a",
+      "translation_sha256": "feb10485d83aaaf894a93480208abbf13dc4701ac37356ee0b8ac452e78fe02c",
       "source_bytes": 6609,
-      "translation_bytes": 15450,
+      "translation_bytes": 20324,
       "source_coverage_complete": true,
       "segments": 8,
       "math_multiset_parity": false,
@@ -86,10 +114,13 @@
         "\\[\\Axiom$\\Pi\\fCenter\\Lambda,\\lexists[x][!B(x)]^k,!B(t)^{k+1}$\\RightLabel{\\LeftR{\\lexists}}\\UnaryInf$\\Pi\\fCenter\\Lambda,\\lexists[x][!B(x)]^i$\\DisplayProof\\]"
       ],
       "extra_math": [
+        "$!A$",
+        "$C$",
+        "$C$",
         "\\[\\Axiom$\\Pi\\fCenter\\Lambda,\\lexists[x][!B(x)]^k,!B(t)^{k+1}$\\RightLabel{\\RightR{\\lexists}}\\UnaryInf$\\Pi\\fCenter\\Lambda,\\lexists[x][!B(x)]^i$\\DisplayProof\\]"
       ],
       "token_key_parity": true,
-      "identifier_parity": true,
+      "identifier_parity": false,
       "environment_parity": true,
       "unicode_nfc": true,
       "replacement_char_absent": true,
@@ -99,7 +130,8 @@
         "main",
         "open",
         "operator",
-        "section"
+        "section",
+        "seq"
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [
@@ -128,13 +160,126 @@
           "rationale": "The initial indexing clause gives distinct indices. Each reduction must append formulas with indices beyond all existing ones for the least-eligible-index argument in OLP-0679 to hold. Taking k=max+1 achieves this in every displayed branch. Frozen sequent-calculus/rules-G3c.tex has the same right-existential premise and conclusion with RightR(exists), so the source's left label is a local typo.",
           "precise_review_question": "With k=old maximum+1, do all generated indices stay fresh, and does the right-existential diagram now match the G3c rule used in the neighboring completeness proof?",
           "location_needle": "\\RightLabel{\\RightR{\\lexists}}"
+        },
+        {
+          "audit_id": "TA-REAUDIT-090",
+          "unit_id": "OLP-0683",
+          "segment_id": "OLP-0683-S01",
+          "kind": "ground-input-scope-and-constant-set-fallback-invariant",
+          "action": "State ground/parameterized input scope and non-atomic fairness; select a fallback constant already in the recorded nonempty constant set.",
+          "source_issue_or_choice": "A blind c0 fallback can add a constant outside C while leaving C unchanged, invalidating the stated coverage invariant.",
+          "chosen_treatment": "State ground/parameterized input scope and non-atomic fairness; select a fallback constant already in the recorded nonempty constant set.",
+          "alternatives_considered": "Retain the inherited omitted case or unqualified termination/model claim.",
+          "rationale": "The branch definitions, ground-term model and displayed rule side conditions require these exact invariant and saturation conditions.",
+          "precise_review_question": "Do the stated branch, constant-set and saturation conditions actually support the claimed proof or countermodel without a total-decision claim?",
+          "location_needle": "TA-REAUDIT-090",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PROOF-SEARCH-REVIEW.md",
+          "reader_summary_ta": "மூடிய வாய்பாடுகளும் அளபுருக்களும் பற்றிய வரம்பு கூறப்பட்டது. சொற்கள் தீர்ந்தபின் இணைக்கப்பட்ட மாறாக் குறிக் கணத்தில் உள்ள குறியே தேரப்படுகிறது; கணத்திற்கு வெளியிலுள்ள குறி சேர்க்கப்படுவதில்லை."
+        },
+        {
+          "audit_id": "TA-REAUDIT-117",
+          "unit_id": "OLP-0683",
+          "segment_id": "OLP-0683-S01",
+          "kind": "finite-expansion-before-search-indices",
+          "action": "Perform finite recursive truth/iff expansion before assigning any search indices; preserve all existing search-rule and constant-set corrections.",
+          "source_issue_or_choice": "Perform finite recursive truth/iff expansion before assigning any search indices; preserve all existing search-rule and constant-set corrections.",
+          "chosen_treatment": "Perform finite recursive truth/iff expansion before assigning any search indices; preserve all existing search-rule and constant-set corrections.",
+          "alternatives_considered": "Retain unsupported primitive-operator/equality completeness claims, drop the mG3i succedent context, or keep inconsistent premise and structural-rule vocabulary.",
+          "rationale": "Full current table comparison and exact existing syntax/macro/input/base-case comparison establish these bounded repairs; no new calculus or unprovided full proof is credited.",
+          "precise_review_question": "Do actual rule judgments, encoded input scope, side conditions and current terminology agree with the stated proof claims?",
+          "location_needle": "TA-REAUDIT-117",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "குறியீட்டு எண்களுக்கு முன் முடிவுறு மெய்மை மற்றும் இருநிபந்தனை விரிவாக்கப் படி சேர்க்கப்பட்டது.",
+          "review_receipt": "sol6-reaudit/SEQUENT-TABLES-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-760",
+          "unit_id": "OLP-0683",
+          "segment_id": "OLP-0683-S08",
+          "kind": "source-mathematical-proof",
+          "action": "வாய்பாட்டு நிகழ்வுகளுக்குத் தனித்தனி எண்கள் வழங்கப்படுகின்றன. புதிய சொல்லுக்கான தேடல் முடிவுறுகிறது. அணுவல்லாத அடையாள இலைக்குத் தேவையான வெட்டற்ற நிறுவல் சேர்க்கப்படுகிறது.",
+          "chosen_treatment": "வாய்பாட்டு நிகழ்வுகளுக்குத் தனித்தனி எண்கள் வழங்கப்படுகின்றன. புதிய சொல்லுக்கான தேடல் முடிவுறுகிறது. அணுவல்லாத அடையாள இலைக்குத் தேவையான வெட்டற்ற நிறுவல் சேர்க்கப்படுகிறது.",
+          "source_issue_or_choice": "Distinguish indexed occurrences, make the unused-ground-term search executable in both the finite and infinite signatures, and close compound identities with the established G3c identity derivation after erasing indices. The G3c axiom schema directly licenses atomic identities and left falsity.",
+          "rationale": "Distinguish indexed occurrences, make the unused-ground-term search executable in both the finite and infinite signatures, and close compound identities with the established G3c identity derivation after erasing indices. The G3c axiom schema directly licenses atomic identities and left falsity.",
+          "reader_summary_ta": "வாய்பாட்டு நிகழ்வுகளுக்குத் தனித்தனி எண்கள் வழங்கப்படுகின்றன. புதிய சொல்லுக்கான தேடல் முடிவுறுகிறது. அணுவல்லாத அடையாள இலைக்குத் தேவையான வெட்டற்ற நிறுவல் சேர்க்கப்படுகிறது.",
+          "reader_label_ta": "தேடலின் இலைகளும் பதிலீட்டுச் சொற்களும்",
+          "reader_question_ta": "ஒவ்வொரு தேடல் படியும் முடிவுறுகிறதா, மேலும் அணுவல்லாத அடையாள இலைக்கு வெட்டற்ற நிறுவல் சேர்க்கப்படுகிறதா?",
+          "precise_review_question": "Distinguish indexed occurrences, make the unused-ground-term search executable in both the finite and infinite signatures, and close compound identities with the established G3c identity derivation after erasing indices. The G3c axiom schema directly licenses atomic identities and left falsity.",
+          "location_needle": "அந்த இலைக்கு மேலே சேர்க்கிறோம். மற்ற இலைகள் அடிகோள்களே.",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SEARCH-ALGORITHM-EFFECTIVE-CORRECTION-722.json",
+          "source_sha256": "2ce7994ec2166ec4f50b3c3698d4767f49ff3fd4a39c942f79ba304ca9c1a8a2",
+          "before_translation_sha256": "5ae3edc9c4c4f949632f569fa2e1c88c8c2c3d5a96ba81e33bee2ba930604275",
+          "after_translation_sha256": "b293ec6ae38c310856dd9d2b84455a866bb32b3fe169d1d6f77a1ac2afec53d4",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$!A$",
+            "$C$",
+            "$C$"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_extra_identifiers": [
+            "\\olref[seq][ex]{prop:G3c-axioms}"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\olref"
+          ]
+        },
+        {
+          "audit_id": "TA-REAUDIT-994",
+          "unit_id": "OLP-0683",
+          "segment_id": "OLP-0683-S04",
+          "kind": "duplicate-tamil-determiner",
+          "action": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "chosen_treatment": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_summary_ta": "பெயர்ச்சொல்லுக்கு முன் பொருத்தமான ஒரே அடைமொழி வருகிறது.",
+          "reader_label_ta": "பெயர்ச்சொல்லின் அடைமொழி",
+          "reader_question_ta": "இந்தப் பெயர்ச்சொல்லுக்கு முன் எந்த அடைமொழி வருகிறது?",
+          "precise_review_question": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "source_issue_or_choice": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "rationale": "The Tamil prose supplies the determiner. Use the glossary noun without its additional indefinite article, preserving any quantifier.",
+          "location_needle": "ஒரு !!{formula}~$!A$ தொடரணியின் இருபுறங்களிலும்",
+          "alternatives_considered": "Use the existing Tamil determiner with the bare glossary noun.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/DUPLICATE-TAMIL-DETERMINERS-CORRECTION-722.json",
+          "source_sha256": "2ce7994ec2166ec4f50b3c3698d4767f49ff3fd4a39c942f79ba304ca9c1a8a2",
+          "before_translation_sha256": "b293ec6ae38c310856dd9d2b84455a866bb32b3fe169d1d6f77a1ac2afec53d4",
+          "after_translation_sha256": "feb10485d83aaaf894a93480208abbf13dc4701ac37356ee0b8ac452e78fe02c",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "occurrence_count": 1
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [
+        "\\olref[seq][ex]{prop:G3c-axioms}"
+      ],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
@@ -142,7 +287,8 @@
         "\\LeftR"
       ],
       "extra_commands": [
-        "\\RightR"
+        "\\RightR",
+        "\\olref"
       ],
       "command_parity_or_audited_correction": true
     }
@@ -151,7 +297,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0274",
       "source_sha256": "7c29ba0de58292f390228ce158f0b6e902a128a3a1a12874b3009d3f3f0799fe",
-      "translation_sha256": "70b263c6b94d7e07fa2c27f5117deb27d0a338ff1337a13e6bd7d2aadf2b0b8f",
+      "translation_sha256": "6079fd56cd5988868efa40df6d43c74e28fd48e82eaf783ac74514548ea00415",
       "source_bytes": 756,
-      "translation_bytes": 1528,
+      "translation_bytes": 1226,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": true,
@@ -14,10 +14,14 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
+        "Avigad",
+        "Jeremy",
+        "Richard",
+        "Zach",
         "arithmetization",
         "computability",
         "include",
@@ -32,14 +36,102 @@
         "theories"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-496",
+          "unit_id": "OLP-0274",
+          "segment_id": "OLP-0274-S01",
+          "kind": "reader-source-attribution",
+          "action": "மூலக் குறிப்புகளுக்கும் அவற்றின் ஆசிரியர்களுக்கும் உரிய பங்கு குறிப்பிடப்படுகிறது.",
+          "chosen_treatment": "மூலக் குறிப்புகளுக்கும் அவற்றின் ஆசிரியர்களுக்கும் உரிய பங்கு குறிப்பிடப்படுகிறது.",
+          "source_issue_or_choice": "Carry the inherited contribution credit including Richard Zach into ordinary reader prose. Preserve the original driver structure and frozen upstream editorial text.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the inherited contribution credit including Richard Zach into ordinary reader prose. Preserve the original driver structure and frozen upstream editorial text.",
+          "reader_summary_ta": "மூலக் குறிப்புகளுக்கும் அவற்றின் ஆசிரியர்களுக்கும் உரிய பங்கு குறிப்பிடப்படுகிறது.",
+          "reader_label_ta": "மூல ஆசிரியர் குறிப்பு",
+          "reader_question_ta": "முழுமையின்மைப் பகுதியின் மூலக் குறிப்புகளை யார் திருத்தினார்?",
+          "precise_review_question": "முழுமையின்மைப் பகுதியின் மூலக் குறிப்புகளை யார் திருத்தினார்?",
+          "location_needle": "(Richard Zach)",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/FRAME-ATTRIBUTION-METATHEORY-REVIEW.json",
+          "source_sha256": "7c29ba0de58292f390228ce158f0b6e902a128a3a1a12874b3009d3f3f0799fe",
+          "before_translation_sha256": "70b263c6b94d7e07fa2c27f5117deb27d0a338ff1337a13e6bd7d2aadf2b0b8f",
+          "after_translation_sha256": "51b4a823cc032b07c4897874d68b7c246dea085675772d7dc2ff4c48a966dfa9",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-533",
+          "unit_id": "OLP-0274",
+          "segment_id": "OLP-0274-S01",
+          "kind": "part-title-credit",
+          "action": "முழுமையின்மைக்கான முன்னறிவும் குறிப்புகளை உருவாக்கியவர்களும் குறிப்பிடப்படுகின்றனர்.",
+          "chosen_treatment": "முழுமையின்மைக்கான முன்னறிவும் குறிப்புகளை உருவாக்கியவர்களும் குறிப்பிடப்படுகின்றனர்.",
+          "source_issue_or_choice": "Put the prerequisites and both inherited contributor credits on the incompleteness part opener.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Put the prerequisites and both inherited contributor credits on the incompleteness part opener.",
+          "reader_summary_ta": "முழுமையின்மைக்கான முன்னறிவும் குறிப்புகளை உருவாக்கியவர்களும் குறிப்பிடப்படுகின்றனர்.",
+          "reader_label_ta": "முழுமையின்மையின் மூலக் குறிப்புகள்",
+          "reader_question_ta": "முழுமையின்மைத் தேற்றங்களைப் படிப்பதற்கு என்ன முன்னறிவு தேவை?",
+          "precise_review_question": "முழுமையின்மைத் தேற்றங்களைப் படிப்பதற்கு என்ன முன்னறிவு தேவை?",
+          "location_needle": "(Richard Zach)",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "7c29ba0de58292f390228ce158f0b6e902a128a3a1a12874b3009d3f3f0799fe",
+          "before_translation_sha256": "51b4a823cc032b07c4897874d68b7c246dea085675772d7dc2ff4c48a966dfa9",
+          "after_translation_sha256": "6079fd56cd5988868efa40df6d43c74e28fd48e82eaf783ac74514548ea00415",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\TAWithPartCredit"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\TAWithPartCredit"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
@@ -66,8 +158,15 @@
       ],
       "visual_review_complete": false,
       "audited_source_corrections": [],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -80,7 +179,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

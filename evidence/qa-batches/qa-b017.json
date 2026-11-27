@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0034",
       "source_sha256": "0d6d2e3280698668b837cef6dcf3134b86d2a4b48831ae516e6e33e42898c79a",
-      "translation_sha256": "70c5498c3491c66150026302bd1cf5791d2a50d2177e49581ae675c2afc5df47",
+      "translation_sha256": "e556b5327bcf4f5fcb30519ec610240a5c01f44eba224b041859b54e33848080",
       "source_bytes": 5540,
-      "translation_bytes": 12972,
+      "translation_bytes": 13528,
       "source_coverage_complete": true,
       "segments": 10,
       "math_multiset_parity": false,
@@ -17,14 +17,19 @@
         "\\[h(n)=\\underbrace{000\\dots0}_{$n$$0$}\\]"
       ],
       "extra_math": [
+        "$B$",
+        "$A$",
         "$s$",
         "$s(n)=1$",
         "$s(n)=0$",
-        "\\[h(n)=\\underbrace{000\\dots0}_{$n$$0$}111\\dots\\]"
+        "\\[h(n)=\\underbrace{000\\dots0}_{$n$$0$}111\\dots\\]",
+        "$h(n)$",
+        "$111\\dots$",
+        "$h$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -84,15 +89,107 @@
           "rationale": "The intended counterexample needs a genuine map into Bin^omega.",
           "precise_review_question": "Does the infinite-tail repair preserve non-surjectivity while making the codomain declaration true?",
           "location_needle": "SOURCE CORRECTION OLSIZ-005"
+        },
+        {
+          "audit_id": "TA-REAUDIT-346",
+          "unit_id": "OLP-0034",
+          "segment_id": "OLP-0034-S04",
+          "kind": "reduction-nonsurjectivity-witness",
+          "action": "எதிரெடுத்துக்காட்டின் ஒவ்வொரு வெளியீடும் பூச்சியத்தில் தொடங்குகிறது. ஒன்றுகளால் மட்டுமே ஆன தொடர் அதன் வீச்சகத்தில் இல்லை.",
+          "chosen_treatment": "எதிரெடுத்துக்காட்டின் ஒவ்வொரு வெளியீடும் பூச்சியத்தில் தொடங்குகிறது. ஒன்றுகளால் மட்டுமே ஆன தொடர் அதன் வீச்சகத்தில் இல்லை.",
+          "source_issue_or_choice": "The counterexample is a well-defined map into infinite binary sequences. Identify an omitted sequence and distinguish the empty informal list.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The counterexample is a well-defined map into infinite binary sequences. Identify an omitted sequence and distinguish the empty informal list.",
+          "reader_summary_ta": "எதிரெடுத்துக்காட்டின் ஒவ்வொரு வெளியீடும் பூச்சியத்தில் தொடங்குகிறது. ஒன்றுகளால் மட்டுமே ஆன தொடர் அதன் வீச்சகத்தில் இல்லை.",
+          "reader_label_ta": "மேற்கோர்த்தல் இல்லாததற்கான சான்று",
+          "reader_question_ta": "எந்த முடிவுறாத இருமத் தொடர் இந்தச் சார்பின் வெளியீடாக அமையாது?",
+          "precise_review_question": "எந்த முடிவுறாத இருமத் தொடர் இந்தச் சார்பின் வெளியீடாக அமையாது?",
+          "location_needle": "$h(n)$ பூச்சியத்தில் தொடங்குகிறது.",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/SIZE-OPENING-REVIEW.json",
+          "source_sha256": "0d6d2e3280698668b837cef6dcf3134b86d2a4b48831ae516e6e33e42898c79a",
+          "before_translation_sha256": "70c5498c3491c66150026302bd1cf5791d2a50d2177e49581ae675c2afc5df47",
+          "after_translation_sha256": "61bf0c55d37138c43b4136ebba006a59abae16dad5e343438dcec1935e619167",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$B$",
+            "$A$",
+            "$h(n)$",
+            "$111\\dots$",
+            "$h$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\dots"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        },
+        {
+          "audit_id": "TA-REAUDIT-513",
+          "unit_id": "OLP-0034",
+          "segment_id": "OLP-0034-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "chosen_treatment": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "source_issue_or_choice": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Carry the substantive introduction, attribution or cross-reference into ordinary reader prose and preserve the section structure.",
+          "reader_summary_ta": "பாடப்பகுதியின் பொருளும் தொடர்புடைய பகுதிகளும் பாடவுரையில் குறிப்பிடப்படுகின்றன.",
+          "reader_label_ta": "பாடப்பகுதியின் பொருள்",
+          "reader_question_ta": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "precise_review_question": "இப்பகுதி எந்தப் பொருளை எடுத்துரைக்கிறது?",
+          "location_needle": "\\olsection{குறைத்தல்}",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "0d6d2e3280698668b837cef6dcf3134b86d2a4b48831ae516e6e33e42898c79a",
+          "before_translation_sha256": "61bf0c55d37138c43b4136ebba006a59abae16dad5e343438dcec1935e619167",
+          "after_translation_sha256": "e556b5327bcf4f5fcb30519ec610240a5c01f44eba224b041859b54e33848080",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
-      "missing_commands": [],
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
       "extra_commands": [
+        "\\dots",
         "\\dots"
       ],
       "command_parity_or_audited_correction": true
@@ -102,7 +199,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

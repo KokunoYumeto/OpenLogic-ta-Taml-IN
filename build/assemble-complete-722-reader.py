@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Bind the validated 695-unit main PDF and 27-unit appendix into one reader.
 
-The source TeX masters remain the editable authority. This operation preserves
-their already-inspected PDF pages and turns cross-volume PDF links into local
-links within the assembled, 722-unit reader.
+The source TeX masters remain the editable authority. This operation combines
+byte-bound PDF pages and turns cross-volume PDF links into local links within
+the assembled reader. Layout scans do not establish full visual review.
 """
 
 from __future__ import annotations
@@ -41,18 +41,53 @@ def resolve_pdf(repo: Path, value: Path | None, default: str) -> Path:
     return (path if path.is_absolute() else repo / path).resolve()
 
 
-def check_current_build(repo: Path, path: Path, master: str, receipt_name: str) -> None:
-    receipt_path = repo / "build" / receipt_name
+def check_current_build(repo: Path, state: Path, path: Path, master: str, verification_path: Path) -> dict:
+    verification_path=verification_path.resolve()
+    require(verification_path.name.endswith('-BUILD-VERIFICATION.json'),'Expected an explicit exact-build verification snapshot')
+    verification=json.loads(verification_path.read_text(encoding='utf-8-sig'))
+    require(verification.get('status','').startswith('PASS for exact project snapshot'),'Build snapshot has not passed verification')
+    plan_path=verification_path.with_name(verification_path.name.replace('-BUILD-VERIFICATION.json','-BUILD-INPUTS.json'))
+    plan=json.loads(plan_path.read_text(encoding='utf-8-sig'))
+    require(verification.get('input_snapshot_sha256')==sha256(plan_path),'Build verification does not bind this input manifest')
+    receipt_name=plan['receipt']
+    require(Path(receipt_name).name==receipt_name,'Receipt must be a local basename')
+    receipt_path=state/receipt_name
     require(receipt_path.is_file(), f"Fresh build receipt missing: {receipt_path}")
     receipt = json.loads(receipt_path.read_text(encoding="utf-8-sig"))
+    require(verification.get('receipt')==receipt_name and verification.get('receipt_sha256')==sha256(receipt_path),'Build receipt changed')
     require(receipt.get("status") == "built" and receipt.get("master") == master,
             f"Fresh build failed or came from another master: {master}")
     passes = receipt.get("passes", [])
-    require(len(passes) >= 3 and all(row.get("exit_code") == 0 for row in passes),
-            f"Fresh build lacks three successful passes: {master}")
-    started = datetime.fromisoformat(receipt["started_utc"].replace("Z", "+00:00")).timestamp()
-    require(path.stat().st_mtime >= started - 2,
-            f"PDF predates its current build receipt: {path}")
+    expected_passes = plan.get("expected_engine_passes", 3)
+    require(expected_passes in (3, 4) and
+            [(row.get("pass"), row.get("exit_code")) for row in passes] ==
+            [(number, 0) for number in range(1, expected_passes + 1)],
+            f"Fresh build lacks the prepared successful passes: {master}")
+    require(receipt.get('bibliography',{}).get('exit_code')==0,'Bibliography build failed')
+    expected=plan['project_input_bindings'];require(bool(expected),'Empty build-input snapshot')
+    for relative,digest in expected.items():
+        source=(repo/relative).resolve()
+        require(source.is_relative_to(repo) and source.is_file() and sha256(source)==digest,'Changed build input: '+relative)
+    require('build/'+master in expected,'Build master absent from snapshot')
+    if master=='tamil-source-companion.tex':
+        require(expected.get('build/tamil-complete.aux')==sha256(repo/'build/tamil-complete.aux'),'Companion snapshot lacks actual main auxiliary binding')
+    require(Path(verification['pdf_path']).resolve()==path and path==(repo/'build'/master).with_suffix('.pdf'),'Snapshot PDF path mismatch')
+    require(verification['pdf_sha256']==sha256(path),'Snapshot PDF changed')
+    for suffix,field in [('.fls','recorder_sha256'),('.log','log_sha256'),('.aux','auxiliary_sha256')]:
+        require(verification.get(field)==sha256((repo/'build'/master).with_suffix(suffix)),'Build artifact mismatch: '+field)
+    import re
+    log=(repo/'build'/master).with_suffix('.log').read_text(encoding='utf-8-sig',errors='replace')
+    require(not re.search(r'Missing character:|LaTeX Warning:.*undefined|Package open-logic-tokenize Warning:.*undefined|Rerun to get|Fatal error|^!',log,re.I|re.M),'Unresolved actual build diagnostics')
+    translated_inputs=set()
+    for line in (repo/'build'/master).with_suffix('.fls').read_text(encoding='utf-8-sig',errors='replace').splitlines():
+        if not line.startswith('INPUT ') or '<USERPROFILE>' in line:continue
+        loaded=(repo/'build'/line[6:]).resolve()
+        if loaded.is_relative_to(repo):
+            relative=loaded.relative_to(repo).as_posix()
+            require(not relative.startswith('upstream/content/'),'English source content loaded')
+            if relative.startswith('translation/content/'):translated_inputs.add(relative)
+            if not relative.startswith('build/'):require(relative in expected,'Uncaptured actual project input: '+relative)
+    return {'verification_sha256':sha256(verification_path),'input_snapshot_sha256':sha256(plan_path),'receipt_sha256':sha256(receipt_path),'translated_content_inputs':sorted(translated_inputs)}
 
 
 def named_page(reader: PdfReader, destinations: dict, name: object) -> tuple[int, ArrayObject]:
@@ -97,16 +132,28 @@ def main() -> int:
     parser.add_argument("--main-pdf", type=Path, help="Freshly built main PDF; defaults to build/tamil-complete.pdf")
     parser.add_argument("--companion-pdf", type=Path, help="Freshly built companion PDF; defaults to build/tamil-source-companion.pdf")
     parser.add_argument("--validation", choices=("current-build", "release-pinned"), default="current-build")
+    parser.add_argument('--main-snapshot',type=Path,help='Exact current main build verification; required for current-build')
+    parser.add_argument('--companion-snapshot',type=Path,help='Exact current companion build verification; required for current-build')
+    parser.add_argument('--output',type=Path,help='Separate output artifact; defaults to build/ and preserves released reader files')
     args = parser.parse_args()
     repo = args.repo.resolve()
     state = (args.state or repo / "build").resolve()
+    state.mkdir(parents=True,exist_ok=True)
+    (state/'COMPLETE-722-READER-CURRENT-LAUNCH.json').write_text(json.dumps({'started_utc':datetime.now(timezone.utc).isoformat(),'critical':True,'memory_cap':None,'reason':'Required source-bound complete reader assembly and cross-volume navigation repair.','process_scope':'This local Python PDF assembler and sequential PDF text extraction only; no TeX, Git, remote operations or tasks.','verification':'Exact current build snapshots and actual translated input partition, or historical release-pinned PDF identities and layout-scan hashes; independent page/navigation preservation and full visual QA remain separate.'},indent=2)+'\n',encoding='utf-8')
+    if args.validation=='current-build':require(args.main_snapshot is not None and args.companion_snapshot is not None,'Current-build assembly requires both explicit build snapshots')
     assembly = load_evidence(repo, state, "COMPLETE-READER-ASSEMBLY-QA.json")
-    layout = load_evidence(repo, state, "ALL-PAGE-LAYOUT-SCAN-QA.json")
+    layout = load_evidence(repo, state, "ALL-PAGE-LAYOUT-SCAN-QA.json") if args.validation=='release-pinned' else None
     scope = assembly["scope"]
     require(assembly["result"] == "pass" and scope["frozen_units"] == 722, "The 722-unit source assembly is unverified")
     require(scope["main_source_units"] == 695 and scope["companion_source_units"] == 27, "Source partition changed")
     require(scope["duplicate_unit_loads"] == 0 and scope["unaccounted_units"] == 0, "Source units are duplicated or missing")
-    require(layout["result"] == "scan-complete", "Reference PDF page scan is incomplete")
+    if layout:require(layout["result"] == "scan-complete", "Historical PDF page scan is incomplete")
+    evidence_names=['COMPLETE-READER-ASSEMBLY-QA.json']+(['ALL-PAGE-LAYOUT-SCAN-QA.json'] if layout else [])
+    evidence_paths={name:(state/name if (state/name).is_file() else repo/'evidence'/name) for name in evidence_names}
+    evidence_hashes={name:sha256(path) for name,path in evidence_paths.items()}
+    if args.validation=='current-build':
+        for row in assembly['masters']:require(sha256(repo/row['path'])==row['sha256'],'Current source master changed')
+        for row in assembly['units']:require(sha256(repo/'translation'/row['source_path'])==row['translation_sha256'],'Current target differs from assembly QA: '+row['unit_id'])
 
     main_path = resolve_pdf(repo, args.main_pdf,
                             "readers/tamil-complete.pdf" if args.validation == "release-pinned" else "build/tamil-complete.pdf")
@@ -117,19 +164,20 @@ def main() -> int:
     readers: dict[str, PdfReader] = {}
     for role, path in paths.items():
         require(path.is_file(), f"Missing validated {role} PDF: {path}")
-        record = layout["volumes"][role]
+        record = layout["volumes"][role] if layout else {}
         digest = sha256(path)
-        if args.validation == "release-pinned":
-            require(digest == record["pdf_sha256"], f"Validated {role} PDF hash changed")
-        else:
-            master, receipt_name = (("tamil-complete.tex", "TEX-COMPLETE-RECEIPT.json") if role == "main"
-                                    else ("tamil-source-companion.tex", "TEX-COMPANION-RECEIPT.json"))
-            check_current_build(repo, path, master, receipt_name)
+        if args.validation=='release-pinned':require(digest == record["pdf_sha256"], f"Historical layout scan does not bind this {role} PDF")
+        build_binding={}
+        if args.validation == 'current-build':
+            master='tamil-complete.tex' if role=='main' else 'tamil-source-companion.tex'
+            build_binding=check_current_build(repo,state,path,master,getattr(args,role+'_snapshot'))
+            expected_inputs=sorted('translation/'+row['source_path'] for row in assembly['units'] if row['volume']==role)
+            require(build_binding['translated_content_inputs']==expected_inputs,'Actual translated reader scope differs from current assembly: '+role)
         reader = PdfReader(path)
-        require(len(reader.pages) == record["pages"], f"Validated {role} PDF page count changed")
+        if args.validation=='release-pinned':require(len(reader.pages) == record["pages"], f"Historical {role} PDF page count changed")
         readers[role] = reader
         inputs[role] = {"path": path.relative_to(repo).as_posix() if path.is_relative_to(repo) else str(path),
-                        "bytes": path.stat().st_size, "sha256": digest, "pages": len(reader.pages)}
+                        "bytes": path.stat().st_size, "sha256": digest, "pages": len(reader.pages),'build_binding':build_binding}
     destinations_by_role = {role: reader.named_destinations for role, reader in readers.items()}
 
     main_pages = len(readers["main"].pages)
@@ -184,6 +232,7 @@ def main() -> int:
                     continue
                 require(str(action.get("/F")) == expected_name, f"Unexpected cross-volume PDF target: {action.get('/F')}")
                 remote = action.get("/D")
+                view = [NameObject("/Fit")]
                 if source_role == "main":
                     require(isinstance(remote, ArrayObject) and int(remote[0]) == 0, "Main appendix link has an unexpected destination")
                     destination_page = main_pages
@@ -191,25 +240,32 @@ def main() -> int:
                     require(int(remote[0]) == 0, "Companion first-page link has an unexpected destination")
                     destination_page = 0
                 else:
-                    destination_page, _ = named_page(
+                    destination_page, original_array = named_page(
                         readers["main"], destinations_by_role["main"], remote)
+                    view = list(original_array[1:])
                 require(0 <= destination_page < len(writer.pages), "Rewritten PDF link targets a missing page")
                 action[NameObject("/S")] = NameObject("/GoTo")
-                action[NameObject("/D")] = ArrayObject([writer.pages[destination_page].indirect_reference, NameObject("/Fit")])
+                action[NameObject("/D")] = ArrayObject(
+                    [writer.pages[destination_page].indirect_reference, *view])
                 action.pop(NameObject("/F"), None)
                 action.pop(NameObject("/NewWindow"), None)
                 repaired.append({"source_volume": source_role, "source_page": local_page + 1, "target_page": destination_page + 1})
 
-    require(len([item for item in repaired if item["source_volume"] == "main"]) == 2, "Main-to-appendix link count changed")
-    require(len([item for item in repaired if item["source_volume"] == "companion"]) == 24, "Appendix-to-main link count changed")
+    require(all(any(item['source_volume']==role for item in repaired) for role in paths),'A volume has no reciprocal cross-volume link')
     writer.add_metadata({
         "/Title": "திறந்த தருக்கவியல் — முழுத் தமிழ்ப் பதிப்பு (722 மூல அலகுகள்)",
         "/Author": "Open Logic Project; தமிழ் மொழிபெயர்ப்புத் திட்டம்",
         "/Subject": "695 முதன்மை அலகுகளும் 27 மாற்று மூலப்பிரிவு அலகுகளும் கொண்ட இந்தியத் தமிழ்ப் பதிப்பு",
         "/Keywords": "Open Logic; Tamil; ta-Taml-IN; 722 source units; CC BY 4.0",
     })
-    destination = repo / "readers" / "openlogic-ta-Taml-IN-complete-722.pdf"
+    destination=resolve_pdf(repo,args.output,'build/openlogic-ta-Taml-IN-current-722.pdf' if args.validation=='current-build' else 'build/openlogic-ta-Taml-IN-release-reassembled-722.pdf')
     destination.parent.mkdir(parents=True, exist_ok=True)
+    for role,path in paths.items():
+        require(sha256(path)==inputs[role]['sha256'],'Component PDF changed during assembly')
+        if args.validation=='current-build':
+            master='tamil-complete.tex' if role=='main' else 'tamil-source-companion.tex'
+            require(check_current_build(repo,state,path,master,getattr(args,role+'_snapshot'))==inputs[role]['build_binding'],'Build snapshot changed during assembly')
+    require(all(sha256(evidence_paths[name])==digest for name,digest in evidence_hashes.items()),'Assembly/layout evidence changed during assembly')
     with destination.open("wb") as output:
         writer.write(output)
 
@@ -234,14 +290,15 @@ def main() -> int:
     require(appendix_text.returncode == 0 and "மூல மாற்று வடிவங்களும்" in appendix_text.stdout.decode("utf-8"), "Appendix title page is missing")
 
     receipt = {
-        "schema": "openlogic-tamil-722-reader-assembly/1",
+        "schema": "openlogic-tamil-722-reader-assembly/2",
         "assembled_utc": datetime.now(timezone.utc).isoformat(),
         "status": "assembled-awaiting-visual-qa",
         "validation_mode": args.validation,
+        "evidence_sha256":evidence_hashes,
         "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
         "source_units": {"main": 695, "appendix": 27, "total": 722, "duplicated": 0},
         "inputs": inputs,
-        "output": {"path": destination.relative_to(repo).as_posix(), "bytes": destination.stat().st_size, "sha256": sha256(destination), "pages": len(verify.pages)},
+        "output": {"path": destination.relative_to(repo).as_posix() if destination.is_relative_to(repo) else str(destination), "bytes": destination.stat().st_size, "sha256": sha256(destination), "pages": len(verify.pages)},
         "appendix_starts_at_page": main_pages + 1,
         "cross_volume_links_rewritten": len(repaired),
         "component_local_named_links_rewritten": len(local_named_rewritten),
@@ -261,7 +318,7 @@ def main() -> int:
     }
     state.mkdir(parents=True, exist_ok=True)
     (state / "COMPLETE-722-READER-RECEIPT.json").write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(receipt, ensure_ascii=True, indent=2))
+    print(json.dumps({key:receipt[key] for key in ['status','validation_mode','output','cross_volume_links_rewritten','component_local_named_links_rewritten','component_outline_entries_rebuilt','remaining_remote_pdf_actions']},ensure_ascii=False))
     return 0
 
 

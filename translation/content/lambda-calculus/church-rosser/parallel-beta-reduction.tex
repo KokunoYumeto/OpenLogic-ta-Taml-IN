@@ -70,11 +70,6 @@
 $(\lambd[f][fx])(\lambd[y][y])$ இன் முழுமை வளர்த்தல் அதே சொல் அல்ல;
 $(\lambd[y][y])x$ ஆகும்.
 
-\begin{editorial}
-  ($\lambd$-)சொற்களின்மீது சார்புகளை மறுநிகழ்வு முறையில் எவ்வாறு
-  வரையறுப்பது என்பதை இன்னும் அறிமுகப்படுத்தவில்லை என்ற சிக்கல் இவ்வரையறைக்கு
-  உள்ளது. எதிர்காலத்தில் சரிசெய்யப்படும்.
-\end{editorial}
 
 \begin{lem}\ollabel{lem:comp}
   $M \bredpar M'$, $R \bredpar R'$ எனில், $\Subst{M}{R}{y}
@@ -83,6 +78,12 @@ $(\lambd[y][y])x$ ஆகும்.
 
 \begin{proof}
   $M \bredpar M'$ இன் !!{derivation} மீது தொகுத்தறிதல் முறையில் நிறுவுவோம்.
+  % SOURCE CORRECTION TA-REAUDIT-187: choose the displayed abstraction binder fresh for both replacements before unfolding substitution order.
+  அருவமாக்கத்தின் பிணைப்பு மாறி $x$ ஐ, $x \neq y$ ஆகவும்
+  $x \notin \FV{R} \cup \FV{R'}$ ஆகவும் அமையுமாறு பிரதிநிதிகளில்
+  தேர்கிறோம். தேவையான மற்ற உட்புற இடைநிறுத்தல்களும் வரையறுக்கப்படும்
+  வகையில் பிணைப்பு மாறிகள் மறுபெயரிடப்படுகின்றன. இதனால் கீழுள்ள
+  இடைநிறுத்தல் வரிசை மாற்றத்தில் மாற்றீட்டின் கட்டற்ற மாறி பிடிக்கப்படாது.
   \begin{enumerate}
     \item கடைசிப் படி \olref{defn:bredpar1}: பயிற்சி.
     \item கடைசிப் படி \olref{defn:bredpar2}: அப்போது $M$ என்பது

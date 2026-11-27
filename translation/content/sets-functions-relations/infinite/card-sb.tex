@@ -27,10 +27,10 @@ $\sqrt{2}$ இன் விகிதமுறாமையைப் போலவ�
 
 % SEGMENT OLP-0054-S02
 \olref[sfr][infinite][dedekind]{Closure} இல் உள்ளதுபோன்ற குறியீட்டைப்
-பயன்படுத்தி, ஒவ்வொரு கணம் $B$ க்கும் சார்பு~$f$ க்கும்
-பின்வருமாறு கொள்க:
+பயன்படுத்தி, எந்தச் சார்பு $f\colon U\to U$ க்கும் $B\subseteq U$ க்கும்
+பின்வருமாறு வரையறுக்கிறோம்.
 \[
-\Closureofunder{f}{B} = \bigcap \Setabs{X}{B \subseteq X
+\Closureofunder{f}{B} = \bigcap \Setabs{X\in\Pow{U}}{B\subseteq X
 \text{ மற்றும் $X$ ஆனது $f$-மூடப்பட்டது}}
 \]
 இவ்வாறு வரையறுக்கப்படும் $\Closureofunder{f}{B}$ என்பது $B$ ஐக்
@@ -38,19 +38,25 @@ $\sqrt{2}$ இன் விகிதமுறாமையைப் போலவ�
 
 % SEGMENT OLP-0054-S03
 \begin{lem}\ollabel{Closureprops}
-	எந்தச் சார்பு $f$ க்கும், எந்த $B$ க்கும்:
+	எந்தச் சார்பு $f\colon U\to U$ க்கும் எந்த $B\subseteq U$ க்கும்:
 	\begin{enumerate}
 		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$; மேலும்
 		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$ ஆனது $f$-மூடப்பட்டது; மேலும்
-		\item\ollabel{Closuresmallest} $X$ ஆனது $f$-மூடப்பட்டும் $B
-		\subseteq X$ எனவும் இருந்தால், $\Closureofunder{f}{B} \subseteq X$.
+		\item\ollabel{Closuresmallest} $X\subseteq U$ ஆனது $f$-மூடப்பட்டும் $B\subseteq X$
+		எனவும் இருந்தால், $\Closureofunder{f}{B} \subseteq X$.
 	\end{enumerate}
 \end{lem}
 
 % SEGMENT OLP-0054-S04
 \begin{proof}
-\olref[sfr][infinite][dedekind]{closureproperties} இல் உள்ளதைப்
-போலவே நிறுவலாம்.
+$U$ ஆனது $B$ ஐக் கொண்ட $f$-மூடிய கணம். எனவே வெட்டப்படும்
+குடும்பம் வெற்றற்றது. அந்தக் குடும்பத்தில் உள்ள ஒவ்வொரு கணமும்
+$B$ ஐக் கொண்டதால் அதன் வெட்டும் $B$ ஐக் கொண்டுள்ளது.
+வெட்டில் $x$ இருந்தால், அந்தக் குடும்பத்தின் ஒவ்வொரு கணத்திலும்
+$f(x)$ உண்டு. ஆகவே வெட்டு $f$-மூடப்பட்டது. வெட்டு ஒவ்வொரு
+குடும்ப உறுப்பின் உட்கணம் என்பதால் மீச்சிறுமை கிடைக்கிறது.
+இது \olref[sfr][infinite][dedekind]{closureproperties} இன்
+நிறுவலைப் போலவே அமைகிறது.
 \end{proof}
 
 ஷ்ரோடர்--பெர்ன்ஸ்டைன் தேற்றத்தை அடைவதற்கு இன்னும் ஒரு உண்மை தேவை:
@@ -58,12 +64,13 @@ $\sqrt{2}$ இன் விகிதமுறாமையைப் போலவ�
 % SEGMENT OLP-0054-S05
 \begin{prop}\ollabel{sbhelper}
 $A \subseteq B \subseteq C$ மற்றும் $A \approx C$ எனில்,
-$\cardeq{\cardeq{A}{B}}{C}$.
+$\cardeq{A}{B}$ மற்றும் $\cardeq{B}{C}$.
 \end{prop}
 
 % SEGMENT OLP-0054-S06
 \begin{proof}
 $f \colon C \to A$ என்ற !!a{bijection} கொடுக்கப்பட்டுள்ளதாகக் கொள்க.
+$A\subseteq C$ என்பதால் $f$ ஐ $C\to C$ என்ற சார்பாகவும் கருதலாம்.
 $F = \Closureofunder{f}{C \setminus B}$ என வைத்து, சார்பகம் $C$ ஆகக்
 கொண்ட ஒரு சார்பு $g$ ஐப் பின்வருமாறு வரையறுக்க:
 \[
@@ -73,7 +80,10 @@ $F = \Closureofunder{f}{C \setminus B}$ என வைத்து, சார்�
 			x & \text{மற்றபடி}
 	\end{cases}
 \]
-$g$ ஆனது $C \to B$ என்ற !!a{bijection} எனக் காட்டுவோம்.
+$x\in F$ எனில் $g(x)=f(x)\in A\subseteq B$.
+$x\notin F$ எனில் $C\setminus B\subseteq F$ என்பதால் $x\in B$.
+எனவே $g(x)=x\in B$. இவ்வாறு $g\colon C\to B$.
+இது ஓர் !!{bijection} எனக் காட்டுவோம்.
 அதிலிருந்து $\comp{f^{-1}}{g} \colon A \to B$ என்பது
 !!a{bijection} எனப் பின்தொடரும்; இது நிறுவலை நிறைவுசெய்யும்.
 
@@ -88,9 +98,9 @@ $y = f(x) \in F$; இது ஒரு முரண்.
 இப்போது $g(x) = g(y)$ எனக் கொள்க. மேலுள்ளதன்படி,
 $x \in F$ எனின், அப்போதும் அப்போது மட்டுமே, $y \in F$.
 $x, y \in F$ எனில், $f(x) = g (x) = g(y) = f(y)$;
-$f$ ஒரு !!a{bijection} என்பதால் $x = y$.
+$f$ ஒரு !!{bijection} என்பதால் $x = y$.
 $x, y \notin F$ எனில், $x = g(x) = g(y) = y$.
-ஆகவே $g$ ஓர் !!a{injection}.
+ஆகவே $g$ ஓர் !!{injection}.
 
 % SEGMENT OLP-0054-S09
 $\ran{g} = B$ என இன்னும் காட்ட வேண்டும். ஆகவே
@@ -113,13 +123,13 @@ $f \colon A \to B$, $g \colon B \to A$ ஆகியவை !!{injection}s
 $\funimage{g}{\funimage{f}{A}} \subseteq g[B] \subseteq A$.
 மேலும் $g$, $f$ இரண்டும் உட்செலுத்தல்கள் என்பதால்,
 $\comp{f}{g} \colon A \to \funimage{g}{\funimage{f}{A}}$ ஆனதும்
-ஓர் !!{injection}; உண்மையில், அதன் வீச்சகத்தை நாம் வரையறுத்த
-விதத்தினாலேயே $\comp{f}{g}$ ஓர் !!a{bijection}.
+ஓர் !!{injection}; உண்மையில், அதன் துணைச்சார்பகத்தை நாம் வரையறுத்த
+விதத்தினாலேயே $\comp{f}{g}$ ஓர் !!{bijection}.
 ஆகவே $\cardeq{\funimage{g}{\funimage{f}{A}}}{A}$;
 எனவே \olref{sbhelper} இன்படி $h \colon A \to \funimage{g}{B}$ என்ற
 !!a{bijection} உள்ளது. மேலும் $g^{-1}$ ஆனது
 $\funimage{g}{B} \to B$ என்ற !!a{bijection}.
-ஆகவே $\comp{h}{g^{-1}} \colon A \to B$ ஓர் !!a{bijection}.
+ஆகவே $\comp{h}{g^{-1}} \colon A \to B$ ஓர் !!{bijection}.
 \end{proof}
 
 \end{document}

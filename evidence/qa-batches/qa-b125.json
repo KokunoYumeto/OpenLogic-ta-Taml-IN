@@ -4,14 +4,23 @@
     {
       "unit_id": "OLP-0232",
       "source_sha256": "24f3238689ed3251d63da8eb5e2daaa5cd99c8f2c29afb114d3b99183e555efc",
-      "translation_sha256": "f44f205b5520bce03b52312f506fd9a7980af6f71a662ea1c0130dd4c3ec988e",
+      "translation_sha256": "19f69095685770bd410444b1c98fbb6906cd81fc5d10a2f01a90392157bbef46",
       "source_bytes": 1535,
-      "translation_bytes": 2957,
+      "translation_bytes": 3289,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$s^m_n(x,a_0,\\dots,a_{m-1})$",
+        "$x$"
+      ],
+      "extra_math": [
+        "$e$",
+        "$m+1$",
+        "$m=0$",
+        "$n=0$",
+        "$s^m_n(e,a_0,\\dots,a_{m-1})$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -24,9 +33,58 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-621",
+          "unit_id": "OLP-0232",
+          "segment_id": "OLP-0232-S01",
+          "kind": "parameter-specialization-program-index",
+          "action": "நிலையான முதல் உள்ளீடுகளைப் பதித்தபின் மீதமுள்ள உள்ளீடுகளுக்கான நிரலின் சுட்டெண் கிடைக்கிறது.",
+          "chosen_treatment": "நிலையான முதல் உள்ளீடுகளைப் பதித்தபின் மீதமுள்ள உள்ளீடுகளுக்கான நிரலின் சுட்டெண் கிடைக்கிறது.",
+          "source_issue_or_choice": "The formal specialization equation is correct. Match both explanatory branches to it by consistently using e for the original program and referring to the returned number as the machine code. State the arity m+1 of the specializing function and the empty-tuple convention.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The formal specialization equation is correct. Match both explanatory branches to it by consistently using e for the original program and referring to the returned number as the machine code. State the arity m+1 of the specializing function and the empty-tuple convention.",
+          "reader_summary_ta": "நிலையான முதல் உள்ளீடுகளைப் பதித்தபின் மீதமுள்ள உள்ளீடுகளுக்கான நிரலின் சுட்டெண் கிடைக்கிறது.",
+          "reader_label_ta": "நிரலின் அளபுருக்களை நிலைப்படுத்துதல்",
+          "reader_question_ta": "எந்தச் சுட்டெண் அசல் நிரலைக் குறிக்கிறது?",
+          "precise_review_question": "எந்தச் சுட்டெண் அசல் நிரலைக் குறிக்கிறது?",
+          "location_needle": "\\iftag{TMs}{$e$ ஒரு டியூரிங் பொறியின் குறியீடு எனில்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-THEORY-OPENING-REVIEW.json",
+          "source_sha256": "24f3238689ed3251d63da8eb5e2daaa5cd99c8f2c29afb114d3b99183e555efc",
+          "before_translation_sha256": "f44f205b5520bce03b52312f506fd9a7980af6f71a662ea1c0130dd4c3ec988e",
+          "after_translation_sha256": "19f69095685770bd410444b1c98fbb6906cd81fc5d10a2f01a90392157bbef46",
+          "expected_missing_math": [
+            "$s^m_n(x,a_0,\\dots,a_{m-1})$",
+            "$x$"
+          ],
+          "expected_extra_math": [
+            "$e$",
+            "$m+1$",
+            "$m=0$",
+            "$n=0$",
+            "$s^m_n(e,a_0,\\dots,a_{m-1})$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -37,14 +95,20 @@
     {
       "unit_id": "OLP-0233",
       "source_sha256": "ebea87bb478e1b3f401702e1ae9d4636e6823c5df78894ad09c8ee0b7fee8e49",
-      "translation_sha256": "d272dbb1dec87be7f3ac5cf315782ceebfaa6f5ff9acbbd8462e6cc7e790d42c",
+      "translation_sha256": "1a92663f82477bf30894972c61e1f5ea247dcceb0958f8eda1d5419001d45616",
       "source_bytes": 1559,
-      "translation_bytes": 3299,
+      "translation_bytes": 3259,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$f_e$",
+        "$f_e(x)=\\fn{Un}(e,x)$"
+      ],
+      "extra_math": [
+        "$f_e(x)\\simeq\\fn{Un}(e,x)$",
+        "$g(\\tuple{x,y,z})\\simeqf(x,y,z)$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -58,27 +122,83 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-622",
+          "unit_id": "OLP-0233",
+          "segment_id": "OLP-0233-S01",
+          "kind": "universal-partial-unary-decoding",
+          "action": "பல உள்ளீடுகளை ஒரே தொடராகக் குறியீடாக்கி ஓரிடப் பகுதிச் சார்பைப் பெறலாம்.",
+          "chosen_treatment": "பல உள்ளீடுகளை ஒரே தொடராகக் குறியீடாக்கி ஓரிடப் பகுதிச் சார்பைப் பெறலாம்.",
+          "source_issue_or_choice": "The theorem gives a binary evaluator universal for unary partial computable functions. Write partial equality for the slices, identify the unary decoder as partial recursive, and explicitly recover the original ternary computation on the tuple code.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The theorem gives a binary evaluator universal for unary partial computable functions. Write partial equality for the slices, identify the unary decoder as partial recursive, and explicitly recover the original ternary computation on the tuple code.",
+          "reader_summary_ta": "பல உள்ளீடுகளை ஒரே தொடராகக் குறியீடாக்கி ஓரிடப் பகுதிச் சார்பைப் பெறலாம்.",
+          "reader_label_ta": "அனைத்தளாவிய பகுதிச் சார்பு",
+          "reader_question_ta": "மூன்று உள்ளீடுகள் எவ்வாறு ஒரே உள்ளீடாகின்றன?",
+          "precise_review_question": "மூன்று உள்ளீடுகள் எவ்வாறு ஒரே உள்ளீடாகின்றன?",
+          "location_needle": "$g(\\tuple{x,y,z})\\simeq f(x,y,z)$",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-THEORY-OPENING-REVIEW.json",
+          "source_sha256": "ebea87bb478e1b3f401702e1ae9d4636e6823c5df78894ad09c8ee0b7fee8e49",
+          "before_translation_sha256": "d272dbb1dec87be7f3ac5cf315782ceebfaa6f5ff9acbbd8462e6cc7e790d42c",
+          "after_translation_sha256": "1a92663f82477bf30894972c61e1f5ea247dcceb0958f8eda1d5419001d45616",
+          "expected_missing_math": [
+            "$f_e(x)=\\fn{Un}(e,x)$",
+            "$f_e$"
+          ],
+          "expected_extra_math": [
+            "$f_e(x)\\simeq\\fn{Un}(e,x)$",
+            "$g(\\tuple{x,y,z})\\simeqf(x,y,z)$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\simeq",
+            "\\simeq",
+            "\\tuple"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\simeq",
+        "\\simeq",
+        "\\tuple"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0234",
       "source_sha256": "b0d4d93239c8276120c26d25bb5caa43e9a71001ccbd1246860cb35bf9a6ebcb",
-      "translation_sha256": "a001cf832607f07e28ccf2278b9f4897bce376a66c108fd8f75fb0760a09d848",
+      "translation_sha256": "486f8db3cee3589397b1b30bb8d625d21d14bfaf7e1341f773e021a85b3af5b5",
       "source_bytes": 1780,
-      "translation_bytes": 4142,
+      "translation_bytes": 4242,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$\\fn{Un}$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -92,14 +212,60 @@
         "uni"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-623",
+          "unit_id": "OLP-0234",
+          "segment_id": "OLP-0234-S01",
+          "kind": "universal-partial-versus-total",
+          "action": "அனைத்தளாவிய மதிப்பீட்டுச் சார்பின் சில உள்ளீடுகளில் மதிப்பு வரையறுக்கப்படாமல் இருக்கலாம்.",
+          "chosen_treatment": "அனைத்தளாவிய மதிப்பீட்டுச் சார்பின் சில உள்ளீடுகளில் மதிப்பு வரையறுக்கப்படாமல் இருக்கலாம்.",
+          "source_issue_or_choice": "The opening of the frozen source mistakenly calls the partial universal evaluator total. Restore universality there, and distinguish the failure of the total diagonal argument in the partial setting while retaining the exercise.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The opening of the frozen source mistakenly calls the partial universal evaluator total. Restore universality there, and distinguish the failure of the total diagonal argument in the partial setting while retaining the exercise.",
+          "reader_summary_ta": "அனைத்தளாவிய மதிப்பீட்டுச் சார்பின் சில உள்ளீடுகளில் மதிப்பு வரையறுக்கப்படாமல் இருக்கலாம்.",
+          "reader_label_ta": "முழு மதிப்பீட்டின் மூலைவிட்டத் தடை",
+          "reader_question_ta": "முழு மதிப்பீட்டுச் சார்பைக் கருதும்போது மூலைவிட்ட வாதம் எதை நிறுவுகிறது?",
+          "precise_review_question": "முழு மதிப்பீட்டுச் சார்பைக் கருதும்போது மூலைவிட்ட வாதம் எதை நிறுவுகிறது?",
+          "location_needle": "பகுதியாகக் கணிக்கத்தக்க சார்புகளுக்கான அனைத்தளாவிய மதிப்பீட்டுச்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/COMPUTABILITY-THEORY-OPENING-REVIEW.json",
+          "source_sha256": "b0d4d93239c8276120c26d25bb5caa43e9a71001ccbd1246860cb35bf9a6ebcb",
+          "before_translation_sha256": "a001cf832607f07e28ccf2278b9f4897bce376a66c108fd8f75fb0760a09d848",
+          "after_translation_sha256": "486f8db3cee3589397b1b30bb8d625d21d14bfaf7e1341f773e021a85b3af5b5",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$\\fn{Un}$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\fn"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\fn"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -107,7 +273,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

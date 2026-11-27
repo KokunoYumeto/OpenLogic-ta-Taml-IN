@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0715",
       "source_sha256": "fb8b9efb660ea25cfabb54808815759be9ec6f51b79a2a9a5ad4267bc0b02994",
-      "translation_sha256": "d0bd58391df12477c251b31194d5b081cd7fd39c49d8288d8f930af717b559b1",
+      "translation_sha256": "dcf66dc953db7b16d4c5f7889f90b2437cb967ec59667e909527fc3201b7003f",
       "source_bytes": 930,
-      "translation_bytes": 1810,
+      "translation_bytes": 2399,
       "source_coverage_complete": true,
       "segments": 3,
       "math_multiset_parity": true,
@@ -51,12 +51,32 @@
           "rationale": "The existing proposition's second item says precisely that Gamma entails A and Gamma entails A implies B give Gamma entails B, matching the source's modus-ponens step.",
           "precise_review_question": "Does the explicit pl:syn:sem locator reach prop:semanticalfacts, and is its second item exactly the entailment rule needed by the proof?",
           "location_needle": "இன் இரண்டாவது உருப்படி"
+        },
+        {
+          "audit_id": "TA-REAUDIT-130",
+          "unit_id": "OLP-0715",
+          "segment_id": "OLP-0715-S01",
+          "kind": "derivation-induction-and-axiom-wording",
+          "action": "Induct on derivation steps with assumptions, correct axiom spelling and explain the empty-premise consistency corollary. Retain the actual semantic reference and its second item.",
+          "source_issue_or_choice": "Induct on derivation steps with assumptions, correct axiom spelling and explain the empty-premise consistency corollary. Retain the actual semantic reference and its second item.",
+          "chosen_treatment": "Induct on derivation steps with assumptions, correct axiom spelling and explain the empty-premise consistency corollary. Retain the actual semantic reference and its second item.",
+          "alternatives_considered": "Retain the verified semantic ambiguity or false scope generalization; replace independently valid historical repairs; claim absent full proof or lexical approval.",
+          "rationale": "Complete frozen/current comparison and the actual parallel definitions justify the bounded prose repairs. All mathematical spans and protected identities retain their independently verified treatment.",
+          "precise_review_question": "Do the current interpretation, induction scope and premise bookkeeping agree with the exact retained formulas?",
+          "location_needle": "TA-REAUDIT-130",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "reader_summary_ta": "முன்கோள்களுள்ள நிறுவலின் படிகளின் மீது தொகுத்தறிதல் செய்யப்படுகிறது; அடிக்கோள் சொல்லும் வெற்றுக் கணத்தின் முரணற்ற முடிவும் தெளிவாக்கப்பட்டன.",
+          "review_receipt": "sol6-reaudit/GENERAL-TAIL-REVIEW.md"
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
@@ -73,7 +93,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

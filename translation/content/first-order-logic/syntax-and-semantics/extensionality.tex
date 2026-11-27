@@ -7,6 +7,8 @@
 \begin{document}
 
 % SEGMENT OLP-0165-S01
+% TA-REAUDIT-155: final equality and its explanation remain separate rows.
+% TA-REAUDIT-140: fixed domain, relevant terms and defined substitution.
 
 \olfileid{fol}{syn}{ext}
 
@@ -16,7 +18,7 @@
 சிலவேளைகளில் பொருத்தம் எனவும் அழைக்கப்படும் விரிவுநிலையை
 முறைசாராமல் பின்வருமாறு கூறலாம்: !!a{variable} ஒதுக்கீடு~$s$ ஐச்
 சார்ந்து !!a{structure}~$\Struct M$ இல் !!{formula}~$!A$ இன்
-நிறைவுறுத்தலைப் பாதிக்கும் காரணிகள், !!{domain} இன் அளவும் $!A$ இல்
+நிறைவுறுத்தலைப் பாதிக்கும் காரணிகள், !!{domain} தானும் $!A$ இல்
 உண்மையில் தோன்றும் மொழிக்கூறுகளுக்கு~$\Struct M$ மற்றும்~$s$ செய்யும்
 ஒதுக்கீடுகளும் மட்டுமே.
 
@@ -29,7 +31,7 @@ $!A$ மெய்யா என்பதிலும்~$\Struct M$ மற்ற�
 
 \begin{prop}[விரிவுநிலை]
   \ollabel{prop:extensionality}
-  $!A$ ஒரு !!a{formula} ஆகவும், $\Domain{M_1} = \Domain{M_2}$ கொண்ட
+  $!A$ !!a{formula} ஆகவும், $\Domain{M_1} = \Domain{M_2}$ கொண்ட
   $\Struct M_1$ மற்றும் $\Struct M_2$ ஆகியவை !!{structure}s ஆகவும்,
   $s$ ஆனது $\Domain{M_1} = \Domain{M_2}$ மீதான மாறி ஒதுக்கீடாகவும்
   இருக்கட்டும். $!A$ இல் தோன்றும் ஒவ்வொரு !!{constant}~$c$, தொடர்புக்
@@ -40,7 +42,8 @@ $!A$ மெய்யா என்பதிலும்~$\Struct M$ மற்ற�
 \end{prop}
 
 \begin{proof}
-  முதலில், ஒவ்வொரு சொல்லுக்கும்
+  முதலில், கருதுகோளில் பொருள்விளக்கங்கள் ஒத்துப்போகும் குறிகளை
+  மட்டுமே கொண்ட ஒவ்வொரு சொல்லுக்கும்
   $\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$ என்று $t$ மீதான
   தொகுத்தறிதலால் நிரூபிக்க. பின்னர், $!A$ அணுவாக உள்ள தொகுத்தறிதல்
   அடிப்படை நிலையில் இப்போது நிரூபித்த கூற்றைப் பயன்படுத்தி, $!A$
@@ -54,7 +57,7 @@ $!A$ மெய்யா என்பதிலும்~$\Struct M$ மற்ற�
 
 \begin{cor}[!!^{sentence}s க்கான விரிவுநிலை]
   \ollabel{cor:extensionality-sent}
-  $!A$ ஒரு !!a{sentence} ஆகவும், $\Struct{M_1}$, $\Struct{M_2}$ ஆகியவை
+  $!A$ !!a{sentence} ஆகவும், $\Struct{M_1}$, $\Struct{M_2}$ ஆகியவை
   \olref{prop:extensionality} இல் உள்ளவையாகவும் இருக்கட்டும். அப்போது
   $\Sat{M_1}{!A}$ அப்போதும் அப்போது மட்டுமே $\Sat{M_2}{!A}$.
 \end{cor}
@@ -64,12 +67,12 @@ $!A$ மெய்யா என்பதிலும்~$\Struct M$ மற்ற�
 \olref[ass]{cor:sat-sentence} ஐப் பயன்படுத்திக் கிடைக்கிறது.
 \end{proof}
 
-மேலும், ஒரு சொல்லின் மதிப்பும், !!a{structure} ஒரு !!a{formula} ஐ
-நிறைவுறுத்துகிறதா என்பதும் அதன் துணைச்சொற்களின் மதிப்புகளை மட்டுமே
-சார்ந்துள்ளன.
+மேலும், !!a{structure} இல் ஒரு சொல்லின் மதிப்பையும் !!a{formula} இன்
+நிறைவுறுத்தலையும் கணக்கிடும்போது, வரையறுக்கப்பட்ட பதிலீட்டின் விளைவு
+பதிலிடும் சொல்லின் மதிப்பை மட்டுமே சார்ந்திருக்கும்.
 
 \begin{prop}\ollabel{prop:ext-terms}
-$\Struct M$ ஒரு !!a{structure} ஆகவும், $t$ மற்றும் $t'$ சொற்களாகவும்,
+$\Struct M$ !!a{structure} ஆகவும், $t$ மற்றும் $t'$ சொற்களாகவும்,
 $s$ ஒரு மாறி ஒதுக்கீடாகவும் இருக்கட்டும். அப்போது
 $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
@@ -84,7 +87,7 @@ $t$ மீதான தொகுத்தறிதலால்.
 
 \item $t$ ஆனது $x$ அல்லாத ஒரு மாறி, அதாவது $t \ident y$, எனில்
   $\Subst{t}{t'}{x} = y$; மேலும்
-  $\varAssign{s}{\Subst{s}{\Value{t'}{M}[s]}{x}}{x}$.
+  $\varAssign{s}{\Subst{s}{\Value{t'}{M}[s]}{x}}{x}$
   என்பதால் $\Value{y}{M}[s] =
   \Value{y}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 
@@ -94,7 +97,7 @@ $t$ மீதான தொகுத்தறிதலால்.
 
 \item $t \ident \Atom{f}{t_1,\dots,t_n}$ எனில்:
 \begin{multline*}
-  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
+  \Value{\Subst{t}{t'}{x}}{M}[s] \\
   \begin{aligned}[b]
 & = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
 & \qquad    \text{$\Subst{t}{t'}{x}$ இன் வரையறையின்படி}\\
@@ -104,16 +107,18 @@ $t$ மீதான தொகுத்தறிதலால்.
 & = \Assign{f}{M}(\Value{t_1}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}], \dots,
    \Value{t_n}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}])\\
 & \qquad    \text{தொகுத்தறிதல் கருதுகோளின்படி}\\
-& = \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]
-    \text{$\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$ இன் வரையறையின்படி}
+& = \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]\\
+& \qquad \text{$\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$ இன் வரையறையின்படி}
   \end{aligned}
 \end{multline*}
 \end{enumerate}
 \end{proof}
 
 \begin{prop}\ollabel{prop:ext-formulas} $\Struct M$ ஒரு
-!!a{structure} ஆகவும், $!A$ ஒரு !!a{formula} ஆகவும், $t'$ ஒரு
-சொல்லாகவும், $s$ ஒரு மாறி ஒதுக்கீடாகவும் இருக்கட்டும். அப்போது
+!!{structure} ஆகவும், $!A$ !!a{formula} ஆகவும், $t'$ ஒரு
+சொல்லாகவும், $x$ ஒரு மாறியாகவும், $s$ ஒரு மாறி ஒதுக்கீடாகவும் இருக்கட்டும்.
+பதிலீட்டின்போது பதிலிடும் சொல்லிலுள்ள மாறிகள் எதுவும் புதிதாகக்
+கட்டுணாதிருக்கட்டும். அப்போது
 $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ அப்போதும் அப்போது மட்டுமே
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}
@@ -141,6 +146,8 @@ $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
   ஒதுக்கீட்டை~$\Subst{s}{m}{x}$ ஆக மாற்றி, பின்னர் $\Struct{M}$ மற்றும்
   ~$\Subst{s}{m}{x}$ ஐச் சார்ந்த~$t$ இன் மதிப்பையோ,
   $\Sat{M}{!A}[\Subst{s}{m}{x}]$ பொருந்துகிறதா என்பதையோ கருதலாம்.
+  வாய்பாட்டிற்கான பதிலீடு வரையறுக்கப்பட்டிருக்க வேண்டும் என்ற
+  மாறிப்பிடிப்பைத் தவிர்க்கும் நிபந்தனை இங்கும் பொருந்தும்.
   \Cref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
   இவ்விரு வழிகளில் எதைப் பயன்படுத்தினாலும் விடை ஒன்றே என்பதை
   உறுதிப்படுத்துகின்றன.

@@ -33,6 +33,7 @@
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
       "missing_environments": [],
       "extra_environments": [],
@@ -47,9 +48,9 @@
     {
       "unit_id": "OLP-0002",
       "source_sha256": "c0399669611ed01993ceb58beba2458d7a7b48102089d3a521ccb4c6d4624baa",
-      "translation_sha256": "fc0e6aab825ded86580bac01120386203e449d9a9511494db84d577df5d7aa29",
+      "translation_sha256": "d9b63ecddab2d7f7b9ee0acfb205eac132b159119770e5168db3b16070e1359c",
       "source_bytes": 2303,
-      "translation_bytes": 4802,
+      "translation_bytes": 2243,
       "source_coverage_complete": true,
       "segments": 3,
       "math_multiset_parity": true,
@@ -57,14 +58,12 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
         "Logic",
-        "OLP",
         "Open",
-        "PDF",
         "Project",
         "applied",
         "calculus",
@@ -98,28 +97,76 @@
         "valued"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-508",
+          "unit_id": "OLP-0002",
+          "segment_id": "OLP-0002-S01",
+          "kind": "reader-editorial-content",
+          "action": "பாடத்திற்கான மாதிரித் தொகுப்புகளும் இயக்கிக் கோப்பும் இணைக்கப்பட்டுள்ளன.",
+          "chosen_treatment": "பாடத்திற்கான மாதிரித் தொகுப்புகளும் இயக்கிக் கோப்பும் இணைக்கப்பட்டுள்ளன.",
+          "source_issue_or_choice": "State the collection’s purpose and preserve both original links to example courses and the sample driver.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "State the collection’s purpose and preserve both original links to example courses and the sample driver.",
+          "reader_summary_ta": "பாடத்திற்கான மாதிரித் தொகுப்புகளும் இயக்கிக் கோப்பும் இணைக்கப்பட்டுள்ளன.",
+          "reader_label_ta": "மாதிரிப் பாடத்தொகுப்புகள்",
+          "reader_question_ta": "ஒரு பாடத்திற்கான மாதிரித் தொகுப்பையும் இயக்கிக் கோப்பையும் எங்கே காணலாம்?",
+          "precise_review_question": "ஒரு பாடத்திற்கான மாதிரித் தொகுப்பையும் இயக்கிக் கோப்பையும் எங்கே காணலாம்?",
+          "location_needle": "இந்தத் தமிழ் நூல் Open Logic Project",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "c0399669611ed01993ceb58beba2458d7a7b48102089d3a521ccb4c6d4624baa",
+          "before_translation_sha256": "fc0e6aab825ded86580bac01120386203e449d9a9511494db84d577df5d7aa29",
+          "after_translation_sha256": "d9b63ecddab2d7f7b9ee0acfb205eac132b159119770e5168db3b16070e1359c",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\emph",
+            "\\end"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
-      "missing_environments": [],
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\emph",
+        "\\end"
+      ],
       "extra_commands": [],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0003",
       "source_sha256": "f5eb4b8801890604b79298e46a8327f34ca3bb9ed673d798ec3436d349f22926",
-      "translation_sha256": "2fdcfba480ed32fe51243f2aecb51e0f61a68e6f11327e2f5c4e71f34ebd19cf",
+      "translation_sha256": "fd8784775c3f1cda269028d3034f230c0167b3117811f34fe7ebc73445a957c8",
       "source_bytes": 709,
-      "translation_bytes": 1203,
+      "translation_bytes": 1207,
       "source_coverage_complete": true,
       "segments": 2,
       "math_multiset_parity": true,
@@ -127,14 +174,15 @@
       "extra_math": [],
       "token_key_parity": true,
       "identifier_parity": true,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
-        "OLP",
+        "Button",
         "Open",
         "Set",
         "Theory",
+        "Tim",
         "arithmetization",
         "functions",
         "include",
@@ -147,20 +195,72 @@
         "size"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-509",
+          "unit_id": "OLP-0003",
+          "segment_id": "OLP-0003-S01",
+          "kind": "part-title-credit",
+          "action": "எண்முறைமைகள், முடிவிலி ஆகியவற்றுக்கான மூல நூல் குறிப்பிடப்படுகிறது.",
+          "chosen_treatment": "எண்முறைமைகள், முடிவிலி ஆகியவற்றுக்கான மூல நூல் குறிப்பிடப்படுகிறது.",
+          "source_issue_or_choice": "Place Tim Button’s credit, source title and prerequisite explanation on the part title page.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Place Tim Button’s credit, source title and prerequisite explanation on the part title page.",
+          "reader_summary_ta": "எண்முறைமைகள், முடிவிலி ஆகியவற்றுக்கான மூல நூல் குறிப்பிடப்படுகிறது.",
+          "reader_label_ta": "முறைசாராத கணக்கோட்பாட்டின் மூலம்",
+          "reader_question_ta": "எண்முறைமைகள், முடிவிலி ஆகியவற்றுக்கு எந்த நூல் மூலமாக அமைந்துள்ளது?",
+          "precise_review_question": "எண்முறைமைகள், முடிவிலி ஆகியவற்றுக்கு எந்த நூல் மூலமாக அமைந்துள்ளது?",
+          "location_needle": "(Tim Button)",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/READER-EDITORIAL-REVIEW.json",
+          "source_sha256": "f5eb4b8801890604b79298e46a8327f34ca3bb9ed673d798ec3436d349f22926",
+          "before_translation_sha256": "2fdcfba480ed32fe51243f2aecb51e0f61a68e6f11327e2f5c4e71f34ebd19cf",
+          "after_translation_sha256": "852949634aef781944784099d1fb9b32da96098a2ca46d267fb035981bf01f67",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\end"
+          ],
+          "expected_extra_commands": [
+            "\\TAWithPartCredit",
+            "\\emph"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{editorial}",
+            "\\end{editorial}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
-      "missing_environments": [],
+      "missing_environments": [
+        "\\begin{editorial}",
+        "\\end{editorial}"
+      ],
       "extra_environments": [],
       "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\TAWithPartCredit",
+        "\\emph"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],

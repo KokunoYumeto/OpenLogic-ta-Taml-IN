@@ -4,9 +4,9 @@
     {
       "unit_id": "OLP-0695",
       "source_sha256": "0f91cc46f6a51b41d17bc3817c450ac73887d6114130365f9449ba7c7b4cc61d",
-      "translation_sha256": "3807149d53a73fae3d803d72ae81ca904fecd19fd44524687e1fcd49f04a9cfd",
+      "translation_sha256": "62b8bdd615d7db73b65de03cabe40e8d3ff8b701388710b32bdf82528e9d5bad",
       "source_bytes": 3832,
-      "translation_bytes": 6342,
+      "translation_bytes": 7187,
       "source_coverage_complete": true,
       "segments": 4,
       "math_multiset_parity": true,
@@ -24,12 +24,36 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-104",
+          "unit_id": "OLP-0695",
+          "segment_id": "OLP-0695-S01",
+          "kind": "typed-reconstruction-and-minimal-used-context",
+          "action": "Require a well-typed term for reconstruction and distinguish minimal used assumptions from unused context entries; correct premise/sequent wording and title.",
+          "source_issue_or_choice": "Require a well-typed term for reconstruction and distinguish minimal used assumptions from unused context entries; correct premise/sequent wording and title.",
+          "chosen_treatment": "Require a well-typed term for reconstruction and distinguish minimal used assumptions from unused context entries; correct premise/sequent wording and title.",
+          "alternatives_considered": "Retain the inherited unqualified statement or incorrect lexical/formal convention.",
+          "rationale": "Full source/target and actual rule/macro comparison establishes the stated scope; missing source proofs remain explicitly uncompleted.",
+          "precise_review_question": "Do the stated typing, context and reduction conditions support the exact claim without an inherited existence or complete-proof overclaim?",
+          "location_needle": "TA-REAUDIT-104",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "review_receipt": "sol6-reaudit/PTY-REVIEW.md",
+          "reader_summary_ta": "மீட்டமைப்புக்கு சரியாக வகையிடப்பட்ட சொல் தேவை; பயன்படுத்தப்படாத சூழல் இணைகள் புதிய அடிக்கோள்களாக ஆகாது. முன்கோள், தொடரணி சொற்களும் தலைப்பும் திருத்தப்பட்டன."
+        }
+      ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -42,7 +66,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

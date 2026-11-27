@@ -4,14 +4,26 @@
     {
       "unit_id": "OLP-0415",
       "source_sha256": "ac462d167fe4acb6dee2adad68ff523384f14e0bd9976bad5d48fe34f2af8bab",
-      "translation_sha256": "9b62dc72e34ab5bfb4ba7fc8417824324903f7794fe12e39921e455752398de0",
+      "translation_sha256": "7e2e5f695ce68620a67d166c397c5a49092bd0739b66cda1812d38833cdafd3f",
       "source_bytes": 2914,
-      "translation_bytes": 6537,
+      "translation_bytes": 7309,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
+      "math_multiset_parity": false,
       "missing_math": [],
-      "extra_math": [],
+      "extra_math": [
+        "$w,v$",
+        "$w$",
+        "$w$",
+        "$w$",
+        "$w$",
+        "$v$",
+        "$v$",
+        "$p$",
+        "$p$",
+        "$\\Boxp$",
+        "$!A$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -25,22 +37,78 @@
         "section"
       ],
       "visual_review_complete": false,
-      "audited_source_corrections": [],
+      "audited_source_corrections": [
+        {
+          "audit_id": "TA-REAUDIT-482",
+          "unit_id": "OLP-0415",
+          "segment_id": "OLP-0415-S01",
+          "kind": "modal-validity-countermodel-and-necessitation",
+          "action": "அணுகப்படும் உலகில் மெய்யான வாய்பாடு தொடக்க உலகில் பொய்யாக இருக்கலாம்.",
+          "chosen_treatment": "அணுகப்படும் உலகில் மெய்யான வாய்பாடு தொடக்க உலகில் பொய்யாக இருக்கலாம்.",
+          "source_issue_or_choice": "Give an explicit countermodel to unrestricted T and state the accessible-world and no-successor cases in necessitation.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Give an explicit countermodel to unrestricted T and state the accessible-world and no-successor cases in necessitation.",
+          "reader_summary_ta": "அணுகப்படும் உலகில் மெய்யான வாய்பாடு தொடக்க உலகில் பொய்யாக இருக்கலாம்.",
+          "reader_label_ta": "வாய்ப்புநிலைச் செல்லுபடித்தன்மை",
+          "reader_question_ta": "எந்த இரு உலக மாதிரியில் கட்டாயத்திலிருந்து மெய்மை பின்வராது?",
+          "precise_review_question": "எந்த இரு உலக மாதிரியில் கட்டாயத்திலிருந்து மெய்மை பின்வராது?",
+          "location_needle": "இரு உலகங்கள்",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MANY-VALUED-MODAL-REVIEW.json",
+          "source_sha256": "ac462d167fe4acb6dee2adad68ff523384f14e0bd9976bad5d48fe34f2af8bab",
+          "before_translation_sha256": "9b62dc72e34ab5bfb4ba7fc8417824324903f7794fe12e39921e455752398de0",
+          "after_translation_sha256": "7e2e5f695ce68620a67d166c397c5a49092bd0739b66cda1812d38833cdafd3f",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$w,v$",
+            "$w$",
+            "$w$",
+            "$w$",
+            "$w$",
+            "$v$",
+            "$v$",
+            "$p$",
+            "$p$",
+            "$\\Boxp$",
+            "$!A$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\Box"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
+        }
+      ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Box"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0416",
       "source_sha256": "d951c14acce27168cd66ef02bdecd76610bb803879b399ec08e82183aa8732aa",
-      "translation_sha256": "8b25a08f9d0036f3966a67dd75ce33ffd214acb3dbffedd9c10c503192dd0ee4",
+      "translation_sha256": "1faeb3a755c8d0a29ec439593865bc73abf399bfdd899ea8549f06f31a3aed99",
       "source_bytes": 6733,
-      "translation_bytes": 10115,
+      "translation_bytes": 10575,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
@@ -49,6 +117,8 @@
         "\\begin{align*}\\pSat{v}{!B\\lif!C}\\Leftrightarrow{}&\\pSat{v}{!B}\\pSat{v}{!C}\\\\&\\pSat/{v}{!B}\\pSat/{v}{!C}\\\\&\\qquad$\\pSat{v}{}$\\\\\\Leftrightarrow{}&\\mSat{M}{\\SSubst{!B}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad\\mSat{M}{\\SSubst{!C}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\mSat/{M}{\\SSubst{!B}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad\\mSat/{M}{\\SSubst{!C}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad\\\\\\Leftrightarrow{}&\\mSat{M}{\\SSubst{(!B\\liff!C)}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad$\\mSat{M}{}[w]$.\\end{align*}"
       ],
       "extra_math": [
+        "$i$",
+        "$i$",
         "\\begin{align*}\\pSat{v}{\\lnot!B}\\Leftrightarrow{}&\\pSat/{v}{!B}\\\\&\\qquad$\\pSat{v}{}$;\\\\\\Leftrightarrow{}&\\mSat/{M}{\\SSubst{!B}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad\\\\\\Leftrightarrow{}&\\mSat{M}{\\SSubst{\\lnot!B}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad$\\mSat{M}{}[w]$.\\end{align*}",
         "\\begin{align*}\\pSat{v}{!B\\liff!C}\\Leftrightarrow{}&\\pSat{v}{!B}\\pSat{v}{!C}\\\\&\\pSat/{v}{!B}\\pSat/{v}{!C}\\\\&\\qquad$\\pSat{v}{}$\\\\\\Leftrightarrow{}&\\mSat{M}{\\SSubst{!B}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad\\mSat{M}{\\SSubst{!C}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\mSat/{M}{\\SSubst{!B}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad\\mSat/{M}{\\SSubst{!C}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad\\\\\\Leftrightarrow{}&\\mSat{M}{\\SSubst{(!B\\liff!C)}{\\subst{!D_1}{p_1},\\dots,\\subst{!D_n}{p_n}}}[w]\\\\&\\qquad$\\mSat{M}{}[w]$.\\end{align*}"
       ],
@@ -144,10 +214,52 @@
           "rationale": "Only replacing the isolated connective makes the derivation a valid induction case for the stated formula constructor.",
           "precise_review_question": "Does the repaired derivation prove the biconditional case from start to finish?",
           "location_needle": "SOURCE CORRECTION TA-NML-009"
+        },
+        {
+          "audit_id": "TA-REAUDIT-489",
+          "unit_id": "OLP-0416",
+          "segment_id": "OLP-0416-S01",
+          "kind": "tautological-instance-falsity-base-case",
+          "action": "பொய்மை மாறிலி நிறைவுறாது என்று கூறும் இரண்டு தீர்ப்புகளும் மெய்.",
+          "chosen_treatment": "பொய்மை மாறிலி நிறைவுறாது என்று கூறும் இரண்டு தீர்ப்புகளும் மெய்.",
+          "source_issue_or_choice": "In the falsity case both displayed non-satisfaction judgments hold. The inherited Tamil prose incorrectly denies both. Clarify the valuation hypothesis for every index and the contrapositive argument.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "In the falsity case both displayed non-satisfaction judgments hold. The inherited Tamil prose incorrectly denies both. Clarify the valuation hypothesis for every index and the contrapositive argument.",
+          "reader_summary_ta": "பொய்மை மாறிலி நிறைவுறாது என்று கூறும் இரண்டு தீர்ப்புகளும் மெய்.",
+          "reader_label_ta": "மெய்ம நிகழ்வுத் துணைத்தேற்றம்",
+          "reader_question_ta": "பொய்மை மாறிலிக்கான இரு நிறைவுறாமைத் தீர்ப்புகளுக்கும் என்ன மெய்மதிப்பு?",
+          "precise_review_question": "பொய்மை மாறிலிக்கான இரு நிறைவுறாமைத் தீர்ப்புகளுக்கும் என்ன மெய்மதிப்பு?",
+          "location_needle": "[w]$ ஆகிய இரண்டும் மெய்.",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "d951c14acce27168cd66ef02bdecd76610bb803879b399ec08e82183aa8732aa",
+          "before_translation_sha256": "8b25a08f9d0036f3966a67dd75ce33ffd214acb3dbffedd9c10c503192dd0ee4",
+          "after_translation_sha256": "1faeb3a755c8d0a29ec439593865bc73abf399bfdd899ea8549f06f31a3aed99",
+          "expected_missing_math": [],
+          "expected_extra_math": [
+            "$i$",
+            "$i$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
@@ -164,14 +276,20 @@
     {
       "unit_id": "OLP-0417",
       "source_sha256": "2644661ac31c8a11b18826df77ecd26332c0b3452f584d08260c01ee4fe727dc",
-      "translation_sha256": "577cf48472fd76625e131b71e010f676da953b4e8b227072791f7b59de979f28",
+      "translation_sha256": "6ded966162b4f48a157c5c34f32ece28b2b6eafa8a1bc09f58a02ec60faa6ef6",
       "source_bytes": 6462,
-      "translation_bytes": 13118,
+      "translation_bytes": 13241,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "$V'(p_i)=\\Setabs{w}{\\mSat{M}{!D_i}[w]}$"
+      ],
+      "extra_math": [
+        "$V'(p_i)=\\Setabs{w\\inW}{\\mSat{M}{!D_i}[w]}$",
+        "$q$",
+        "$V'(q)=V(q)$"
+      ],
       "token_key_parity": true,
       "identifier_parity": true,
       "environment_parity": true,
@@ -207,30 +325,82 @@
           "rationale": "Every listed first-column schema is valid and every listed second-column schema has an ordinary relational countermodel, matching the exercise's asserted division.",
           "precise_review_question": "Does the repaired caption accurately state the two classifications already asserted by the table and exercise?",
           "location_needle": "SOURCE CORRECTION TA-NML-010"
+        },
+        {
+          "audit_id": "TA-REAUDIT-490",
+          "unit_id": "OLP-0417",
+          "segment_id": "OLP-0417-S01",
+          "kind": "schema-substitution-total-valuation",
+          "action": "பதிலீடு செய்யப்படாத மாறிகளுக்கு புதிய மதிப்பளிப்பு பழைய மதிப்பையே அளிக்கிறது.",
+          "chosen_treatment": "பதிலீடு செய்யப்படாத மாறிகளுக்கு புதிய மதிப்பளிப்பு பழைய மதிப்பையே அளிக்கிறது.",
+          "source_issue_or_choice": "Define the substitution-induced valuation on all variables, assigning original values outside the substitution list, and restrict the set comprehension to worlds in W.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Define the substitution-induced valuation on all variables, assigning original values outside the substitution list, and restrict the set comprehension to worlds in W.",
+          "reader_summary_ta": "பதிலீடு செய்யப்படாத மாறிகளுக்கு புதிய மதிப்பளிப்பு பழைய மதிப்பையே அளிக்கிறது.",
+          "reader_label_ta": "திட்டவடிவமும் பதிலீட்டு மதிப்பளிப்பும்",
+          "reader_question_ta": "பட்டியலில் இல்லாத ஒரு மாறிக்கு புதிய மதிப்பளிப்பு என்ன மதிப்பை அளிக்கிறது?",
+          "precise_review_question": "பட்டியலில் இல்லாத ஒரு மாறிக்கு புதிய மதிப்பளிப்பு என்ன மதிப்பை அளிக்கிறது?",
+          "location_needle": "பிற கூற்று மாறிகள்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "2644661ac31c8a11b18826df77ecd26332c0b3452f584d08260c01ee4fe727dc",
+          "before_translation_sha256": "577cf48472fd76625e131b71e010f676da953b4e8b227072791f7b59de979f28",
+          "after_translation_sha256": "6ded966162b4f48a157c5c34f32ece28b2b6eafa8a1bc09f58a02ec60faa6ef6",
+          "expected_missing_math": [
+            "$V'(p_i)=\\Setabs{w}{\\mSat{M}{!D_i}[w]}$"
+          ],
+          "expected_extra_math": [
+            "$V'(p_i)=\\Setabs{w\\inW}{\\mSat{M}{!D_i}[w]}$",
+            "$q$",
+            "$V'(q)=V(q)$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [
+            "\\in"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\in"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0418",
       "source_sha256": "825d28934a3a8ef5f7f6775e0624e97ede3be1ae9c0dc7af64883becb0bcfdee",
-      "translation_sha256": "bdb28d2532d65a802dfdf30653381809fcc3d05562079c344788fb20c29f2211",
+      "translation_sha256": "c63290667cf8a3f7fcd7a6d2d14fc6f6991c8b94b6cdd8fbfd14f246e47b462d",
       "source_bytes": 3406,
-      "translation_bytes": 6257,
+      "translation_bytes": 6437,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
+        "$!B\\in\\Gamma$",
         "$\\mModel{M'}=\\{W',R',V'\\}$"
       ],
       "extra_math": [
+        "$!B$",
+        "$\\Gamma$",
         "$\\mModel{M'}=\\tuple{W',R',V'}$"
       ],
       "token_key_parity": true,
@@ -274,14 +444,62 @@
           "rationale": "Component roles and order are fixed throughout the chapter, and the immediately following clauses separately identify W', R' and V'.",
           "precise_review_question": "Is the corrected countermodel typed consistently as an ordered model triple?",
           "location_needle": "SOURCE CORRECTION TA-NML-011"
+        },
+        {
+          "audit_id": "TA-REAUDIT-491",
+          "unit_id": "OLP-0418",
+          "segment_id": "OLP-0418-S01",
+          "kind": "local-entailment-joint-premises",
+          "action": "ஒவ்வொரு மாதிரியின் ஒவ்வோர் உலகிலும் எல்லா முன்கோள்களும் மெய்யானால் முடிவும் அங்கே மெய்.",
+          "chosen_treatment": "ஒவ்வொரு மாதிரியின் ஒவ்வோர் உலகிலும் எல்லா முன்கோள்களும் மெய்யானால் முடிவும் அங்கே மெய்.",
+          "source_issue_or_choice": "Rewrite the nested conditional as an explicit condition at every world of every model, with all premises tested together. Retain both countermodels.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "Rewrite the nested conditional as an explicit condition at every world of every model, with all premises tested together. Retain both countermodels.",
+          "reader_summary_ta": "ஒவ்வொரு மாதிரியின் ஒவ்வோர் உலகிலும் எல்லா முன்கோள்களும் மெய்யானால் முடிவும் அங்கே மெய்.",
+          "reader_label_ta": "உலகச் சார்பான பின்விளைவு",
+          "reader_question_ta": "பின்விளைவுக்கான நிபந்தனையில் முன்கோள்களும் முடிவும் எந்த உலகில் மதிப்பிடப்படுகின்றன?",
+          "precise_review_question": "பின்விளைவுக்கான நிபந்தனையில் முன்கோள்களும் முடிவும் எந்த உலகில் மதிப்பிடப்படுகின்றன?",
+          "location_needle": "பின்வரும் நிபந்தனை நிறைவுறும்போது",
+          "source_error_verified": false,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/MODAL-SYNTAX-SEMANTICS-REVIEW.json",
+          "source_sha256": "825d28934a3a8ef5f7f6775e0624e97ede3be1ae9c0dc7af64883becb0bcfdee",
+          "before_translation_sha256": "bdb28d2532d65a802dfdf30653381809fcc3d05562079c344788fb20c29f2211",
+          "after_translation_sha256": "c63290667cf8a3f7fcd7a6d2d14fc6f6991c8b94b6cdd8fbfd14f246e47b462d",
+          "expected_missing_math": [
+            "$!B\\in\\Gamma$"
+          ],
+          "expected_extra_math": [
+            "$!B$",
+            "$\\Gamma$"
+          ],
+          "expected_missing_commands": [
+            "\\in"
+          ],
+          "expected_extra_commands": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": false,
-      "missing_commands": [],
+      "missing_commands": [
+        "\\in"
+      ],
       "extra_commands": [
         "\\tuple"
       ],
@@ -292,7 +510,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

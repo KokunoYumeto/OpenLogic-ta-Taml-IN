@@ -4,17 +4,25 @@
     {
       "unit_id": "OLP-0294",
       "source_sha256": "0bc250900584465d2c4b4db0dc26dbad8b6b23ed808586d9080afe9f91255b32",
-      "translation_sha256": "ca7ca918afffcfe7b9b411eabb0ee63c46fbc25fd827e5515f651832c2b7dae1",
+      "translation_sha256": "48a24e7e80dc121c64ccd9f165b33c351c7dc3320b9120ab776f4d0fd4172057",
       "source_bytes": 8388,
-      "translation_bytes": 16962,
+      "translation_bytes": 17587,
       "source_coverage_complete": true,
       "segments": 1,
       "math_multiset_parity": false,
       "missing_math": [
-        "\\[\\Char{=}(x_0,x_1)=\\begin{cases}1&x_0=x_1\\\\0&otherwise\\end{cases}\\]"
+        "\\[\\Char{=}(x_0,x_1)=\\begin{cases}1&x_0=x_1\\\\0&otherwise\\end{cases}\\]",
+        "$Q\\Proves\\eq/[\\numn][\\numm]$",
+        "$\\lforall[x][\\lforall[y][\\eq[x'][y']\\lif\\eq[x][y]]]$"
       ],
       "extra_math": [
-        "\\[\\Char{=}(x_0,x_1)=\\begin{cases}1&x_0=x_1\\\\0&\\end{cases}\\]"
+        "\\[\\Char{=}(x_0,x_1)=\\begin{cases}1&x_0=x_1\\\\0&\\end{cases}\\]",
+        "$\\Th{Q}\\Proves\\eq/[\\numn][\\numm]$",
+        "$!Q_2$",
+        "$\\eq/[\\num{0}][\\num{n+1}]$",
+        "$\\eq/[\\num{n+1}][\\num{0}]$",
+        "$\\lforall[x][\\lforall[y][(\\eq[x'][y']\\lif\\eq[x][y])]]$",
+        "$\\eq[y][\\num{k}]$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -22,14 +30,12 @@
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
-        "Modus",
         "align",
         "bre",
         "inc",
         "include",
         "logic",
         "open",
-        "ponens",
         "req",
         "section"
       ],
@@ -59,31 +65,113 @@
           "rationale": "The text wrapper is required for correct script shaping, and removing text bodies during formal-skeleton comparison leaves the intended zero branch unchanged.",
           "precise_review_question": "Does the cases display now read naturally in Tamil while retaining the exact 1/0 conditions?",
           "location_needle": "\\Char{=}(x_0, x_1) ="
+        },
+        {
+          "audit_id": "TA-REAUDIT-466",
+          "unit_id": "OLP-0294",
+          "segment_id": "OLP-0294-S01",
+          "kind": "numeral-separation-and-addition-uniqueness",
+          "action": "வேறுபட்ட எண்ணுருக்களின் சமனின்மையை ராபின்சன் எண்கணிதத்தில் நிறுவலாம்.",
+          "chosen_treatment": "வேறுபட்ட எண்ணுருக்களின் சமனின்மையை ராபின்சன் எண்கணிதத்தில் நிறுவலாம்.",
+          "source_issue_or_choice": "The distinct-numeral proof leaves m=0 implicit and does not specify symmetry. In the addition proof make the reversal of equality and the final generalization explicit.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The distinct-numeral proof leaves m=0 implicit and does not specify symmetry. In the addition proof make the reversal of equality and the final generalization explicit.",
+          "reader_summary_ta": "வேறுபட்ட எண்ணுருக்களின் சமனின்மையை ராபின்சன் எண்கணிதத்தில் நிறுவலாம்.",
+          "reader_label_ta": "எண்ணுருக்களின் சமனின்மை",
+          "reader_question_ta": "பூச்சியத்தை ஒப்பிடும் நேர்வில் எந்த அடிகோள் பொருந்துகிறது?",
+          "precise_review_question": "பூச்சியத்தை ஒப்பிடும் நேர்வில் எந்த அடிகோள் பொருந்துகிறது?",
+          "location_needle": "சமச்சீர்மையால் வேண்டிய சமனியம்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/ROBINSON-ARITHMETIC-REVIEW.json",
+          "source_sha256": "0bc250900584465d2c4b4db0dc26dbad8b6b23ed808586d9080afe9f91255b32",
+          "before_translation_sha256": "ca7ca918afffcfe7b9b411eabb0ee63c46fbc25fd827e5515f651832c2b7dae1",
+          "after_translation_sha256": "48a24e7e80dc121c64ccd9f165b33c351c7dc3320b9120ab776f4d0fd4172057",
+          "expected_missing_math": [
+            "$Q\\Proves\\eq/[\\numn][\\numm]$",
+            "$\\lforall[x][\\lforall[y][\\eq[x'][y']\\lif\\eq[x][y]]]$"
+          ],
+          "expected_extra_math": [
+            "$\\Th{Q}\\Proves\\eq/[\\numn][\\numm]$",
+            "$!Q_2$",
+            "$\\eq/[\\num{0}][\\num{n+1}]$",
+            "$\\eq/[\\num{n+1}][\\num{0}]$",
+            "$\\lforall[x][\\lforall[y][(\\eq[x'][y']\\lif\\eq[x][y])]]$",
+            "$\\eq[y][\\num{k}]$"
+          ],
+          "expected_missing_commands": [
+            "\\text"
+          ],
+          "expected_extra_commands": [
+            "\\Th",
+            "\\eq",
+            "\\eq",
+            "\\eq",
+            "\\num",
+            "\\num",
+            "\\num",
+            "\\num",
+            "\\num"
+          ],
+          "command_accounting_note": "Offsets the earlier literal text-macro count for the current command extractor.",
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
+      "command_multiset_parity": false,
       "missing_commands": [],
-      "extra_commands": [],
+      "extra_commands": [
+        "\\Th",
+        "\\eq",
+        "\\eq",
+        "\\eq",
+        "\\num",
+        "\\num",
+        "\\num",
+        "\\num",
+        "\\num"
+      ],
       "command_parity_or_audited_correction": true
     },
     {
       "unit_id": "OLP-0295",
       "source_sha256": "7dc6295f9eb46462918d4b261094f0e6fe0c6bae7d7aeac12603e45c0afd9bf6",
-      "translation_sha256": "edc2b6665277697a1d30f7a6721277febf6f3726b4734a847d755657e2a00c6e",
+      "translation_sha256": "ed4ec5666db83aa2e98601829eef3859033c88358576ecb2e4260e960312bb01",
       "source_bytes": 3449,
-      "translation_bytes": 6460,
+      "translation_bytes": 7420,
       "source_coverage_complete": true,
       "segments": 1,
-      "math_multiset_parity": true,
-      "missing_math": [],
-      "extra_math": [],
+      "math_multiset_parity": false,
+      "missing_math": [
+        "\\begin{align*}\\Th{Q}&\\Proves\\lforall[y][(!A_g(\\num{n},y)\\lif\\eq[y][\\num{k}])]$!A_g$$g$\\Th{Q}&\\Proves\\lforall[z][(!A_f(\\num{k},z)\\lif\\eq[z][\\num{m}])]$!A_f$$f$\\Th{Q}&\\Proves\\lforall[z][(\\lexists[y][(!A_g(\\num{n},y)\\land!A_f(y,z))]\\lif\\eq[z][\\num{m}])].\\end{align*}",
+        "\\begin{multline*}\\lexists[y_0\\dots][\\lexists[y_{k-1}][(!A_{g_0}(x_0,\\dots,x_{l-1},y_0)\\land\\dots\\land{}]]\\\\!A_{g_{k-1}}(x_0,\\dots,x_{l-1},y_{k-1})\\land!A_f(y_0,\\dots,y_{k-1},z))\\end{multline*}"
+      ],
+      "extra_math": [
+        "\\begin{align*}\\Th{Q}&\\Proves\\lforall[y][(!A_g(\\num{n},y)\\lif\\eq[y][\\num{k}])]$!A_g$$g$\\Th{Q}&\\Proves\\lforall[z][(!A_f(\\num{k},z)\\lif\\eq[z][\\num{m}])]$!A_f$$f$$\\num{k}$$\\num{m}$\\Th{Q}&\\Proves\\lforall[z][(\\lexists[y][(!A_g(\\num{n},y)\\land!A_f(y,z))]\\lif\\eq[z][\\num{m}])].\\end{align*}",
+        "\\[\\lexists[y_0][\\dots\\lexists[y_{k-1}][\\bigl(\\bigwedge_{i<k}!A_{g_i}(\\vec{x},y_i)\\land!A_f(y_0,\\dots,y_{k-1},z)\\bigr)]],\\]",
+        "$\\vec{x}$",
+        "$x_0,\\dots,x_{l-1}$",
+        "$y_i$",
+        "$z$"
+      ],
       "token_key_parity": true,
       "identifier_parity": false,
-      "environment_parity": true,
+      "environment_parity": false,
       "unicode_nfc": true,
       "replacement_char_absent": true,
       "english_words_for_review": [
@@ -92,7 +180,6 @@
         "inc",
         "include",
         "logic",
-        "multline",
         "open",
         "req",
         "section"
@@ -121,15 +208,131 @@
           "rationale": "The phrase 'proofs ... and ...' and the two immediately preceding propositions uniquely identify the intended pair and their natural order.",
           "precise_review_question": "Does the exercise now direct the reader to both the existence and uniqueness proofs exactly once?",
           "location_needle": "SOURCE CORRECTION TA-INC-018"
+        },
+        {
+          "audit_id": "TA-REAUDIT-467",
+          "unit_id": "OLP-0295",
+          "segment_id": "OLP-0295-S01",
+          "kind": "composition-quantifier-scope",
+          "action": "இடைநிலை மாறிகளுக்கான அளவையீடுகள் இணைப்பு முழுவதையும் கட்டுகின்றன.",
+          "chosen_treatment": "இடைநிலை மாறிகளுக்கான அளவையீடுகள் இணைப்பு முழுவதையும் கட்டுகின்றன.",
+          "source_issue_or_choice": "The display closes the quantifier macros before the last representing conjuncts. Scope all intermediate witnesses over every conjunct and identify their values in the unary uniqueness proof.",
+          "alternatives_considered": "Preserve the inherited text or state the verified condition at the relevant passage.",
+          "rationale": "The display closes the quantifier macros before the last representing conjuncts. Scope all intermediate witnesses over every conjunct and identify their values in the unary uniqueness proof.",
+          "reader_summary_ta": "இடைநிலை மாறிகளுக்கான அளவையீடுகள் இணைப்பு முழுவதையும் கட்டுகின்றன.",
+          "reader_label_ta": "சேர்ப்பின் இடைநிலை மாறிகள்",
+          "reader_question_ta": "இடைநிலை மாறிகள் எந்த இணைப்புறுப்புகளில் வருகின்றன?",
+          "precise_review_question": "இடைநிலை மாறிகள் எந்த இணைப்புறுப்புகளில் வருகின்றன?",
+          "location_needle": "வெளியீட்டு மாறி $z$ இலிருந்தும்",
+          "source_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/ROBINSON-ARITHMETIC-REVIEW.json",
+          "source_sha256": "7dc6295f9eb46462918d4b261094f0e6fe0c6bae7d7aeac12603e45c0afd9bf6",
+          "before_translation_sha256": "edc2b6665277697a1d30f7a6721277febf6f3726b4734a847d755657e2a00c6e",
+          "after_translation_sha256": "0491026f824ff2def23b06a90d89ed8a20fe57571d8da3be30ba1790e5291863",
+          "expected_missing_math": [
+            "\\begin{align*}\\Th{Q}&\\Proves\\lforall[y][(!A_g(\\num{n},y)\\lif\\eq[y][\\num{k}])]$!A_g$$g$\\Th{Q}&\\Proves\\lforall[z][(!A_f(\\num{k},z)\\lif\\eq[z][\\num{m}])]$!A_f$$f$\\Th{Q}&\\Proves\\lforall[z][(\\lexists[y][(!A_g(\\num{n},y)\\land!A_f(y,z))]\\lif\\eq[z][\\num{m}])].\\end{align*}",
+            "\\begin{multline*}\\lexists[y_0\\dots][\\lexists[y_{k-1}][(!A_{g_0}(x_0,\\dots,x_{l-1},y_0)\\land\\dots\\land{}]]\\\\!A_{g_{k-1}}(x_0,\\dots,x_{l-1},y_{k-1})\\land!A_f(y_0,\\dots,y_{k-1},z))\\end{multline*}"
+          ],
+          "expected_extra_math": [
+            "\\begin{align*}\\Th{Q}&\\Proves\\lforall[y][(!A_g(\\num{n},y)\\lif\\eq[y][\\num{k}])]$!A_g$$g$\\Th{Q}&\\Proves\\lforall[z][(!A_f(\\num{k},z)\\lif\\eq[z][\\num{m}])]$!A_f$$f$$\\num{k}$$\\num{m}$\\Th{Q}&\\Proves\\lforall[z][(\\lexists[y][(!A_g(\\num{n},y)\\land!A_f(y,z))]\\lif\\eq[z][\\num{m}])].\\end{align*}",
+            "\\[\\lexists[y_0][\\dots\\lexists[y_{k-1}][\\bigl(\\bigwedge_{i<k}!A_{g_i}(\\vec{x},y_i)\\land!A_f(y_0,\\dots,y_{k-1},z)\\bigr)]],\\]",
+            "$\\vec{x}$",
+            "$x_0,\\dots,x_{l-1}$",
+            "$y_i$",
+            "$z$"
+          ],
+          "expected_missing_commands": [
+            "\\begin",
+            "\\dots",
+            "\\dots",
+            "\\land",
+            "\\land",
+            "\\end"
+          ],
+          "expected_extra_commands": [
+            "\\num",
+            "\\num",
+            "\\bigl",
+            "\\bigwedge",
+            "\\vec",
+            "\\vec",
+            "\\bigr"
+          ],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_environments": [
+            "\\begin{multline*}",
+            "\\end{multline*}"
+          ],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "translation_error_verified": true
+        },
+        {
+          "audit_id": "TA-REAUDIT-865",
+          "unit_id": "OLP-0295",
+          "segment_id": "OLP-0295-S01",
+          "kind": "translation-biconditional-wording",
+          "action": "இரு சார்புச் சமன்பாடுகளுக்கும் ஒரே இடைமதிப்பு வேண்டும். அத்தகைய இடைமதிப்பு இருப்பதும் கூட்டுச்சார்பின் சமன்பாடும் நிகர்.",
+          "chosen_treatment": "இரு சார்புச் சமன்பாடுகளுக்கும் ஒரே இடைமதிப்பு வேண்டும். அத்தகைய இடைமதிப்பு இருப்பதும் கூட்டுச்சார்பின் சமன்பாடும் நிகர்.",
+          "source_issue_or_choice": "The graph of the composition uses one intermediate value satisfying both graph equalities.",
+          "rationale": "The graph of the composition uses one intermediate value satisfying both graph equalities.",
+          "reader_summary_ta": "இரு சார்புச் சமன்பாடுகளுக்கும் ஒரே இடைமதிப்பு வேண்டும். அத்தகைய இடைமதிப்பு இருப்பதும் கூட்டுச்சார்பின் சமன்பாடும் நிகர்.",
+          "reader_label_ta": "கூட்டுச்சார்பின் இடைமதிப்பு",
+          "reader_question_ta": "இரு சமன்பாடுகளும் ஒரே இடைமதிப்புக்குப் பொருந்துகின்றனவா?",
+          "precise_review_question": "The graph of the composition uses one intermediate value satisfying both graph equalities.",
+          "location_needle": "ஒரு~$y$ இருக்கும்போது, அப்போதும் அப்போது\nமட்டுமே, $h(x) = z$",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/ARITHMETIC-REPRESENTABILITY-WORDING-CORRECTIONS-722.json",
+          "source_sha256": "7dc6295f9eb46462918d4b261094f0e6fe0c6bae7d7aeac12603e45c0afd9bf6",
+          "before_translation_sha256": "0491026f824ff2def23b06a90d89ed8a20fe57571d8da3be30ba1790e5291863",
+          "after_translation_sha256": "ed4ec5666db83aa2e98601829eef3859033c88358576ecb2e4260e960312bb01",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [
+        "\\begin{multline*}",
+        "\\end{multline*}"
+      ],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
-      "command_multiset_parity": true,
-      "missing_commands": [],
-      "extra_commands": [],
+      "command_multiset_parity": false,
+      "missing_commands": [
+        "\\begin",
+        "\\dots",
+        "\\dots",
+        "\\land",
+        "\\land",
+        "\\end"
+      ],
+      "extra_commands": [
+        "\\num",
+        "\\num",
+        "\\bigl",
+        "\\bigwedge",
+        "\\vec",
+        "\\vec",
+        "\\bigr"
+      ],
       "command_parity_or_audited_correction": true
     }
   ],
@@ -137,7 +340,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }

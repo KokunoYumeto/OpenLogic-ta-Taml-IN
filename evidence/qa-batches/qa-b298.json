@@ -4,19 +4,21 @@
     {
       "unit_id": "OLP-0635",
       "source_sha256": "df5d36d65e7abafe7503527229866dfc618527177e567b16ce33ec01c683783d",
-      "translation_sha256": "5b07801ab369cd653243391e1bcecba3a1a8abb66154687a5187d4a7e4658337",
+      "translation_sha256": "2636e742edf4f11d3b5d457a10652d1073b54f761d878dae7a599d364ebf5052",
       "source_bytes": 4097,
-      "translation_bytes": 9492,
+      "translation_bytes": 10260,
       "source_coverage_complete": true,
       "segments": 7,
       "math_multiset_parity": false,
       "missing_math": [
         "$f'(c)$",
         "$f'(c)$",
-        "\\[(\\forall\\epsilon>0)(\\exists\\delta>0)\\forallx\\left(|x-c|<\\delta\\lif|g(x)-\\ell|<\\epsilon\\right).\\]"
+        "\\[(\\forall\\epsilon>0)(\\exists\\delta>0)\\forallx\\left(|x-c|<\\delta\\lif|g(x)-\\ell|<\\epsilon\\right).\\]",
+        "$|x-c|<\\delta$"
       ],
       "extra_math": [
-        "\\[(\\forall\\epsilon>0)(\\exists\\delta>0)\\forallx\\left(0<|x-c|<\\delta\\lif|g(x)-\\ell|<\\epsilon\\right).\\]"
+        "\\[(\\forall\\epsilon>0)(\\exists\\delta>0)\\forallx\\left(0<|x-c|<\\delta\\lif|g(x)-\\ell|<\\epsilon\\right).\\]",
+        "$0<|x-c|<\\delta$"
       ],
       "token_key_parity": true,
       "identifier_parity": true,
@@ -78,13 +80,70 @@
           "rationale": "The section later defines continuity separately by f(c)=lim f(x), which requires the limit itself to be independent of the value at c.",
           "precise_review_question": "Should the quantified implication require 0 < |x-c| < delta to represent the ordinary limit being described?",
           "location_needle": "SOURCE CORRECTION TA-HIS-002"
+        },
+        {
+          "audit_id": "TA-REAUDIT-034",
+          "unit_id": "OLP-0635",
+          "kind": "limit-prose-puncture",
+          "action": "Carry the puncture into the prose and state the domain/accumulation assumption.",
+          "source_issue_or_choice": "The formula had been corrected but the explanatory inequality still included the approached point.",
+          "chosen_treatment": "Carry the puncture into the prose and state the domain/accumulation assumption.",
+          "alternatives_considered": "Retain the previous text; a weaker note would leave the instructional defect unresolved.",
+          "rationale": "Definition of an ordinary limit excludes the approached point; input values must belong to the function domain and approach the point.",
+          "precise_review_question": "Does the current text preserve the source intent with a mathematically coherent limit or expansion convention?",
+          "location_needle": "SOURCE CORRECTION TA-REAUDIT-034",
+          "expected_missing_math": [
+            "$|x-c|<\\delta$"
+          ],
+          "expected_extra_math": [
+            "$0<|x-c|<\\delta$"
+          ],
+          "expected_missing_commands": [],
+          "expected_extra_commands": [],
+          "expected_extra_environments": [],
+          "expected_extra_identifiers": [],
+          "review_receipt": "sol6-reaudit/HISTORY-SET-THEORY-REVIEW.md"
+        },
+        {
+          "audit_id": "TA-REAUDIT-874",
+          "unit_id": "OLP-0635",
+          "segment_id": "OLP-0635-S06",
+          "kind": "translation-biconditional-wording",
+          "action": "ஒரு புள்ளியில் சார்பின் மதிப்பு அங்குள்ள எல்லைக்குச் சமமாக இருப்பதும் சார்பு அங்கே தொடர்ச்சியாக இருப்பதும் நிகர்.",
+          "chosen_treatment": "ஒரு புள்ளியில் சார்பின் மதிப்பு அங்குள்ள எல்லைக்குச் சமமாக இருப்பதும் சார்பு அங்கே தொடர்ச்சியாக இருப்பதும் நிகர்.",
+          "source_issue_or_choice": "Continuity at c is equivalent to equality between the function value and the limit at c.",
+          "rationale": "Continuity at c is equivalent to equality between the function value and the limit at c.",
+          "reader_summary_ta": "ஒரு புள்ளியில் சார்பின் மதிப்பு அங்குள்ள எல்லைக்குச் சமமாக இருப்பதும் சார்பு அங்கே தொடர்ச்சியாக இருப்பதும் நிகர்.",
+          "reader_label_ta": "ஒரு புள்ளியில் தொடர்ச்சி",
+          "reader_question_ta": "மதிப்பும் எல்லையும் சமமாக இருப்பது இருதிசையிலும் தொடர்ச்சியை வரையறுக்கிறதா?",
+          "precise_review_question": "Continuity at c is equivalent to equality between the function value and the limit at c.",
+          "location_needle": "$f(c) = \\lim_{x \\rightarrow c} f(x)$ பொருந்தும்போது,\nஅப்போதும் அப்போது மட்டுமே, $f$ ஆனது $c$-இல் \\emph{தொடர்ச்சியானது}.",
+          "alternatives_considered": "Retain the earlier wording or make the verified mathematical or notational relation explicit in the existing presentation.",
+          "source_error_verified": false,
+          "translation_error_verified": true,
+          "optional_suggestion": false,
+          "implemented_in_current_translation": true,
+          "review_receipt": "sol6-reaudit/REMAINING-DEFINITION-BICONDITIONAL-CORRECTIONS-722.json",
+          "source_sha256": "df5d36d65e7abafe7503527229866dfc618527177e567b16ce33ec01c683783d",
+          "before_translation_sha256": "6826784358425acb904bceea8f560ef62da0a2d5ce59f69fe4595dd7e2cc3e4d",
+          "after_translation_sha256": "2636e742edf4f11d3b5d457a10652d1073b54f761d878dae7a599d364ebf5052",
+          "expected_missing_math": [],
+          "expected_extra_math": [],
+          "expected_missing_tokens": [],
+          "expected_extra_tokens": [],
+          "expected_missing_commands": [],
+          "expected_extra_commands": []
         }
       ],
       "missing_tokens": [],
       "extra_tokens": [],
       "token_key_parity_or_audited_correction": true,
       "identifier_replacements_valid": true,
+      "expected_extra_identifiers": [],
       "identifier_parity_or_audited_correction": true,
+      "missing_environments": [],
+      "extra_environments": [],
+      "environment_parity_or_audited_correction": true,
       "normalized_math_replacements_valid": true,
       "math_parity_or_audited_correction": true,
       "command_multiset_parity": true,
@@ -97,7 +156,7 @@
   "release_ready": false,
   "unresolved": [
     "Visual/font/copy-search checks pending",
-    "Remainder of corpus pending",
+    "Final full-corpus verification pending",
     "Whole reader and publication pending"
   ]
 }
