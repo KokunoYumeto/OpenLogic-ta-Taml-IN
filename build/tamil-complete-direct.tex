@@ -53859,7 +53859,7 @@ $\Sigma$-முரணற்றது எனில், அது குறைந�
 \def\olfilename{complete-consistent-sets}
 
 % BEGIN SOURCE UNIT OLP-0443 content/normal-modal-logic/completeness/complete-consistent-sets.tex
-% Exact modular target bytes: 10819; SHA256: 5b695ecb5c7fb088dffcc7c7df2bad03102442da170de91d9f16305bfe91db41
+% Exact modular target bytes: 11112; SHA256: 57c99c16f0f62a820592b924b07e685692128dcca00ca983c44c5875354058b5
 % SEGMENT OLP-0443-S01
 
 
@@ -53990,7 +53990,10 @@ $\Sigma$ வாய்ப்புநிலை !!{formula}s கொண்ட ஒ�
       (!A \lif \lnot !B)$ ஒரு மெய்ம நிகழ்வு என்பதால்,
       $!A \in \Gamma$ எனில் $\lnot !B \in \Gamma$; $\Gamma$ ஆனது
       $\Sigma$-முரணற்றது என்பதால், $!B \notin \Gamma$. அதேபோல்,
-      $!B \in \Gamma$ எனில் $!A \notin \Gamma$. ஆகவே
+      $!B \in \Gamma$ எனில் $!A \notin \Gamma$. மேலும்
+      $!A \notin \Gamma$ எனில், $\Gamma$ நிறைவானது என்பதால்
+      $\lnot !A \in \Gamma$; $\lnot(!A \liff !B) \lif (\lnot !A \lif !B)$
+      ஒரு மெய்ம நிகழ்வு என்பதால் $!B \in \Gamma$. ஆகவே
       $!A \in \Gamma$, $!B \in \Gamma$ இரண்டும் அல்ல; மேலும்
       $!A \notin \Gamma$, $!B \notin \Gamma$ இரண்டும் அல்ல.}}{}
   \end{enumerate}
@@ -76607,7 +76610,7 @@ $!D$, $!E$ க்கும் $\Log{G3c} \Proves[2] !D \land !E  \fCenter !D
 \def\olfilename{proof-examples}
 
 % BEGIN SOURCE UNIT OLP-0702 content/proof-theory/sequent-calculus/proof-examples.tex
-% Exact modular target bytes: 22002; SHA256: 9ee53f7a24d6f488f833c941da1a181ea3e1918f45ce13309f2b2513af0063a8
+% Exact modular target bytes: 22131; SHA256: 744bbea58bf2568e7ed31c530c2c18dd9832854d567168b87f625965431498f4
 % SEGMENT OLP-0702-S01
 
 
@@ -76756,10 +76759,11 @@ $!D, !C \Sequent !E, !C$ ஐப் பின்வருமாறு
 \emph{திட்டவடிவமானது}.
 
 % SEGMENT OLP-0702-S05
-\Log{G3c} இல் அடிக்கோள்கள்
-$!A, \Gamma \Sequent \Delta, !A$
-என்ற வடிவிலான தொடரணிகள்; இங்கு
-$!A$ அணு வாய்பாடாக இருக்க வேண்டும்.
+\Log{G3c} இல் $!A, \Gamma \Sequent \Delta, !A$
+என்ற வடிவிலான அடிக்கோள்களில்
+$!A$ அணு வாய்பாடாக இருக்க வேண்டும்
+(இவை தவிர $\lfalse, \Gamma \Sequent \Delta$
+என்ற வடிவிலான தொடரணிகளும் அடிக்கோள்கள்).
 எனவே $!D, !C \Sequent !E, !C$
 என்பது \Log{G3c} அடிக்கோள் போலத்
 தோன்றினாலும்
@@ -84866,7 +84870,7 @@ $!A \ident \lexists[x][!B(x)]$ என்ற
 \def\olfilename{translations}
 
 % BEGIN SOURCE UNIT OLP-0678 content/proof-theory/normalization/translations.tex
-% Exact modular target bytes: 32320; SHA256: dcf35b2625797562e905b60b0fc74f350e216770bb91ac360504ec5b6f01c1d2
+% Exact modular target bytes: 32464; SHA256: 863935c2313663af27f1765760e515f94c877c3b7a35f31967d40ca73a3f8e1f
 % SEGMENT OLP-0678-S01
 
 
@@ -85059,10 +85063,11 @@ $\delta$ ஓர் அனுமான விதியில்
     $x:!C \in \Gamma$.
   \end{enumerate}
   இப்போது~$!C$ இன் வடிவத்தைப் பொறுத்து
-  நேர்வுகளைப் பிரிப்போம். அந்தக்
-  கிளையிலுள்ள ஒவ்வொரு $S_i$ யும் ஓர்
+  நேர்வுகளைப் பிரிப்போம். அந்தக் கிளையின் இறுதித் தொடரணியைத்
+  தவிர ஒவ்வொரு $S_i$ யும் ஓர்
   !!a{elimination} விதியின்
-  முதன்முன்கோள்; எனவே
+  முதன்முன்கோள்; எனவே குறிப்பாக அதன்
+  முதல் தொடரணியான
   $x:!C \Sequent !C$ க்கும் இது பொருந்தும்.
 
 % SEGMENT OLP-0678-S05
