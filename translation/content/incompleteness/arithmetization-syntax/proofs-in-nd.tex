@@ -24,8 +24,12 @@
 \end{explain}
 
 \begin{defn}
-  $\delta$ இயல்பான வருவித்தலில் !!a{derivation} எனில், $\Gn{\delta}$
-  பின்வருமாறு தொகுத்தறிதலாக வரையறுக்கப்படுகிறது:
+  இயல்பான வருவித்தலின் !!a{derivation} ஐக் குறியீடாக்குமுன், வெவ்வேறு
+  விடுவிப்பு அனுமானங்கள் வெவ்வேறு சிட்டைகளைக் கொண்டிருக்குமாறு நேர்ம எண்
+  சிட்டைகளை மறுபெயரிடுக. எடுகோளின் சிட்டை அந்த அனுமானத்தைக் குறிக்கிறது;
+  அந்த விதி விடுவிப்பை அனுமதிக்கும் முன்கோள்களில் மட்டுமே அது வருகிறது.
+  இம்மறுபெயரிடல் எந்த வாய்பாட்டையோ விடுவிப்புத் தொடர்பையோ மாற்றாது.
+  பின்னர் $\Gn{\delta}$ பின்வருமாறு தொகுத்தறிதலாக வரையறுக்கப்படுகிறது:
   \begin{enumerate}
   \item
     எடுகோள்~$!A$ மட்டுமே $\delta$ வில் இருந்தால், $\Gn{\delta}$ என்பது
@@ -102,6 +106,17 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
 தொடர்பு என்று காட்டுவதே இலக்கு.
 \end{explain}
 
+முதன்மை மீள்வரையறைப் பயனிலை $\fn{Node}(d)$ பின்வருமாறு அமையட்டும்:
+\[
+\fn{Seq}(d)\land
+[((d)_0=0\land\len{d}=3)\lor
+ ((d)_0\leq3\land\len{d}=(d)_0+4)].
+\]
+இது எடுகோள் அல்லது அனுமானத்தின் வரிசைத் தொகுதியின் துல்லியமான வடிவத்தைச்
+சோதிக்கிறது. கீழுள்ள ஒவ்வொரு விதிச் சோதனையும் $\fn{Node}(d)$ ஐயும்,
+ஒவ்வோர் உடனடி உட்வருவித்தலுக்கும் $1\leq i\leq(d)_0$ எனும்போது
+$\fn{Node}((d)_i)$ ஐயும் கோருகிறது.
+
 \begin{prop}
   பின்வரும் தொடர்புகள் முதன்மை மீள்வரையறையானவை:
   \begin{enumerate}
@@ -129,12 +144,13 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
     இல் அறிமுகப்படுத்திய
     மரங்களின் குறியீடாக்கத்தின் ஒரு சிறப்பு நேர்வு என்பதை நினைவுகூர்க.
     ஆகவே, முதன்மை மீள்வரையறைச் சார்பு $\fn{SubtreeSeq}(d)$ ஆனது~$d$ இன்
-    அனைத்து உட்-!!{derivation}s இன் கோடல் எண்களைக் கொண்ட ஒரு தொடரை
-    ($d$ ஐ மிஞ்சாத நீளமுடையதை) தருகிறது. எனவே பின்வருமாறு வரையறுக்கலாம்:
-    \[
-    \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
+    அனைத்து உட்-!!{derivation}s இன் கோடல் எண்களைக் கொண்ட ஒரு தொடரைத்
+    தருகிறது. இப்பட்டியலில் மீள்வருகைகள் இருக்கலாம். எனவே பின்வருமாறு வரையறுக்கலாம்:
+    \begin{multline*}
+    \fn{Assum}(x, d, n) \defiff {}\\
+    \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
-    \]
+    \end{multline*}
   \item கோடல் எண்~$d$ கொண்ட !!{derivation} இல் சிட்டை~$n$ கொண்ட
     அனைத்து எடுகோள்களும், கோடல் எண்~$x$ கொண்ட !!{formula} வாக இருந்தால்
     பொருந்தும் $\fn{Discharge}(x, d, n)$ முதன்மை மீள்வரையறையானது என்று
@@ -190,7 +206,7 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
   $!A$ ஆனது $\eq[t][t]$ வடிவில் இருக்க வேண்டும். இங்கு ஒரு முதன்மை
   மீள்வரையறை வரையறை:
   \begin{multline*}
-    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
+    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=15 \land {}\\
     \bexists{t<d}{(\fn{ClTerm}(t) \land
       \fn{EndFmla}(d) = {}\\
       \Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)})}.
@@ -204,9 +220,11 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
   பொருந்தும். இதைப் பின்வருமாறு முதன்மை மீள்வரையறை முறையில் வெளிப்படுத்தலாம்:
   % SOURCE CORRECTION TA-INC-008: discharge label 0 denotes vacuous discharge.
   \begin{multline*}
-    (d)_0 = 1 \land {}\\
-    \bexists{a<d}{((\fn{DischargeLabel}(d) = 0 \lor
+    (d)_0 = 1 \land \fn{LastRule}(d)=5 \land {}\\
+    \bexists{a<d}{((\fn{DischargeLabel}(d)=0 \lor
       \fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d))) \land {}}\\
+      (\fn{DischargeLabel}(d)=0 \lor
+      \fn{Assum}(a,(d)_1,\fn{DischargeLabel}(d))) \land {}\\
       \fn{EndFmla}(d) = (\Gn{(} \concat a \concat \Gn{\lif}
       \concat \fn{EndFmla}((d)_1) \concat \Gn{)}))
   \end{multline*}
@@ -221,7 +239,7 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
   $\fn{FollowsBy}_{\Intro{\lexists}}(d)$ பொருந்துவது, அப்போதும் அப்போது
   மட்டுமே,
   \begin{multline*}
-    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land {} \\
+    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=13 \land {} \\
     \bexists{a < d}{\bexists{x<d}{\bexists{t<d}{
           (\fn{ClTerm}(t) \land \fn{Var}(x)  \land {}}}}\\
     \fn{Subst}(a,t,x) = \fn{EndFmla}((d)_1) \land
@@ -231,7 +249,7 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
   அடுத்து, $\fn{Correct}(d)$ ஐப் பின்வருமாறு வரையறுக்கிறோம்:
   % SOURCE CORRECTION TA-INC-006: group every rule/assumption branch under Sent.
   \begin{multline*}
-    \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
+    \fn{Node}(d)\land\fn{Sent}(\fn{EndFmla}(d)) \land {}\\
     [ (\fn{LastRule}(d) = 1 \land
     \fn{FollowsBy}_{\Intro\land}(d)) \lor \dots \lor {}\\
     (\fn{LastRule}(d) = 16 \land \fn{FollowsBy}_{\Elim\eq}(d)) \lor {}\\
@@ -262,8 +280,8 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
 
 \begin{prop}
   \ollabel{prop:deriv}
-  $d$ ஆனது சரியான !!{derivation}~$\delta$ இன் கோடல் எண்ணாக இருந்தால்
-  பொருந்தும் $\fn{Deriv}(d)$ என்ற தொடர்பு முதன்மை மீள்வரையறையானது.
+  $d$ ஆனது சரியான !!{derivation}~$\delta$ இன் கோடல் எண்ணாக இருந்தால்,
+  அப்போதும் அப்போது மட்டுமே பொருந்தும் $\fn{Deriv}(d)$ என்ற தொடர்பு முதன்மை மீள்வரையறையானது.
 \end{prop}
 
 \begin{proof}
@@ -272,19 +290,34 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
   அனுமானத்தில் முடிந்தால், $\delta$ சரியானது. ஆகவே,
   $\fn{Deriv}(d)$ பொருந்தினால், அப்போதும் அப்போது மட்டுமே,
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
+  \fn{Labels}(d)\land\bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
   \]
+
+இங்கே $\fn{Labels}(d)$ குறியீடாக்க வரையறையிலுள்ள சிட்டை மரபைச்
+சோதிக்கிறது. நேர்ம அனுமானச் சிட்டைகள் விடுவிப்பு விதிகளில் மட்டுமே வர
+வேண்டும்; அத்தகைய ஒவ்வொரு சிட்டையும் ஒரே ஓர் அனுமான நிகழ்வுக்கே உரியது.
+அச்சிட்டை கொண்ட ஒவ்வோர் எடுகோளும் அந்த அனுமானத்திற்கு மேலே, விதி
+விடுவிப்பை அனுமதிக்கும் முன்கோளில் இருக்க வேண்டும்: $\Elim{\lor}$ க்கு
+இரண்டாம் மற்றும் மூன்றாம் முன்கோள்களில், $\Elim{\lexists}$ க்கு இரண்டாம்
+முன்கோளில். மரவுருவில் பொருந்தும் அனுமானம் இல்லாத நேர்மச் சிட்டை கொண்ட
+எடுகோள், இந்த உட்வருவித்தலில் இன்னும் திறந்தே உள்ளது. இது முதன்மை
+மீள்வரையறைச் சோதனை: அதிகபட்சம் $d$ நீளமுள்ள சேய்ச் சுட்டிகளின் பாதைகளால்
+கணு நிகழ்வுகளை எண்ணிட்டு, அவற்றின் சிட்டைகளையும் முன்னோர் பாதைகளையும்
+ஒப்பிடுக. உண்மையான சேய்க் குறியீடுகள் பெற்றோர் குறியீடுகளைவிடச் சிறியவை;
+எனவே இந்த வரம்பு எல்லா நிகழ்வுகளையும் உள்ளடக்கும். திரட்டிய உட்மரவுருப்
+பட்டியலைப் போலல்லாமல், நிகழ்வுப் பாதைகள் ஒரே உட்மரவுருவின் வெவ்வேறு
+பிரதிகளை வேறுபடுத்துகின்றன.
 \end{proof}
 
 \begin{prop}
   \ollabel{prop:openassum} கோடல் எண்~$d$ கொண்ட
   !!{derivation}~$\delta$ வின் !!a{undischarged} எடுகோள்~$!A$ இன்
-  கோடல் எண்~$z$ ஆக இருந்தால் பொருந்தும் $\fn{OpenAssum}(z, d)$ என்ற
+  கோடல் எண்~$z$ ஆக இருந்தால், அப்போதும் அப்போது மட்டுமே பொருந்தும் $\fn{OpenAssum}(z, d)$ என்ற
   தொடர்பு முதன்மை மீள்வரையறையானது.
 \end{prop}
 
 \begin{proof}
-  ஓர் எடுகோளின் நிகழ்வு, சிட்டை~$n$ உடன் $\delta$ வின் ஓர்
+  ஓர் எடுகோளின் நிகழ்வு, நேர்மச் சிட்டை~$n$ உடன் $\delta$ வின் ஓர்
   உட்-!!{derivation} இல் இடம்பெற்று, சிட்டை~$n$ ஐ விடுவிப்புச் சிட்டையாகக்
   கொண்ட ஒரு விதியில் அந்த உட்-!!{derivation} முடிந்தால்,
   !!{discharged} ஆகும். ஆகவே, அவ்வெடுகோளின் நிகழ்வுகளில் குறைந்தது ஒன்று
@@ -297,15 +330,14 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
   எடுகோள் $\Discharge{!A}{n}$ ஆகவும், $\delta_{i+1}$ ஆனது
   $\delta_i$ இன் உடனடி உட்-!!{derivation} ஆகவும் இருக்கும் ஒரு தொடர்
   $\delta_0$, \dots, $\delta_k$ ஐக் கருதுக. எந்த~$\delta_i$ உம்
-  சிட்டை~$n$ ஐ விடுவிப்புச் சிட்டையாகக் கொண்ட ஓர் அனுமானத்தில் முடியாத
+  நேர்மச் சிட்டை~$n$ ஐ விடுவிப்புச் சிட்டையாகக் கொண்ட ஓர் அனுமானத்தில் முடியாத
   இத்தகைய தொடர் இருந்தால், $!A$ ஆனது~$\delta$ வின்
   !!a{undischarged} எடுகோள்.
 
   முதன்மை மீள்வரையறைச் சார்பு $\fn{SubtreeSeq}(d)$ ஆனது~$\delta$ வின்
   அனைத்து உட்-!!{derivation}s இன் கோடல் எண்களைக் கொண்ட ஒரு தொடரைத்
-  தருகிறது. $\delta$ வின் உட்-!!{derivation}s இன் கோடல் எண்களால் ஆன எந்தத்
-  தொடரும் அதன் ஒரு உட்தொடர். உட்தொடராக இருப்பது முதன்மை மீள்வரையறைத்
-  தொடர்பு: $\fn{Subseq}(s, s')$ பொருந்துவது, அப்போதும் அப்போது மட்டுமே,
+  தருகிறது. ஒரு தொடரின் ஒவ்வோர் உறுப்பும் இப்பட்டியலில் இடம்பெறுகிறதா
+  என்பதை முதன்மை மீள்வரையறை முறையில் சோதிக்கலாம்: $\fn{AllIn}(s, s')$ பொருந்துவது, அப்போதும் அப்போது மட்டுமே,
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$.
   உடனடி உட்-!!{derivation} ஆக இருப்பதும் அவ்வாறே:
   % SOURCE CORRECTION TA-INC-007: tuple slots 1 through arity hold immediate subderivations.
@@ -314,12 +346,17 @@ $\fn{EndFmla}(d) = (d)_{(d)_0+1}$ அதன் இறுதி-!!{formula} வ�
   $\fn{OpenAssum}(z, d)$ ஐப் பின்வருமாறு வரையறுக்கலாம்:
   % SOURCE CORRECTION TA-INC-009: label 0 explicitly marks an undischarged assumption.
   \begin{multline*}
-    \bexists{s<\fn{SubtreeSeq}(d)}{(\fn{Subseq}(s, \fn{SubtreeSeq}(d))
-      \land (s)_0 = d \land {}} \\
+    \bexists{s\leq\fn{SubtreeSeq}(d)}{(\fn{Seq}(s)\land\len{s}>0\land {}} \\
+      \fn{AllIn}(s, \fn{SubtreeSeq}(d)) \land (s)_0 = d \land {} \\
     \bexists{n<d}{((s)_{\len{s} \tsub 1} = \tuple{0, z, n} \land {}}\\
       \bforall{i<(\len{s} \tsub 1)}{(\fn{Subderiv}((s)_{i+1}, (s)_i) \land {}}\\
       (n = 0 \lor \fn{DischargeLabel}((s)_i) \neq n)))).
   \end{multline*}
+  தனியான $\fn{Subderiv}$ சோதனைகள் பாதையின் வரிசையை விதிக்கின்றன.
+  வேரிலிருந்து இலை வரையிலான ஒவ்வொரு பாதைக்கும் திரட்டிய உட்மரவுருப்
+  பட்டியலில் வரிசையைக் காக்கும் ஒரு நிகழ்வு இருப்பதால் இவ்வரம்பு போதுமானது;
+  ஆகவே அதன் பகா எண் அடுக்குக் குறியீடு அப்பட்டியலின் குறியீட்டைவிடப் பெரியதல்ல.
+
 \end{proof}
 
 \begin{prop}

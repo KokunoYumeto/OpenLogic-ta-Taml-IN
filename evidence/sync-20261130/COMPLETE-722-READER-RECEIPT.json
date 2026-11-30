@@ -1,0 +1,235 @@
+{
+  "schema": "openlogic-tamil-722-reader-assembly/1",
+  "assembled_utc": "2026-11-30T04:51:32.186929+00:00",
+  "status": "assembled-awaiting-visual-qa",
+  "validation_mode": "current-build",
+  "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+  "source_units": {
+    "main": 695,
+    "appendix": 27,
+    "total": 722,
+    "duplicated": 0
+  },
+  "inputs": {
+    "main": {
+      "path": "build/tamil-complete.pdf",
+      "bytes": 7186132,
+      "sha256": "4964e777fe1491ec2efa8dba39738415a4781a91eb74439a639a3e47859ea11f",
+      "pages": 1190
+    },
+    "companion": {
+      "path": "build/tamil-source-companion.pdf",
+      "bytes": 385933,
+      "sha256": "a6b7eefd4d9518e7b7720c7b2232f2eab437631bb33544496df812e008225ae8",
+      "pages": 56
+    }
+  },
+  "output": {
+    "path": "readers/openlogic-ta-Taml-IN-complete-722.pdf",
+    "bytes": 9124527,
+    "sha256": "f8cd1a597fa3ee0dba508b4ad3f7b02e8f696b36e52463c61564021ff262400a",
+    "pages": 1246
+  },
+  "appendix_starts_at_page": 1191,
+  "cross_volume_links_rewritten": 30,
+  "component_local_named_links_rewritten": 2842,
+  "component_outline_entries_rebuilt": 718,
+  "component_outline_samples": [
+    {
+      "title": "முதல்தரத் தருக்கத்தின் மாற்று வடிவங்கள்",
+      "source_page": 3,
+      "target_page": 1193
+    },
+    {
+      "title": "கூற்றுத் தருக்கமும் இரண்டாம்தரத் தருக்கமும்",
+      "source_page": 41,
+      "target_page": 1231
+    }
+  ],
+  "component_local_named_link_samples": [
+    {
+      "source_volume": "companion",
+      "source_page": 2,
+      "name": "chapter*.4",
+      "target_page": 1193
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 2,
+      "name": "chapter*.205",
+      "target_page": 1231
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 2,
+      "name": "section*.206",
+      "target_page": 1232
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 2,
+      "name": "section*.244",
+      "target_page": 1237
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 2,
+      "name": "section*.271",
+      "target_page": 1244
+    }
+  ],
+  "remaining_remote_pdf_actions": 0,
+  "local_pdf_actions": 2872,
+  "repaired_links": [
+    {
+      "source_volume": "main",
+      "source_page": 1,
+      "target_page": 1191
+    },
+    {
+      "source_volume": "main",
+      "source_page": 1,
+      "target_page": 1191
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 1,
+      "target_page": 1
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 4,
+      "target_page": 283
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 216
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 242
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 217
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 243
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 217
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 244
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 217
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 244
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 218
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 244
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 218
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 244
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 218
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 245
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 218
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 10,
+      "target_page": 245
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 11,
+      "target_page": 218
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 11,
+      "target_page": 245
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 23,
+      "target_page": 632
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 23,
+      "target_page": 639
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 23,
+      "target_page": 642
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 26,
+      "target_page": 343
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 29,
+      "target_page": 349
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 34,
+      "target_page": 1073
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 42,
+      "target_page": 129
+    },
+    {
+      "source_volume": "companion",
+      "source_page": 44,
+      "target_page": 292
+    }
+  ]
+}

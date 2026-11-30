@@ -78,19 +78,20 @@ $\cardfont{a}$ ஒரு முடிவுறாத கண அளவெண் �
 \end{prop}
 
 \begin{proof}
-கண அளவெண்கள் மீது முடிவிலிக்கடந்த தொகுத்தறிதலைப்
-பயன்படுத்துவோம். $\cardfont{b} < \cardfont{a}$ எனில்
+முடிவுறாத கண அளவெண்கள் மீது முடிவிலிக்கடந்த தொகுத்தறிதலைப்
+பயன்படுத்துவோம். $\omega \leq \cardfont{b} < \cardfont{a}$ எனில்
 $\cardfont{b} = \aleph_{\gamma_\cardfont{b}}$ எனக்
-கொள்வோம். ஏதேனும் $\cardfont{b}$ க்கு
-$\cardfont{a} = \cardsucc{\cardfont{b}}$ எனில்,
+கொள்வோம். $\cardfont{a} = \omega$ எனில், $\cardfont{a} = \aleph_0$.
+ஏதேனும் $\cardfont{b}$ க்கு
+$\cardfont{a} = \cardsucc{\cardfont{b}}$ எனில், $\cardfont{b}$ முடிவுறாதது; மேலும்
 $\cardfont{a} = \cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
 \aleph_{\gamma_\cardfont{b}+1}$.
-$\cardfont{a}$ எந்தக் கண அளவெண்ணின் தொடர்ச்சியும் அல்ல எனில்,
+இல்லையெனில், $\omega < \cardfont{a}$; $\cardfont{a}$ எந்தக் கண அளவெண்ணின் தொடர்ச்சியும் அல்ல.
 கண அளவெண்கள் வரிசையெண்கள் என்பதால்,
-$\cardfont{a} = \bigcup_{\cardfont{b} < \cardfont{a}} \cardfont{b} =
-\bigcup_{\cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$.
+$\cardfont{a} = \bigcup_{\omega \leq \cardfont{b} < \cardfont{a}} \cardfont{b} =
+\bigcup_{\omega \leq \cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$.
 ஆகவே $\gamma =
-\bigcup_{\cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$ எனில்,
+\bigcup_{\omega \leq \cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$ எனில்,
 $\cardfont{a} = \aleph_\gamma$.
 \end{proof}
 
@@ -107,7 +108,8 @@ $\cardfont{a} = \aleph_\gamma$.
 \end{defish}
 
 GCH உண்மையாக இருந்தால், கண அளவெண் அடுக்கேற்றத்தைப் பலவாறு
-எளிதாக்கலாம். குறிப்பாக $\cardfont{b} < \cardfont{a}$ எனில்,
+எளிதாக்கலாம். குறிப்பாக $\cardfont{a}$ முடிவுறாததாகவும்
+$0 < \cardfont{b} < \cardfont{a}$ ஆகவும் இருந்தால்,
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ இன் மதிப்பு
 $\cardfont{a}\leq \cardexpo{\cardfont{a}}{\cardfont{b}} \leq
 \cardsucc{\cardfont{a}}$ என்ற எல்லைகளுக்குள் இருப்பதாகக்

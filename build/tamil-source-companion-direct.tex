@@ -190,7 +190,7 @@ OpenAI Codex — GPT-6 Sol, Ultra சிந்தனை நிலையில்
 \noindent மூல அலகு: \texttt{OLP-0643}\par
 
 % BEGIN SOURCE UNIT OLP-0643 content/first-order-logic/axiomatic-deduction/provability.tex
-% Exact modular target bytes: 20160; SHA256: 3856cfa15db843b807b92faff65d6230a05253c2e4dc4aecd4e726b6b47a5eff
+% Exact modular target bytes: 22488; SHA256: e056d5944cf9ae3836b04d56a73459ce7f1e1c3c4ae34cf4c71dc9eb4ae09a5b
 % SEGMENT OLP-0643-S01
 
 
@@ -199,6 +199,24 @@ OpenAI Codex — GPT-6 Sol, Ultra சிந்தனை நிலையில்
       {\olfileid{pl}{axd}{prv}}
 
 \olsection{\usetoken{S}{derivability} இன் பண்புகள்}
+
+\begin{editorial}
+இந்தப் பிரிவு செவ்வியல் அடிகோள்களின் தனி விளக்கமுறையைப் பயன்படுத்துகிறது.
+Ax0 என்பது கூற்றுத் தருக்க மெய்மங்களின் அனைத்து நிகழ்வுகளையும் கொண்டது.
+Ax1 என்பது $\lforall[x][!A] \lif \Subst{!A}{t}{x}$ வடிவிலுள்ளவை; இங்கு $t$
+ஆனது $x$ க்கு !!{free for}. Ax2 என்பது
+$\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
+$x$ ஆனது $!A$ இல் கட்டற்றதாக இல்லாதபோது Ax3 என்பது
+$!A \lif \lforall[x][!A]$. இவ்வடிகோள்களின் அனைத்து முடிவுறு பொதுஅளவையடை
+மூடல்களும் அடிகோள்களே. இருப்பியல் அளவையடை முதன்மையானதாக இருந்தால்,
+$\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$ இன் அனைத்து முடிவுறு
+பொதுஅளவையடை மூடல்களையும் சேர்க்கவும். ஒரே அனுமான விதி மோடஸ் போனென்ஸ்.
+இங்கு $\mathsf{Thm}_\Gamma$ என்பது அடிகோள்களிலிருந்தும் $\Gamma$
+இலிருந்தும் அந்த விதியால் பெறப்படும் கணம்; எனவே ஒவ்வொரு !!{derivation} உம்
+முடிவுறு எண்ணிக்கையிலான முன்கோள்களை மட்டுமே பயன்படுத்துகிறது. Ax0--Ax3
+பெயர்களும் பின்வரும் நிறுவல்களும் இந்த விளக்கமுறையைக் குறிக்கின்றன;
+\olref[qua]{sec} இல் உள்ள அளவையடை விதிகளைக் குறிக்கவில்லை.
+\end{editorial}
 
 \begin{prop}[ஒருபோக்குத்தன்மை] $\Gamma \subseteq \Delta$ மற்றும்
 $\Gamma \Proves !A$ எனில், $\Delta \Proves !A$ உம் ஆகும்.
@@ -214,7 +232,7 @@ $\Delta$ இன் முடிவுறு உட்கணமாகும். �
 $\Gamma\cup \{\lnot!A \}$ முரணுடையதாக இருந்தால், அப்போதும் அப்போது
 மட்டுமே ஆகும். \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} $\Gamma \Proves !A$ மற்றும்
 $\Gamma \cup \{ !A\} \Proves \lfalse$ எனில், $\Gamma$ முரணுடையது.
 
@@ -274,7 +292,7 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. எனவே $\Gamma \Proves \lfalse$
 4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
 \end{derivation}
 
-\item $\Gamma \cup \{ !A \} \Proves \lfalse$ மற்றும்
+\item $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ மற்றும்
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ எனக் கொள்வோம்.
 
 \begin{derivation}
@@ -326,8 +344,8 @@ $\Gamma \Proves !B$ என்பதையும் காட்டலாம்.}
 % prop:provability-mp
 \tagitem{defIf}{}{\iftag{probIf}{பயிற்சி.}{
 இரு வருவித்தல்களிலும் பயன்படும் முடிவுறு கருதுகோள்களை ஒன்றிணைத்து,
-அவற்றுக்கு ஒரு பொதுவான முடிவுறு துணைக்கணத்தை எடுத்துக்கொள்ளலாம்.
-$\Gamma_0 \Proves !A$ மற்றும் $\Gamma_0 \Proves !A \lif !B $
+அவற்றுக்கு ஒரு பொதுவான முடிவுறு துணைக்கணம் $\Gamma_0 \subseteq \Gamma$
+எடுத்துக்கொள்ளலாம். $\Gamma_0 \Proves !A$ மற்றும் $\Gamma_0 \Proves !A \lif !B $
 ஆகிய இரண்டையும் கருதுவோம்.
 
 \begin{derivation}
@@ -361,7 +379,7 @@ $\Gamma \Proves !B$ என்பதற்கான நிறுவலும் �
 \end{proof}
 
 % SEGMENT OLP-0643-S05
-\begin{probtag}{probOr,probAnd,probIf} \olref[fol][axd][prv]{prop:provability}
+\begin{probtag}{probOr,probAnd,probIf} \olref[fol][axd][prv]{prop:provability-properties}
 இன் நிறுவலை நிறைவு செய்க.
 \end{probtag}
 
@@ -467,7 +485,7 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 $!A$ இல் $x$ கட்டற்றதாக இல்லை. எனவே முந்தைய
 \olref{lem:free-for} படி, $\Subst{!A}{x}{c}$ இல் $x$ க்காக $y$
 !!{free for} ஆகும். ஆகவே
-$\lforall[x][\Subst{!A}{x}{c} \lif \Subst{!A}{x}{c} \Subst{}{y}{x}]$
+$\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 ஓர் அடிகோள் (\textbf{Ax1}). $!A$ இல் $x$ கட்டற்றதாக இல்லாததால்,
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$. எனவே
 \[
@@ -542,7 +560,7 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \noindent மூல அலகு: \texttt{OLP-0644}\par
 
 % BEGIN SOURCE UNIT OLP-0644 content/first-order-logic/completeness/maximally-consistent-sets.tex
-% Exact modular target bytes: 12622; SHA256: e1042903b8d8d8a517a7e31e0903af09a8d0bc28810fdae6b6902cac093a7437
+% Exact modular target bytes: 12772; SHA256: 7af7a0829e3ddf50fca5edcb1ae1e1304805b2e0a607673580af76f48a026ce5
 % SEGMENT OLP-0644-S01
 
 
@@ -673,7 +691,7 @@ $!A \in \Gamma$ அல்லது $!B \in \Gamma$.
 \notin \Gamma$ மற்றும் $!B \notin \Gamma$ என்க. நாம் $(!A \lor
 !B) \notin \Gamma$ என்பதைக் காட்ட வேண்டும். $\Gamma$ அதிகபட்ச
 முரணற்றது என்பதால், $\Gamma \cup \{!A\} \Proves \lfalse$ மற்றும்
-$\Gamma \cup \{!B\} \Proves \lfalse$. பின்வரும் மேற்கோளின்படி,
+$\Gamma \cup \{!B\} \Proves \lfalse$. மேலும், \olref{prop:mcs-either-or} படி $\lnot !A,\lnot !B\in\Gamma$. கடப்புப் பண்பு மற்றும் பின்வரும் மேற்கோளின்படி,
 \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \cup \{(!A \lor !B)\}$ முரணுடையது. ஆகவே தேவையானபடி,
 $(!A \lor !B)
@@ -730,7 +748,7 @@ $(!A \lif
 \noindent மூல அலகு: \texttt{OLP-0645}\par
 
 % BEGIN SOURCE UNIT OLP-0645 content/first-order-logic/syntax-and-semantics/introduction.tex
-% Exact modular target bytes: 9518; SHA256: a378bf53bd76cc2760151e8a96f14ce8d19cb70d00689ae781150bcc98ae6b4f
+% Exact modular target bytes: 9643; SHA256: d93c8d140f457f5ecc547d76d8f8be1689af546885626cb109c7f39badf39bf5
 
 
 
@@ -766,7 +784,7 @@ $(!A \lif
 கட்டுமானக் கூறுகளுக்குப் பொருள் வழங்குகிறது: !!a{domain} என்பது வெறுமையற்ற
 பொருட்களின் தொகுப்பு. அளவையடைகள் இப்பொருட்களத்தில் இயங்குவதாகப்
 பொருள்படுத்தப்படுகின்றன; !!{constant}s பொருட்களத்தின் உறுப்புகளுக்கு
-ஒதுக்கப்படுகின்றன; !!{function}s !!{domain} இலிருந்து அதற்கே செல்லும்
+ஒதுக்கப்படுகின்றன; !!{function}s !!{domain} இன் பொருத்தமான கார்டீசியன் பெருக்கத்திலிருந்து அதே !!{domain}க்குச் செல்லும்
 சார்புகளுக்கு ஒதுக்கப்படுகின்றன; !!{predicate}s !!{domain} மீது உள்ள
 தொடர்புகளுக்கு ஒதுக்கப்படுகின்றன. !!{domain} மற்றும் அடிப்படைச்
 சொற்களஞ்சியத்திற்கான ஒதுக்கீடுகள் சேர்ந்து !!a{structure} ஐ உருவாக்குகின்றன.
@@ -902,7 +920,7 @@ $C$ இலுள்ள அனைத்தும் மீள்வரையற�
 \noindent மூல அலகு: \texttt{OLP-0647}\par
 
 % BEGIN SOURCE UNIT OLP-0647 content/incompleteness/representability-in-q/c-representable.tex
-% Exact modular target bytes: 18390; SHA256: 683a5b0e79cebf557b1117c44cf1465fb45b66c9fbf2afe503721fca666d444d
+% Exact modular target bytes: 18499; SHA256: 17c8277921660b48ddc0658b15d55e4b98fd6eb8fb31b5f4b9cbfe1ba32ea10c
 
 
 
@@ -1056,7 +1074,7 @@ $\eq[(x' + \num n')][(x + \num n')']$
 $\Th{Q}$ இல் வருவிக்கலாம்:
 \begin{eqnarray*}
 (x' + \num n') & \eq & (x' + \num n)' \quad \text{அடிகோள் 5 இன்படி} \\
-& \eq & (x + \num n')' \quad \text{தொகுத்தறிதல் எடுகோளின்படி}
+& \eq & (x + \num n')' \quad \text{தொகுத்தறிதல் எடுகோள் மற்றும் அடிகோள் 5 இன்படி}
 \end{eqnarray*}
 \end{proof}
 
@@ -1125,8 +1143,8 @@ $\Th{Q}$ ஐ விரிவாக்கும் எந்தக் கோட�
 (அல்லது $\Th{Q}$ ஐப் பொருள்படுத்தக்கூடிய கோட்பாட்டிலும்)
 கணிக்கத்தக்க சார்புகளைப் பிரதிநிதித்துவப்படுத்தலாம் என்பதை
 எளிதில் காணலாம். மறுபுறம், நிறுவல் என்ற கருத்து கணிக்கத்தக்கதாக
-இருக்கும் எந்த !!{derivation} அமைப்பிலும் பிரதிநிதித்துவப்படுத்தத்தக்க
-ஒவ்வொரு சார்பும் கணிக்கத்தக்கது. ஆகவே, எடுத்துக்காட்டாக,
+இருக்கும் எந்த !!{derivation} அமைப்பிலும் முரணற்ற கோட்பாட்டில்
+பிரதிநிதித்துவப்படுத்தத்தக்க ஒவ்வொரு சார்பும் கணிக்கத்தக்கது. ஆகவே, எடுத்துக்காட்டாக,
 கணிக்கத்தக்க சார்புகளின் கணம், பியானோ எண்கணிதத்தில் அல்லது
 செர்மெலோ--ஃபிராங்கல் கணக் கோட்பாட்டில்கூட
 பிரதிநிதித்துவப்படுத்தத்தக்க சார்புகளின் கணமாக வகைப்படுத்தப்படலாம்.
@@ -1206,7 +1224,7 @@ $\Prop{M}{!A}$ என எழுதுகிறோம்.
 \noindent மூல அலகு: \texttt{OLP-0650}\par
 
 % BEGIN SOURCE UNIT OLP-0650 content/lambda-calculus/lambda-definability/lists.tex
-% Exact modular target bytes: 3561; SHA256: 64d4722f7569c9dd595d22f3f461937307310e939bf523d5f3a69e8f14c983ca
+% Exact modular target bytes: 3763; SHA256: 894eee150296747cfe6de01020adf068c4720824a421897a14fa58a2049f2552
 
 
 
@@ -1218,6 +1236,7 @@ $[M_1, M_2, \ldots, M_n]$ என்ற பட்டியலைப் பின�
 \[
   [M_1, M_2, \ldots, M_n] \ident \lambd[sz][s M_1 (s M_2 (\ldots (s M_n z)))]
 \]
+$M_1,\dots,M_n$ எதிலும் கட்டற்றதாக இல்லாத, ஒன்றுக்கொன்று வேறான $s,z$ ஐத் தேர்ந்தெடுக்க.
 முறைசாரா வகையில் சொன்னால், பட்டியலைக் குறிக்கும் சொல் அதன்
 ‘திரட்டுச் சார்பு’ ஆகும்: அது இரண்டு சொற்களை ஏற்கும் சார்பு.
 முதலாவது, புதிய உறுப்பையும் இதுவரை திரட்டிய மதிப்பையும் பெற்று
@@ -1266,7 +1285,7 @@ $\fn{Sum}$ ஆனது சர்ச் எண்ணுருக்களின�
 \noindent மூல அலகு: \texttt{OLP-0651}\par
 
 % BEGIN SOURCE UNIT OLP-0651 content/lambda-calculus/syntax/conversion.tex
-% Exact modular target bytes: 1533; SHA256: bcbca0e0cdda210137c3fcbd177ecd0d05d7eb1d1a2b2ae16742cede6bebbd3b
+% Exact modular target bytes: 1832; SHA256: a72b8e3cda4e21f9e9f592c4473d4c906d7741d7f5dc1ab786d1919b5532137c
 
 
 
@@ -1284,7 +1303,9 @@ $\fn{Sum}$ ஆனது சர்ச் எண்ணுருக்களின�
 $\alpha$-மாற்றம் என்பது மாறிகளை மறுபெயரிடுவது பற்றியது.
 $\lambda x. x$ உம் $\lambda y.y$ உம் ஒரே சார்பை
 (சமனிச் சார்பை) குறிக்கின்றன என்று கருதுவது இயல்பானது.
-இந்தக் கருத்தைப் பின்வருமாறு முறைப்படுத்துகிறோம்:
+\olref[syn][alp]{sec} இல் கட்டுண்ட மாறியின் மாற்றங்களால் இது முறைப்படுத்தப்படுகிறது.
+மற்ற இரு கருத்துகளான $\beta$-, $\eta$-குறைத்தல்கள் முறையே
+\olref[bet]{sec}, \olref[syn][eta]{sec} இல் வரையறுக்கப்படுகின்றன.
 
 % Frozen source unit ends after this lead-in; the ordinary alpha chapter carries the definition.
 
@@ -1294,7 +1315,7 @@ $\lambda x. x$ உம் $\lambda y.y$ உம் ஒரே சார்பை
 \noindent மூல அலகு: \texttt{OLP-0652}\par
 
 % BEGIN SOURCE UNIT OLP-0652 content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex
-% Exact modular target bytes: 10614; SHA256: dd94f9178d9545b8dd84f429d9d40d3dad5adf2d6ab86a976cbeb03cac21fed9
+% Exact modular target bytes: 10599; SHA256: a89b8ff065ee627904384d820a0b74cc699f9b76cfa560048edc1dce936b2e01
 % SEGMENT OLP-0652-S01
 
 
@@ -1437,7 +1458,7 @@ $\Gamma$ முரணுடையது என்பது, அப்போத�
 \end{proof}
 
 \begin{prob}
-\olref[fol][seq][ptn]{prop:incons} ஐ நிறுவுக.
+\olref{prop:incons} ஐ நிறுவுக.
 \end{prob}
 
 % SEGMENT OLP-0652-S10
@@ -1470,7 +1491,7 @@ $\Gamma$ முரணுடையது என்பது, அப்போத�
 \noindent மூல அலகு: \texttt{OLP-0653}\par
 
 % BEGIN SOURCE UNIT OLP-0653 content/model-theory/basics/nonstandard-arithmetic.tex
-% Exact modular target bytes: 24510; SHA256: deef6dbb3b24df8c026ddd938ca4787e31a10bceefe8e7cd0e18a20a22155461
+% Exact modular target bytes: 24810; SHA256: c939198f3f416e65c4c6830d967091dcc241861fd34067b0ea4ca2bb8080e5ea
 % SEGMENT OLP-0653-S01
 
 
@@ -1536,8 +1557,8 @@ $\oplus = \Assign{+}{M}, \otimes =
 ஒவ்வொரு $x \in \Domain{M}$ க்கும், $*$ ஐ~$x$ இற்குப்
 பயன்படுத்திப் பெறும் $\Domain{M}$ இன் உறுப்பை $x^*$ என எழுதுகிறோம்.
 
-இப்போது $\Struct{N}$ க்கும் $\Struct{M}$ க்கும் இடையில்
-ஓரினச்சார்பு~$h$ ஒன்று உண்டென்றால், ஏதோவொரு
+இப்போது $\Struct{N}$ க்கும் $\Struct{M}$ இன் $\Lang{L_N}$-குறைப்புக்கும்
+இடையில் ஓரினச்சார்பு~$h$ ஒன்று உண்டென்றால், ஏதோவொரு
 $n \in \Nat$ க்கு $h(n) = \Assign{c}{M}$ ஆக வேண்டும்.
 எனவே $s(x) = n$ ஆகும்~$\Struct{N}$ இன் ஏதேனும் ஒதுக்கீடு~$s$
 ஐ எடுத்துக்கொள்க. அப்போது
@@ -1548,8 +1569,9 @@ $\Sat{M}{\eq[\num{n}][x]}[h \circ s]$ உம் பொருந்தும்.
 \mathbf{z}^{*\cdots *}$ ($*$ ஐ~$n$ முறைத் தொடர்ச்சியாகப்
 பயன்படுத்தியது). ஆனால்
 $\Sat{M}{\num{n} < c}$ என்றும் $\prec$ தற்சுட்டற்றது
-என்றும் கருதப்பட்டதால் இது இயலாது. எனவே $\Struct{M}$
-நிலையற்றது.
+என்றும் கருதப்பட்டதால் இது இயலாது. எனவே $\Struct{M}$ இன்
+$\Lang{L_N}$-குறைப்பு நிலையற்றது; இனி இக்குறைப்பையே $\Struct{M}$ எனக்
+குறிப்போம்.
 \end{proof}
 
 % SEGMENT OLP-0653-S04
@@ -1716,7 +1738,7 @@ $\Struct{M}$ இன் பல பண்புகளை வருவிக்க�
   ஆக அமையும் $u
   \in \Domain{M}$ ஒன்று உண்டு.
   $u$ என்பது $x$, $y$ ஆகியவற்றின்
-  சராசரி; ஆகவே அவற்றுக்கிடையில் உள்ளது.
+  சராசரியை அதற்கு மிகாத முழு எண்ணாக்கிய மதிப்பு; ஆகவே அவற்றுக்கிடையில் உள்ளது.
   $x \oplus y = u \oplus u$ எனக் கொள்க
   (மற்ற நேர்வும் இதே போன்றது).
   $u \approx x$ எனில், ஏதோவொரு
@@ -1836,7 +1858,7 @@ $\Struct{M}$ இல் மெய்;
 $\Struct{N}$ இன் உட்கணம்
 முடிவுறுவதோ அல்லது
 அதன் நிரப்பி முடிவுறுவதோ
-ஆகும்.
+ஆகும்.)
 \end{prob}
 
 
@@ -1846,7 +1868,7 @@ $\Struct{N}$ இன் உட்கணம்
 \noindent மூல அலகு: \texttt{OLP-0654}\par
 
 % BEGIN SOURCE UNIT OLP-0654 content/normal-modal-logic/syntax-and-semantics/normal-modal-logics.tex
-% Exact modular target bytes: 5967; SHA256: af5e915cfbaa62b774a52ba31b87a6ab2ad105db5729e6b806ef74f7331a3f91
+% Exact modular target bytes: 5983; SHA256: d6868165bb90dae6ac9f9fc79e7d2af24ccebdb703b03ed3962efe0e59fe9e88
 % SEGMENT OLP-0654-S01
 
 
@@ -1880,7 +1902,7 @@ $\Struct{N}$ இன் உட்கணம்
 கணிக்கப்படும், பெரிதாக ஆர்வமூட்டாத !!{formula}s இன்
 கணங்களுக்குச் சில எடுத்துக்காட்டுகள்:
 \begin{enumerate}
-\item மெய்மங்கள் அனைத்தின் கணம்;
+\item மெய்ம நிகழ்வுகள் அனைத்தின் கணம்;
 \item எல்லா !!{formula}s இன் கணம் (முரணுடைய வாய்ப்புநிலைத் தருக்கம்).
 \end{enumerate}
 \end{ex}
@@ -1934,7 +1956,7 @@ $\Struct{N}$ இன் உட்கணம்
 \olfileid{pt}{cut}{int}
 
 % BEGIN SOURCE UNIT OLP-0660 content/proof-theory/cut-elimination/intuitionistic.tex
-% Exact modular target bytes: 3319; SHA256: e6822abbd7974e758d369eefd1f3fff21e487f58c13a0e7d6aa45fa2a46f25e6
+% Exact modular target bytes: 3959; SHA256: 56a43bf5729a4c4f897253f976e61001a9e3bd4379ec7e33f7da6d387faafcf2
 % SEGMENT OLP-0660-S01
 % Part: proof-theory
 % Chapter: cut-elimination
@@ -1961,6 +1983,11 @@ $!A \ident (!B \lif !C)$ எனில், $\pi$ பின்வருமாற�
 \BinaryInf$\Gamma, \Pi \fCenter \Delta, \Lambda$
 \DisplayProof
 \]
+இங்கு முதன்மை வாய்பாட்டைத் தக்கவைக்கும் \LeftR{\lif} விதி,~\Log{G3c}
+இன் வருவிக்கப்பட்ட விதியாகப் பயன்படுத்தப்படுகிறது: அதன் இரண்டாம்
+முன்கோளை $!B \lif !C$ ஆல் தளர்த்தி, வழக்கமான \LeftR{\lif}
+விதியைப் பயன்படுத்தி, முடிவில் உள்ள $!B \lif !C$ இன் இரு பிரதிகளையும் சுருக்குக.
+
 
 % SEGMENT OLP-0660-S02
 \Cut{} இல் முடியும் பின்வரும் !!{proof} ஐக் கருதுக:
@@ -2029,7 +2056,7 @@ $\Gamma, \Pi \fCenter \Delta, \Lambda$ இன்
 \noindent மூல அலகு: \texttt{OLP-0694}\par
 
 % BEGIN SOURCE UNIT OLP-0694 content/proof-theory/propositions-as-types/sequent-natural-deduction.tex
-% Exact modular target bytes: 6598; SHA256: 84ef6aa6702713458859311804d63e0738a850a4c4c0eebad0cd446664cc3641
+% Exact modular target bytes: 6596; SHA256: 5cefe53cea86d08017325a5334fe12ebbafd14e5f2c9395308f0af9976121aa0
 % SEGMENT OLP-0694-S01
 
 
@@ -2158,13 +2185,13 @@ $\Gamma \Sequent !A \lif !B$.
 
 எடுத்துக்காட்டாக, பின்வரும் நிறுவலைக் காண்க:
 \begin{prooftree}
+  \Axiom$!B \fCenter !B$
+  \Axiom$!B \fCenter !B$
   \Axiom$!A \fCenter !A$
-  \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom $!B \fCenter !B$
+  \UnaryInf$!A \fCenter !A \lor (!A \lif \lfalse)$
   \BinaryInf$!A, !B \fCenter \lfalse$
   \UnaryInf$!B \fCenter !A \lif \lfalse$
   \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$!B \fCenter !B$
   \BinaryInf$!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
@@ -2185,7 +2212,7 @@ $(!A \lor (!A \lif \lfalse))\lif \lfalse$
 \olfileid{pt}{seq}{rai}
 
 % BEGIN SOURCE UNIT OLP-0705 content/proof-theory/sequent-calculus/rules-G1i.tex
-% Exact modular target bytes: 3787; SHA256: 6a52040593872550089ff34972ffe1e78a694fb7c06cb3742d254cdd694fac4f
+% Exact modular target bytes: 4163; SHA256: 526234bf7dc5b2cd782b446221729084b34da2ad1bf4c0ca4cc717989452cd0f
 % SEGMENT OLP-0705-S01
 
 
@@ -2295,9 +2322,11 @@ $\RightR{\forall}$ மற்றும் $\LeftR{\exists}$ ஆகிய வி�
 $\Gamma$ என்பது !!{formula}s இன் பன்மைக் கணம்;
 $\Delta$ வெறுமையாகவோ ஒரே ஓர் !!{formula} மட்டும் கொண்டதாகவோ
 இருக்கலாம். \RightR{\Contraction} விதி இல்லை.
-\Log{G1m} என்பது \RightR{\Weakening} விதியும்
-$\lfalse, \Gamma \Sequent \Delta$ என்ற அடிக்கோள்களும்
-நீக்கப்பட்ட \Log{G1i} ஆகும்.}
+\Log{G1m} க்கு வெற்றற்ற பின்தொடர்களைப் பயன்படுத்தி, $\lnot !A$
+என்பதை $!A\lif\lfalse$ என வாசிக்கவும்; இரு அடிப்படை மறுப்பு
+விதிகளையும் நீக்கவும். அதன் மீதமுள்ள விதிகள், \RightR{\Weakening}
+விதியும் $\lfalse \Sequent \quad$ என்ற அடிக்கோளும் நீக்கப்பட்ட
+\Log{G1i} இன் விதிகளாகும்.}
 \ollabel{tab:G1i}
 \end{table}
 
@@ -2307,7 +2336,7 @@ $\lfalse, \Gamma \Sequent \Delta$ என்ற அடிக்கோள்கள
 \clearpage
 
 % BEGIN SOURCE UNIT OLP-0708 content/proof-theory/sequent-calculus/rules-G3i.tex
-% Exact modular target bytes: 3293; SHA256: e7d819fc86f53ea95a692d5c5eca5f403d8739c448316a4f74ac8dca3d81602f
+% Exact modular target bytes: 3616; SHA256: eeb7fb66dfbe0876ee80e22c091781afe7f539777d765f9a0af3cfcdd75ce467
 % SEGMENT OLP-0708-S01
 
 
@@ -2393,10 +2422,11 @@ $\RightR{\forall}$ மற்றும் $\LeftR{\exists}$ ஆகிய வி�
 $\Gamma$ என்பது !!{formula}s இன் பன்மைக் கணம்;
 $\Delta$ வெறுமையாகவோ ஒரே ஓர் !!{formula} மட்டும் கொண்டதாகவோ
 இருக்கலாம். அடிக்கோள்களில் !!{formula}~$!C$
-அணு வாய்பாடாக இருக்க வேண்டும். \Log{G1m} என்பது
-\Log{G1i} இல் \RightR{\Weakening} விதியும்
-$\lfalse, \Gamma \Sequent \Delta$ என்ற அடிக்கோள்களும்
-நீக்கப்பட்ட முறைமை.}
+அணு வாய்பாடாக இருக்க வேண்டும். குறைந்தபட்சக் கணிப்புமுறை \Log{G3m}, \Log{G3i} இன் வெற்றற்ற
+பின்தொடர்களுள்ள பகுதியைப் பயன்படுத்துகிறது; $\lnot !A$ என்பதை
+$!A\lif\lfalse$ எனக் கொண்டு, அடிப்படை மறுப்பு விதிகளையும்
+$\lfalse,\Gamma\Sequent\Delta$ என்ற பொய்மை அடிக்கோள்களையும்
+நீக்குகிறது.}
 \ollabel{tab:G3i}
 \end{table}
 
@@ -2537,7 +2567,7 @@ $\Pi$, $\Lambda$ ஆகியவை !!{formula}s இன் வரிசைகள
 \clearpage
 
 % BEGIN SOURCE UNIT OLP-0710 content/proof-theory/sequent-calculus/rules-mG3i.tex
-% Exact modular target bytes: 3098; SHA256: 9800548758f58b99f905996abe4f623cf564beb2b7f6601972137b98997dbc5e
+% Exact modular target bytes: 3534; SHA256: bccb20c9839e40213d5885e57951c6a803f7064ab265371725600112d6711f22
 % SEGMENT OLP-0710-S01
 
 
@@ -2597,7 +2627,7 @@ $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 &
 \Axiom$ \Gamma \fCenter !A(a) $
 \RightLabel{\RightR{\lforall}}
-\UnaryInf$ \Gamma \fCenter \lforall[x][!A(x)]$
+\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
 \DisplayProof
 \\[4ex]
 \Axiom$ !A(a), \Gamma \fCenter \Delta $
@@ -2616,8 +2646,11 @@ $\LeftR{\exists}$ ஆகிய விதிகளில், !!{constant}~$a$
 முடிவுத் தொடரணியில் இடம்பெறக் கூடாது. $\Gamma$ மற்றும்
 $\Delta$ ஆகியவை !!{formula}s இன் பன்மைக் கணங்கள்.
 அடிக்கோள்களில் !!{formula}~$!C$ அணு வாய்பாடாக இருக்க வேண்டும்.
-\Log{mG1m} என்பது $\lfalse, \Gamma \Sequent \Delta$
-என்ற அடிக்கோள்கள் நீக்கப்பட்ட \Log{mG1i} ஆகும்.}
+குறைந்தபட்சக் கணிப்புமுறை \Log{mG3m}, \Log{mG3i} இன் வெற்றற்ற
+பின்தொடர்ப் பன்மைக் கணங்களுள்ள பகுதியைப் பயன்படுத்துகிறது;
+$\lnot !A$ என்பதை $!A\lif\lfalse$ எனக் கொண்டு, அடிப்படை மறுப்பு
+விதிகளையும் $\lfalse,\Gamma\Sequent\Delta$ என்ற பொய்மை
+அடிக்கோள்களையும் நீக்குகிறது.}
 \ollabel{tab:mG3i}
 \end{table}
 
@@ -2632,7 +2665,7 @@ $\Delta$ ஆகியவை !!{formula}s இன் பன்மைக் கண�
 \noindent மூல அலகு: \texttt{OLP-0715}\par
 
 % BEGIN SOURCE UNIT OLP-0715 content/propositional-logic/syntax-and-semantics/soundness.tex
-% Exact modular target bytes: 1810; SHA256: d0bd58391df12477c251b31194d5b081cd7fd39c49d8288d8f930af717b559b1
+% Exact modular target bytes: 1906; SHA256: 3ed995ca7ab93583948cda936d1580784fb32ed3fd76a458b3ce7b73ad722100
 % SEGMENT OLP-0715-S01
 
 
@@ -2647,7 +2680,7 @@ $\Gamma\Proves!A$ எனில் $\Gamma \Entails !A$.
 
 % SEGMENT OLP-0715-S02
 \begin{proof}
-தேற்றங்களின் மீது தொகுத்தறிதல் செய்கிறோம். $!A$ ஓர் அடிகோள் எனில்,
+$\Gamma$ இலிருந்து $!A$ க்கான ஒரு வருவித்தலின் நீளத்தின் மீது தொகுத்தறிதல் செய்கிறோம். $!A$ ஓர் அடிகோள் எனில்,
 $\Entails !A$; எனவே குறிப்பாக $\Gamma \Entails!A$.
 அதேபோல் $!A \in \Gamma$ எனில், $\Gamma \Entails!A$.
 தொகுத்தறிதல் படியில், $!C$ மற்றும் $!C\lif!A$ ஆகியவற்றிலிருந்து
@@ -2671,7 +2704,7 @@ $\Gamma$ நிறைவுறத்தக்கது எனில், $\Gamma$
 \noindent மூல அலகு: \texttt{OLP-0714}\par
 
 % BEGIN SOURCE UNIT OLP-0714 content/propositional-logic/syntax-and-semantics/completeness.tex
-% Exact modular target bytes: 8822; SHA256: fa8d05f37caf7da9861d769a04caa3e3e7ed6f35c711cbf16edfc5d043c164a0
+% Exact modular target bytes: 8970; SHA256: 681fc6fac987b16a8cab1800e997aa963040544649aef02212e9a079238fb13e
 % SEGMENT OLP-0714-S01
 
 
@@ -2710,7 +2743,7 @@ $\Gamma$ அதிகபட்ச முரணற்றது என்க. அ�
   $\lnot!A$ உம் இரண்டுமே $\Gamma$ இல் இல்லை எனில்,
   $\Gamma\cup\{!A\}$, $\Gamma \cup \{\lnot !A\}$
   என்ற இரு விரிவாக்கங்களும் முரணுடையவையாக இருக்க
-  முடியாது: அப்படியாயின் வழக்கமான இருநிலை
+  முடியாது (\olref[fol][axd][prv]{prop:provability-exhaustive}): அப்படியாயின் வழக்கமான இருநிலை
   முரண்-பிரிப்பு வாதத்தால் ஆரம்பக் கணமே முரணுடையதாகும்.
   ஆகவே அவற்றில் ஒன்று முரணற்றது; இது $\Gamma$
   அதிகபட்சமானது என்பதற்கு முரண். மறுதிசையும்
@@ -2773,7 +2806,7 @@ $\Gamma_1$,~\dots ஐப் பின்வருமாறு தொகுத்
   இதை $n$ மீது தொகுத்தறிதலாலும், ஒரு முரணற்ற
   கணத்துடன் ஒரு வாய்பாட்டையோ அதன் மறுப்பையோ
   சேர்க்கும் இரு விரிவாக்கங்களில் குறைந்தது ஒன்று
-  முரணற்றது என்ற மேலுள்ள தேர்வு வாதத்தாலும் பெறுகிறோம்;
+  முரணற்றது என்ற மேலுள்ள தேர்வு வாதத்தாலும் பெறுகிறோம் (\olref[fol][axd][prv]{prop:provability-exhaustive});
 \item $\Gamma^*$ முரணற்றது;
 \item $\Gamma^*$ அதிகபட்சமானது.
 \end{enumerate}
@@ -2797,7 +2830,7 @@ $\Gamma \Entails !A$ எனில் $\Gamma \Proves !A$.
 
 \begin{proof}
 $\Gamma\Proves/ !A$ எனில்
-$\Gamma \cup \{\lnot !A\}$ முரணற்றது:
+$\Gamma \cup \{\lnot !A\}$ முரணற்றது (\olref[fol][axd][prv]{prop:prov-incons}):
 இது முரணுடையதாக இருந்தால், நிறுவத்தக்கதன்மைக்கும்
 முரணுக்குமான வழக்கமான தொடர்பால் $\Gamma$ விலிருந்து
 அந்த வாய்பாடு நிறுவப்படும்; அது கருதுகோளுக்கு முரண்.
@@ -2938,7 +2971,7 @@ $\tuple{Y,>}$ க்கும் இடையிலான ஓரினச்ச�
 \noindent மூல அலகு: \texttt{OLP-0718}\par
 
 % BEGIN SOURCE UNIT OLP-0718 content/sets-functions-relations/inductive-defs-proofs/introduction.tex
-% Exact modular target bytes: 11259; SHA256: 4a13308fd2b322051cebdb0d26346b99a2f6d4e0fd4f211a0b4eaea940179ccd
+% Exact modular target bytes: 11422; SHA256: f2591dd4b3aa00bfd18c57291ed64453acf865030e718fee4ed0863c613c296d
 % SEGMENT OLP-0718-S01
 
 
@@ -2947,7 +2980,7 @@ $\tuple{Y,>}$ க்கும் இடையிலான ஓரினச்ச�
 \olsection{அறிமுகம்}
 
 \begin{explain}
-தருக்கத்தில் பரவலாகப் பயன்படுத்தப்படும் கணித நிறுவல் உத்தி
+கணிதத்திலும் தருக்கத்திலும் பரவலாகப் பயன்படுத்தப்படும் நிறுவல் உத்தி
 தொகுத்தறிதல். கணிதத்தில் இயல் எண்கள் மீது தொகுத்தறிதல் செய்வதை
 நீங்கள் அறிந்திருக்கலாம். ஆனால் கணிதத்திலும் தருக்கத்திலும்
 பொருள்களைக் கொண்ட பல்வேறு வகைக் கணங்கள் தொகுத்தறிதலுக்கு ஏற்றவை.
@@ -2997,8 +3030,7 @@ $x+1$ ஒற்றை எண்.
 ஒவ்வோர் இயல் எண்ணையும் 0 இலிருந்து தொடரிச் சார்பை முடிவுறு
 எண்ணிக்கையிலான முறை பயன்படுத்தி அடையலாம் என்பதால்தான்
 இயல் எண்கள் மீது தொகுத்தறிதல் செய்ய முடிகிறது.
-தொகுத்தறிதல் செய்யக்கூடிய எந்தக் கணத்திற்கும் இத்தகைய
-உருவாக்கப் பண்பு உண்டு.
+இங்கு கருதப்படும் தொகுத்தறிதலின் வடிவத்தை இப்பண்பு வரையறுக்கிறது.
 \end{explain}
 
 % SEGMENT OLP-0718-S04
@@ -3041,9 +3073,9 @@ $P(k+1)$ பொருந்துகிறது என்று, அதாவ�
 !!{formula}s க்கான அடிப்படை உறுப்புகள் அணு !!{formula}s.
 எளிய !!{formula}s ஐச் செயலிகளால் இணைத்து மேலும் சிக்கலான
 !!{formula}s பெறப்படுகின்றன. ஒவ்வொரு செயலிக்கும் அதற்குரிய
-ஒன்று அல்லது இரண்டு !!{formula}s ஐ உள்ளீடாகப் பெற்று,
-அச்செயலியைப் பயன்படுத்திப் புதிய !!{formula} ஒன்றை உருவாக்கும்
-சார்பு இருப்பதாகக் கருதலாம். எடுத்துக்காட்டாக,
+உள்ளீடுகளுக்கு அச்செயலியைப் பயன்படுத்திப் புதிய !!{formula} ஒன்றை
+உருவாக்கும் சார்பு இருப்பதாகக் கருதலாம் (மறுப்புக்கும் நிலையான மாறியைக்
+கொண்ட அளவையடைக்கும் ஒரு உள்ளீடு; இரும இணைப்பிக்கு இரண்டு). எடுத்துக்காட்டாக,
 $!A$, $!B$ என்ற இரண்டு !!{formula}s ஐ இணையல் வாய்பாடாக
 இணைக்கும் சார்பை $\mathcal E _\land (!A,
 !B) = !A \land !B$ என்று எழுதலாம். இவற்றை

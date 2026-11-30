@@ -11,19 +11,21 @@
 
 \olsection{$\beta\eta$-குறைத்தல்}
 
-$\beta\eta$-குறைத்தல் ($\bered$) சர்ச்--ரோசர் பண்பைக் கொண்டுள்ளது.
+$\beta\eta$-குறைத்தல் ($\bered$) சர்ச்--ரோசர் பண்பைக் கொண்டுள்ளது. $M\bredone N$ அல்லது $M\eredone N$
+எனில் $M\beredone N$ என்று எழுதுவோம்; ஆகவே $\beredone$ என்பது இரு இசைவான
+ஒருபடிச் சுருக்கல் தொடர்புகளின் ஒன்றிப்பாகும்.
 
 \begin{lem}\ollabel{lem:one-par}
   $M \beredone M'$ எனில், $M \beredpar M'$.
 \end{lem}
 
 \begin{proof}
-  $M \beredone M'$ இன் !!{derivation} மீது தொகுத்தறிதல் முறையில் நிறுவுவோம்.
-  $\eta$-மாற்றத்தால் $M \eredone M'$ எனில் (அதாவது,
-  \olref[syn][eta]{defn:beredone}), \olref[pbe]{thm:refl} ஐப்
-  பயன்படுத்துகிறோம். மற்ற நிகழ்வுகள் \olref[b]{lem:one-par} இல்
-  உள்ளவற்றைப் போலவே.
-  % SOURCE CORRECTION TA-LAM-032: the eta case uses eta contraction, not beta contraction; restore the FV macro later in the same proof sequence.
+  இசைவான ஒருபடிச் சுருக்கலின் வருவிப்பின்மீது தொகுத்தறிதல் செய்க. மூலத்தில்
+  $\eta$-சுருக்கல் நிகழ்ந்தால் $M=\lambd[x][Nx]$, $M'=N$,
+  $x\notin\FV{N}$ ஆகும். \olref[pbe]{thm:refl} இலிருந்து
+  $N\beredpar N$ ஐப் பெற்று, பின்னர் \olref[pbe]{defn:beredpar5} ஐப்
+  பயன்படுத்துக. மூலத்திலுள்ள $\beta$ நேர்வும், அருவமாக்கம் மற்றும்
+  செயல்படுத்தலுக்குள் நிகழும் நேர்வுகளும் \olref[b]{lem:one-par} போலவே.
 \end{proof}
 
 

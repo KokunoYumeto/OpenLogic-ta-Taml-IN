@@ -27,10 +27,10 @@ $\sqrt{2}$ இன் விகிதமுறாமையைப் போலவ�
 
 % SEGMENT OLP-0054-S02
 \olref[sfr][infinite][dedekind]{Closure} இல் உள்ளதுபோன்ற குறியீட்டைப்
-பயன்படுத்தி, ஒவ்வொரு கணம் $B$ க்கும் சார்பு~$f$ க்கும்
+பயன்படுத்தி, ஒவ்வொரு கணம் $B \subseteq U$ க்கும் சார்பு~$f\colon U \to U$ க்கும்
 பின்வருமாறு கொள்க:
 \[
-\Closureofunder{f}{B} = \bigcap \Setabs{X}{B \subseteq X
+\Closureofunder{f}{B} = \bigcap \Setabs{X \subseteq U}{B \subseteq X
 \text{ மற்றும் $X$ ஆனது $f$-மூடப்பட்டது}}
 \]
 இவ்வாறு வரையறுக்கப்படும் $\Closureofunder{f}{B}$ என்பது $B$ ஐக்
@@ -38,7 +38,7 @@ $\sqrt{2}$ இன் விகிதமுறாமையைப் போலவ�
 
 % SEGMENT OLP-0054-S03
 \begin{lem}\ollabel{Closureprops}
-	எந்தச் சார்பு $f$ க்கும், எந்த $B$ க்கும்:
+	எந்தச் சார்பு $f\colon U \to U$ க்கும், எந்த $B \subseteq U$ க்கும்:
 	\begin{enumerate}
 		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$; மேலும்
 		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$ ஆனது $f$-மூடப்பட்டது; மேலும்
@@ -57,8 +57,8 @@ $\sqrt{2}$ இன் விகிதமுறாமையைப் போலவ�
 
 % SEGMENT OLP-0054-S05
 \begin{prop}\ollabel{sbhelper}
-$A \subseteq B \subseteq C$ மற்றும் $A \approx C$ எனில்,
-$\cardeq{\cardeq{A}{B}}{C}$.
+$A \subseteq B \subseteq C$ மற்றும் $\cardeq{A}{C}$ எனில்,
+$\cardeq{A}{B}$ மற்றும்~$\cardeq{B}{C}$.
 \end{prop}
 
 % SEGMENT OLP-0054-S06
@@ -73,9 +73,9 @@ $F = \Closureofunder{f}{C \setminus B}$ என வைத்து, சார்�
 			x & \text{மற்றபடி}
 	\end{cases}
 \]
-$g$ ஆனது $C \to B$ என்ற !!a{bijection} எனக் காட்டுவோம்.
+$g$ ஆனது $C \to B$ என்ற !!a{bijection} (அதாவது $\cardeq{B}{C}$) எனக் காட்டுவோம்.
 அதிலிருந்து $\comp{f^{-1}}{g} \colon A \to B$ என்பது
-!!a{bijection} எனப் பின்தொடரும்; இது நிறுவலை நிறைவுசெய்யும்.
+!!a{bijection} எனப் பின்தொடரும்; இது நிறுவலை நிறைவுசெய்யும் ($\cardeq{A}{B}$).
 
 % SEGMENT OLP-0054-S07
 முதலில், $x \in F$ ஆனால் $y\notin F$ எனில் $g(x) \neq g(y)$ என்று

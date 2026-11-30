@@ -103,8 +103,12 @@ $< \cutrank{\pi}$ ஆக இருந்தாலோ,
 நேர்வை, A மற்றும் B நேர்வுகள்
 உள்ளடக்குகின்றன.
 $\cheight{\pi} > 0$
-என்ற நேர்வுகளை C--D நேர்வுகள்
+என்ற நேர்வுகளை C--E நேர்வுகள்
 உள்ளடக்குகின்றன.
+
+A, B நேர்வுகளின் முதல் வடிவங்கள் அடிக்கோள்களை அணு ஒன்றாதல்
+அடிக்கோள்களாகக் கருதுகின்றன; கீழுள்ள மாற்று வடிவங்கள் பொய்மை
+அடிக்கோள்களையும் உள்ளடக்குகின்றன.
 
 % SEGMENT OLP-0656-S03
 \paragraph{நேர்வு A:}
@@ -507,7 +511,7 @@ $\Gamma \Sequent \Delta$
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma' \fCenter \Delta$
+\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 மீண்டும் பின்வரும்
@@ -693,10 +697,9 @@ $\Gamma \Sequent \Delta$
 வெட்டு !!{formula}~$!A$
 மீதான ஒரு \CutCS{}
 ஐ, ~$!A$ இன்
-உள்-!!{formula}s
-மீதான ஒன்று அல்லது
-பல வெட்டுகளாக
-மாற்றுகிறோம்.
+உரிய உள்-!!{formula}s அல்லது அதன் அளவையிடப்பட்ட உட்பகுதி
+வாய்பாட்டின் பதிலீட்டு நேர்வுகள் மீதான ஒன்று அல்லது பல வெட்டுகளாக
+மாற்றுகிறோம்; இவை அனைத்தும் குறைந்த ஆழமுடையவை.
 அவை~$!A$ முதன்மை
 !!{formula} ஆக
 உள்ள அனுமானங்களின்
@@ -863,8 +866,8 @@ $\Gamma \fCenter \Delta$
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
@@ -995,10 +998,9 @@ $\RightR{\lforall}$
 உள்ள வேறோர்
 அனுமானத்தின்
 தனிமாறி அல்ல.
-~$\pi_2$ இல்
-$c$ வராததால்
-~$t$ இலும்
-அது வராது.
+$!B(x)$ இல் $x$ கட்டற்று வராவிட்டால், $t$ ஐ ஒரு புதிய மாறிலியாகத்
+தேர்க; இதனால்~$!B(t)$ மாறாது. $\pi_1'$ இன்~$t$ இல் வரும் தனிமாறிகளைப்
+புதிய மாறிலிகளால் பெயர்மாற்றுக; இறுதித் தொடரணியும் உயரமும் மாறாமல் இருக்கட்டும்.
 \olref[seq][qua]{lem:subst-regular}
 மூலம்
 !!{proof}~$\Subst{\pi_1'}{t}{c}$
@@ -1063,7 +1065,7 @@ $\LeftR{\lif}$
 \begin{prob}
 \olref{lem:cut-adm-G3c}
 இன் நிறுவலில்
-D நேர்வின்
+C நேர்வின்
 ஒரு துணைநேர்வை
 உறுதிசெய்க:
 ~$\pi_1$ இன்
@@ -1130,8 +1132,8 @@ $!A \ident (!B \lif !C)$
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
@@ -1149,16 +1151,9 @@ $!A \ident (!B \lif !C)$
 ~$\pi$ இன்
 அவற்றைவிடக்
 குறைவு.
-ஆனால்
-தொகுத்தறிதல்
-கருதுகோளைப்
-பயன்படுத்திய
-விளைவான
-!!{proof}~$\pi_1''$
-க்கு இனி~$\pi$
-ஐவிடக் குறைந்த
-வெட்டு !!{height}
-இருக்க வேண்டியதில்லை.
+ஆனால் மேலுள்ள வெட்டை நீக்கிப் பெறும் !!{proof} இன் !!{height}
+அதிகமாகலாம்; எனவே அதை முன்கோளாகப் பயன்படுத்தும் கீழுள்ள வெட்டின்
+வெட்டு !!{height},~$\pi$ ஐவிடக் குறைந்திருக்க வேண்டியதில்லை.
 கீழிருக்கும்~\CutCS{}
 இன் வெட்டு
 !!{formula}~$!B$

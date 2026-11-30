@@ -72,13 +72,17 @@ $\tuple{A, <}$ மற்றும் $\tuple{B, \lessdot}$ நன்கு வ�
 % SOURCE CORRECTION TA-STH-013: the isomorphism's codomain is the carrier B, not the ordered pair <B, lessdot>.
 அப்போது:
 \begin{align*}
-	\alpha \in \beta&\text{ எனில், எனில் மட்டுமே, }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ ஓர் ஓரினச்சார்பு}\\
-	&\text{ எனில், எனில் மட்டுமே, }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
-	&\text{ எனில், எனில் மட்டுமே, }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஒரு $b \in B$ க்கு}
+	\alpha \in \beta&\text{ எனில், எனில் மட்டுமே, }\ordeq{\alpha}{\tuple{B_b,\lessdot_b}}\text{ ஏதோ ஒரு $b\in B$ க்கு}\\
+	&\text{ எனில், எனில் மட்டுமே, }\ordeq{\tuple{A,<}}{\tuple{B_b,\lessdot_b}}\text{ ஏதோ ஒரு $b\in B$ க்கு}
 \end{align*}
 இது \olref[iso]{ordisounique},
 \olref[iso]{wellordinitialsegment},
 \olref[basic]{ordissetofsmallerord} ஆகியவற்றிலிருந்து பின்வருகிறது.
+முதல் முன்னோக்குத் திசைக்கு, $f$ ஐ $\alpha$ வுக்குக் கட்டுப்படுத்தி
+$b=f(\alpha)$ என்க. மறுதிசையில், $b\in B$ தரப்பட்டால்,
+$\gamma=f^{-1}(b)\in\beta$ என்க. $f$ ஐ $\gamma$ வுக்குக் கட்டுப்படுத்துவது,
+$\gamma$ ஆனது $B_b$ இன் வரிசை வகையைக் கொண்டது என்று காட்டுகிறது;
+எனவே தனித்தன்மையால் $\alpha=\gamma\in\beta$.
 \end{proof}
 
 \end{document}

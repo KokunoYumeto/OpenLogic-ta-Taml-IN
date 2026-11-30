@@ -1,4 +1,4 @@
-% Part: computability
+% Part: turing-machines
 % Chapter: machines-computations
 % Section: configuration
 
@@ -54,13 +54,14 @@
 \begin{defn}[தொடக்க அமைவுநிலை]
 உள்ளீடு $I \in \Sigma^*$ க்கான $M$ இன் \emph{தொடக்க அமைவுநிலை}
 \[
-\tuple{\TMendtape \frown I, 1, q_0}.
+\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}.
 \]
 \end{defn}
 
 \begin{explain}
 ~$\frown$ குறி \emph{தொடரிணைப்பைக்} குறிக்கிறது---உள்ளீட்டுச் சரம்
-இடது முனைக் குறியை அடுத்தே தொடங்குகிறது.
+இடது முனைக் குறியின் வலப்புறம் உடனே தொடங்குகிறது. இறுதி~$\TMblank$ ஆனது,
+உள்ளீடு வெற்றாக இருந்தாலும் கட்டம்~$1$ இருப்பதை உறுதிசெய்கிறது.
 \end{explain}
 
 \begin{defn}

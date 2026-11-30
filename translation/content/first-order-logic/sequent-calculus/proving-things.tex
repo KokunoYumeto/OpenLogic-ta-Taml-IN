@@ -83,7 +83,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -102,7 +102,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -123,7 +123,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -145,7 +145,7 @@ $\lnot !A \lor !B$ ஐ முன்தொடரின் வெளி முன�
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -175,8 +175,8 @@ $\lor$ குறியும் $\lnot$ குறியும். இங்க�
 \end{prooftree}
 இப்போது \LeftR{\land}, \LeftR{\lor} ஆகியவற்றில் எதைப் பார்ப்பது என்ற தேர்வு
 உள்ளது. \LeftR{\land} விதியைப் பயன்படுத்தினால் என்ன நிகழ்கிறது என்று
-பார்ப்போம்: $!A, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்தோ
-$!B, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்தோ தொடங்கலாம்.
+பார்ப்போம்: $!A, \lnot !A \lor \lnot !B \Sequent \quad$ தொடரணியிலிருந்தோ
+$!B, \lnot !A \lor \lnot !B \Sequent \quad$ தொடரணியிலிருந்தோ தொடங்கலாம்.
 இந்த !!{derivation} $!A$, $!B$ ஆகியவற்றைப் பொறுத்தவரை சமச்சீராக இருப்பதால்,
 முந்தையதைத் தேர்ந்தெடுப்போம்:
 \begin{prooftree}
@@ -340,6 +340,6 @@ $!B, \lnot !A \lor !B \Sequent \quad$ தொடரணியிலிருந்
 \item $(!A \lif !B) \lif !A \Sequent !A$.
 \item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(இவை அனைத்திற்கும் $\RightR{\Contraction}$~விதி தேவை.)
+(இவற்றுக்கு $\RightR{\Contraction}$~விதி பயனுள்ளதாகும்.)
 \end{prob}
 \end{document}

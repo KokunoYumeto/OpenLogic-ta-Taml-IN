@@ -17,7 +17,7 @@
 \iftag{prvFalse}{\iftag{prvTrue}{,}{ மற்றும்} பொய்மைக்கான
   கூற்று மாறிலி~$\lfalse$}{}
 \iftag{prvTrue}{\iftag{prvFalse}{
-    மற்றும்}{} மெய்மைக்கான கூற்று மாறிலி~$\ltrue$}{} ஆகியவற்றிலிருந்து
+    மற்றும்}{ மற்றும்} மெய்மைக்கான கூற்று மாறிலி~$\ltrue$}{} ஆகியவற்றிலிருந்து
 \emph{தருக்க இணைப்புகளைப்} பயன்படுத்திக் கட்டமைக்கப்படுகின்றன.
 
 \begin{enumerate}
@@ -38,7 +38,7 @@
 கூற்றுத் தருக்கவியலின் இந்த மொழியை $\Lang L_0$ என்று குறிக்கிறோம்.
 
 % SEGMENT OLP-0058-S02
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
 மேலே அறிமுகப்படுத்தப்பட்ட மூல இணைப்புகளுடன், பின்வரும்
 \emph{வரையறுக்கப்பட்ட} குறியீடுகளையும் பயன்படுத்துகிறோம்:
 \startycommalist
@@ -48,9 +48,9 @@
   \iftag{defIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{defIff}{\ycomma $\liff$ (!!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
-  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}}{}.
+  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}{}.}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 வரையறுக்கப்பட்ட குறியீடு அதிகாரப்பூர்வமாக மொழியின் பகுதியன்று; அது ஒரு
 முறையற்ற சுருக்கக்குறியாக அறிமுகப்படுத்தப்படுகிறது. மூலக் குறியீடுகளை
@@ -141,12 +141,12 @@ $!B$, $!C$ ஆகியவற்றிலிருந்து இரு இட 
 எழுதுவோம்.
 
 % SEGMENT OLP-0058-S07
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 வரையறுக்கப்பட்ட செயலிகளைப் பயன்படுத்திக் கட்டமைக்கப்படும் வாய்பாடுகளைப்
 பின்வருமாறு புரிந்துகொள்ள வேண்டும்:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$ என்பது
   \iftag{prvFalse}{$\lnot\lfalse$}{ஏதோ ஒரு நிலையான அணு
@@ -167,7 +167,7 @@ $!B$, $!C$ ஆகியவற்றிலிருந்து இரு இட 
     \lnot !B)$} என்பதன் சுருக்கம்.}{}
 
 \tagitem{defIf}{$!A \lif !B$ என்பது
-  \iftag{prvOr}{$\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}
   என்பதன் சுருக்கம்.}{}
 
 \tagitem{defIff}{$!A \liff !B$ என்பது $(!A \lif !B) \land (!B

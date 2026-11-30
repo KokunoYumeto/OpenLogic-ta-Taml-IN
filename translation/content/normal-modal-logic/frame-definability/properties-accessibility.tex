@@ -1,6 +1,6 @@
 % SEGMENT OLP-0421-S01
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
+% Chapter: frame-definability
 % Section: properties-accessibility
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -95,7 +95,7 @@
 கவனிக்க: ஒரு மாதிரி ஒரு திட்டவடிவத்தை மெய்யாக்கினால், அந்த மாதிரியின்
 அணுகுறவிற்கு அதற்குரிய பண்பு இருக்கும் என்பது உண்மையல்ல. \Ax{T} மற்றும்
 தற்சுட்டு மாதிரிகளின் நேர்வில், \Ax{T} தானே தவறும் ஒரு மாதிரிக்கான
-எடுத்துக்காட்டைக் கொடுப்பது எளிது: $W = \{w\}$ என்றும் $V(p) = \emptyset$
+எடுத்துக்காட்டைக் கொடுப்பது எளிது: $W = \{w\}$, $R = \emptyset$ என்றும் $V(p) = \emptyset$
 என்றும் கொள்க. அப்போது $R$ தற்சுட்டுப் பண்புடையதல்ல; ஆனால்
 $\mSat{M}{\Box p}[w]$ மற்றும் $\mSat/{M}{p}[w]$. எனினும், இங்கு
 \Ax{T} இன் ஓர் நிகழ்வு மட்டுமே~$\mModel{M}$ இல் தவறுகிறது; எடுத்துக்காட்டாக,
@@ -107,7 +107,7 @@ $\mModel{M}$ தற்சுட்டுப் பண்பற்றதாகவ
 \begin{prop}\ollabel{prop:reflexive}
   $\mModel{M} = \tuple{W, R, V}$ என்பது $W = \{u, v\}$ ஆகும் ஒரு மாதிரியாக
   இருக்கட்டும்; இங்கு உலகங்கள் $u$, $v$ ஆகியவை~$R$ ஆல் தொடர்புபடுத்தப்பட்டுள்ளன:
-  அதாவது $Ruv$, $Rvu$ இரண்டும் உள்ளன. எல்லா $p$ க்கும் $u \in V(p)
+  அதாவது $R = \{\tuple{u, v}, \tuple{v, u}\}$. எல்லா $p$ க்கும் $u \in V(p)
   \Leftrightarrow v \in V(p)$ என்க. அப்போது:
   \begin{enumerate}
   \item எல்லா $!A$ க்கும், $\mSat{M}{!A}[u]$ எனில், எனில் மட்டுமே,

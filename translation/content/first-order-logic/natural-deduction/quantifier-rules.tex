@@ -58,10 +58,9 @@ $\lexists[x][!A(x)]$ இலும், முடிவு~$!C$ இலும், �
 \Elim{\lexists} அனுமானத்தின் \emph{தனிமாறி} என்கிறோம்.
 
 % SEGMENT OLP-0087-S04
-\Intro{\lforall} அல்லது \Elim{\lexists} அனுமானத்திற்கான முன்கோள்களுக்கு
-இட்டுச் செல்லும் !!{derivation}s[loc], தனிமாறி முன்கோள்களிலோ எந்த
-!!{undischarged} எடுகோளிலோ இடம்பெறக்கூடாது என்ற நிபந்தனை
-\emph{தனிமாறி நிபந்தனை} எனப்படுகிறது.
+\Intro{\lforall}, \Elim{\lexists} ஆகியவற்றுக்கு மேலே கூறப்பட்ட, அந்தந்த
+இடங்களில் இடம்பெறக்கூடாது என்ற கட்டுப்பாடுகள் \emph{தனிமாறி நிபந்தனைகள்}
+எனப்படுகின்றன.
 
 % SEGMENT OLP-0087-S05
 \begin{explain}
@@ -102,7 +101,7 @@ $\Intro\lforall$ பயன்படுத்தி சரியாக அனு�
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 ஆனால் $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

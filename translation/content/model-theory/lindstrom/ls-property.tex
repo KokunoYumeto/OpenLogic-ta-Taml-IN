@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: ls-property
 
@@ -24,7 +24,8 @@
 \end{defn}
 
 \begin{defn}
-நிறைவுறத்தக்க எந்த $\Gamma$ உம் ஓர் !!a{enumerable} மாதிரியைக்
+ஓர் !!{enumerable} !!{language} இன் !!{sentence}s கொண்ட
+நிறைவுறத்தக்க எந்தக் கணம்~$\Gamma$ உம் ஓர் !!a{enumerable} மாதிரியைக்
 கொண்டிருந்தால், $\tuple{L, \models_L}$ ஆனது
 \emph{கீழ்நோக்கிய L\"owenheim--Skolem பண்பைக்} கொண்டுள்ளது.
 \end{defn}
@@ -56,7 +57,12 @@ $\Struct{M} \models_L !E$ மற்றும் $\Struct{N} \not\models_L !E$
 என்று கொள்க. ஓரினப் பண்பின்படி $\Domain{M}$ மற்றும் $\Domain{N}$
 வெட்டாதவை என்று கொள்ளலாம்; விரிவாக்கப் பண்பின்படி,
 இறுதிக்குட்பட்ட !!{language}~$\Lang{L}$ ஒன்றிற்கு
-$!E \in L(\Lang{L})$ என்று கொள்ளலாம். $\Struct{M}$ மற்றும்
+$!E \in L(\Lang{L})$ என்று கொள்ளலாம். இரு கூறுகளுக்கும் இம்மொழியின்
+தனித்தனியான மறுபெயரிட்ட பிரதிகளைப் பயன்படுத்தி, அவற்றின் உறுப்பு மற்றும்
+தொடர் ஆட்களங்களுக்கும் தனித்தனியான அடையாளமிட்ட பிரதிகளை எடுத்துக்கொள்க.
+கீழே கூறுக் கட்டமைப்புகள் என்பவை உரிய பிரதிமொழிகளுக்கான குறைப்புகளைக்
+குறிக்கின்றன; ஒப்பிடும்போது அவற்றின் மூலப் பெயர்கள் மீட்டமைக்கப்படுகின்றன.
+$\Struct{M}$ மற்றும்
 $\Struct{N}$ இடையிலான பகுதி ஓரினச்சார்புகளின் கணம்
 $\mathcal{I}$ ஆகட்டும்; பொதுமை இழப்பின்றி, $p
 \in \mathcal{I}$ மற்றும் $q \subseteq p$ எனில்
@@ -86,16 +92,17 @@ $\Struct{N}^*$ ஐ ஒத்தவாறு வரையறுக்க. கர�
 $\Struct{M} \simeq_p
 \Struct{N}$ என்பதால், $\Domain{M}^{<\omega}$ மற்றும்
 $\Domain{N}^{<\omega}$ இடையில் பின்வருமாறு அமையும் உறவு $I$ உள்ளது:
-$\mathbf{a}$ மற்றும் $\mathbf{b}$ ஓரினமாக இருந்து
+$\mathbf{a}$ மற்றும் $\mathbf{b}$ இன் இணைக்கப்பட்ட உறுப்புகளால்
+வருவிக்கப்படும் சார்பு $\mathcal{I}$ இல் இருந்தால், எனில் மட்டுமே,
+$I(\mathbf{a}, \mathbf{b})$ பொருந்தும். சார்புகளின் இந்தக் குடும்பமே
 \olref[bas][pis]{defn:partialisom} இன் முன்னும் பின்னும் நிபந்தனையை
-நிறைவுறுத்தினால், எனில் மட்டுமே, $I(\mathbf{a}, \mathbf{b})$
-பொருந்தும். இப்போது $\Struct{M}^*$ மற்றும் $\Struct{N}^*$ இன்
+நிறைவுறுத்துகிறது. இப்போது $\Struct{M}^*$ மற்றும் $\Struct{N}^*$ இன்
 !!{domain}s இன் ஒன்றிப்பை !!{domain} ஆகக் கொண்டு,
-$\Struct{M}^*$ மற்றும் $\Struct{N}^*$ ஐ உட்!!{structure}s ஆகக் கொண்ட
-!!{structure} $\Struct{M}$ ஐக் கொள்க.
+$\Struct{M}^*$ மற்றும் $\Struct{N}^*$ ஐ உரிய குறைப்புகளின்
+உட்!!{structure}s ஆகக் கொண்ட !!{structure} $\Struct{A}$ ஐக் கொள்க.
 அதன் !!{language} கூடுதல் இரும !!{predicate}~$R$ ஒன்றைக் கொண்டு,
 அதை உறவு~$I$ ஆகப் பொருள்கொள்கிறது; மேலும் !!{domain}s
-$\Domain{M}^*$ மற்றும்~$\Domain{N}*$ ஐக் குறிக்கும் !!{predicate}s
+$\Domain{M}^*$ மற்றும்~$\Domain{N}^*$ ஐக் குறிக்கும் !!{predicate}s
 ஐயும் கொண்டுள்ளது.
 
 \begin{figure}[h]
@@ -106,7 +113,7 @@ $\Domain{M}^*$ மற்றும்~$\Domain{N}*$ ஐக் குறிக்�
     \draw (2,2) circle (1.25cm);
     \draw (6,2) circle (0.5cm);
     \draw (6,2) circle (1.25cm);
-    \path node at (0.75,3.5) {\large $\Struct{M}$};
+    \path node at (0.75,3.5) {\large $\Struct{A}$};
     \path node at (2,2) {\large $\Struct{M}$};
     \path node at (6,2) {\large $\Struct{N}$};
     \path node at (3.5,1) {\large $\Struct{M}^*$};
@@ -116,21 +123,21 @@ $\Domain{M}^*$ மற்றும்~$\Domain{N}*$ ஐக் குறிக்�
     \draw[<->, bend left] (Idom) to node {\large $I$} (Irng) ;
   \end{tikzpicture}
   \caption{உள்ளார்ந்த பகுதி ஓரினச்சார்புடன் கூடிய
-    !!{structure}~$\Struct{M}$.}
+    !!{structure}~$\Struct{A}$.}
 \end{figure}
 
-!!{structure}~$\Struct{M}$ இன் !!{language} இல், பின்வரும்
-முக்கியமான இரண்டு \emph{முதல்வரிசை} !!{sentence}s உள்ளன:
+!!{structure}~$\Struct{A}$ இன் !!{language} இல், பின்வரும்
+முக்கியமான இரண்டு !!{sentence}s உள்ளன:
 $\Struct{M} \models_L !E$ மற்றும் $\Struct{N} \not\models_L !E$
-என்று கூறி~$\Struct{M}$ இல் மெய்யாகும் $!D_1$ (இதற்குச்
+என்று கூறி~$\Struct{A}$ இல் மெய்யாகும் $L$ இன் !!{sentence} $!D_1$ (இதற்குச்
 சார்பாக்கப் பண்பு தேவை); பகுதி ஓரினச்சார்பு~$I$ வழியாக
-$\Struct{M} \simeq_p \Struct{N}$ என்று கூறி~$\Struct{M}$ இல்
+$\Struct{M} \simeq_p \Struct{N}$ என்று கூறி~$\Struct{A}$ இல்
 மெய்யாகும் \emph{முதல்வரிசை} !!{sentence} $!D_2$.
 L\"owenheim--Skolem பண்பின்படி, $!D_1$ மற்றும் $!D_2$ ஆகிய இரண்டும்,
 $\Struct{M}_0 \models_L !E$ மற்றும் $\Struct{N}_0
-\not\models_L !E$ ஆகும் பகுதியாக ஓரினமான உட்கட்டமைப்புகள்
+\not\models_L !E$ ஆகும் பகுதியாக ஓரினமான கூறுக் குறைப்புகள்
 $\Struct{M}_0$, $\Struct{N}_0$ கொண்ட ஓர் !!a{enumerable} மாதிரி
-$\Struct{M}_0$ இல் ஒருங்கே மெய்யாகின்றன. ஆனால்
+$\Struct{A}_0$ இல் ஒருங்கே மெய்யாகின்றன. ஆனால்
 \olref[bas][pis]{thm:p-isom1} படி, !!{enumerable} பகுதியாக ஓரினமான
 !!{structure}s உண்மையில் ஓரினமானவை; இது இயல்பான அருவத் தருக்கங்களின்
 ஓரினப் பண்புடன் முரண்படுகிறது.

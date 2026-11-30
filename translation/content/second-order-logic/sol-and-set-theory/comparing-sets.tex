@@ -1,5 +1,5 @@
 % Part: second-order-logic
-% Chapter: sol-and-sets
+% Chapter: sol-and-set-theory
 % Section: comparing-sets
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -35,19 +35,19 @@ $s(X) \neq \emptyset$.
 
 !!a{injective} சார்பு $f\colon X \to Y$ ஒன்று இருந்தால், எனில்
 மட்டுமே, கணம்~$X$ ஆனது கணம்~$Y$ ஐவிடப் பெரிதன்று,
-$\cardle{X}{Y}$. ஒரு சார்பு உட்செலுத்துவதாக இருப்பதையும்,~$X$ இல்
-உள்ள உள்ளீடுகளுக்கான அதன் மதிப்புகள்~$Y$ இல் இருப்பதையும்
+$\cardle{X}{Y}$. ~$X$ இல் உள்ள உள்ளீடுகளுக்கு, ஒரு சார்பின் மதிப்புகள்~$Y$ இல்
+இருப்பதையும் அது உட்செலுத்துவதாக இருப்பதையும்
 வெளிப்படுத்த முடிவதால், பொருட்களத்தின் உட்கணங்கள்மீதான “பெரிதன்று”
 என்ற உறவையும் வரையறுக்கலாம்.
 
 \begin{prop}
 பின்வரும் வாய்பாடு
 % SOURCE CORRECTION TA-SOL-005: injectivity is required on X, not on the entire ambient domain.
-\[
-\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land
-  \lforall[x][\lforall[y][((X(x) \land X(y) \land
-      \eq[u(x)][u(y)]) \lif \eq[x][y])]])]
-\]
+\begin{multline*}
+\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
+\lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif
+      \eq[x][y])]])]
+\end{multline*}
 “பெரிதன்று” என்ற உறவை வரையறுக்கிறது.
 \end{prop}
 

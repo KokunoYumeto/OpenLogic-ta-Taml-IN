@@ -3,20 +3,20 @@
   "status": "source-assembled",
   "output": {
     "path": "build/tamil-complete-722-direct.tex",
-    "bytes": 6255755,
-    "sha256": "566ad1d20baeea63bb7705194d091a4dd4e73a4a64c7b1b5bf0d66a4d72bf2c0"
+    "bytes": 6408775,
+    "sha256": "15d01e759c97ed9bccd917b818d182ca87d8a0b5855544caa6a157c9325a0475"
   },
   "inputs": [
     {
       "path": "build/tamil-complete-direct.tex",
-      "bytes": 6064760,
-      "sha256": "517603e67b445a8ea45fdf1b5128ff581291301d565b223da08200d52d072ec1",
+      "bytes": 6212075,
+      "sha256": "b6b6fbfa55eb075cf1a85059ae2a186499557911f307615ff3a963a37d1373ac",
       "units": 695
     },
     {
       "path": "build/tamil-source-companion-direct.tex",
-      "bytes": 197527,
-      "sha256": "54fc938bc9d9dca0cb1cc76a2f13984efd0a0f0bbb7458bbb9303b1ea629673a",
+      "bytes": 203232,
+      "sha256": "2e44b640efb6eb41e6dbfd8dc2826afe74b8ce21ef38b5d3189917c3d8b43fa5",
       "units": 27
     }
   ],

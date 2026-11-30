@@ -1,0 +1,9 @@
+path	change
+translation/content/first-order-logic/axiomatic-deduction/provability.tex	\olref[qua]{} -> \olref[qua]{sec}: correction commit 8333737a named no label (fixed upstream on PR 452, a46d363)
+translation/content/content.tex	upstream's proof-theory import (5cf993d) left out: the edition already renders the proof-theory units elsewhere in its 722; driver back as before
+translation/content/lambda-calculus/syntax/conversion.tex	olref[alp]/[eta]{sec} -> olref[syn][alp]/[syn][eta]{sec}: correction 53b5e81 resolved them in chapter int (fixed upstream on PR 460, 4e5ef43) (2 replacement(s))
+translation/content/propositional-logic/syntax-and-semantics/completeness.tex	\olref[pl][axd][prv]{...} -> \olref[fol][axd][prv]{...}: the companion and the main volume are first-order books, where that section is fol:axd:prv (3)
+translation/tamil-config.sty	maxwidth environment added (upstream 2e19d095 defines it in sty/open-logic.sty; the synced proof-theory/proof-search/tableaux.tex uses it twice): an lrbox, centred, scaled down only when wider than the text (add_maxwidth.py)
+translation/tamil-config.sty	layout fixes, text unchanged: \emergencystretch 3em and the contents page-number box widened (books over 999 pages) (add_layout_fixes.py)
+translation/content/proof-theory/natural-deduction/translation-G2i.tex	the paragraph the sync added (correction: G2i as the intuitionistic variant of G2c with the shared-succedent left-or rule) stood before \documentclass, outside the document body, so the book omitted it; moved after \olsection, where the corrected English has it
+translation/content/set-theory/choice/hartogs.tex	the repository's later commit 2db215c (30 Sep 2026: retract the TA-STH-041 source-error claim, a comment line) carried into the synced tree and the single-file main text, so the release matches the repository

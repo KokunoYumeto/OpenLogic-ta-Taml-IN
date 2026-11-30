@@ -1,6 +1,6 @@
 % Part: model-theory
 % Chapter: models-of-arithmetic
-% Section: non-standard-models
+% Section: models-of-q
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -150,7 +150,7 @@ $\Th{Q} \Proves/
 \begin{ex}
 \ollabel{ex:model-L-of-Q} ஆட்களம் $\Domain{L} = \Nat \cup \{a, b\}$
 உடைய !!{structure}~$\Struct{L}$ ஐக் கருதுக. பொருள்கோள்கள்
-$\Assign{\prime}{L} = \nssucc$, $\Assign{+}{L} = \nsplus$ பின்வருமாறு:
+$\Assign{\Obj{0}}{L} = 0$, $\Assign{\prime}{L} = \nssucc$, $\Assign{+}{L} = \nsplus$ பின்வருமாறு:
 \[
 \begin{array}{c|c}
   x & x^\nssucc \\
@@ -182,7 +182,7 @@ x^\nssucc = (x \nsplus y)^\nssucc$. $x$ மற்றும் $y$ இரண்�
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
-&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus y)^\nssucc\\
+&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus a)^\nssucc\\
 &  a \nsplus b^\nssucc  = a = a^\nssucc = (a \nsplus b)^\nssucc\\
 \intertext{$x$ நிலையானதாகவும் $y$ நிலையற்றதாகவும் இருந்தால், பின்வருவது கிடைக்கும்}
 &  n \nsplus a^\nssucc  = n \nsplus a = b = b^\nssucc = (n \nsplus a)^\nssucc\\

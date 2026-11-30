@@ -11,9 +11,9 @@
 
 \olsection{ஒரேநேரப் பதிலீடு}
 
-!!a{formula}~$!A$ இன் ஓர் \emph{நிகழ்வு} என்பது, $!A$ இல் வரும் ஒவ்வொரு
-!!a{propositional variable} இன் எல்லா நிகழ்வுகளையும் வேறு ஏதோ ஓர்
-!!{formula} ஆல் பதிலிடுவதன் விளைவு. செல்லுபடித்தன்மையைப் பற்றியும்
+!!a{formula}~$!A$ இன் ஓர் \emph{நிகழ்வு} என்பது, $!A$ இல் வரும் ஒன்று அல்லது
+அதற்கு மேற்பட்ட !!{propositional variable}s இன் எல்லா நிகழ்வுகளையும் அவற்றிற்குரிய
+!!{formula}s ஆல் ஒரேநேரத்தில் பதிலிடுவதன் விளைவு. செல்லுபடித்தன்மையைப் பற்றியும்
 !!{derivability} ஐப் பற்றியும் விவாதிக்கும்போது, !!{formula}s இன்
 நிகழ்வுகளை நாம் அடிக்கடி குறிப்பிடுவோம். எனவே இக்கருத்தைத் துல்லியமாக
 வரையறுப்பது பயனுள்ளது.
@@ -93,12 +93,12 @@
       ஒன்றல்ல என்பதைக் கவனிக்க. எடுத்துக்காட்டாக, மேலுள்ள
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ ஐப் பின்வரும்
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$ உடன் ஒப்பிடுக:}
-    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ அதாவது,}\\
+    & \Subst{(\Diamond(p_2 \lif p_3) \lif \Box(\Diamond(p_2 \lif p_3) \land p_2))}{\lnot\Box p_1}{p_2}, \text{ அதாவது,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{மேலும் இதைப் பின்வரும் $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$ உடனும் ஒப்பிடுக:}
-    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ அதாவது,}\\
+    & \Subst{(p_1 \lif \Box(p_1 \land \lnot\Box p_1))}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ அதாவது,}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).

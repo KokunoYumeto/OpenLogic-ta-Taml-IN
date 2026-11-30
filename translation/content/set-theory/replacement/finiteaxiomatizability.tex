@@ -10,7 +10,7 @@
 $\ZF$ \emph{இல்} செய்யப்படும் நிறுவல் அல்ல, $\ZF$ ஐப் \emph{பற்றிய}
 நிறுவல் என்பதைக் கவனிக்கவும்:
 \begin{thm}\ollabel{zfnotfinitely}
-	$\ZF$ முடிவுறுமுறையில் அடிகோளாக்கத்தக்கதன்று. இன்னும் பொதுவாக:
+	$\ZF$ முரணற்றது எனில், அது முடிவுறுமுறையில் அடிகோளாக்கத்தக்கதன்று. இன்னும் பொதுவாக:
 	$\Th{T}$ முடிவுறுவதாகவும் $\Th{T} \Proves \ZF$ ஆகவும் இருந்தால்,
 	$\Th{T}$ முரணுடையது.
 
@@ -24,24 +24,24 @@ $\ZF$ \emph{இல்} செய்யப்படும் நிறுவல�
 	ஆகவே $\Th{T}$ பிரதிபலிப்பை, அதாவது
 	\olref[sth][replacement][ref]{reflectionschema} ஐ, நிறுவுகிறது.
 	$\Th{T}$ முடிவுறுவதால், அதை $\theta$ என்ற ஒரே இணைப்பாக மீண்டும் எழுதலாம்.
-	இந்த வாய்பாட்டைக் கொண்டு பிரதிபலிக்கையில்,
-	$\Th{T} \Proves \exists \beta(\theta \liff \theta^{V_\beta})$.
+	இந்த வாய்பாட்டைக் கொண்டு படிநிலை $0$ க்கு மேலே பிரதிபலிக்கையில்,
+	$\Th{T} \Proves \exists \beta(\beta>0\land(\theta \liff \theta^{V_\beta}))$.
 	நேரடியாகவே $\Th{T} \Proves \theta$ என்பதால்,
-	$\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$ என்று பெறுகிறோம்.
+	$\Th{T} \Proves \exists \beta(\beta>0\land\theta^{V_\beta})$ என்று பெறுகிறோம்.
 
 	இப்போது $\psi(X)$ என்பது பின்வருவதன் சுருக்கம் என்க:
 	\[
-		\theta^X \land X\text{ கடப்புப் பண்புடையது} \land (\forall Y \in X)(Y\text{ கடப்புப் பண்புடையது}\lif \lnot \theta^{Y})
+		\theta^X \land X\ne\emptyset \land X\text{ கடப்புப் பண்புடையது} \land (\forall Y \in X)((Y\ne\emptyset\land Y\text{ கடப்புப் பண்புடையது})\lif \lnot \theta^{Y})
 	\]
 	ஏறத்தாழ இது பின்வருமாறு கூறுகிறது: $X$ ஆனது $\theta$ இன் கடப்புப்
 	பண்புடைய ஒரு மாதிரி; மேலும் இது இப்பொருளில் $\in$-மீச்சிறியது. இப்போது
-	$\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$ என்பதை நினைவுகூர்ந்து,
+	$\Th{T} \Proves \exists \beta(\beta>0\land\theta^{V_\beta})$ என்பதை நினைவுகூர்ந்து,
 	$\ZF$ க்குள்ளும் எனவே $\Th{T}$ க்குள்ளும் தரநிலைகள் பற்றிய அடிப்படை
 	உண்மைகளால் பின்வருவதைப் பெறுகிறோம்:
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	$\psi(X)$ இன் முதல் இணைப்பைப் பயன்படுத்தினால், எப்போதெல்லாம்
+	$\psi(X)$ இன் முதல் இரு இணைப்புகளைப் பயன்படுத்தினால், எப்போதெல்லாம்
 	$\Th{T} \Proves \sigma$ ஆகிறதோ அப்போதெல்லாம்
 	$\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$ ஆகிறது. ஆகவே
 	\eqref{Mpsi} இன்படி:
@@ -50,9 +50,9 @@ $\ZF$ \emph{இல்} செய்யப்படும் நிறுவல�
 	\intertext{இதையும் மீண்டும் \eqref{Mpsi} ஐயும் பயன்படுத்தினால்:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \psi(N))^M)
 	\intertext{எனவே குறிப்பாக:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\text{ கடப்புப் பண்புடையது})^N \land (\theta^N)^M))
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\ne\emptyset\land N\text{ கடப்புப் பண்புடையது})^M \land (\theta^N)^M))
 	\intertext{ஆகவே கடப்புப் பண்பைப் பற்றிய அடிப்படைப் பகுத்தறிதலால்:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ கடப்புப் பண்புடையது} \land \theta^N))
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\ne\emptyset\land N\text{ கடப்புப் பண்புடையது} \land \theta^N))
 	\end{align*}
 	எனவே $\Th{T}$ முரணுடையது.\footnote{இந்த ``அடிப்படைப் பகுத்தறிதலில்''
 	கடப்புப் பண்புடைய கணங்களுக்கான சில ``மாறாமை உண்மைகளை'' நிறுவுவது
@@ -70,8 +70,9 @@ $\ZF$ \emph{இல்} செய்யப்படும் நிறுவல�
 \begin{proof}
 	பிரிப்பின் (முடிவிலாப் பல) நிகழ்வுகளை \emph{தவிர்த்து}, $\Th{T}$ இன் எல்லா
 	அடிகோள்களின் இணைப்புக்கும் $\theta$ ஐப் பயன்படுத்துக. $\theta$ விலிருந்து
-	\olref{zfnotfinitely} இல் உள்ளதுபோல $\psi$ ஐ வரையறுத்தால்,
-	$\Th{T} \Proves \exists M \psi(M)$ என்று காட்டலாம்.
+	\olref{zfnotfinitely} இல் உள்ளதுபோல $\psi$ ஐ வரையறுக்க; ஆனால் இரு இடங்களிலும்
+	``கடப்புப் பண்புடையது'' என்பதற்குப் பதிலாக ``கடப்புப் பண்பும் ஆற்றலும் உடையது'' என்க.
+	அப்போது $\Th{T} \Proves \exists M \psi(M)$ என்று காட்டலாம்.
 
 	\olref{zfnotfinitely} இல் உள்ளதுபோல, எப்போதெல்லாம்
 	$\Th{T} \Proves \sigma$ ஆகிறதோ அப்போதெல்லாம்
@@ -83,12 +84,14 @@ $\ZF$ \emph{இல்} செய்யப்படும் நிறுவல�
 	சற்றுக் கூடுதல் வேலையைக் கோருகிறது. ஏனெனில் பிரிப்பு நிகழ்வுகள்
 	$\Th{T}$ இல் இருந்தாலும், அவை $\theta$ வின் இணைப்பிகள் அல்ல. ஆனால்
 	ஒவ்வொரு பிரிப்பு நிகழ்வு $\sigma$ க்கும்
-	$\Th{T} \Proves \forall X(X\text{ கடப்புப் பண்புடையது} \lif \sigma^X)$
+	$\Th{T} \Proves \forall X(X\text{ கடப்புப் பண்பும் ஆற்றலும் உடையது} \lif \sigma^X)$
 	என்று நிறுவுவதன் மூலம் இத்தடையைத் தாண்டலாம். இதை வாசகருக்கே விடுகிறோம்.
 \end{proof}
 \begin{prob}
 	ஒவ்வொரு பிரிப்பு நிகழ்வு $\sigma$ க்கும் பின்வருவது நிறைவேறுகிறது என்று
-	காட்டுக: $\Z \Proves \forall X(X\text{ கடப்புப் பண்புடையது} \lif \sigma^X)$.
+	காட்டுக: \[
+	\Z \Proves \forall X(X\text{ கடப்புப் பண்பும் ஆற்றலும் உடையது} \lif \sigma^X)
+	\].
 	(இத்திட்டத்தை
 	\olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ} இல்
 	பயன்படுத்தினோம்.)
@@ -119,6 +122,6 @@ $\Z$ + ``ஒவ்வொரு நன்கு வரிசைப்படுத
 	%	\[
 	%		S = \Setabs{x \in A}{\phi^{V_\alpha}(x)}
 	%	\]
-	%	Now $S \in V_\alpha$, since $S \subseteq A \in V_\alpha$, and clearly $(\forall x \in V_\alpha)(x \in S \liff (\phi^{V_\alpha}(x) \land x \in A)$.
+	%	Now $S \in V_\alpha$, since $S \subseteq A \in V_\alpha$, and clearly $(\forall x \in V_\alpha)(x \in S \liff (\phi^{V_\alpha}(x) \land x \in A))$.
 
 \end{document}

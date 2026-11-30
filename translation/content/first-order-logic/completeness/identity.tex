@@ -94,11 +94,11 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ க்கும் பொருந்து�
 \begin{defn}
 $\Gamma^*$ ஆனது~$\Lang L$ என்ற மொழியிலுள்ள முரணற்ற, !!{complete} கணம்
 எனவும், $t$ ஒரு மூடிய சொல் எனவும், $\approx$ முந்தைய வரையறையில்
-உள்ளவாறு எனவும் கொள்க. அப்போது:
+உள்ளவாறு எனவும் கொள்க. $T_0$ என்பது~$\Lang L$ இன் மூடிய சொற்களின் கணம் என்க. அப்போது:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-மேலும் $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
+மேலும் $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$.
 \end{defn}
 
 % SEGMENT OLP-0133-S08
@@ -108,7 +108,7 @@ $\Struct M = \Struct M(\Gamma^*)$ என்பது~\olref[mod]{defn:termmodel}
 தரப்பட்ட~$\Gamma^*$ இன் சொல் மாதிரி என்க. அப்போது
 $\Struct{\equivclass{M}{\approx}}$ என்பது பின்வரும் !!{structure}:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -121,7 +121,7 @@ $\Struct{\equivclass{M}{\approx}}$ என்பது பின்வரும�
 
 % SEGMENT OLP-0133-S09
 \begin{explain}
-$\equivclass{\Trm[L]}{\approx}$ இன் உறுப்புகளை
+$\equivclass{T_0}{\approx}$ இன் உறுப்புகளை
 $\equivrep{t}{\approx}$ என்று குறிப்பிட்டு, அதாவது
 $t \in \equivrep{t}{\approx}$ என்ற \emph{பிரதிநிதிகள்} வழியாக,
 $\Assign{f}{\equivclass{M}{\approx}}$ மற்றும்
@@ -134,7 +134,7 @@ $\Assign{R}{\equivclass{M}{\approx}}$ ஆகியவற்றை வரைய�
 கடைசி கூறின்படி $\equivrep{t}{\approx} \in
 \Assign{R}{\equivclass{M}{\approx}}$ அப்போதும் அப்போது மட்டுமே
 $\Sat{M}{\Atom{R}{t}}$. $t \approx t'$ ஆக இருக்கும் வேறொரு சொல்~$t'$ க்கு
-$\Sat/{M}{\Atom{R}{t}}$ எனில், வரையறை
+$\Sat/{M}{\Atom{R}{t'}}$ எனில், வரையறை
 $\equivrep{t'}{\approx} \notin \Assign{R}{\equivclass{M}{\approx}}$ ஐக்
 கோரிவிடும். $t \approx t'$ எனில், $\equivrep{t}{\approx} =
 \equivrep{t'}{\approx}$; ஆனால் $\equivrep{t}{\approx} \in

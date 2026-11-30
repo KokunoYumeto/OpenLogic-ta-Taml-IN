@@ -46,7 +46,7 @@ $\Th{PA}$ ஆனது $!G_\Th{PA}$ ஐ !!{derive} செய்யாது” �
 \]
 என்ற நிறுவல் நமக்குக் கிடைக்கும். இப்போது $\Th{PA}$
 $\OCon[\Th{PA}]$ ஐ !!{derive} செய்கிறது என்று கருதுக. அப்போது அது
-$\lnot \Prov[\Th{PA}](\gn{!G_\Th{PA}})$ ஐயும் !!{derive} செய்யும்.
+$\lnot \OProv[\Th{PA}](\gn{!G_\Th{PA}})$ ஐயும் !!{derive} செய்யும்.
 ஆனால் $!G_\Th{PA}$ ஒரு கோடல் வாக்கியம் என்பதால், இது
 $!G_\Th{PA}$ க்கு நிகரானது. எனவே $\Th{PA}$,
 $!G_\Th{PA}$ ஐ !!{derive} செய்யும்.
@@ -63,6 +63,10 @@ $\Th{PA}$, $\OCon[\Th{PA}] \lif !G_\Th{PA}$ ஐ !!{derive} செய்கிற
 $\OCon[\Th{PA}]$ ஐ !!{derive} செய்யாது என்பது தெரியும். இதோ
 $\Th{PA}$ இல் நடைபெறும் நிறுவலின் வரைவு. (எளிமைக்காக,
 $\Th{PA}$ என்ற கீழெழுத்துகளை விடுகிறோம்.)
+$\Th{PA}$ ஆனது $\eq[0][1]\liff\lfalse$ ஐ நிறுவுவதால், P1, P2
+நிபந்தனைகள் அவற்றின் நிறுவத்தக்கதன்மைக் கூற்றுகளின் தொடர்புடைய
+சமவலிமையைத் தருகின்றன. எனவே $\Th{PA}$ ஆனது
+$\OCon\liff\lnot\OProv(\gn{\lfalse})$ ஐ நிறுவுகிறது.
 \begin{align}
 & !G \liff \lnot \OProv(\gn{!G}) \ollabel{G2-1}\\
 & \qquad\text{$!G$ ஒரு கோடல் வாக்கியம்} \notag \\
@@ -89,8 +93,8 @@ $\Th{PA}$ என்ற கீழெழுத்துகளை விடுக�
 & \OProv(\gn{!G}) \lif \OProv(\gn{\lfalse}) \ollabel{G2-8}\\
   & \qquad \text{\parbox[t]{.78\linewidth}{\olref{G2-6}, \olref{G2-7} ஆகியவற்றிலிருந்து தருக்கத்தின் மூலம்}}\notag\\
 & \OCon \lif \lnot \OProv(\gn{!G}) \ollabel{G2-9}\\
-  & \qquad \text{\olref{G2-8} இன் எதிர்மாற்றமும்
-  $\OCon \ident \lnot \OProv(\gn{\lfalse})$ என்பதும்} \notag \\
+  & \qquad \text{\olref{G2-8} இன் எதிர்மாற்றமும்}\notag \\
+  & \qquad \text{$\OCon \liff \lnot \OProv(\gn{\lfalse})$ என்ற நிறுவத்தக்க சமவலிமையும்} \notag \\
 & \OCon \lif !G \notag\\
   & \qquad\text{\parbox[t]{.78\linewidth}{\olref{G2-1}, \olref{G2-9} ஆகியவற்றிலிருந்து தருக்கத்தின் மூலம்}} \notag
 \end{align}
@@ -106,7 +110,7 @@ $\OProv(\gn{!A \lif !B}) \lif
 (\OProv(\gn{!A}) \lif \OProv(\gn{!B}))$ என்ற P2 இன் நிகழ்வுகளை
 நம்பியுள்ளது. முதலாவது நிகழ்வில் $!A \ident !G$ என்றும்
 $!B \ident \OProv(\gn{!G}) \lif \lfalse$ என்றும் எடுக்கிறோம்;
-இரண்டாவதில் $!A \ident \OProv(\gn{G})$ என்றும்
+இரண்டாவதில் $!A \ident \OProv(\gn{!G})$ என்றும்
 $!B \ident \lfalse$ என்றும் எடுக்கிறோம்.
 
 இரண்டாம் முழுமையின்மைத் தேற்றத்தின் இன்னும் பொதுவான வடிவம்

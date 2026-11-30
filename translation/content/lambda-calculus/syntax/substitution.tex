@@ -80,7 +80,7 @@ $\lambd[y][y]$ ஐ விளைவிக்கும். அந்தச் ச�
     $x \neq y$ மற்றும் $x \notin \FV{P}$. அப்போது:
     % SOURCE CORRECTION TA-LAM-014: P, not the undefined Q, is the abstraction body whose free variables are used here.
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{\olref{defn:substitution-4} இன்படி}\\
@@ -120,7 +120,7 @@ $\lambd[y][y]$ ஐ விளைவிக்கும். அந்தச் ச�
     $y \notin \FV{N}$. அத்துடன் $x \in
     \FV{\lambd[y][P]}$ என்பதால், $x \in \FV{P}$ உம் ஆகும். இப்போது:
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\

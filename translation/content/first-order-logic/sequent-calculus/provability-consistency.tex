@@ -53,23 +53,27 @@ $\Gamma \Proves !A$ என்பது, அப்போதும் அப்ப
 \end{prop}
 
 \begin{proof}
-முதலில் $\Gamma \Proves !A$ என்க; அதாவது, $\Gamma \Sequent !A$ இன்
-!!a{derivation}~$\pi_0$ உள்ளது. ஒரு $\LeftR{\lnot}$ விதியைச் சேர்ப்பதன்
-மூலம்~$\lnot !A, \Gamma \Sequent \quad$ இன் !!a{derivation} ஒன்றைப்
-பெறுகிறோம்; அதாவது, $\Gamma \cup \{\lnot !A\}$ முரணுடையது.
+முதலில் $\Gamma \Proves !A$ என்க. ஒரு முடிவுறு உட்கணம்
+$\Gamma_0 \subseteq \Gamma$ மற்றும் $\Gamma_0 \Sequent !A$ இன்
+!!a{derivation}~$\pi_0$ ஐத் தேர்ந்தெடுக்கவும். ஒரு $\LeftR{\lnot}$ விதியைச்
+சேர்ப்பதன் மூலம் $\lnot !A, \Gamma_0 \Sequent \quad$ இன் !!a{derivation}
+ஒன்றைப் பெறுகிறோம்; ஆகவே $\Gamma \cup \{\lnot !A\}$ முரணுடையது.
 
-$\Gamma \cup \{\lnot !A\}$ முரணுடையது எனில், $\lnot !A, \Gamma
-\Sequent \quad$ இன் !!a{derivation}~$\pi_1$ உள்ளது. பின்வருவது $\Gamma
-\Sequent !A$ இன் !!a{derivation}:
+$\Gamma \cup \{\lnot !A\}$ முரணுடையது எனில், அதற்கான முடிவுறு சாட்சியைத்
+தேர்ந்தெடுக்கவும். தேவைப்பட்டால் தளர்த்தலையும் பரிமாற்றத்தையும் பயன்படுத்தி,
+ஒரு முடிவுறு $\Gamma_0 \subseteq \Gamma$ க்கு
+$\lnot !A, \Gamma_0 \Sequent \quad$ இன் !!a{derivation}~$\pi_1$ ஐப் பெறலாம்.
+பின்வருவது $\Gamma_0 \Sequent !A$ இன் !!a{derivation}; ஆகவே இது
+$\Gamma \Proves !A$ என்பதற்குச் சாட்சியாகிறது:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 

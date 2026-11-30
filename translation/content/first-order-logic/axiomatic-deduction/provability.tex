@@ -15,6 +15,24 @@
 
 \olsection{\usetoken{S}{derivability} இன் பண்புகள்}
 
+\begin{editorial}
+இந்தப் பிரிவு செவ்வியல் அடிகோள்களின் தனி விளக்கமுறையைப் பயன்படுத்துகிறது.
+Ax0 என்பது கூற்றுத் தருக்க மெய்மங்களின் அனைத்து நிகழ்வுகளையும் கொண்டது.
+Ax1 என்பது $\lforall[x][!A] \lif \Subst{!A}{t}{x}$ வடிவிலுள்ளவை; இங்கு $t$
+ஆனது $x$ க்கு !!{free for}. Ax2 என்பது
+$\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
+$x$ ஆனது $!A$ இல் கட்டற்றதாக இல்லாதபோது Ax3 என்பது
+$!A \lif \lforall[x][!A]$. இவ்வடிகோள்களின் அனைத்து முடிவுறு பொதுஅளவையடை
+மூடல்களும் அடிகோள்களே. இருப்பியல் அளவையடை முதன்மையானதாக இருந்தால்,
+$\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$ இன் அனைத்து முடிவுறு
+பொதுஅளவையடை மூடல்களையும் சேர்க்கவும். ஒரே அனுமான விதி மோடஸ் போனென்ஸ்.
+இங்கு $\mathsf{Thm}_\Gamma$ என்பது அடிகோள்களிலிருந்தும் $\Gamma$
+இலிருந்தும் அந்த விதியால் பெறப்படும் கணம்; எனவே ஒவ்வொரு !!{derivation} உம்
+முடிவுறு எண்ணிக்கையிலான முன்கோள்களை மட்டுமே பயன்படுத்துகிறது. Ax0--Ax3
+பெயர்களும் பின்வரும் நிறுவல்களும் இந்த விளக்கமுறையைக் குறிக்கின்றன;
+\olref[qua]{sec} இல் உள்ள அளவையடை விதிகளைக் குறிக்கவில்லை.
+\end{editorial}
+
 \begin{prop}[ஒருபோக்குத்தன்மை] $\Gamma \subseteq \Delta$ மற்றும்
 $\Gamma \Proves !A$ எனில், $\Delta \Proves !A$ உம் ஆகும்.
 \end{prop}
@@ -29,7 +47,7 @@ $\Delta$ இன் முடிவுறு உட்கணமாகும். �
 $\Gamma\cup \{\lnot!A \}$ முரணுடையதாக இருந்தால், அப்போதும் அப்போது
 மட்டுமே ஆகும். \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} $\Gamma \Proves !A$ மற்றும்
 $\Gamma \cup \{ !A\} \Proves \lfalse$ எனில், $\Gamma$ முரணுடையது.
 
@@ -89,7 +107,7 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. எனவே $\Gamma \Proves \lfalse$
 4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
 \end{derivation}
 
-\item $\Gamma \cup \{ !A \} \Proves \lfalse$ மற்றும்
+\item $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ மற்றும்
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ எனக் கொள்வோம்.
 
 \begin{derivation}
@@ -141,8 +159,8 @@ $\Gamma \Proves !B$ என்பதையும் காட்டலாம்.}
 % prop:provability-mp
 \tagitem{defIf}{}{\iftag{probIf}{பயிற்சி.}{
 இரு வருவித்தல்களிலும் பயன்படும் முடிவுறு கருதுகோள்களை ஒன்றிணைத்து,
-அவற்றுக்கு ஒரு பொதுவான முடிவுறு துணைக்கணத்தை எடுத்துக்கொள்ளலாம்.
-$\Gamma_0 \Proves !A$ மற்றும் $\Gamma_0 \Proves !A \lif !B $
+அவற்றுக்கு ஒரு பொதுவான முடிவுறு துணைக்கணம் $\Gamma_0 \subseteq \Gamma$
+எடுத்துக்கொள்ளலாம். $\Gamma_0 \Proves !A$ மற்றும் $\Gamma_0 \Proves !A \lif !B $
 ஆகிய இரண்டையும் கருதுவோம்.
 
 \begin{derivation}
@@ -176,7 +194,7 @@ $\Gamma \Proves !B$ என்பதற்கான நிறுவலும் �
 \end{proof}
 
 % SEGMENT OLP-0643-S05
-\begin{probtag}{probOr,probAnd,probIf} \olref[fol][axd][prv]{prop:provability}
+\begin{probtag}{probOr,probAnd,probIf} \olref[fol][axd][prv]{prop:provability-properties}
 இன் நிறுவலை நிறைவு செய்க.
 \end{probtag}
 
@@ -282,7 +300,7 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 $!A$ இல் $x$ கட்டற்றதாக இல்லை. எனவே முந்தைய
 \olref{lem:free-for} படி, $\Subst{!A}{x}{c}$ இல் $x$ க்காக $y$
 !!{free for} ஆகும். ஆகவே
-$\lforall[x][\Subst{!A}{x}{c} \lif \Subst{!A}{x}{c} \Subst{}{y}{x}]$
+$\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 ஓர் அடிகோள் (\textbf{Ax1}). $!A$ இல் $x$ கட்டற்றதாக இல்லாததால்,
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$. எனவே
 \[

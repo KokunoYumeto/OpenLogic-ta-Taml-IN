@@ -208,3 +208,20 @@
   \printtoken{\TAForm}{#3}%
   \endgroup}
 \makeatother
+
+% Open Logic 2e19d095 (sty/open-logic.sty) adds the maxwidth environment (a centred adjustbox no wider than the
+% text), used by units synced on 30 November 2026. The same result through an lrbox, which sets its body normally:
+% the adjustbox form breaks where babel makes ! an active character (French, 30 Nov 2026).
+\ifcsname maxwidth\endcsname\else
+\newsavebox{\OLmaxwidthbox}
+\newenvironment{maxwidth}
+  {\begin{center}\begin{lrbox}{\OLmaxwidthbox}}
+  {\end{lrbox}\ifdim\wd\OLmaxwidthbox>\textwidth
+     \resizebox{\textwidth}{!}{\usebox{\OLmaxwidthbox}}\else\usebox{\OLmaxwidthbox}\fi
+   \end{center}}
+\fi
+
+% Open Logic sync, 30 November 2026: build-level layout fixes (text unchanged).
+\setlength{\emergencystretch}{3em}
+\ifdefined\setpnumwidth \setpnumwidth{2.4em}\setrmarg{3.4em}\fi
+% end of the layout fixes

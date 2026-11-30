@@ -1,0 +1,29 @@
+{
+  "schema": "openlogic-tamil-all-page-layout-scan/1",
+  "checked_utc": "2026-11-30T04:50:46.112382+00:00",
+  "render_resolution_dpi": 36,
+  "result": "scan-complete",
+  "volumes": {
+    "main": {
+      "path": "build/tamil-complete.pdf",
+      "pdf_sha256": "4964e777fe1491ec2efa8dba39738415a4781a91eb74439a639a3e47859ea11f",
+      "pages": 1190,
+      "rendered_pages": 1190,
+      "empty_pages": [],
+      "edge_clipping_suspected_pages": [],
+      "low_ink_pages_under_0_2_percent": [],
+      "contact_sheets": []
+    },
+    "companion": {
+      "path": "build/tamil-source-companion.pdf",
+      "pdf_sha256": "a6b7eefd4d9518e7b7720c7b2232f2eab437631bb33544496df812e008225ae8",
+      "pages": 56,
+      "rendered_pages": 56,
+      "empty_pages": [],
+      "edge_clipping_suspected_pages": [],
+      "low_ink_pages_under_0_2_percent": [],
+      "contact_sheets": []
+    }
+  },
+  "limitation": "A 36-dpi occupancy scan exposes missing or clipped pages; detailed Tamil shaping, formulas, links and copy order require separate review. Rescanned 30 Nov 2026 for the update of the English changes (Claude Opus 5.5, effort max); no contact sheets were written."
+}

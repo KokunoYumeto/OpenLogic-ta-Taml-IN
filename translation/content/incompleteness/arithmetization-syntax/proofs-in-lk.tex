@@ -42,8 +42,8 @@ $\pi$ என்பது $\Log{LK}$ இல் !!a{derivation} எனில், $
   \]
 \item ஒன்று அல்லது இரண்டு முன்கோள்களைக் கொண்ட ஓர் அனுமானத்தில்~$\pi$
   முடிவடைந்து, அதன் முடிவுரை $\Gamma \Sequent \Delta$ ஆகவும், கடைசி
-  அனுமானத்தின் முன்கோளில் முடியும் உடனடி உட்நிறுவல்கள் $\pi_1$ மற்றும்
-  $\pi_2$ ஆகவும் இருந்தால், முறையே $\Gn{\pi}$ என்பது
+  அனுமானத்தின் உரிய முன்கோள்களில் முடியும் உடனடி உட்நிறுவல்கள் $\pi_1$
+  (இரு முன்கோள்கள் உள்ள நேர்வில் $\pi_2$ உம்) ஆகவும் இருந்தால், முறையே $\Gn{\pi}$ என்பது
   \begin{align*}
     & \tuple{1, \Gn{\pi_1}, \Gn{\Gamma \Sequent \Delta}, k} \text{ அல்லது}\\
     & \tuple{2, \Gn{\pi_1}, \Gn{\pi_2}, \Gn{\Gamma \Sequent \Delta}, k},
@@ -79,14 +79,14 @@ $\pi$ என்பது $\Log{LK}$ இல் !!a{derivation} எனில், $
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  தொடக்கத் தொடரணியின் கோடல் எண் $p_0 = \tuple{0,
+  ஒற்றைக் கணு கொண்ட !!{derivation} இன் கோடல் எண் $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$ ஆக இருக்கும். $\LeftR{\land}$ இன் முடிவுரையில்
   முடியும் !!{derivation} இன் கோடல் எண் $p_1 =
     \tuple{1, p_0, \Gn{!A \land !B \Sequent !A}, 9}$ ஆக இருக்கும்
   ($\LeftR{\land}$ க்கு ஒரு முன்கோள் இருப்பதால் $1$; முடிவுரை
   $!A \land !B \Sequent !A$ இன் கோடல் எண்; மேலும் $\LeftR{\land}$ ஐக்
   குறியீடாக்கும் எண் $9$). அப்போது முழு !!{derivation} இன் கோடல் எண்
-  $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A)}, 14}$; அதாவது,
+  $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A}, 14}$; அதாவது,
   % SOURCE CORRECTION TA-INC-002: initial-sequent Gödel number has no stray parenthesis.
   \[
   \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A}}, \Gn{!A \land !B \Sequent !A}, 9},
@@ -104,7 +104,8 @@ $\pi$ என்பது $\Log{LK}$ இல் !!a{derivation} எனில், $
 $\fn{EndSequent}(p) = (p)_{(p)_0+1}$ அதன் இறுதித் தொடரணியின் கோடல் எண்ணையும்,
 $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதியின் குறியீட்டையும் தரும்.
 \[
-  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
+  \fn{Seq}(s) \land \len{s} = 2 \land
+  \fn{SentSeq}((s)_0) \land \fn{SentSeq}((s)_1)
 \]
 என்பதால் வரையறுக்கப்படும் $\fn{Sequent}(s)$ என்ற பண்பு~$s$ க்குப்
 பொருந்துவது, !!{sentence}s கொண்ட ஒரு தொடரணியின் கோடல் எண்ணாக~$s$
@@ -115,6 +116,17 @@ $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதிய�
 முதன்மை மீள்வரையறைத் தொடர்பு என்று காட்டுவதே இலக்கு.
 \end{explain}
 
+இங்கே $\fn{SentSeq}(u)$ என்பது $\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$
+என்பதன் சுருக்கம். முதன்மை மீள்வரையறைப் பயனிலை $\fn{Node}(p)$ ஐயும் பயன்படுத்துவோம்:
+\begin{multline*}
+\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
+[((p)_0=0\land\len{p}=2)\lor
+ ((p)_0=1\land\len{p}=4)\lor{}\\
+ ((p)_0=2\land\len{p}=5)].
+\end{multline*}
+இது குறிப்பிட்ட வரிசைத் தொகுதி வடிவத்தையும் இறுதித் தொடரணியையும் சோதிக்கிறது;
+அனுமானத்தின் சரித்தன்மையும் அதன் உட்வருவித்தல்களின் சரித்தன்மையும் தனியே சோதிக்கப்படுகின்றன.
+
 \begin{prop}\ollabel{prop:followsby}
   கோடல் எண்~$p$ கொண்ட !!{derivation}~$\pi$ இன் கடைசி அனுமானம் சரியாக
   இருந்தால், அப்போதும் அப்போது மட்டுமே பொருந்தும் $\fn{Correct}(p)$ என்ற
@@ -123,7 +135,7 @@ $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதிய�
 
 \begin{proof}
   ஏதாவது !!a{sentence}~$!A$ க்கு $\Gamma \Sequent \Delta$ என்பது
-  $!A \Sequent !A$ ஆக இருந்தாலோ, ஏதாவது சொல்~$t$ க்கு
+  $!A \Sequent !A$ ஆக இருந்தாலோ, ஏதாவது மூடிய சொல்~$t$ க்கு
   $\Gamma \Sequent \Delta$ என்பது $\emptyset \Sequent \eq[t][t]$ ஆக
   இருந்தாலோ, $\Gamma \Sequent \Delta$ ஒரு தொடக்கத் தொடரணி. கோடல் எண்களின்
   அடிப்படையில், பின்வருவது பொருந்தினால், அப்போதும் அப்போது மட்டுமே
@@ -132,9 +144,16 @@ $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதிய�
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{Term}(t) & \land
-  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
+  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
+  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}})
+  \iftag{prvTrue}{\\
+  {}\lor s &= \tuple{0,\tuple{\Gn{\ltrue}}}}{}
+  \iftag{prvFalse}{\\
+  {}\lor s &= \tuple{\tuple{\Gn{\lfalse}},0}}{}.
   \end{align*}
+
+  \iftag{prvTrue}{மெய்மைக்கான தொடக்கத் தொடரணியும் சேர்க்கப்படுகிறது.}{}
+  \iftag{prvFalse}{பொய்மைக்கான தொடக்கத் தொடரணியும் சேர்க்கப்படுகிறது.}{}
 
   ஒவ்வோர் அனுமான விதி~$R$ க்கும் $\fn{FollowsBy}_R(p)$ என்ற தொடர்பு முதன்மை
   மீள்வரையறையானது என்றும் காட்ட வேண்டும். இங்கு, $p$ என்பது
@@ -169,7 +188,10 @@ $\fn{LastRule}(p) = (p)_{(p)_0+2}$ அதன் கடைசி விதிய�
   பின்வருவது பொருந்தினால், அப்போதும் அப்போது மட்டுமே
   $\fn{FollowsBy}_{\RightR{\land}}(p)$ பொருந்தும்:
 \begin{align*}
+& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
+& \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Sent}(a)\land\fn{Sent}(b)\land{}\\
 & \qquad \fn{EndSequent}(p) =
   \tuple{g, d \concat
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -188,7 +210,7 @@ $\Gamma \Sequent \Delta, !B$”, மற்றும் “$\pi$ க்கு இ
 $\RightR\land$”.
 
 பின்வருமாறு அமையும் தொடர்கள் $\Gamma$, $\Delta$, !!a{formula}~$!A$,
-ஒரு மாறி~$x$, மற்றும் ஒரு சொல்~$t$ இருந்தால், அப்போதும் அப்போது மட்டுமே,
+ஒரு மாறி~$x$, மற்றும் ஒரு மூடிய சொல்~$t$ இருந்தால், அப்போதும் அப்போது மட்டுமே,
 $\pi$ இன் கடைசி அனுமானம் $\RightR\lexists$ இன் சரியான பயன்பாடாகும்:
 $\pi$ இன் இறுதித் தொடரணி $\Gamma \Sequent \Delta, \lexists[x][!A]$;
 $\pi_1$ இன் இறுதித் தொடரணி $\Gamma \Sequent \Delta,
@@ -196,7 +218,10 @@ $\pi_1$ இன் இறுதித் தொடரணி $\Gamma \Sequent \Del
 பொருந்தினால், அப்போதும் அப்போது மட்டுமே
 $\fn{FollowsBy}_{\RightR\lexists}(p)$ பொருந்தும்:
 \begin{align*}
+  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
+  & \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Frm}(a)\land\fn{Var}(x)\land\fn{ClTerm}(t)\land{}\\
   & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
@@ -212,7 +237,7 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ பொருந்தும்:
 அடுத்து, $\fn{Correct}(p)$ ஐப் பின்வருமாறு வரையறுக்கிறோம்:
 % SOURCE CORRECTION TA-INC-003: use the already defined InitSeq predicate.
 \begin{multline*}
-  \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\
+  \fn{Node}(p) \land {}\\
   [(\fn{LastRule}(p) = 1 \land
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
@@ -240,8 +265,8 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ பொருந்தும்:
 
 \begin{prop}
   \ollabel{prop:deriv}
-  $p$ ஆனது சரியான !!{derivation}~$\pi$ இன் கோடல் எண்ணாக இருந்தால் பொருந்தும்
-  $\fn{Deriv}(p)$ என்ற தொடர்பு முதன்மை மீள்வரையறையானது.
+  $p$ ஆனது சரியான !!{derivation}~$\pi$ இன் கோடல் எண்ணாக இருந்தால்,
+  அப்போதும் அப்போது மட்டுமே பொருந்தும் $\fn{Deriv}(p)$ என்ற தொடர்பு முதன்மை மீள்வரையறையானது.
 \end{prop}
 
 \begin{proof}

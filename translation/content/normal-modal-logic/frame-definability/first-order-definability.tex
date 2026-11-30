@@ -1,6 +1,6 @@
 % SEGMENT OLP-0424-S01
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
+% Chapter: frame-definability
 % Section: first-order-definability
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -66,9 +66,10 @@ $!A_n$ என்பது பின்வரும் !!a{formula} ஆக இர
 \Gamma = \{!F, !A_1, !A_2, \dots\}.
 \]
 $\Gamma$ வின் ஒவ்வொரு முடிவுறு உட்கணமும் நிறைவுசெய்யத்தக்கது: அந்த
-உட்கணத்தில் $!A_k$ இருக்குமாறு மிகப்பெரிய~$k$ ஐ எடுத்துக்கொண்டு,
-$\Domain{M_k} = \{1, \dots, k\}$, $\Assign{a_i}{M_k} = i$ மற்றும்
-$\Assign{Q}{M_k} = <$ என்க. $\{1, \dots, k\}$ மீதான $<$ கடப்புப்
+உட்கணத்தில் $!A_k$ இருக்குமாறு மிகப்பெரிய~$k$ ஐ எடுத்துக்கொள்க; அத்தகைய
+வாய்பாடு எதுவும் இல்லாவிட்டால் $k=1$ என்க. $\Domain{M_k} = \{1, \dots, k\}$,
+$1\le i\le k$ க்கு $\Assign{a_i}{M_k} = i$, $i>k$ க்கு
+$\Assign{a_i}{M_k}=1$, மேலும் $\Assign{Q}{M_k} = <$ என்க. $\{1, \dots, k\}$ மீதான $<$ கடப்புப்
 பண்புடையதாகவும் எதிர்திசையில் நன்கு நிறுவப்பட்டதாகவும் இருப்பதால்,
 $\Sat{M_k}{!F}$. மேலும் கட்டமைப்பின்படி, எல்லா $i \le k$ க்கும்
 $\Sat{M_k}{!A_i}$. முதல்தரத் தருக்கத்திற்கான இறுக்கத்தன்மைத் தேற்றத்தால்,

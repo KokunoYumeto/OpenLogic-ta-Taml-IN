@@ -63,7 +63,7 @@ $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 &
 \Axiom$ \Gamma \fCenter !A(a) $
 \RightLabel{\RightR{\lforall}}
-\UnaryInf$ \Gamma \fCenter \lforall[x][!A(x)]$
+\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
 \DisplayProof
 \\[4ex]
 \Axiom$ !A(a), \Gamma \fCenter \Delta $
@@ -82,8 +82,11 @@ $\LeftR{\exists}$ ஆகிய விதிகளில், !!{constant}~$a$
 முடிவுத் தொடரணியில் இடம்பெறக் கூடாது. $\Gamma$ மற்றும்
 $\Delta$ ஆகியவை !!{formula}s இன் பன்மைக் கணங்கள்.
 அடிக்கோள்களில் !!{formula}~$!C$ அணு வாய்பாடாக இருக்க வேண்டும்.
-\Log{mG1m} என்பது $\lfalse, \Gamma \Sequent \Delta$
-என்ற அடிக்கோள்கள் நீக்கப்பட்ட \Log{mG1i} ஆகும்.}
+குறைந்தபட்சக் கணிப்புமுறை \Log{mG3m}, \Log{mG3i} இன் வெற்றற்ற
+பின்தொடர்ப் பன்மைக் கணங்களுள்ள பகுதியைப் பயன்படுத்துகிறது;
+$\lnot !A$ என்பதை $!A\lif\lfalse$ எனக் கொண்டு, அடிப்படை மறுப்பு
+விதிகளையும் $\lfalse,\Gamma\Sequent\Delta$ என்ற பொய்மை
+அடிக்கோள்களையும் நீக்குகிறது.}
 \ollabel{tab:mG3i}
 \end{table}
 

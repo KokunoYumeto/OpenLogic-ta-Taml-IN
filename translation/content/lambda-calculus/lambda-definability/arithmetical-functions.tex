@@ -1,6 +1,6 @@
 % SEGMENT OLP-0375-S01
 % Part: lambda-calculus
-% Chapter: lambda-definablity
+% Chapter: lambda-definability
 % Section: arithmetical-functions
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -28,9 +28,9 @@
     குறைகிறது. பின்வருவதைக் கருதுக:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{உட்பொதிந்த சொல் $\num{n}fx$ ஒரு ரெடெக்ஸ்; ஏனெனில்
+   \intertext{உட்பொதிந்த சொல் $\num{n}fx$ ஒரு ரெடெக்ஸைக் கொண்டுள்ளது; ஏனெனில்
      $\num{n}$ என்பது $\lambd[fx][f^nx]$. ஆகவே
-     $\num{n}fx \redone f^nx$; முழுச் சொல்லுக்கும்}
+     $\num{n}fx \red f^nx$; முழுச் சொல்லுக்கும்}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
 அதாவது, $\num{n+1}$ கிடைக்கிறது.
@@ -73,15 +73,15 @@
   $\num{n}$, $\num{m}$ என்ற சர்ச் எண்ணுருக்களாக இருந்தால், இது
   $f^{n+m}(x)$ ஆகக் குறைகிறது; இது $f^{n}(f^{m}(x))$ குச் சர்வசமம்.
   படிப்படியாக எழுதினால்:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{கூட்டலின் இரண்டாம் பிரதிநிதித்துவமான $\fn{Add'}$ வேறுவிதமாகச்
   செயல்படுகிறது. $\num{n}$, $\num{m}$ என்ற இரண்டு சர்ச் எண்ணுருக்கள்மீது
   செயல்படுத்தினால்,}
 \fn{Add}' \num n \,\num m
-& \redone \num{n}\, \fn{Succ}\, \num{m}.
+& \red \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{ஆனால் $\num{n} f x$ எப்போதும் $f^n(x)$ ஆகக் குறைகிறது. ஆகவே,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
@@ -120,26 +120,32 @@ $m$ மீது $n$ முறை செயல்படுத்துவது 
 ஆனால் அதற்கு முதலில் $\eta$-குறைத்தலை விளக்க வேண்டும்.
 \end{editorial}
 
+\begin{prop}\ollabel{prop:mult-exp-ld}
+பின்வரும் சொற்களால் பெருக்கலையும் அடுக்கேற்றத்தையும் !!{lambda define} செய்யலாம்:
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ மற்றும்}\\
+  \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+  பயிற்சி.
+\end{proof}
+
 \begin{prob}
-% SOURCE CORRECTION TA-LAM-035: iterate addition of b a times; the frozen term repeats a and therefore ignores b.
-பின்வரும் சொல்லால் பெருக்கலை !!{lambda define} செய்யலாம்:
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, b) \num{0}].
-\]
-இது ஏன் செயல்படுகிறது என்று விளக்குக.
+\olref{prop:mult-exp-ld} இல் தரப்பட்ட பெருக்கல், அடுக்கேற்றம் ஆகியவற்றின்
+வரையறைகள் ஏன் செயல்படுகின்றன என்று விளக்குக.
 \end{prob}
 
-அடுக்கேற்றத்தின் $\lambd$-சொல் வரையறை வியக்கத்தக்க அளவுக்கு எளியது:
+\begin{editorial}
+அடுக்கேற்றத்தின் $\lambd$-சொல் வரையறைகளில் வியக்கத்தக்க அளவுக்கு எளிய ஒன்று:
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
 முதல் உள்ளீடு $b$ அடிமானம்; இரண்டாம் உள்ளீடு~$e$ அடுக்கு. எண்களுக்கான நமது
-குறியாக்கத்தின்படி $e f$ என்பது உள்ளுணர்வில் $f^e$. இதைப் புரிந்துகொள்வது
-கடினமாக இருந்தால், மீள்செய்யப்பட்ட பெருக்கலால் அடுக்கேற்றத்தைப் பின்வருமாறும்
-வரையறுக்கலாம்:
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\]
+குறியாக்கத்தின்படி $e b$ என்பது உள்ளுணர்வில் $b^e$. ஆனால் $\eta$-குறைத்தல்
+இல்லாமல் இது அடுக்கு~$0$ க்குச் செயல்படாது.
+\end{editorial}
 
 சர்ச் எண்ணுருக்கள்மீதான முன்னி, கழித்தல் ஆகியவற்றின் வரையறைகள் நாம்
 நினைப்பதுபோல் எளியவை அல்ல: அவற்றுக்கு ஜோடிகளின் குறியாக்கம் தேவை.

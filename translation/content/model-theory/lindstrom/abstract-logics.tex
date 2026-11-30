@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: abstract-logics
 
@@ -59,13 +59,17 @@ $\tuple{L,\models_L}$, பின்வரும் பண்புகளை ந�
   $\Lang{L'}$ க்கு, $\Lang{L} \subseteq \Lang{L'}$ எனில்,
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
 \item (\emph{விரிவாக்கப் பண்பு}) ஒவ்வொரு $!E \in L(\Lang{L})$
-  க்கும், $\Struct{M} \models_L !E$ என்ற உறவு
-  $\Struct{M}$ இன் $\Lang{L'}$ க்கான குறைப்பை மட்டுமே சாருமாறு
+  க்கும், $!E \in L(\Lang{L'})$ ஆகவும், $\Struct{M} \models_L !E$ என்ற உறவு
+  $\Struct{M}$ இன் $\Lang{L'}$ க்கான குறைப்பை மட்டுமே சாருமாறும்
   $\Lang{L}$ இன் \emph{இறுதிக்குட்பட்ட} உட்கணம் $\Lang{L'}$
   ஒன்று உள்ளது; அதாவது $\Struct{M}$ மற்றும் $\Struct{N}$ ஆகியவை
   $\Lang{L'}$ க்கான ஒரே குறைப்பைக் கொண்டால்,
   $\Struct{M}
   \models_L !E$ எனில், எனில் மட்டுமே, $\Struct{N} \models_L !E$.
+  இன்னும் பொதுவாக, $!E \in L(\Lang{L'})$ மற்றும்
+  $\Lang{L'} \subseteq \Lang{L}$ எனில், ஒரு $\Lang{L}$-!!{structure}
+  $!E$ ஐ நிறைவுறுத்துவதற்குத் தேவையானதும் போதுமானதும் அதன்
+  $\Lang{L'}$ க்கான குறைப்பு $!E$ ஐ நிறைவுறுத்துவதே.
 \item (\emph{ஓரினப் பண்பு}) $\Struct{M} \models_L !E$ மற்றும்
   $\Struct{M} \simeq \Struct{N}$ எனில், $\Struct{N} \models_L
   !E$ உம் பொருந்தும்.
@@ -76,7 +80,7 @@ $\tuple{L,\models_L}$, பின்வரும் பண்புகளை ந�
   பெறப்பட்டால், ஒவ்வொரு !!{structure}~$\Struct{M}$ மற்றும்
   !!{sentence}~$!E$ க்கும், $\Struct{M}
   \models_L !E$ எனில், எனில் மட்டுமே, $\Struct{M}' \models_L !E'$;
-  இங்கே $\Struct{M}'$ என்பது $\Lang{L}$ க்கு ஒத்த
+  இங்கே $\Struct{M}'$ என்பது $\Struct{M}$ க்கு ஒத்த
   $\Lang{L}'$-!!{structure}; மேலும் $!E' \in L(\Lang{L}')$.
 \item (\emph{பூலியப் பண்பு}) அருவத் தருக்கம் $\tuple{L,
   \models_L}$ பூலிய இணைப்பிகளின் கீழ் பின்வரும் பொருளில் மூடியது:
@@ -89,7 +93,8 @@ $\tuple{L,\models_L}$, பின்வரும் பண்புகளை ந�
   பிற இணைப்பிகளுக்கும் இதேபோல்.
 \item (\emph{அளவையீட்டுப் பண்பு}) $\Lang{L}$ இலுள்ள ஒவ்வொரு மாறிலி
   $c$ மற்றும் $!E \in L(\Lang{L})$ க்கும், பின்வருமாறு அமையுமாறு
-  $!F \in L(\Lang{L})$ ஒன்று உண்டு:
+  $!F \in L(\Lang{L}')$ ஒன்று உண்டு; இங்கு
+  $\Lang{L}' = \Lang{L} \setminus \{c\}$:
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
   \Mod[L](L){!E} \text{ ஏதோ ஓர் } a \in \Domain{M}},
@@ -108,8 +113,10 @@ $\tuple{L,\models_L}$, பின்வரும் பண்புகளை ந�
   \Expan{M}{X, b_1, \ldots, b_n} \models_L !F \text{ அப்போதும்
     அப்போது மட்டுமே } \Struct{N} \models_L !E,
   \]
+  பின்வரும் ஆட்களம் வெற்றற்றதாகவும் $\Lang{L}$ இன் எல்லா மாறிலிகளின்
+  விளக்கங்களையும் கொண்டதாகவும் இருக்கும்போதெல்லாம் இது பொருந்தும்.
   இங்கே $\Struct{N}$ என்பது !!{domain}
-  $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}$
+  $\Domain{N} = \Setabs{a\in \Domain{M}}{\tuple{a, b_1, \dots, b_n} \in X}$
   உடைய $\Struct{M}$ இன் உட்கட்டமைப்பு
   (\olref[bas][sub]{rem:substructure} ஐப் பார்க்க); மேலும்
   $\Expan{M}{X, b_1, \ldots,
@@ -144,8 +151,9 @@ $\tuple{L_2,
   $\tuple{F, \models}$, இயல்பானது. உண்மையில் மேலுள்ள பண்புகள்
   முதல்வரிசைத் தருக்கத்திற்கு பெரும்பாலும் நேரடியானவை. விரிவாக்கப்
   பண்பு விரிநிலைத்தன்மையாகக் குறைகிறது என்றும், !!a{sentence} $!E$
-  ஐ $\Atom{R}{x, c_1, \dots, c_n}$ க்குச் சார்பாக்க,
-  ஒவ்வொரு !!{subformula} $\lforall[x][!F]$ ஐயும்
+  ஐ $\Atom{R}{x, c_1, \dots, c_n}$ க்குச் சார்பாக்க, முதலில்
+  இருத்தலளவையீட்டுக்குறிகளை மறுப்பு மற்றும் அனைத்தளவையீட்டுக்குறிகள் மூலம்
+  மீண்டும் எழுதி, பின்னர் மீள்வரையறையாக ஒவ்வொரு !!{subformula} $\lforall[x][!F]$ ஐயும்
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$ ஆல்
   மாற்ற வேண்டும் என்றும் மட்டும் குறிப்பிடுகிறோம். மேலும்,
   $\tuple{L, \models_L}$ இயல்பானது எனில்,

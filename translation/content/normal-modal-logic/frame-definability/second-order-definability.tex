@@ -1,7 +1,7 @@
 % SEGMENT OLP-0426-S01
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
-% Section: standard-translation
+% Chapter: frame-definability
+% Section: second-order-definability
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -24,7 +24,8 @@ $\Obj p_i$ க்கான ஓரிட !!{predicate}~$P_i$ உம் இரு�
 
 \begin{defn}
   \emph{தரநிலை மொழிபெயர்ப்பு}~$\ST_x(!A)$ தொகுத்தறிவாகப் பின்வருமாறு
-  வரையறுக்கப்படுகிறது:
+  வரையறுக்கப்படுகிறது. வாய்ப்புநிலைப் பிரிவுகளில் $y$ ஐப் புதிதாகத் தேர்ந்தெடுத்து,
+  தேவைக்கேற்ப கட்டுற்ற மாறிகளின் பெயர்களை மாற்றுக:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
   % SOURCE CORRECTION TA-NML-013: the true induction case must display \ltrue, not repeat \lfalse.
@@ -38,7 +39,7 @@ $\Obj p_i$ க்கான ஓரிட !!{predicate}~$P_i$ உம் இரு�
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
       \lif \ST_x(!C))$.}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
-      \liff \ST_x(!C))}$.}{}
+      \liff \ST_x(!C))$.}}{}
   \tagitem{prvBox}{\indcase{!A}{\Box !B}{$\ST_x(\indfrm) =
       \lforall[y][(\Atom{Q}{x,y} \lif \ST_y(!B))]$.}}{}
   \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{$\ST_x(\indfrm) =
@@ -89,8 +90,9 @@ $V(\Obj p_i)$ தான். வாய்ப்புநிலை மாதிர
 \end{prop}
 
 \begin{proof}
-  $i = 1$, \dots,~$n$ க்கு $\Assign{P_i}{M'} \subseteq W$ ஆகும் ஒவ்வொரு
-  !!a{structure}~$\mModel{M'}$ க்கும், $s(x) \in W$ ஆகும் ஒவ்வொரு~$s$
+  $\Domain{M'}=W$, $\Assign{Q}{M'}=R$ ஆகியவற்றையும், $i = 1$, \dots,~$n$ க்கு
+  $\Assign{P_i}{M'} \subseteq W$ என்பதையும் நிறைவு செய்யும் $\Struct{F'}$ இன்
+  ஒவ்வொரு விரிவாக்கம்~$\Struct{M'}$ க்கும், $s(x) \in W$ ஆகும் ஒவ்வொரு~$s$
   க்கும் $\Sat{M'}{\ST_x(!A)}[s]$ எனில், எனில் மட்டுமே, $\Sat{F'}{!A'}$.
   \olref{prop:st} ஆல், இது~$\mModel{F}$ ஐ அடிப்படையாகக் கொண்ட எல்லா
   மாதிரிகள்~$\mModel{M}$ க்கும் ஒவ்வோர் உலகம்~$w \in W$ க்கும்
@@ -100,7 +102,7 @@ $V(\Obj p_i)$ தான். வாய்ப்புநிலை மாதிர
 
 \begin{defn}
   ஒற்றை ஈரிடை !!{predicate}~$P$ உம், ஓரிடக் கண மாறிகளின்மீதான
-  அளவையீடுகள் மட்டும் கொண்ட இரண்டாம்தர மொழியில் ஒரு !!a{sentence}~$!A$
+  இரண்டாம்தர அளவையீடுகள் மட்டும் கொண்ட இரண்டாம்தர மொழியில் ஒரு !!a{sentence}~$!A$
   இருந்து, பின்வரும் நிபந்தனையை நிறைவுசெய்தால் சட்டகங்களின் வகுப்பு
   $\mClass{F}$ \emph{இரண்டாம்தரத்தில் வரையறுக்கத்தக்கது}: $\Domain{M} = W$,
   $\Assign{P}{M} = R$ ஆகியவற்றைக் கொண்ட !!a{structure}~$\Struct{M}$ இல்
@@ -134,9 +136,9 @@ $\lforall[x][\Atom{Q}{x,x}]$ என்ற !!a{sentence} ஆல் முதல�
 அளவையிடப்பட்டுள்ளதால், மீதிப் பகுதி எந்த $x \in W$ க்கும் எந்தக் கணம்
 $X \subseteq W$ க்கும் மெய்யாக வேண்டும்; எடுத்துக்காட்டாக, $R =
 \Assign{Q}{M}$ எனும்போது $\Setabs{z}{Rxz}$ என்ற கணத்திற்கு. ஆகவே,
-$s(x) \in W$, $s(X) = \Setabs{z}{Rxz}$ என அமையும் எந்த~$s$ க்கும்
+$s(x) \in W$, $s(X) = \Setabs{z}{R s(x) z}$ என அமையும் எந்த~$s$ க்கும்
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif \Atom{X}{y})] \lif
-    \Atom{X}{x}}$. ஆனால் $s(X)$ ஐ நாம் தேர்ந்தெடுத்த விதத்தால் இது
+    \Atom{X}{x}}[s]$. ஆனால் $s(X)$ ஐ நாம் தேர்ந்தெடுத்த விதத்தால் இது
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif \Atom{Q}{x,y})] \lif
     \Atom{Q}{x,x}}[s]$ என்பதாகும். முன்னுறுப்பு செல்லுபடியாக இருப்பதால்,
 இது $\Atom{Q}{x,x}$ க்கு நிகர். $s(x)$ ஏதேனுமாக இருப்பதால்,

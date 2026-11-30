@@ -142,7 +142,7 @@ $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல்
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ என்பது அப்போதும் அப்போது மட்டுமே
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$. $\Domain{M(\Gamma^*)}$ ஆனது
     $\Lang{L}$ இன் மூடிய சொற்களைக் கொண்டிருப்பதால், $s(x) = t$ ஆகவும்
-    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ஆகவும் இருக்குமாறு குறைந்தது ஒரு மூடிய
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ஆகவும் இருக்குமாறு ஒரு மாறி ஒதுக்கீடு~$s$ மற்றும் ஒரு மூடிய
     சொல்~$t$ இருப்பது அப்போதும் அப்போது மட்டுமே இதுவும் பொருந்தும்.
     \olref[fol][syn][ext]{prop:ext-formulas} படி, $s(x) = t$ எனில்,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ அப்போதும் அப்போது மட்டுமே
@@ -155,8 +155,8 @@ $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல்
     மாறி ஒதுக்கீடு $s$ க்கும் $\Sat{M(\Gamma^*)}{!A(x)}[s]$ என்பது அப்போதும்
     அப்போது மட்டுமே $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$.
     $\Domain{M(\Gamma^*)}$ ஆனது~$\Lang{L}$ இன் மூடிய சொற்களைக் கொண்டிருப்பதை
-    நினைவுகூர்க. ஆகவே ஒவ்வொரு மூடிய சொல்~$t$ க்கும் $s(x) = t$ என்பது
-    அத்தகைய ஒரு மாறி ஒதுக்கீடு; எந்த மாறி ஒதுக்கீட்டுக்கும் $s(x)$ என்பது
+    நினைவுகூர்க. ஆகவே ஒவ்வொரு மூடிய சொல்~$t$ க்கும் $s(x) = t$ ஆக இருக்குமாறு
+    ஒரு மாறி ஒதுக்கீடு~$s$ உள்ளது; எந்த மாறி ஒதுக்கீட்டுக்கும் $s(x)$ என்பது
     ஏதோ ஒரு மூடிய சொல்~$t$. \olref[fol][syn][ext]{prop:ext-formulas} படி,
     $s(x) = t$ எனில், $\Sat{M(\Gamma^*)}{!A(x)}[s]$ அப்போதும் அப்போது
     மட்டுமே $\Sat{M(\Gamma^*)}{!A(t)}[s]$. $!A(t)$ ஒரு வாக்கியம் என்பதால்,
@@ -260,15 +260,29 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
     அப்போதும் அப்போது மட்டுமே $(!B \lif !C) \in \Gamma^*$.}}}{}
 
 % SEGMENT OLP-0132-S15
+\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {கூற்று விதிகள் மற்றும்
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in} படி, இரு நிபந்தனைகளுக்கும்
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} ஐப் பயன்படுத்தினால்,
+    $(!B\liff !C)\in\Gamma^*$ அப்போதும் அப்போது மட்டுமே $!B$, $!C$ இரண்டும்
+    $\Gamma^*$ இல் இருக்கும் அல்லது இரண்டுமே இருக்காது. தொகுத்தறிதல்
+    கருதுகோள்களின்படி, இது அப்போதும் அப்போது மட்டுமே
+    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$} இல் $!B$, $!C$
+    ஆகியவற்றின் மெய்மதிப்புகள் ஒன்றாக இருக்கும். இதுவே $!B\liff !C$ இன்
+    நிறைவுறுத்தல் நிபந்தனை.}}}{}
+
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ அப்போதும்
-      அப்போது மட்டுமே எல்லா சொற்கள்~$t$ க்கும்
+      அப்போது மட்டுமே எல்லா மூடிய சொற்கள்~$t$ க்கும்
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel}).
       தொகுத்தறிதல் கருதுகோளின்படி, அப்போதும் அப்போது மட்டுமே எல்லா
-      சொற்கள்~$t$ க்கும் $!B(t) \in \Gamma^*$; மேலும்
+      மூடிய சொற்கள்~$t$ க்கும் $!B(t) \in \Gamma^*$; மேலும்
       \olref[hen]{prop:saturated-instances} படி, அப்போதும் அப்போது மட்டுமே
       % SOURCE CORRECTION TA-COM-002: retain the quantified induction formula B consistently.
       $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
@@ -277,10 +291,10 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ அப்போதும்
-      அப்போது மட்டுமே குறைந்தது ஒரு சொல்~$t$ க்கு
+      அப்போது மட்டுமே குறைந்தது ஒரு மூடிய சொல்~$t$ க்கு
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel}).
       தொகுத்தறிதல் கருதுகோளின்படி, அப்போதும் அப்போது மட்டுமே குறைந்தது ஒரு
-      சொல்~$t$ க்கு $!B(t) \in \Gamma^*$. மேலும்
+      மூடிய சொல்~$t$ க்கு $!B(t) \in \Gamma^*$. மேலும்
       \olref[hen]{prop:saturated-instances} படி, அப்போதும் அப்போது மட்டுமே
       $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
 }{}
@@ -288,7 +302,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
 \end{proof}
 
 % SEGMENT OLP-0132-S16
-\tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
+\tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}
 \olref[fol][com][mod]{lem:truth} இன் நிறுவலை நிறைவுசெய்க.
@@ -296,7 +310,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
 
 \tagendprob
 
-\tagprob[notFOL]{probOr,probAnd,probIf}
+\tagprob[notFOL]{probOr,probAnd,probIf,probIff}
 
 \begin{prob}
 \olref[pl][com][mod]{lem:truth} இன் நிறுவலை நிறைவுசெய்க.

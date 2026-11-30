@@ -46,7 +46,7 @@ $!C(M, w, n) \Entails !E(M, w)$ என்றும் காட்டுவோ�
 ஒரு நிற்றல் அமைவுநிலையை விவரிக்கும் நிலையில்
 $!T(M, w) \Entails !C(M, w, n)$; மேலும் அந்நேர்வில்
 $!C(M, w, n) \Entails !E(M, w)$ என்பதால்,
-$T(M, w) \Entails !E(M, w)$, அதாவது
+$!T(M, w) \Entails !E(M, w)$, அதாவது
 $\Entails !T(M, w) \lif !E(M, w)$, கிடைக்கிறது.
 
 மறுதலையை நிறுவுவதற்கான செயலுத்தி மிகவும் வேறுபட்டது. இங்கு
@@ -59,7 +59,7 @@ $!T(M, w) \Entails !E(M, w)$ கிடைக்கிறது; அதாவத�
 $\Obj S_\sigma$ ஆகியவற்றின் பொருள்கோள்களும், உள்ளீடு~$w$ இலான ஓர்
 இயக்கத்தின்போது~$M$ இன் அமைவுநிலைகளால் தரப்படும். ஆகவே,
 எடுத்துக்காட்டாக, $\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ எனில் மட்டுமே,
-$T$ ஆனது உள்ளீடு~$w$ இல் $n$ படிகளுக்கு இயக்கப்படும்போது நிலை~$q$
+$M$ ஆனது உள்ளீடு~$w$ இல் $n$ படிகளுக்கு இயக்கப்படும்போது நிலை~$q$
 இல் இருந்து கட்டம்~$m$ ஐ வருடுகிறது. இப்போது கருதுகோளின்படி
 $!T(M, w) \Entails !E(M, w)$; மேலும் கட்டமைப்பின்படி
 $\Sat{M}{!T(M, w)}$ என்பதால், $\Sat{M}{!E(M, w)}$. ஆனால்
@@ -77,10 +77,10 @@ $\Sat{M}{!E(M, w)}$ எனில் மட்டுமே,~$M$ ஆனது உ�
 \] 
 இங்கு நேரம்~$n$ இல்~$M$ இன் நிலை $q$; நேரம்~$n$ இல்~$M$ கட்டம்~$m$
 ஐ வருடுகிறது; ஒவ்வொரு $0 \le i \le k$ க்கும் நேரம்~$n$ இல்
-கட்டம்~$i$ குறி~$\sigma_i$ ஐக் கொண்டுள்ளது; மேலும் நேரம்~$0$ இல்
-நாடாவின் வெற்றல்லாத வலக்கோடிக் கட்டம் அல்லது $n$ படிகளுக்குப் பிறகு
-நாடாவின் தலை சென்றுள்ள வலக்கோடிக் கட்டம் ஆகிய இரண்டில் எது பெரியதோ
-அதுவே $k$.
+கட்டம்~$i$ குறி~$\sigma_i$ ஐக் கொண்டுள்ளது; மேலும் முழு உள்ளீட்டுச்
+சொல்~$w$ இன் நீளம் மற்றும் நேரம்~$n$ வரை நாடாவின் தலை சென்றுள்ள
+வலக்கோடிக் கட்டம் (அதன் தொடக்க இருப்பிடம்~$1$ உட்பட) ஆகிய இரண்டில்
+எது பெரியதோ அதுவே $k$.
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -105,10 +105,10 @@ S_{\sigma}(\num{m}, \num{n})$ என்ற உட்கூறுகள் அட
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-ஏனெனில் $\tuple{q',\sigma'} \in X$ என்பதால்,
-$\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
-\num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
-\num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$.
+ஏனெனில் $\tuple{q,\sigma} \in X$ என்பதால்,
+$\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$.
 \end{proof}
 
 \begin{explain}
@@ -120,22 +120,27 @@ $!C(M, w, n) \Entails !E(M,w)$ ஆக உள்ள ஏதோ ஓர்~$n$ உ�
 
 \begin{lem}
 \ollabel{lem:config}
-ஒவ்வொரு $n$ க்கும்,~$M$ ஆனது $n$ படிகளுக்குப் பிறகு
+ஒவ்வொரு $n$ க்கும்,~$M$ ஆனது $n$-ஆம் படிக்கு முன்
 நிற்கவில்லை எனில், $!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-தொகுத்தறிதல் அடிப்படை: $n = 0$ எனில், $!C(M, w, 0)$ இன்
-இணையுறுப்புகள் $!T(M, w)$ இன் இணையுறுப்புகளாகவும் உள்ளன; எனவே
-அதனால் விளைவிக்கப்படுகின்றன.
+தொகுத்தறிதல் அடிப்படை: $n = 0$ என்றும் $w$ வெற்றல்லாதது என்றும் இருந்தால்,
+$!C(M, w, 0)$ இன் இணையுறுப்புகள் $!T(M, w)$ இன் இணையுறுப்புகள்.
+$w$ வெற்றாக இருந்தால் $k=1$. உள்ளீட்டின் பின்பகுதி அடிகோளும்
+$\num{0}<\num{1}$ உம் $\Obj S_\TMblank(\num{1},\num{0})$ ஐத் தருகின்றன.
+கடப்புநிலைப் பண்பால் $\num{1}<x\lif\num{0}<x$ கிடைக்கிறது; எனவே அதே
+உள்ளீட்டுப் பின்பகுதி அடிகோள்~$\num{1}$ க்கு அப்பாலுள்ள பின்பகுதி
+இணையுறுப்பையும் தருகிறது. ஆகவே இரு நேர்வுகளிலும் $!T(M,w)$ எல்லா
+இணையுறுப்புகளையும் விளைவிக்கிறது.
 
 தொகுத்தறிதல் கருதுகோள்: $n$-ஆம் படிக்கு முன்~$M$ நிற்கவில்லை எனில்,
 $!T(M,w) \Entails !C(M, w, n)$. ($!C(M, w, n)$ ஒரு நிற்றல்
 அமைவுநிலையை விவரிக்காதவரை)
 $!T(M, w) \Entails !C(M, w, n+1)$ என்று காட்ட வேண்டும்.
 
-$n > 0$ என்றும், $n$ படிகளுக்குப் பிறகு~$w$ இல் தொடங்கப்பட்ட~$M$
-நிலை~$q$ இல் இருந்து கட்டம்~$m$ ஐ வருடுகிறது என்றும் கொள்க.
+$n$ படிகளுக்குப் பிறகு~$w$ இல் தொடங்கப்பட்ட~$M$
+நிலை~$q$ இல் இருந்து கட்டம்~$m$ ஐ வருடுகிறது என்று கொள்க.
 $n$ படிகளுக்குப் பிறகு~$M$ நிற்காததால்,~$M$ இன் நிரலில் பின்வரும்
 மூன்று வடிவங்களில் ஏதாவது ஒரு கட்டளை இருக்க வேண்டும்:
 
@@ -177,14 +182,14 @@ $n$ படிகளுக்குப் பிறகு~$M$ நிற்கா�
 \intertext{இப்போது நமக்குக் கிடைப்பது}
 & \Obj Q_{q'}(\num{m}', \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-& \qquad\Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
-  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
+& \qquad\bigwedge_{\substack{0\leq i\leq k\\ i\neq m}}
+  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {}\\
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 இது பின்வருமாறு கிடைக்கிறது: முன்சென்ற நிபந்தனையின் பின்விளைவிலிருந்து
 முதல் வரி முன்நிலையுறுத்தலால் நேரடியாகக் கிடைக்கிறது. நடு வரியிலுள்ள
 ஒவ்வோர் இணையுறுப்பும்---இதில்
-$S_{\sigma_m}(\num{m},\num{n}')$ சேராது---~$!C(M, w, n)$ இலுள்ள
+$\Obj S_{\sigma_m}(\num{m},\num{n}')$ சேராது---~$!C(M, w, n)$ இலுள்ள
 அதற்குரிய இணையுறுப்பையும் $!A(\num{m}, \num{n})$ ஐயும் கொண்டு
 கிடைக்கிறது.
 
@@ -226,10 +231,10 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
+& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{என்பது $!T(M,w)$ இன் ஓர் இணையுறுப்பு. $m>0$ எனில்,
   $l = m - 1$ என்று கொள்க (அதாவது, $m = l+1$). மேலுள்ள
@@ -237,17 +242,17 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}, \num{n}))
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{இல்லையெனில், $l = m = 0$ என்று கொண்டு, இரண்டாவது
   இணையுறுப்பால் விளைவிக்கப்படும் பின்வரும் !!{sentence} ஐக் கருதுக:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
 \intertext{இரண்டு வாக்கியங்களில் எதுவும் பின்வருவதை விளைவிக்கிறது:}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-&\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
-  \Obj S_{\sigma_k}(\num{k}, \num{n}')  \land {} \\
+&\qquad \bigwedge_{\substack{0\leq i\leq k\\ i\neq m}}
+  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {} \\
 & \qquad  \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
@@ -267,7 +272,8 @@ $!C(M, w, n+1)$.
 \end{prob}
 
 \begin{prob}
-$\Obj S_{\sigma_i}(\num{i}, \num{n})$ மற்றும் $!A(m, n)$ ஆகியவற்றிலிருந்து
+$\Obj S_{\sigma_i}(\num{i}, \num{n})$ மற்றும் $!A(\num{m}, \num{n})$ ஆகியவற்றுடன்,
+$!T(M,w)$ இலுள்ள $<$ க்கான அடுத்தெண்-வளர்ச்சி மற்றும் கடப்புநிலை அடிகோள்களைப் பயன்படுத்தி,
 $\Obj S_{\sigma_i}(\num{i}, \num{n}')$ கான ஓர் !!a{derivation} ஐத்
 தருக ($i \neq m$, அதாவது $i < m$ அல்லது $m < i$ என்று கருதுக).
 \end{prob}
@@ -278,7 +284,7 @@ $\lforall[x][(\num{k} < x \lif \Obj
 $\lforall[x][\lforall[y][\lforall[z][ ((x < y \land y < z) \lif x <
       z)]]]$ ஆகியவற்றிலிருந்து
 $\lforall[x][(\num{k}' < x \lif \Obj
-  S_\TMblank(x, \num{n}'))]$ கான ஓர் !!a{derivation} ஐத் தருக.)
+  S_\TMblank(x, \num{n}'))]$ கான ஓர் !!a{derivation} ஐத் தருக.
 \end{prob}
 
 

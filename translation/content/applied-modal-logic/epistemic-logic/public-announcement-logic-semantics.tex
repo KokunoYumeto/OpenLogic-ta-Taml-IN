@@ -1,5 +1,5 @@
 % SEGMENT OLP-0490-S01
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: epistemic-logic
 % Section: public-announcement-logic-semantics
 
@@ -117,13 +117,17 @@ p}[w_1]$. ஆனால் அறிவிப்பின் விளைவை�
 இல்லை என்பது வியப்பளிக்கலாம். உண்மையில், அறிவிக்கப்பட்டவுடன் மெய்யாக
 இருப்பதை நிறுத்திவிடும் !!{formula}s ஐ மெய்யாக அறிவிக்க முடியும்.
 எடுத்துக்காட்டாக, \olref{fig:announcement-example} இல்~$w_1$ இல்
-$p \land \lnot \Knows_b p$ ஐ அறிவிப்பதன் விளைவுகளைக் கருதுக. உண்மையில்,
-$\mModel M \mid p$, $\mModel M \mid (p \land \lnot \Knows_b p)$ ஆகியவை
-ஒரே மாதிரி அல்ல; இரண்டாவது புதுப்பிப்பு முன்னதிலுள்ள ஒரு கூடுதல்
-மெய்-p உலகை நீக்குகிறது. எனினும், நாம் ஏற்கெனவே குறிப்பிட்டபடி,
-$\mSat{M \mid p}{\Knows_b p}[w'_1]$. ஆகவே,
-$\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$; எனவே இது அறிவிக்கப்பட்டவுடன்
+$p \land \lnot \Knows_b p$ ஐ அறிவிப்பதன் விளைவுகளைக் கருதுக.
+$\mSat{M}{\Knows_b p}[w_3]$ என்பதால்,
+$\mModel M \mid (p \land \lnot \Knows_b p)$ என்பது
+$\mModel M \mid p$ இலிருந்து~$w'_3$ ஐ நீக்கிய மாதிரி. இரு மாதிரிகளிலும்,
+$w'_1$ இலிருந்து $b$-அணுகத்தக்க ஒரே உலகம்~$w'_1$ தான்; எனவே,
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$ போலவே
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ உம் பொருந்தும். ஆகவே,
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
+(p \land \lnot \Knows_b p)}[w'_1]
+\]; எனவே இது அறிவிக்கப்பட்டவுடன்
 பொய்யாகும் ஓர் !!a{formula}.
 % SOURCE CORRECTION TA-AML-008: the two restricted models are not identical.
 

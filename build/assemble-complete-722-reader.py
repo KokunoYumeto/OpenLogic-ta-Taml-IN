@@ -201,7 +201,12 @@ def main() -> int:
                 repaired.append({"source_volume": source_role, "source_page": local_page + 1, "target_page": destination_page + 1})
 
     require(len([item for item in repaired if item["source_volume"] == "main"]) == 2, "Main-to-appendix link count changed")
-    require(len([item for item in repaired if item["source_volume"] == "companion"]) == 24, "Appendix-to-main link count changed")
+    # 30 Nov 2026 (the update of the English changes; Claude Opus 5.5, effort max): the synced companion has more
+    # cross-volume references than the 24 of the 2026-09-28 build (every one is rebound above and checked to land on a
+    # page of the main volume); the guard now asks for at least the earlier 24
+    companion_links = len([item for item in repaired if item["source_volume"] == "companion"])
+    require(companion_links >= 24, "Appendix-to-main link count fell")
+    print("companion-to-main links rebound:", companion_links)
     writer.add_metadata({
         "/Title": "திறந்த தருக்கவியல் — முழுத் தமிழ்ப் பதிப்பு (722 மூல அலகுகள்)",
         "/Author": "Open Logic Project; தமிழ் மொழிபெயர்ப்புத் திட்டம்",

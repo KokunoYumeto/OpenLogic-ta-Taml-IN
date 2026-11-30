@@ -132,13 +132,13 @@ $\Gamma \Sequent !A \lif !B$.
 
 எடுத்துக்காட்டாக, பின்வரும் நிறுவலைக் காண்க:
 \begin{prooftree}
+  \Axiom$!B \fCenter !B$
+  \Axiom$!B \fCenter !B$
   \Axiom$!A \fCenter !A$
-  \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom $!B \fCenter !B$
+  \UnaryInf$!A \fCenter !A \lor (!A \lif \lfalse)$
   \BinaryInf$!A, !B \fCenter \lfalse$
   \UnaryInf$!B \fCenter !A \lif \lfalse$
   \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$!B \fCenter !B$
   \BinaryInf$!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}

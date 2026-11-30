@@ -26,7 +26,7 @@
   \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}%
 \end{enumerate}
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
 மேலுள்ள மூல இணைப்பிகளுடன், பின்வருபவை போன்ற சுருக்கக்குறிகளாக
 வரையறுக்கப்பட்ட குறிகளையும் பயன்படுத்துகிறோம்:
 \startycommalist
@@ -36,7 +36,7 @@
   \iftag{defIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{defIff}{\ycomma $\liff$ (!!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
-  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}.}{}
+  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}{}.}{}
 
 இதே இணைப்பிகள் பல்மதிப்புத் தருக்கங்களிலும் பயன்படுத்தப்படுகின்றன. ஆனால்,
 எடுத்துக்காட்டாக இணையலின் வெவ்வேறு வடிவங்களை ஒரே தருக்கத்தில் சேர்ப்பது
@@ -56,7 +56,7 @@
 \begin{ex}
   கூற்றுத் தருக்கத்தின் செந்தர மொழி~$\Lang L_0$ பின்வரும் இணைப்பிகளைக்
   (அவற்றுக்குரிய இடவெண்களுடன்) கொண்டது:
-  $\lfalse$~($0$)
+  $\lfalse$~($0$),
   $\lnot$~($1$),
   $\land$~($2$),
   $\lor$~($2$),

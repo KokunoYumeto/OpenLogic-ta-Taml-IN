@@ -100,7 +100,7 @@ $\tuple{a+b, b+a} \sim_\Int \tuple{0,0}$;
 	&= \equivrep{a_1, b_1}{} \times \equivrep{a_2 + a_3,b_2+b_3}{}\\
 	&= \equivrep{a_1  (a_2 + a_3) + b_1  (b_2+b_3), a_1  (b_2 + b_3) + b_1 (a_2 + a_3)}{}\\
 	&= \equivrep{a_1 a_2 + a_1a_3 + b_1 b_2+b_1b_3, a_1 b_2 + a_1b_3 + a_2b_1 + a_3b_1}{}\\		
-%		&= \equivrep{a_1 a_2 + b_1b_2 + a_1a_3 + b_1 b_2+b_1b_3, a_1 b_2 + a_1b_3 + a_2b_1 + a_3b_1}{}\\		
+%		&= \equivrep{a_1 a_2 + b_1b_2 + a_1a_3 + b_1b_3, a_1 b_2 + a_1b_3 + a_2b_1 + a_3b_1}{}\\		
 	&= \equivrep{a_1a_2 + b_1b_2, a_1b_2 + a_2b_1}{} + \equivrep{a_1a_3 + b_1b_3, a_1b_3 + a_3b_1}{}\\
 	&= (\equivrep{a_1, b_1}{} \times \equivrep{a_2,b_2}{}) + (\equivrep{a_1, b_1}{} \times  \equivrep{a_3, b_3}{})\\
 	&= (i \times j) + (i \times k)
@@ -129,7 +129,7 @@ $\leq$ என்ற ஒரு வரிசைத் தொடர்பையு�
     ஒப்பிடத்தக்க ஆகிய பண்புகளைக் கொண்ட தொடர்பாகும்.
 	வரிசைத் தொடர்புகளின் சூழலில், ஒப்பிடத்தக்க பண்பு சில நேரங்களில்
 	\emph{முக்கூற்றுப் பண்பு} எனப்படும்; ஏனெனில் எந்த $a$, $b$ க்கும்
-    $a \leq b \lor a = b \lor a \geq b$.}
+    $a < b \lor a = b \lor a > b$.}
 
 % SEGMENT OLP-0047-S08
 \begin{defn}
@@ -159,7 +159,7 @@ $\Int$ ஒரு வரிசைப்படுத்தப்பட்ட வ�
 \emph{புலத்தை} அமைக்கின்றன எனக் காட்ட வேண்டும்:
 \begin{defn}\ollabel{orderedfield}
 ஒரு \emph{வரிசைப்படுத்தப்பட்ட புலம்} என்பது,
-பின்வருவதையும் நிறைவேற்றும் வரிசைப்படுத்தப்பட்ட வளையமாகும்:
+$0 \neq 1$ ஆகவும், பின்வருவதையும் நிறைவேற்றுவதாகவும் உள்ள வரிசைப்படுத்தப்பட்ட வளையமாகும்:
 \begin{align*}
 	\emph{பெருக்கல் நேர்மாறு}& & (\forall a \in S \setminus \{0\})(\exists b \in S) a\times b& = 1
 \end{align*}

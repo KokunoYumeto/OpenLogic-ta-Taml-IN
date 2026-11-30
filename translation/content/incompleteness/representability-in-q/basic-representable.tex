@@ -122,16 +122,16 @@ $\Th{Q}$ நிறுவுகிறது. ஆனால் இது பொத�
 $n = m$ எனில், $\num{n}$,~$\num{m}$ ஆகியவை ஒரே சொல்லாகும்; மேலும்
 $\Char{=}(n, m) = 1$. ஆனால் $\Th{Q} \Proves
 (\eq[\num{n}][\num{m}] \land \eq[\num{1}][\num{1}])$; ஆகவே அது
-$!A_=(\num{n}, \num{m}, \num{1})$ ஐ நிறுவுகிறது. $n \neq m$ எனில்,
+$!A_{\Char{=}}(\num{n}, \num{m}, \num{1})$ ஐ நிறுவுகிறது. $n \neq m$ எனில்,
 $\Char=(n, m) = 0$. \olref{lem:q-proves-neq} இன்படி,
 $\Th{Q} \Proves \eq/[\num{n}][\num{m}]$; எனவே
 $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$ ஐயும் நிறுவுகிறது.
-ஆகவே $\Th{Q} \Proves !A_=(\num{n}, \num{m}, \num{0})$.
+ஆகவே $\Th{Q} \Proves !A_{\Char{=}}(\num{n}, \num{m}, \num{0})$.
 
 இரண்டாம் பகுதிக்கும் இரண்டு நேர்வுகள் உள்ளன. $n = m$ எனில்,
-$\Th{Q} \Proves \lforall[y][(!A_=(\num{n}, \num{m}, y)
+$\Th{Q} \Proves \lforall[y][(!A_{\Char{=}}(\num{n}, \num{m}, y)
   \lif \eq[y][\num{1}])]$ என்று காட்ட வேண்டும். முறைசாரா வகையில்
-வாதிடுகையில், $!A_=(\num{n}, \num{m}, y)$, அதாவது பின்வருவது என்று கொள்க:
+வாதிடுகையில், $!A_{\Char{=}}(\num{n}, \num{m}, y)$, அதாவது பின்வருவது என்று கொள்க:
 \[
 (\eq[\num{n}][\num{n}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{n}] \land \eq[y][\num{0}])
@@ -140,7 +140,7 @@ $\Th{Q} \Proves \lforall[y][(!A_=(\num{n}, \num{m}, y)
 பின்விளைவிக்கிறது; வலப்பக்கப் பிரிப்புக்கூறு தருக்கத்தால் நிறுவத்தக்க
 $\eq[\num{n}][\num{n}]$ உடன் முரண்படுகிறது.
 
-மறுபுறம், $n \neq m$ என்று கொள்க. அப்போது $!A_=(\num{n},
+மறுபுறம், $n \neq m$ என்று கொள்க. அப்போது $!A_{\Char{=}}(\num{n},
 \num{m}, y)$ என்பது
 \[
 (\eq[\num{n}][\num{m}] \land \eq[y][\num{1}]) \lor

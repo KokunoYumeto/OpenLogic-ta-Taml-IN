@@ -29,13 +29,14 @@ $\Gamma \Proves \lforall[x][!A(x)]$.
 \begin{proof}
 கழித்தல் தேற்றத்தால் $\Gamma \Proves \ltrue \lif !A(c)$. $c$ ஆனது
 $\Gamma$ அல்லது~$\top$ இல் இடம்பெறாததால், $\Gamma \Proves \ltrue \lif
-\lforall[x][!A(x)]$ கிடைக்கிறது. கழித்தல் தேற்றத்தை மீண்டும் பயன்படுத்தினால்,
-$\Gamma \Proves \lforall[x][!A(x)]$.
+\lforall[x][!A(x)]$ கிடைக்கிறது. \olref[prp]{ax:ltrue} இன்படி $\Proves \ltrue$ என்பதால், \olref[ded]{prop:mp} மூலம்
+$\Gamma \Proves \lforall[x][!A(x)]$ கிடைக்கிறது.
 \end{proof}
 
 % SEGMENT OLP-0123-S03
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+எந்த மூடிய சொல்~$t$ க்கும்:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 

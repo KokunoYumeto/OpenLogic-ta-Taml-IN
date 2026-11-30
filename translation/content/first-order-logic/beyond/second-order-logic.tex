@@ -55,7 +55,7 @@ x < y \Proves \lexists[R][\Atom{R}{x,y}]
 \lexists[R][!A]
 \]
 இங்கு $\Subst{!A}{\lambd[\vec x][!B(\vec x)]}{R}$ என்பது~$!A$ இல்
-$\Obj{R}{t_1,\dots,t_k}$ வடிவிலான ஒவ்வோர் அணு !!{formula} ஐயும்
+$\Atom{R}{t_1,\dots,t_k}$ வடிவிலான ஒவ்வோர் அணு !!{formula} ஐயும்
 $!B(t_1, \dots, t_k)$ ஆல் மாற்றுவதன் விளைவு. இந்தக் கடைசி விதி,
 பின்வரும் வடிவிலான அடிகோளை, அதாவது {\em உட்கொள்ளல் திட்டத்தை}, கொண்டிருப்பதற்கு
 இணையானது:
@@ -150,7 +150,7 @@ $R$ ஆனது~$!A$ இல் தோன்ற அனுமதிக்கப�
 பின்வரும் அடிகோள்களைச் சேர்க்கலாம்:
 \begin{enumerate}
 \item $\lforall[x][\lnot x' = \Obj 0]$
-\item $\lforall[x][\lforall[y][(s(x) = s(y) \lif x = y)]]$
+\item $\lforall[x][\lforall[y][(x' = y' \lif x = y)]]$
 \item $\lforall[x][(x + \Obj 0) = x]$
 \item $\lforall[x][\lforall[y][(x + y') = (x + y)']]$
 \item $\lforall[x][(x \times \Obj 0) = \Obj 0]$

@@ -14,11 +14,16 @@
 \begin{lem}\ollabel{lem:one-par}
   $M \bredone M'$ எனில், $M \bredpar M'$.
 \end{lem}
-\begin{proof} $M \bredone M'$ எனில், ஏதோ $x$, $N$,~$Q$ க்கு $M$ என்பது
+\begin{proof}
+  இசைவான ஒருபடிச் சுருக்கலின் வருவிப்பின்மீது தொகுத்தறிதல் செய்க. மூல ரெடெக்ஸ் நேர்வில், ஏதோ $x$, $N$,~$Q$ க்கு $M$ என்பது
     $(\lambd[x][N])Q$; $M'$ என்பது $\Subst{N}{Q}{x}$.
     \olref[pb]{thm:refl} இன்படி $N \bredpar N$, $Q \bredpar Q$ என்பதால்,
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4} இன்படி உடனடியாக
     $(\lambd[x][N])Q \bredpar \Subst{N}{Q}{x}$.
+  அருவமாக்கத்திற்குள் சுருக்கல் நிகழ்ந்தால், தொகுத்தறிதல் கருதுகோளை
+  \olref[pb]{defn:bredpar2} மூலம் உயர்த்துக. செயல்படுத்தலின் எந்த உட்சொல்லில்
+  சுருக்கல் நிகழ்ந்தாலும், மாறாத உட்சொல்லுக்கான \olref[pb]{thm:refl} உடன்
+  தொகுத்தறிதல் கருதுகோளைச் சேர்த்து \olref[pb]{defn:bredpar3} ஐப் பயன்படுத்துக.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}
