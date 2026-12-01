@@ -1,0 +1,70 @@
+{
+  "schema": "openlogic-tamil-epub-audit/1",
+  "audited_utc": "2026-11-30T18:48:10.572077+00:00",
+  "status": "pass",
+  "reader": {
+    "slug": "complete-722",
+    "master": "tamil-complete.tex + tamil-source-companion.tex",
+    "filename": "openlogic-ta-Taml-IN-complete-722.epub",
+    "title": "திறந்த தருக்கவியல்: முழு 722 அலகுத் தமிழ்ப் பதிப்பு",
+    "subtitle": "முதன்மை நூலும் மாற்று மூலப்பிரிவுகளின் இணைப்பும்",
+    "first_unit": 1,
+    "last_unit": 722,
+    "unit_count": 722,
+    "complete_edition": true
+  },
+  "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+  "epub": {
+    "path": "/workspace/scratch/8ed9947e73a0/work/ta/tree/readers/openlogic-ta-Taml-IN-complete-722.epub",
+    "bytes": 5889708,
+    "sha256": "305f9645aa9a690119a2d31cba3d846c356bf9b5ab54b0568f76fde37582f997"
+  },
+  "epubcheck": {
+    "version": "5.3.0",
+    "jar": {
+      "path": "/workspace/scratch/8ed9947e73a0/work/tools/epubcheck-5.3.0/epubcheck.jar",
+      "bytes": 1223671,
+      "sha256": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65"
+    },
+    "report": {
+      "path": "/workspace/scratch/8ed9947e73a0/final/ta/records/EPUBCHECK-COMPLETE_722.json",
+      "bytes": 1676331,
+      "sha256": "20101a1595a27c269e5dd1560a501cc54a2d50f61d13f2527b79056efb0b49b4"
+    },
+    "messages": 0,
+    "exit_code": 0
+  },
+  "structural": {
+    "zip_entries": 890,
+    "manifest_resources": 887,
+    "spine_documents": 4,
+    "xhtml_documents": 5,
+    "navigation_links": 732,
+    "native_mathml_roots": 38375,
+    "inline_svg_roots": 0,
+    "images": 878,
+    "tamil_characters": 1596151,
+    "active_content": 0,
+    "raw_tex_leaks": 0,
+    "broken_local_links": 0,
+    "missing_image_alternatives": 0,
+    "embedded_pdfs": 0,
+    "rasterized_page_images": 0
+  },
+  "source_coverage": {
+    "declared_range": "OLP-0001–OLP-0722",
+    "declared_units": 722,
+    "exact_unit_ids": 722,
+    "translation_files_hash_verified": 722,
+    "literal_tamil_source_distinct_tokens": 22115,
+    "nonvisible_literal_tamil_distinct_tokens": 74,
+    "rendered_pdf_vocabulary_parity": true,
+    "component_epub_sha256": {
+      "complete-main": "095d3c542b5ddd161242e6d7d6ee5ec516fdac8b2d8bd308831452493e513de2",
+      "complete-companion": "d225a6c62b223e49b8bb668c970e54fef7b119cd5af7783c8db25d66b31eadbf"
+    }
+  },
+  "reproducible_zip": true,
+  "human_accessibility_certification_claimed": false,
+  "independent_human_translation_review_claimed": false
+}

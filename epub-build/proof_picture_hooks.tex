@@ -1,0 +1,59 @@
+\ifdefined\HCode
+% Model: GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode.
+% Reasoning effort: not exposed by the runtime.
+% Build-only TeX4ht hooks. Load in the preamble after bussproofs/OpenLogic.
+% The picture must start before premises and labels are boxed. A picture
+% opened only at DisplayProof captures boxes already enlarged by MathML hooks.
+\newif\ifTAProofPictureActive
+\newcount\TAProofPictureCount
+\TAProofPictureCount=0
+\def\TAProofPictureStart{%
+  \ifTAProofPictureActive\else
+    \global\TAProofPictureActivetrue
+    \global\advance\TAProofPictureCount by 1
+    \Picture*[Proof tree diagram]{}%
+  \fi
+}
+\def\TAProofPictureStop{%
+  \ifTAProofPictureActive
+    \EndPicture
+    \global\TAProofPictureActivefalse
+  \else
+    \PackageError{ta-proof-pictures}{DisplayProof without a captured premise}%
+      {Every proof must start with Axiom or AxiomC.}%
+  \fi
+}
+% Retain the explicit paragraph sentinel required by the upstream one-argument
+% TeX4ht DisplayProof adapter and the existing prooftree closing behavior.
+\renewcommand\endprooftree{\DisplayProof\par\proofSkipAmount\end{center}}
+\AtBeginDocument{%
+  \Configure{DisplayProof}{}{}%
+  \let\TAProofSavedAxiom\Axiom
+  \let\TAProofSavedAxiomC\AxiomC
+  \let\TAProofSavedLeftLabel\LeftLabel
+  \let\TAProofSavedRightLabel\RightLabel
+  \let\TAProofSavedDisplayProof\DisplayProof
+  \def\Axiom{\TAProofPictureStart\TAProofSavedAxiom}%
+  \def\AxiomC{\TAProofPictureStart\TAProofSavedAxiomC}%
+  % A label may precede the first premise; capture that label's box as well.
+  \def\LeftLabel{\TAProofPictureStart\TAProofSavedLeftLabel}%
+  \def\RightLabel{\TAProofPictureStart\TAProofSavedRightLabel}%
+  \def\DisplayProof{%
+    \ifmmode
+      \TAProofSavedDisplayProof\par
+    \else
+      \TAProofSavedDisplayProof\relax
+    \fi
+    \TAProofPictureStop
+  }%
+  \ifdefined\AXC\let\AXC\AxiomC\fi
+  \ifdefined\DP\let\DP\DisplayProof\fi
+}
+\AtEndDocument{%
+  \ifTAProofPictureActive
+    \PackageError{ta-proof-pictures}{Unclosed proof picture at end of document}%
+      {Check the final proof's DisplayProof command.}%
+  \fi
+  \typeout{TA-PROOF-PICTURES=\the\TAProofPictureCount}%
+}
+\fi

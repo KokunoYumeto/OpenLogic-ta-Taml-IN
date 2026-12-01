@@ -19,6 +19,7 @@ from package_epub import (  # noqa: E402
     EPUB, MATHML, SVG, XHTML, XML, PUBLIC_COMPANION_PDF_URL,
     configured_unit_ids, css_payload, deterministic_zip, file_record,
     load_configuration, reference_pdf_vocabulary, segment_inventory,
+    main_volume_targets,
     visible_body_text, write_container, write_opf, write_scope_page,
     write_title_page,
 )
@@ -140,7 +141,26 @@ def main() -> int:
             matching[0].set("href", "../../appendix/content/complete-companion.xhtml")
         else:
             replace_text_once(root, "முதன்மை EPUB வாசிப்பு நூல் தனியாக வழங்கப்படுகிறது.", "முதன்மை வாசிப்பு நூல் இதற்கு முன் இடம்பெறுகிறது.")
-            replace_text_once(root, "முதன்மை நூலின் இடங்களைச் சுட்டுகின்றன.", "முதன்மை நூலுக்கும் உரியவை.")
+            # The current companion sentence remains accurate when links
+            # open the main body in this volume. Preserve it verbatim.
+            references = root.xpath('.//*[@data-main-label]')
+            require(bool(references), 'Companion has no keyed main-volume references')
+            targets = main_volume_targets(repo, {node.get('data-main-label') for node in references})
+            main_body = etree.parse(str(oebps / 'main/content/complete-main.xhtml')).getroot()
+            main_ids = set(main_body.xpath('//@id'))
+            rewritten_references = []
+            for node in references:
+                key = node.get('data-main-label')
+                target = targets[key]
+                before = node.get('href')
+                require(before == '../scope.xhtml#main-ref-' + key.replace(':', '-'), 'Unexpected standalone reference link')
+                require(target['target'] in main_ids, f'Main reference anchor absent: {key}')
+                visible_reference = ''.join(node.itertext()).strip()
+                require(visible_reference.replace(' ', '').replace('\u00a0', '') == target['number'], f'Reference number duplicated or changed: {key}')
+                after = '../../main/content/complete-main.xhtml#' + target['target']
+                node.set('href', after)
+                rewritten_references.append({'label': key, 'id': node.get('id'), 'visible_text': visible_reference,
+                    'standalone_href': before, 'combined_href': after})
         body_path.write_bytes(etree.tostring(root, encoding="utf-8", xml_declaration=True, doctype="<!DOCTYPE html>"))
         visible.append(visible_body_text(body))
 
@@ -189,6 +209,7 @@ def main() -> int:
         "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
         "reader": reader,
         "component_epubs": {row["slug"]: row["input"] for row in records},
+        "main_volume_reference_links": rewritten_references,
         "source_units": 722,
         "navigation_headings": sum(len(row["headings"]) for row in records),
         "rendered_pdf_vocabulary": crosswalk["reference_pdf_vocabulary"],

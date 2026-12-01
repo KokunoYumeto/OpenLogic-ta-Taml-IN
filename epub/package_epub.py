@@ -25,6 +25,10 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 
 import html5lib
 from lxml import etree
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "epub-build"))
+from visible_math_images import project_visible_math_images, CSS as VISIBLE_MATH_IMAGE_CSS
+from repair_spacing import SourceIndex as SpacingSourceIndex, repair_math_spacing
+from source_layout_repairs import apply_source_layout_repairs
 
 XHTML = "http://www.w3.org/1999/xhtml"
 MATHML = "http://www.w3.org/1998/Math/MathML"
@@ -35,6 +39,9 @@ CONTAINER = "urn:oasis:names:tc:opendocument:xmlns:container"
 EPUB = "http://www.idpf.org/2007/ops"
 XML = "http://www.w3.org/XML/1998/namespace"
 SOURCE_REVISION = "9620cc73f9c8e0ad003c514a5d3748f29611c4c0"
+# 30 Nov 2026 (v1.2.2): the 30 Nov update named on the title page and in the OPF description
+UPDATE_NOTE = '30 நவம்பர் 2026 புதுப்பிப்பு: ஆங்கில மூலத்தின் 2e19d095 திருத்தம் வரையிலான மாற்றங்களும் Open Logic Project-க்கு முன்மொழியப்பட்ட ஆங்கிலத் திருத்தங்களும் தமிழ் உரையில் கொண்டுவரப்பட்டன. இம்மாற்றங்களைக் கொண்டுவந்தது GPT-6.0 Astra (OpenAI), ChatGPT Pro முறை; அவற்றின் ஒருங்கிணைப்பும் சரிபார்ப்பும் Claude Opus 5.5 (Anthropic), effort max. ஆங்கில மூலத்தின் மூன்று பழைய பிழைகளைத் தமிழிலும் திருத்தியது Claude Opus 5.5 (Anthropic), effort max.'
+UPDATE_NOTE += ' இம்மீளோடும் EPUB மின்னூல்களைச் செயற்கை நுண்ணறிவால் மீள்கட்டமைத்தது GPT-6 Astra Pro (OpenAI), ChatGPT Pro முறை; இச்சூழல் சிந்தனை முயற்சியின் அளவை வெளிப்படுத்தவில்லை.'
 FIXED_ZIP_TIME = (2026, 9, 10, 0, 0, 0)
 TAMIL_RE = re.compile(r"[\u0B80-\u0BFF]+")
 SEGMENT_RE = re.compile(r"^% SEGMENT (OLP-(\d{4})-S\d+)\s*$", re.MULTILINE)
@@ -72,10 +79,10 @@ NICEFRAC_RE = re.compile(
     re.DOTALL,
 )
 BROKEN_SMALL_CAPS_RE = re.compile(r'<span\u00a0class="small-caps">(.*?)</span>', re.DOTALL)
-PUBLIC_COMPANION_PDF_URL = (
-    "https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/download/"
-    "v1.0.0-complete/04-openlogic-ta-Taml-IN-source-companion.pdf"
-)
+# The attachment does not identify a November publication URL. Standalone
+# navigation therefore points to an in-book note naming the supplied volume.
+PUBLIC_COMPANION_PDF_URL = "../scope.xhtml#companion-volume"
+
 
 
 def fail(message: str) -> None:
@@ -92,6 +99,28 @@ def file_record(path: Path, root: Path | None = None) -> dict:
     if root is not None:
         record["path"] = path.relative_to(root).as_posix()
     return record
+
+
+def deterministic_svg(source: Path, destination: Path) -> dict:
+    """Sort unpainted resource declarations; retain every path and drawing order."""
+    payload = source.read_bytes()
+    root = etree.fromstring(payload, etree.XMLParser(resolve_entities=False, no_network=True))
+    reordered = 0
+    for definitions in root.xpath('.//*[local-name()="defs"]'):
+        children = list(definitions)
+        if not all(isinstance(node.tag, str) and node.get('id')
+                   and local_name(node) in {'path', 'use', 'clippath'} for node in children):
+            fail(f'Unexpected SVG definition structure: {source.name}')
+        if len({node.get('id') for node in children}) != len(children):
+            fail(f'Duplicate SVG resource definition: {source.name}')
+        before = sorted(etree.tostring(node, method='c14n') for node in children)
+        ordered = sorted(children, key=lambda node: node.get('id'))
+        reordered += children != ordered
+        definitions[:] = ordered
+        if before != sorted(etree.tostring(node, method='c14n') for node in definitions):
+            fail(f'SVG geometry changed during definition ordering: {source.name}')
+    destination.write_bytes(etree.tostring(root, encoding='utf-8', xml_declaration=True))
+    return {'generated_svg_sha256': sha256(payload), 'definition_blocks_reordered': reordered}
 
 
 def strip_tex_comments(text: str) -> str:
@@ -198,6 +227,49 @@ def load_configuration(repo: Path, slug: str) -> tuple[dict, dict]:
     return configuration, reader
 
 
+def main_volume_targets(repo: Path, keys: set[str]) -> dict[str, dict]:
+    """Bind imported source label numbers to this build's main XHTML IDs."""
+    def group(text: str, start: int) -> tuple[str, int]:
+        if text[start] != '{':
+            fail('Malformed reference AUX group')
+        depth = 0
+        for index in range(start, len(text)):
+            if text[index] == '{':
+                depth += 1
+            elif text[index] == '}':
+                depth -= 1
+                if depth == 0:
+                    return text[start + 1:index], index + 1
+        fail('Unclosed reference AUX group')
+
+    def labels(path: Path) -> dict[str, str]:
+        result = {}
+        for line in path.read_text(encoding='utf-8').splitlines():
+            match = re.match(r'^\\newlabel\{([^}]+)\}', line)
+            if match and match[1] in keys:
+                outer, _ = group(line, match.end())
+                result[match[1]], _ = group(outer, 0)
+        if set(result) != keys:
+            fail(f'Missing imported reference labels: {sorted(keys - set(result))}')
+        return result
+
+    original = labels(repo / 'build/tamil-complete.aux')
+    generated = labels(repo / 'epub/work/complete-main/aux/complete-main.aux')
+    result = {}
+    for key in sorted(keys):
+        value = generated[key]
+        if not value.startswith(r'\rEfLiNK'):
+            fail(f'Expected native TeX4ht reference: {key}')
+        target, position = group(value, len(r'\rEfLiNK'))
+        display, _ = group(value, position)
+        display = re.sub(r'^\\csname :autoref\\endcsname\{[^}]*\}', '', display)
+        canonical = lambda text: re.sub(r'[{}\s]', '', text)
+        if canonical(display) != canonical(original[key]):
+            fail(f'Main reference number changed: {key}')
+        result[key] = {'target': target, 'number': canonical(original[key])}
+    return result
+
+
 def segment_inventory(repo: Path, reader: dict, visible_text: str,
                       state: Path | None = None) -> dict:
     expected_ids = configured_unit_ids(reader)
@@ -296,23 +368,35 @@ def parse_document(path: Path) -> tuple[etree._Element, str, int, dict]:
         generated, malformed_span_count = BROKEN_SMALL_CAPS_RE.subn(lambda match: match.group(1), generated)
         preparse_repairs["malformed_small_caps_wrappers_removed"] = malformed_span_count
         if path.name == "complete-main.html":
+            # The one source-attested power tower in OLP-0216 uses iddots
+            # with a superscript. Without mathdots.4ht TeX4ht emits three
+            # baseline dots followed by crossed mrow/msup closures. Restore
+            # exactly that base as the native diagonal ellipsis U+22F0.
+            diagonal_base = re.compile(
+                r'<mrow class="mathinner">(?:<mo\s+class="MathClass-punc" stretchy="false">\.</mo>){3}'
+                r'<msup><mrow\s*>\s*</mrow></mrow><mrow\s*>'
+            )
+            generated, diagonal_count = diagonal_base.subn('<msup><mrow><mo>⋰</mo></mrow><mrow>', generated)
+            if diagonal_count != 1:
+                fail("Expected exactly one source-attested diagonal power-tower base")
+            preparse_repairs["diagonal_power_tower_base"] = diagonal_count
             # The installed TeX4ht writes two tableau SVG alternatives with
             # malformed numeric entities (&#x1xxx / &#x0x). HTML5 parsing
             # turns these into XML-forbidden control characters. Preserve
             # the SVGs and give each visible step table a concise Tamil name.
             alternatives = {
-                "complete-main1411x.svg": "அட்டவணை நிரூபணத்தின் 1 முதல் 6 வரிகள்",
-                "complete-main1456x.svg": "அட்டவணை நிரூபணத்தின் 1 முதல் 8 வரிகள்",
+                "&#x1xxx": ("123456", "அட்டவணை நிரூபணத்தின் 1 முதல் 6 வரிகள்"),
+                "&#x0x": ("12345678", "அட்டவணை நிரூபணத்தின் 1 முதல் 8 வரிகள்"),
             }
-            for filename, description in alternatives.items():
+            for malformed, (steps, description) in alternatives.items():
                 pattern = re.compile(
-                    rf'(<img\s+src="{re.escape(filename)}"\s+alt=")[^"]*(")',
+                    rf'(<img\s+src="complete-main\d+x\.svg"\s+alt=")({steps}[^"\n]*{re.escape(malformed)}[^"\n]*)(")',
                     re.DOTALL,
                 )
                 matches = list(pattern.finditer(generated))
-                if len(matches) != 1 or "&#x" not in matches[0].group(0):
-                    fail(f"Expected one malformed tableau alternative for {filename}")
-                generated = pattern.sub(lambda match: match.group(1) + description + match.group(2), generated)
+                if len(matches) != 1:
+                    fail(f"Expected one source-attested malformed tableau alternative for {steps}")
+                generated = pattern.sub(lambda match: match.group(1) + description + match.group(3), generated)
                 repaired_alternatives += 1
         payload = generated.encode("utf-8")
         mode = "html5"
@@ -670,6 +754,25 @@ def repair_epub_xhtml_structure(root: etree._Element) -> dict:
         parent.replace(image, replacement)
         changes["math_images_to_mglyph"] += 1
 
+    # Current TeX4ht wraps image-only mathematics in semantics containing
+    # only annotation-xml. After the image-to-mglyph conversion above, that
+    # is presentation MathML mislabeled as XHTML and lacks the required first
+    # semantic child. Lift exactly this generated glyph wrapper without
+    # dropping the diagram or any mathematical token.
+    for semantic in list(root.xpath(".//*[local-name()='semantics']")):
+        if len(semantic) != 1 or local_name(semantic[0]) != "annotation-xml":
+            continue
+        annotation = semantic[0]
+        if (len(annotation) == 1 and local_name(annotation[0]) == "mo"
+                and len(annotation[0]) == 1 and local_name(annotation[0][0]) == "mglyph"
+                and not (annotation.text or "").strip()):
+            glyph_row = annotation[0]
+            annotation.remove(glyph_row)
+            semantic.remove(annotation)
+            semantic.tag = f"{{{MATHML}}}mrow"
+            semantic.append(glyph_row)
+            changes["image_only_semantics_to_presentation"] += 1
+
     # Wrap each contiguous run of HTML-ejected MathML nodes in a math root.
     for parent in list(root.iter()):
         if not isinstance(parent.tag, str) or etree.QName(parent).namespace != XHTML:
@@ -819,6 +922,7 @@ def make_xhtml(
     destination: Path,
     path_map: dict[PurePosixPath, PurePosixPath],
     reader: dict,
+    external_label_aliases: dict[str, str] | None = None,
 ) -> dict:
     root, parse_mode, repaired_alternatives, preparse_repairs = parse_document(source)
     root = ensure_root_namespaces(root)
@@ -826,6 +930,29 @@ def make_xhtml(
     split_math = split_nested_math(root)
     math_normalizations = normalize_generated_math(root)
     structure_repairs = repair_epub_xhtml_structure(root)
+    source_spacing = repair_math_spacing(root, SpacingSourceIndex(source.parent.parent / "adapter-translation"), source.name)
+    if source_spacing["counts"]["unresolved"]:
+        fail(f"Unresolved inline-math source boundaries: {source_spacing['unresolved'][:5]}")
+    visible_math_images = project_visible_math_images(root)
+    source_layout_repairs = apply_source_layout_repairs(root, source.parent.parent / "adapter-translation", reader["slug"])
+    external_main_references = []
+    for index, node in enumerate(root.xpath('.//*[@href and starts-with(@href, "#TAEXT")]'), 1):
+        if node.get('href') not in (external_label_aliases or {}):
+            fail(f'Unrecognized imported-reference alias: {node.get("href")}')
+        key = external_label_aliases[node.get('href')]
+        if (reader['slug'] != 'complete-companion' or etree.QName(node).namespace != XHTML
+                or node.xpath('.//*[local-name()="a"]')
+                or any(etree.QName(p).namespace == MATHML for p in node.iterancestors())
+                or not re.fullmatch(r'[A-Za-z0-9:_-]+', key)):
+            fail(f'Unexpected external-reference markup: {key}')
+        scope_id = 'main-ref-' + key.replace(':', '-')
+        node.tag = f'{{{XHTML}}}a'
+        node.set('data-main-label', key)
+        node.set('href', '../scope.xhtml#' + scope_id)
+        node.set('id', f'main-crossref-{index}')
+        external_main_references.append({'label': key, 'id': node.get('id'),
+            'visible_text': ''.join(node.itertext()), 'scope_id': scope_id,
+            'href': node.get('href')})
     root.set("lang", "ta-IN")
     root.set(f"{{{XML}}}lang", "ta-IN")
     root.set("dir", "ltr")
@@ -880,6 +1007,24 @@ def make_xhtml(
     )
     ambiguous = duplicate_values & set(linked_fragments)
     disambiguated_linked_duplicates: list[str] = []
+    # Current TeX4ht emits the same bibliography anchor once in an empty
+    # definition term and again at the start of its immediately following
+    # definition. Both denote one entry, so retaining the first target is
+    # unambiguous; the existing renamer gives the second a unique ID.
+    bibliographic_duplicates = set()
+    for value in sorted(ambiguous):
+        if not value.startswith("X"):
+            continue
+        occurrences = [node for node in id_nodes if node.get("id") == value]
+        if (len(occurrences) == 2 and all(local_name(n) == "a" and not len(n)
+                and not (n.text or "").strip() for n in occurrences)):
+            term, definition = [n.getparent() for n in occurrences]
+            if (local_name(term) == "dt" and local_name(definition) == "dd"
+                    and term.getnext() is definition and term.getparent() is definition.getparent()
+                    and local_name(term.getparent()) == "dl"):
+                bibliographic_duplicates.add(value)
+                disambiguated_linked_duplicates.append(value)
+    ambiguous -= bibliographic_duplicates
     if ambiguous:
         expected = {"x1-210003": "h2", "x1-230012": "figure"}
         if source_rel.as_posix() != "complete-main.html" or ambiguous != set(expected):
@@ -973,6 +1118,8 @@ def make_xhtml(
     visible = visible_body_text(body)
     return {
         "source": source_rel.as_posix(),
+        "source_spacing": source_spacing,
+        "source_layout_repairs": source_layout_repairs,
         "output": destination.name,
         "parse_mode": parse_mode,
         "repaired_tableau_alternatives": repaired_alternatives,
@@ -981,6 +1128,8 @@ def make_xhtml(
         "split_nested_math_blocks": split_math,
         "math_normalizations": math_normalizations,
         "structure_repairs": structure_repairs,
+        "visible_math_images": visible_math_images,
+        "external_main_references": external_main_references,
         "renamed_duplicate_ids": renamed_duplicate_ids,
         "disambiguated_linked_duplicates": disambiguated_linked_duplicates,
         "removed_orphan_footnote_mark_links": removed_orphan_footnote_mark_links,
@@ -1036,6 +1185,7 @@ def write_title_page(path: Path, reader: dict) -> dict:
     license_link = etree.SubElement(source, f"{{{XHTML}}}a", href="https://creativecommons.org/licenses/by/4.0/")
     license_link.text = "CC BY 4.0"
     license_link.tail = "."
+    etree.SubElement(section, f"{{{XHTML}}}p").text = UPDATE_NOTE
     path.write_bytes(etree.tostring(root, encoding="utf-8", xml_declaration=True, doctype="<!DOCTYPE html>"))
     return file_record(path)
 
@@ -1057,6 +1207,28 @@ def write_scope_page(path: Path, reader: dict, crosswalk: dict) -> dict:
         f"இந்த வாசகர் {crosswalk['declared_range']} என்ற எல்லைக்குள் "
         f"{crosswalk['declared_unit_count']} மூல அலகுகளுடன் இணைக்கப்பட்டுள்ளது."
     )
+    if reader["slug"] == "complete-main":
+        etree.SubElement(section, f"{{{XHTML}}}h2", id="companion-volume").text = "மூலத் துணைநூல்"
+        etree.SubElement(section, f"{{{XHTML}}}p").text = (
+            "மீதமுள்ள 27 அலகுகளைக் கொண்ட 30 நவம்பர் 2026 மூலத் துணைநூல் "
+            "openlogic-ta-Taml-IN-complete-companion.epub என்ற தனிக் கோப்பாக வழங்கப்படுகிறது. "
+            "முழு 722 அலகுகளின் மின்னூலில் அது பெயரிடப்பட்ட இணைப்பாக உள்ளது."
+        )
+    if reader['slug'] == 'complete-companion':
+        etree.SubElement(section, f'{{{XHTML}}}h2', id='main-volume').text = 'முதன்மை நூலுக்கான மேற்கோள்கள்'
+        etree.SubElement(section, f'{{{XHTML}}}p').text = (
+            'கீழுள்ள மேற்கோள்கள் 30 நவம்பர் 2026 முதன்மை நூலின் இடங்களைக் குறிக்கின்றன. '
+            'அந்த நூல் openlogic-ta-Taml-IN-complete-main.epub என்ற தனிக் கோப்பாக வழங்கப்படுகிறது. '
+            'முழு 722 அலகுகளின் மின்னூலில் இம்மேற்கோள்கள் முதன்மை நூலின் உரிய இடங்களுக்கே செல்கின்றன.'
+        )
+        references = {r['label']: r for r in crosswalk.get('external_main_references', [])}
+        if not references:
+            fail('Companion has no source-keyed main-volume references')
+        items = etree.SubElement(section, f'{{{XHTML}}}ul')
+        for key, reference in sorted(references.items()):
+            etree.SubElement(items, f'{{{XHTML}}}li', id=reference['scope_id']).text = (
+                reference['visible_text'] + ' — முதன்மை நூல்.'
+            )
     table = etree.SubElement(section, f"{{{XHTML}}}table")
     caption = etree.SubElement(table, f"{{{XHTML}}}caption")
     caption.text = "உறையவைக்கப்பட்ட மூல அலகுகள்"
@@ -1118,7 +1290,7 @@ code, pre { font-family: monospace; }
 pre { white-space: pre-wrap; }
 nav .level-2 { margin-inline-start: 1em; }
 nav .level-3 { margin-inline-start: 2em; }
-""".encode("utf-8")
+""".encode("utf-8") + VISIBLE_MATH_IMAGE_CSS.encode("utf-8")
 
 
 def media_type(path: PurePosixPath) -> str:
@@ -1157,9 +1329,10 @@ def write_opf(
         f"OLP-{reader['last_unit']:04d} வரையிலான {reader['unit_count']} அலகுகள். "
         "கணிதத்திற்கான MathML உடைய மறுஓட்ட EPUB. "
         + ai_disclosure(reader)
+        + " " + UPDATE_NOTE
     )
     modified = etree.SubElement(metadata, f"{{{OPF}}}meta", property="dcterms:modified")
-    modified.text = "2026-09-28T00:00:00Z"
+    modified.text = "2026-11-30T00:00:00Z"
     layout = etree.SubElement(metadata, f"{{{OPF}}}meta", property="rendition:layout")
     layout.text = "reflowable"
     for value in ("textual", "visual", "symbolic"):
@@ -1277,11 +1450,25 @@ def main() -> int:
 
     document_records: list[dict] = []
     visible_text: list[str] = []
+    external_label_aliases = {}
+    if reader['slug'] == 'complete-companion':
+        imported = (html_root.parent / 'aux/main-volume-labels.tex').read_text()
+        keys = set(re.findall(r'\\rEfLiNK\{TAEXT:([^}]+)\}', imported))
+        if len(keys) != 24:
+            fail('Expected exactly 24 imported source label keys')
+        for key in keys:
+            # make4ht's successful common-DOM pass replaces colons in
+            # fragment identifiers with underscores. Bind both spellings
+            # to the exact imported key and reject any ambiguous alias.
+            for alias in ['#TAEXT:' + key, '#TAEXT_' + key.replace(':', '_')]:
+                if alias in external_label_aliases and external_label_aliases[alias] != key:
+                    fail(f'Ambiguous imported-reference alias: {alias}')
+                external_label_aliases[alias] = key
     for source in source_html:
         relative = PurePosixPath(source.relative_to(html_root).as_posix())
         output_relative = path_map[relative]
         destination = content.joinpath(*output_relative.parts)
-        record = make_xhtml(source, relative, destination, path_map, reader)
+        record = make_xhtml(source, relative, destination, path_map, reader, external_label_aliases)
         record["output"] = output_relative.as_posix()
         document_records.append(record)
         visible_text.append(record.pop("visible_text"))
@@ -1293,10 +1480,15 @@ def main() -> int:
         source = html_root.joinpath(*source_relative.parts)
         destination = content.joinpath(*destination_relative.parts)
         destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source, destination)
-        copied_assets.append(file_record(destination, staging / "OEBPS"))
+        normalization = {}
+        if source.suffix.lower() == '.svg':
+            normalization = deterministic_svg(source, destination)
+        else:
+            shutil.copyfile(source, destination)
+        copied_assets.append({**file_record(destination, staging / "OEBPS"), **normalization})
 
     crosswalk = segment_inventory(repo, reader, " ".join(visible_text), state)
+    crosswalk['external_main_references'] = [r for d in document_records for r in d['external_main_references']]
     if not crosswalk["unit_ids_complete"]:
         fail("Source crosswalk is incomplete")
     crosswalk["reference_pdf_vocabulary"] = reference_pdf_vocabulary(repo, reader, " ".join(visible_text))

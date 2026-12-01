@@ -111,15 +111,18 @@ if($Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
       $blocks=[regex]::Matches($repaired,'(?s)\\begin\{align\*\}.*?\\end\{align\*\}')
       if($blocks.Count -ne 1){throw 'Expected one proof-rule alignment in the EPUB source'}
       $block=$blocks[0].Value
+      # 30 Nov 2026: the synced text has both row markers on their own lines (upstream swapped the two rules);
+      # September's text had one lone marker and a second row opening '& \Axiom'. Accept either shape.
+      $loneMarkers=([regex]::Matches($block,'(?m)^[ \t]*&[ \t]*\r?$')).Count
       if(([regex]::Matches($block,[regex]::Escape('\DisplayProof'))).Count -ne 2 -or
-         ([regex]::Matches($block,'(?m)^[ \t]*&[ \t]*\r?$')).Count -ne 1 -or
+         -not ($loneMarkers -eq 1 -or $loneMarkers -eq 2) -or
          ([regex]::Matches($block,'(?m)^[ \t]*\\\\[ \t]*\r?$')).Count -ne 1){
         throw 'Proof-rule alignment shape changed; EPUB adapter requires review'
       }
       $centered=$block.Replace('\begin{align*}','\begin{center}').Replace('\end{align*}','\end{center}')
       $centered=[regex]::Replace($centered,'(?m)^[ \t]*&[ \t]*\r?\n','')
       $centered=[regex]::Replace($centered,'(?m)^[ \t]*\\\\[ \t]*\r?\n',"\par`r`n")
-      if(([regex]::Matches($centered,[regex]::Escape('& \Axiom'))).Count -ne 1){throw 'Second EPUB proof-row marker changed'}
+      if(([regex]::Matches($centered,[regex]::Escape('& \Axiom'))).Count + $loneMarkers -ne 2){throw 'Second EPUB proof-row marker changed'}
       $centered=$centered.Replace('& \Axiom','\Axiom')
       $repaired=$repaired.Replace($block,$centered)
       # This section imports one sibling after the rule display. Its

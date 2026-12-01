@@ -7,24 +7,24 @@ Programme catalogue: [OpenLogic translations](https://github.com/KokunoYumeto/Op
 
 All **722 frozen content units** are translated and aligned in 2,242 source/target segments. One complete reader contains 695 main units followed by a labelled appendix with the other 27 source units. Its PDF and reflowable EPUB 3.3 editions are validated.
 
-## Update of 30 November 2026 (v1.2.1-complete-722)
+## Update of 30 November 2026 (v1.2.2-complete-722)
 
-The changes to the English source since the translation are carried into the Tamil text: the Open Logic Project's revisions up to [2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) (24 November 2026), and the 154 corrections of the English proposed to the Open Logic Project on 29 November 2026 from errors this collection's translations found (pull requests [451](https://github.com/OpenLogicProject/OpenLogic/pull/451)–[460](https://github.com/OpenLogicProject/OpenLogic/pull/460)). 425 files changed. Carried over by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode; integration, builds and checks by Claude Opus 5.5 (Anthropic), effort max. The full record: [`evidence/sync-20261130/`](evidence/sync-20261130/README.md). The PDFs, LaTeX files and source archive are updated; the three EPUBs have not yet been rebuilt and still carry the v1.1.1 text. v1.2.1 also corrects three older errors of the English that the Tamil text followed ([details](evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv)).
+The changes to the English source since the translation are carried into the Tamil text: the Open Logic Project's revisions up to [2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) (24 November 2026), and the 154 corrections of the English proposed to the Open Logic Project on 29 November 2026 from errors this collection's translations found (pull requests [451](https://github.com/OpenLogicProject/OpenLogic/pull/451)–[460](https://github.com/OpenLogicProject/OpenLogic/pull/460)). 425 files changed. Carried over by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode; integration, builds and checks by Claude Opus 5.5 (Anthropic), effort max. The full record: [`evidence/sync-20261130/`](evidence/sync-20261130/README.md). The PDFs, LaTeX files and source archive are updated; the three EPUBs carry the same text since v1.2.2 ([record](evidence/epub-20261201/README.md)). v1.2.1 also corrects three older errors of the English that the Tamil text followed ([details](evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv)).
 
 **Editorial correction (TA-STH-041, September 2026):** The Hartogs passage's nested `\cardeq` macros render a valid chain of equinumerosities. Earlier evidence incorrectly called that source formula ill-typed. The Tamil edition's two-claim wording is an equivalent editorial presentation; its mathematical content and the published reader files are unchanged. See the [supersession note](evidence/TA-STH-041-SUPERSESSION.md). The distinct carrier and transported-order corrections TA-STH-039 and TA-STH-040 remain valid.
 
 - [Complete 722-unit Tamil PDF](readers/openlogic-ta-Taml-IN-complete-722.pdf): 1,246 A4 pages with audited internal links between the main text and appendix.
-- [Single full-text editable LaTeX for all 722 units](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/download/v1.2.1-complete-722/02-openlogic-ta-Taml-IN-complete-722.tex): every translated unit body is present directly in this file; a [repository copy](build/tamil-complete-722-direct.tex) is also available.
-- [Complete editable source archive](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/download/v1.2.1-complete-722/03-openlogic-ta-Taml-IN-complete-source.zip): the single full-text LaTeX, both component full-text files, modular Tamil and frozen English sources, figures, bibliography, build scripts and evidence.
-- [Complete 722-unit Tamil EPUB](readers/openlogic-ta-Taml-IN-complete-722.epub): reflowable text, native MathML, navigation and appendix (v1.1.1 text; not yet rebuilt for the update).
+- [Single full-text editable LaTeX for all 722 units](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/download/v1.2.2-complete-722/02-openlogic-ta-Taml-IN-complete-722.tex): every translated unit body is present directly in this file; a [repository copy](build/tamil-complete-722-direct.tex) is also available.
+- [Complete editable source archive](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/download/v1.2.2-complete-722/03-openlogic-ta-Taml-IN-complete-source.zip): the single full-text LaTeX, both component full-text files, modular Tamil and frozen English sources, figures, bibliography, build scripts and evidence.
+- [Complete 722-unit Tamil EPUB](readers/openlogic-ta-Taml-IN-complete-722.epub): reflowable text, native MathML, navigation and appendix.
 
 The separately downloadable component volumes remain available:
 
 - [Complete main Tamil PDF](readers/tamil-complete.pdf): 1,190 A4 pages.
-- [Main Tamil EPUB](readers/openlogic-ta-Taml-IN-complete-main.epub): 695 units (v1.1.1 text).
+- [Main Tamil EPUB](readers/openlogic-ta-Taml-IN-complete-main.epub): 695 units.
 - [Full-text editable main LaTeX](build/tamil-complete-direct.tex).
 - [Tamil source companion PDF](readers/tamil-source-companion.pdf): 56 A4 pages of alternate source sections and explanatory material.
-- [Companion Tamil EPUB](readers/openlogic-ta-Taml-IN-complete-companion.epub): the remaining 27 units (v1.1.1 text).
+- [Companion Tamil EPUB](readers/openlogic-ta-Taml-IN-complete-companion.epub): the remaining 27 units.
 - [Full-text editable companion LaTeX](build/tamil-source-companion-direct.tex). The complete source archive carries both files' build dependencies.
 
 For cross-volume links to work in the separate PDFs, save them together under the exact filenames `tamil-complete.pdf` and `tamil-source-companion.pdf`. The 722-unit PDF uses internal links.
@@ -78,7 +78,7 @@ Run build/build-tamil.ps1 on Windows. It holds Global\InterlanguageTeXSlotV1 ove
 
 For a **fresh build from the source ZIP**, run `build/build-tamil.ps1 -Master tamil-complete.tex -Passes 3 -BibTeX -ReceiptName TEX-COMPLETE-RECEIPT`, then `build/build-tamil.ps1 -Master tamil-source-companion.tex -Passes 3 -ReceiptName TEX-COMPANION-RECEIPT` from the unpacked root. The companion imports the main volume's references and must be built second. Then run `python build/assemble-complete-722-reader.py --validation current-build` and `python build/audit-complete-722-reader.py --main-pdf build/tamil-complete.pdf --companion-pdf build/tamil-source-companion.pdf`. The assembler reads those freshly built PDFs and their guarded receipts in `build/`, validates current page counts, and rewrites all component-local and cross-volume links. It does not demand the historical PDF hashes, which can differ because of TeX-generated metadata. This route needs `pypdf` and `pdftotext`.
 
-To **reproduce the exact released combined PDF**, put `tamil-complete.pdf` and `tamil-source-companion.pdf` from the same `v1.2.1-complete-722` release in `readers/` under those names. Run `python build/assemble-complete-722-reader.py --validation release-pinned`, then `python build/audit-complete-722-reader.py`. This route checks the published component hashes against the bundled page-scan evidence and produces the combined release bytes. The single full-text TeX can be regenerated with `python build/assemble-complete-722-tex.py`; its audit is `build/tamil-complete-722-direct.qa.json`. The released combined PDF is assembled from the two component TeX builds, while the one-file TeX is provided for editing and alternative builds.
+To **reproduce the exact released combined PDF**, put `tamil-complete.pdf` and `tamil-source-companion.pdf` from the same `v1.2.2-complete-722` release in `readers/` under those names. Run `python build/assemble-complete-722-reader.py --validation release-pinned`, then `python build/audit-complete-722-reader.py`. This route checks the published component hashes against the bundled page-scan evidence and produces the combined release bytes. The single full-text TeX can be regenerated with `python build/assemble-complete-722-tex.py`; its audit is `build/tamil-complete-722-direct.qa.json`. The released combined PDF is assembled from the two component TeX builds, while the one-file TeX is provided for editing and alternative builds.
 
 `build/build-epub-html.ps1` generates TeX4ht HTML under the global TeX mutex. From the unpacked source ZIP, the full EPUB sequence is:
 
@@ -110,7 +110,7 @@ The evidence folder contains the source manifest, actual per-segment canon-use r
 
 OpenLogic's natural numbers include zero. The source convention is retained and explained in a separate Tamil edition note, because the consulted school text uses a different convention. New editorial or learner material is kept separate from the faithful source.
 
-The complete PDF and EPUB, the two component volumes, and the editable source package are prepared. EPUBCheck 5.3.0 reported zero errors and warnings for all three EPUBs of v1.1.1 (not yet rebuilt for the update). Terminology can be refined through later independent review.
+The complete PDF and EPUB, the two component volumes, and the editable source package are prepared. EPUBCheck 5.3.0 reported zero errors and warnings for all three EPUBs of v1.2.2. Terminology can be refined through later independent review.
 
 ## Attribution and license
 
