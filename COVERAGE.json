@@ -111,7 +111,7 @@
     {
       "id": "OLP-0016",
       "path": "content/sets-functions-relations/relations/orders.tex",
-      "sha256": "7e9b61f82b3876f5c3b676e0202967c535b5f29995868df9358afa1fee486781",
+      "sha256": "6101b6e19ded890482d7b704513d07138bbb411ba9bdc3a2ced6c02ae8906878",
       "heading": "section",
       "order": 16
     },
@@ -167,7 +167,7 @@
     {
       "id": "OLP-0024",
       "path": "content/sets-functions-relations/functions/inverses.tex",
-      "sha256": "972ae6041380d6d71d86cb1f91419235087d4a80a1df71f8265e79b554da59e4",
+      "sha256": "35883e202f763449e75629f3f26684f5af2d6364f10a2c8c6c06c0c87f7ee6fb",
       "heading": "section",
       "order": 24
     },
@@ -188,7 +188,7 @@
     {
       "id": "OLP-0027",
       "path": "content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex",
-      "sha256": "44b5ac1ab675d4b9d5408cc94dc66f7d2db112cde8fe18a01da5382889fbbfe3",
+      "sha256": "72efa08a421e646ba339595a9421c6ac3bc92c6c9fadbe9ba9860406aa02a3f9",
       "heading": "chapter",
       "order": 27
     },
@@ -202,7 +202,7 @@
     {
       "id": "OLP-0029",
       "path": "content/sets-functions-relations/size-of-sets/enumerability.tex",
-      "sha256": "fde9e6e6439ce6e30720d0e7cdf77365ce4beb4981d07a2fdd79e6af48a389fd",
+      "sha256": "5dcd18eabc8f300302dea1fe6b4d015e0a4709dd13a9a034cbc0bda6119a79f6",
       "heading": "section",
       "order": 29
     },
@@ -216,7 +216,7 @@
     {
       "id": "OLP-0031",
       "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
-      "sha256": "388b2a8008d3f2d98aff262711bb5ce11ab79fb13e071b8f91564d6fe679307b",
+      "sha256": "09ad14881c42b6cc37784212f74eb66eeb61d16a5c333d0ffa925255c2ad184c",
       "heading": "section",
       "order": 31
     },
@@ -230,7 +230,7 @@
     {
       "id": "OLP-0033",
       "path": "content/sets-functions-relations/size-of-sets/non-enumerability.tex",
-      "sha256": "0dd5e11df923cc968bf0b4bd9be5767dfdcdc71058d2c89536139fa9a09a55b2",
+      "sha256": "bfd9fd05fed6f1aa80f8d760273dc8003749921cd57e360ecfdaf58b9904a382",
       "heading": "section",
       "order": 33
     },
@@ -272,14 +272,14 @@
     {
       "id": "OLP-0039",
       "path": "content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex",
-      "sha256": "4f53b4bacdf7053a31346ee125c9ad3bbb4f25667fd2f1a43d32580db0424ac1",
+      "sha256": "f84389f4148f12397c7d45dc75e21fb087477a2fba2a09b6684c6a7fb5abdebf",
       "heading": "section",
       "order": 39
     },
     {
       "id": "OLP-0040",
       "path": "content/sets-functions-relations/size-of-sets/reduction-alt.tex",
-      "sha256": "2510b2fb5be78d1011da391e8ee8aa73f2015c5822260da5d2b921c8608afcb4",
+      "sha256": "e16a0fa974deac4220036c83868450a7a76a041f018108ca1abd20107dadcca7",
       "heading": "section",
       "order": 40
     },
@@ -307,7 +307,7 @@
     {
       "id": "OLP-0044",
       "path": "content/sets-functions-relations/arithmetization/reals.tex",
-      "sha256": "6d864c2edc5a515be451b45174fa0a14425b23e249a1ba36c18f3e1cffb080bb",
+      "sha256": "e8122ff270178867ebbdbd78bf220f3e713c69ef92c28d2af0710e87f2e06565",
       "heading": "section",
       "order": 44
     },
@@ -328,7 +328,7 @@
     {
       "id": "OLP-0047",
       "path": "content/sets-functions-relations/arithmetization/checking-details.tex",
-      "sha256": "3f4038ec1c213e8414adcba5fb6ce40fe03b2617622b8c4eac3f1f4ca7a6da96",
+      "sha256": "d783d2191a97fefb1749d9bd6f4aa3bd9decb6d8062613a982e6e971959282c0",
       "heading": "section",
       "order": 47
     },
@@ -398,14 +398,14 @@
     {
       "id": "OLP-0057",
       "path": "content/propositional-logic/syntax-and-semantics/introduction.tex",
-      "sha256": "d8d9f723c14da5483a04c4c457454b32c23f5ca703f1613497b97913ececac31",
+      "sha256": "e4e5aee606db5fcf577968d1e92d6837f0324f296439c5faa2fb0c3701257480",
       "heading": "section",
       "order": 57
     },
     {
       "id": "OLP-0058",
       "path": "content/propositional-logic/syntax-and-semantics/formulas.tex",
-      "sha256": "d1a64e8d3d23f14a24a9c0486630c5a72c370deae6850603b385245d58d8edb2",
+      "sha256": "fde431b64396b6caaa0e4e4f47d971eadff8c91a6a2047a001b83ba93bc66321",
       "heading": "section",
       "order": 58
     },
@@ -419,7 +419,7 @@
     {
       "id": "OLP-0060",
       "path": "content/propositional-logic/syntax-and-semantics/formation-sequences.tex",
-      "sha256": "f77bdae90f7a963a279a995997e047938a99bcf6a371569cd85fae9a75239359",
+      "sha256": "e7147c7913a761a65a5ae7ae222303a219e393e4b9a17cd5cbbee2e34d078028",
       "heading": "section",
       "order": 60
     },
@@ -461,28 +461,28 @@
     {
       "id": "OLP-0066",
       "path": "content/first-order-logic/proof-systems/natural-deduction.tex",
-      "sha256": "ebfb688e9fa4ee6d53b3699152f8cf018e1325601cfa331023d4f9f18178bac8",
+      "sha256": "fb97dd61755a5aa2ea22b24da246a1fff37aded7eb5df9cdd6a3066c6580c33d",
       "heading": "section",
       "order": 66
     },
     {
       "id": "OLP-0067",
       "path": "content/first-order-logic/proof-systems/tableaux.tex",
-      "sha256": "7427afc9bc793d7ee8437e760f308f2d922a823509b5a63d589d3a33f3017dd8",
+      "sha256": "475c796cbdef4de09831325d6f1bac62aa18a432b126bab4e3b80e8c5bbf133b",
       "heading": "section",
       "order": 67
     },
     {
       "id": "OLP-0068",
       "path": "content/first-order-logic/proof-systems/axiomatic-deduction.tex",
-      "sha256": "2ee4ca6be0a1f021ae9a457508a4b4560c24d056b40dce6b1df3281cba91fe7d",
+      "sha256": "8ba2e0a25ab236089227b98e26ad1eaf7d89a4d343f8ef1bec8318931656219d",
       "heading": "section",
       "order": 68
     },
     {
       "id": "OLP-0069",
       "path": "content/first-order-logic/sequent-calculus/sequent-calculus.tex",
-      "sha256": "c1ca06e50cbbbadbf3a9e25bbd9dc50592b2507e2aa69019e9f7d204ee3895e8",
+      "sha256": "1572bf2155e11c25d9c1d8bf6a8659e47b21e564b9bbbb1de56257ebcd469940",
       "heading": "chapter",
       "order": 69
     },
@@ -524,14 +524,14 @@
     {
       "id": "OLP-0075",
       "path": "content/first-order-logic/sequent-calculus/proving-things.tex",
-      "sha256": "372d10da8e336e393c0d79d0fea13774128432f7abfd89cb3a0003c90a29d520",
+      "sha256": "1a730ff09b566beebed6f3f2361ea965502d6b342222635e571b0fad8469c81a",
       "heading": "section",
       "order": 75
     },
     {
       "id": "OLP-0076",
       "path": "content/first-order-logic/sequent-calculus/proving-things-quant.tex",
-      "sha256": "abb376bde42392a4f2c6d9fa8fb92b949b6489787d946bf7987502f6a6a86e01",
+      "sha256": "dc3cc64d91150a51fa876cb3ed5802b64730829f1e24a10b003ff1b6550b308f",
       "heading": "section",
       "order": 76
     },
@@ -580,7 +580,7 @@
     {
       "id": "OLP-0083",
       "path": "content/first-order-logic/sequent-calculus/soundness-identity.tex",
-      "sha256": "3143fafd4496d57da23bbc66cb1d1b66b65ae0f3ec6666be214c20b92babc3fd",
+      "sha256": "f29d1523345548d5761ad3bcab533d2fdc13bbcd298aa10833da483e77bf4971",
       "heading": "section",
       "order": 83
     },
@@ -601,7 +601,7 @@
     {
       "id": "OLP-0086",
       "path": "content/first-order-logic/natural-deduction/propositional-rules.tex",
-      "sha256": "ab808c1bbd8d76563af7d91a79896893944fe50c3be5b5ff3a6ea882278d3e1c",
+      "sha256": "18e960c060f1d454136eff9091aa6e29c16b5725c0416a69deaf02855a8e98d1",
       "heading": "section",
       "order": 86
     },
@@ -615,7 +615,7 @@
     {
       "id": "OLP-0088",
       "path": "content/first-order-logic/natural-deduction/derivations.tex",
-      "sha256": "8f2bfac76ebf31366ec2e03abaf23567b3ea02eae0d60209ca9f0239f02bbe38",
+      "sha256": "3b3c45a68914818eac7ce7ed78c74d27625570f5d559d05bb467a2126676f166",
       "heading": "section",
       "order": 88
     },
@@ -678,7 +678,7 @@
     {
       "id": "OLP-0097",
       "path": "content/first-order-logic/natural-deduction/soundness-identity.tex",
-      "sha256": "87cd6e7c4f42b1d89ab31048e3372665395abe39116712364ed115796d14f61c",
+      "sha256": "aaedf32d21462421fec52deab0b60377781b2fe1ef7cb704f7cc457c2a45d83e",
       "heading": "section",
       "order": 97
     },
@@ -692,7 +692,7 @@
     {
       "id": "OLP-0099",
       "path": "content/first-order-logic/tableaux/rules-and-proofs.tex",
-      "sha256": "71eac827ca0c6cf8a71dcbd31edfa49db608e0e84278fd0a79c47dc733170b12",
+      "sha256": "75def644877526a69eb7b088f43b4b55939b8fd524220a4ffed2e1b92375e091",
       "heading": "section",
       "order": 99
     },
@@ -713,7 +713,7 @@
     {
       "id": "OLP-0102",
       "path": "content/first-order-logic/tableaux/derivations.tex",
-      "sha256": "00e2094d5e155e4a081969ea279034a3ea86e1a298d177503e84d37914f0a722",
+      "sha256": "8bf47cd7e16aa333bd5e87e3503cacc14d7f0a8f08396721c91eba891a5c32d3",
       "heading": "section",
       "order": 102
     },
@@ -762,7 +762,7 @@
     {
       "id": "OLP-0109",
       "path": "content/first-order-logic/tableaux/soundness.tex",
-      "sha256": "a8644d0eef24a9bedb11cc4af6da8aecaa6c1084021900f16bfdf9a41d74b0db",
+      "sha256": "8a7362f07214842c67805f7760973c643e02edc3129c7ec895a814cab70ae83d",
       "heading": "section",
       "order": 109
     },
@@ -804,14 +804,14 @@
     {
       "id": "OLP-0115",
       "path": "content/first-order-logic/axiomatic-deduction/axioms-rules-quantifiers.tex",
-      "sha256": "50b7d25f0cc29e87fd28e44923dd7cfb1d98709b9a6a163fe8e72e116b89e14a",
+      "sha256": "e02dc93c2213b7b3dcf26ffa3a58dd73f7782c7a8e3689d55d60fbdfaaf45fc7",
       "heading": "section",
       "order": 115
     },
     {
       "id": "OLP-0116",
       "path": "content/first-order-logic/axiomatic-deduction/proving-things.tex",
-      "sha256": "ab5aa880e1021f9327ea9d7a6144fafa1e3c7e74b6e77a010cf589205e52f32d",
+      "sha256": "a33ba090f9a9c8779982cfb35fe6afd26c5d34ba7788dd4d67298353441561fc",
       "heading": "section",
       "order": 116
     },
@@ -888,7 +888,7 @@
     {
       "id": "OLP-0127",
       "path": "content/first-order-logic/completeness/introduction.tex",
-      "sha256": "e544aa756ffcfa904db0750d8db33b243f5702371d8d06c2b54c5015f79b23f3",
+      "sha256": "b3b8b25d3a22cd88e46a46aa51a4264cb9cf53b97eeaa16ca3f8afd9e7086d18",
       "heading": "section",
       "order": 127
     },
@@ -902,7 +902,7 @@
     {
       "id": "OLP-0129",
       "path": "content/first-order-logic/completeness/complete-consistent-sets.tex",
-      "sha256": "a9ecc4723bd91dd56475e70c1e20e6747fb65682153561949aa4217bfecb73cc",
+      "sha256": "0aaf64611528f770efe7636bd7c790292c123b3ce336e609c5f552f41bf069a6",
       "heading": "section",
       "order": 129
     },
@@ -1070,14 +1070,14 @@
     {
       "id": "OLP-0153",
       "path": "content/first-order-logic/syntax-and-semantics/unique-readability.tex",
-      "sha256": "31dc509a61ff6a21e1c58531f4b3a79c23dce8b23921c84db2f4f8cb26500688",
+      "sha256": "cf95896fff9a982f1f39b861bc68d86cc81e2faf54a17c2aa7d94a126b97ae4f",
       "heading": "section",
       "order": 153
     },
     {
       "id": "OLP-0154",
       "path": "content/first-order-logic/syntax-and-semantics/main-operator.tex",
-      "sha256": "c01063989d79c322318e9440c8c6d9067c5eec4b621edb8f8e986ce0482c79cd",
+      "sha256": "95ad92e05edc6f034d607fc0fac4f9c25899b4be1fb9954289294e14ce019a94",
       "heading": "section",
       "order": 154
     },
@@ -1119,7 +1119,7 @@
     {
       "id": "OLP-0160",
       "path": "content/first-order-logic/syntax-and-semantics/intro-semantics.tex",
-      "sha256": "01e21f8325e6989c9e524c239dd17a8b8bca57b2220384257c0f12ea5ece1b81",
+      "sha256": "c98f82749e29d304d4b5ac341f9a30328c2de7349c7d3fc242167476731cec21",
       "heading": "section",
       "order": 160
     },
@@ -1133,21 +1133,21 @@
     {
       "id": "OLP-0162",
       "path": "content/first-order-logic/syntax-and-semantics/covered-structures.tex",
-      "sha256": "c45910d5a3c7229e6ab5cb52a74a8e51a3a70cf239f1e462e1ba8e9eeaa03435",
+      "sha256": "bf58c169ed01af221c5e71b6bb8eb02332cc302522d7e9682b78c1e3131784ec",
       "heading": "section",
       "order": 162
     },
     {
       "id": "OLP-0163",
       "path": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
-      "sha256": "6e06855434289704502b8eb76574492c59b354c3ce15d59064c41315ce17e258",
+      "sha256": "cc77eb8031a2233be390eb4f32af06cd2a4ba65b2d0c76047007523cfe00f176",
       "heading": "section",
       "order": 163
     },
     {
       "id": "OLP-0164",
       "path": "content/first-order-logic/syntax-and-semantics/assignments.tex",
-      "sha256": "78a706925363d8d709bc9993fe4e7996eeea833d3633108690406f7c7e68f5cc",
+      "sha256": "eedf7361f940309c0cf33d60f4f0a85a890afaaff2b6c75216fbeb6901929034",
       "heading": "section",
       "order": 164
     },
@@ -1161,7 +1161,7 @@
     {
       "id": "OLP-0166",
       "path": "content/first-order-logic/syntax-and-semantics/semantic-notions.tex",
-      "sha256": "8801318e878945384709b1d25cab6614d46c7f4fad43f4297622c366beb68342",
+      "sha256": "0d4356c22b12752a10b50bbcca99376419b4db8d886720d33cd5f8956ea17a9d",
       "heading": "section",
       "order": 166
     },
@@ -1189,7 +1189,7 @@
     {
       "id": "OLP-0170",
       "path": "content/first-order-logic/models-theories/theories.tex",
-      "sha256": "b46c7a415ed6d82fa79a2eb45352fdedf0a85a7cebcfd6c4dd75a84f9f4e89ed",
+      "sha256": "c15ebeb03b580765695a6ca97f48e5258112fb6136c2ed1080a42ee18725fbaf",
       "heading": "section",
       "order": 170
     },
@@ -1203,7 +1203,7 @@
     {
       "id": "OLP-0172",
       "path": "content/first-order-logic/models-theories/set-theory.tex",
-      "sha256": "818a7a0aca76b7c8a495d4dc955046a851b796784dcf9828b3eb1dbdc508f2a4",
+      "sha256": "30b64be14fce4f584b33850b0dc6426d1cdcf02ed530dd471361f26842fe78db",
       "heading": "section",
       "order": 172
     },
@@ -1231,7 +1231,7 @@
     {
       "id": "OLP-0176",
       "path": "content/first-order-logic/beyond/many-sorted-logic.tex",
-      "sha256": "334d0f5d6b20db1f3cb0135e8ba44a64858e5647ee038915149e1106d8a3de3c",
+      "sha256": "aee304919abdd40dae2908b7a03968ec693621175202c9a4f6e57449860ee9c7",
       "heading": "section",
       "order": 176
     },
@@ -1245,7 +1245,7 @@
     {
       "id": "OLP-0178",
       "path": "content/first-order-logic/beyond/higher-order-logic.tex",
-      "sha256": "dc3d04c2346d0876c7e6f4b7e6e395e4220b1207cafc25e4276eb2da6ace3549",
+      "sha256": "7b36e8400ab44b6aa5f9f0f40e9de50789f28385b28cadbf612730aaec374cc7",
       "heading": "section",
       "order": 178
     },
@@ -1294,7 +1294,7 @@
     {
       "id": "OLP-0185",
       "path": "content/model-theory/basics/substructures.tex",
-      "sha256": "a4b9b7e29f379a14e0fac2c238a9835a45d4458bd3210a10ba87503ade9e3cca",
+      "sha256": "c814d87b481dfe221273bcb446b9c8118f32897ae0798d00d32dffe1b147cfb4",
       "heading": "section",
       "order": 185
     },
@@ -1322,7 +1322,7 @@
     {
       "id": "OLP-0189",
       "path": "content/model-theory/basics/partial-iso.tex",
-      "sha256": "02b2625c29bba32fa894f3188ea79948979f04dcec5206c1bd3a2365b0ed4c9b",
+      "sha256": "223ea381a14aafde54fdb104a2e261664a14b47acddc1f4ce573451ec27544d0",
       "heading": "body",
       "order": 189
     },
@@ -1350,7 +1350,7 @@
     {
       "id": "OLP-0193",
       "path": "content/model-theory/models-of-arithmetic/standard-models.tex",
-      "sha256": "f59e82f2ca0ea33c75147d18c45a6e600936236dad674deae6c389141cce1e83",
+      "sha256": "0bd439ad52cba9160d50545c1a54262e1fbf83b2bdabf88ad9adb52cfaa251a9",
       "heading": "section",
       "order": 193
     },
@@ -1371,14 +1371,14 @@
     {
       "id": "OLP-0196",
       "path": "content/model-theory/models-of-arithmetic/models-of-pa.tex",
-      "sha256": "b9878a371a287f8d0e8ae9c6ed29053834c103be25c17113c45b57d8aab66696",
+      "sha256": "5a7630e70d8ab86284cb25403a92da2036de128e37ca3e425907ac3eb3f98c38",
       "heading": "body",
       "order": 196
     },
     {
       "id": "OLP-0197",
       "path": "content/model-theory/models-of-arithmetic/computable-models.tex",
-      "sha256": "f920253aae0e70fbaa85d7a5e4847f3a50ae396fd04cbd2fd231786c3f0aaeb8",
+      "sha256": "4c9601336bcc0020f80790a2dd69b55cca92569d24087473fdfe637764576ab7",
       "heading": "body",
       "order": 197
     },
@@ -1399,7 +1399,7 @@
     {
       "id": "OLP-0200",
       "path": "content/model-theory/interpolation/separation.tex",
-      "sha256": "b2cf31b5deff3a8446dcc9aaac5e6365fda3c98fdd9dcb798cf22869baca4ef8",
+      "sha256": "826978ecc4f203946396dc2c173e08c69adaf888a7c2cce105809e2991338a9b",
       "heading": "section",
       "order": 200
     },
@@ -1413,7 +1413,7 @@
     {
       "id": "OLP-0202",
       "path": "content/model-theory/interpolation/definability.tex",
-      "sha256": "7c9959a9a721a74f498102e8fafcc285d2e448b8eba5e4a1cf5a54e02f20fcda",
+      "sha256": "d6a78b630b1cc82ccb24a125b4760c82ce4147272b96a467532cbcb87053b6db",
       "heading": "section",
       "order": 202
     },
@@ -1441,7 +1441,7 @@
     {
       "id": "OLP-0206",
       "path": "content/model-theory/lindstrom/ls-property.tex",
-      "sha256": "f9d37029dcf25ecccd9f3704402821769fe4c8a13a82978ffa72fd66192fdb42",
+      "sha256": "78a078860acf4c51eb21bc567375e509ff177931e9053f65a903e0ba790b1356",
       "heading": "section",
       "order": 206
     },
@@ -1476,7 +1476,7 @@
     {
       "id": "OLP-0211",
       "path": "content/computability/recursive-functions/primitive-recursion.tex",
-      "sha256": "85b040a77283e1da0f4e5bf30b7f97b0add718846baf9d32395027f2d1f1e940",
+      "sha256": "fab515a475d837cb10a499c8d210770ac19a5e5b8ae8290292e3bc93fe765ee6",
       "heading": "section",
       "order": 211
     },
@@ -1525,14 +1525,14 @@
     {
       "id": "OLP-0218",
       "path": "content/computability/recursive-functions/bounded-minimization.tex",
-      "sha256": "64c54fecc865a77177fd11e8b1964242e3d77232ca20ef539d763b02874ba023",
+      "sha256": "a007d71af2032986132fb8d55a8dae659ce59c54edd283164181ffa05d2947ab",
       "heading": "section",
       "order": 218
     },
     {
       "id": "OLP-0219",
       "path": "content/computability/recursive-functions/primes.tex",
-      "sha256": "b32552c11879cb767d71588ade16474807a3fac24fcf9066149c37ea72c85a18",
+      "sha256": "06c612ec16c2f6b4704a5bcda0f88cc3e3adfa8c0324f9d59e3d1280359f4a69",
       "heading": "section",
       "order": 219
     },
@@ -1546,7 +1546,7 @@
     {
       "id": "OLP-0221",
       "path": "content/computability/recursive-functions/trees.tex",
-      "sha256": "16e7ca34e59964f8fe570910647a0c87f868c0b572372855a1eb81a34c5de15b",
+      "sha256": "1b30ff598ebe9826121ad1039a6449f1a231142a378a0bca1e1a74c399bfff3a",
       "heading": "section",
       "order": 221
     },
@@ -1560,7 +1560,7 @@
     {
       "id": "OLP-0223",
       "path": "content/computability/recursive-functions/non-pr-functions.tex",
-      "sha256": "7a107254730b321c5941fecdd50405aabc76ee445ac24072bd96d546373f9dfb",
+      "sha256": "a9aded6e274add96bff809e7c7fff747954a74e2423999165735a3c0fde9cf15",
       "heading": "section",
       "order": 223
     },
@@ -1609,7 +1609,7 @@
     {
       "id": "OLP-0230",
       "path": "content/computability/computability-theory/coding-computations.tex",
-      "sha256": "f847d2fd4d44d8f36353de46ff5d54737e31b0eef21ae8c09cafac5a934edfef",
+      "sha256": "299287184fe6879655686992aa87590db3d68b7c58b31f8af4da8ffa655cf2cd",
       "heading": "section",
       "order": 230
     },
@@ -1630,14 +1630,14 @@
     {
       "id": "OLP-0233",
       "path": "content/computability/computability-theory/universal-part-function.tex",
-      "sha256": "ac3b5a7ac9c6f4577e569db40be7621d5bfa9cf338a599c7df75904488a5f977",
+      "sha256": "529cc528eda1d8ae518d936b68708680f79f29645263c4b7da69b991b47a0e98",
       "heading": "section",
       "order": 233
     },
     {
       "id": "OLP-0234",
       "path": "content/computability/computability-theory/no-universal-function.tex",
-      "sha256": "c2c73146870becebf1b9b1d4a52c71ff6f91631dece6a53e0609d9c2525a3727",
+      "sha256": "4a33cdcbf336ecfecc3b565cf00d821fe34d3b7ca48d5d12af17263119dd553b",
       "heading": "section",
       "order": 234
     },
@@ -1707,7 +1707,7 @@
     {
       "id": "OLP-0244",
       "path": "content/computability/computability-theory/prop-reduce.tex",
-      "sha256": "40cf9a305a26d3b0f58c8d5ff4fdf1e67d2030d7d3dd7fd2c433bc633596f721",
+      "sha256": "7d75ae5133475c772eb338885d9e3ee2b577ce2412eee18a3d3cf0dcdf6e44d8",
       "heading": "section",
       "order": 244
     },
@@ -1742,7 +1742,7 @@
     {
       "id": "OLP-0249",
       "path": "content/computability/computability-theory/fixed-point-thm.tex",
-      "sha256": "a5d5caf70aaf05c4e39c3f2537040595492babbb577045d3dc0ce3d42ea8741e",
+      "sha256": "1c053bc5b995c53ce72af9ed19d0a844fb756c13f616b44dd21cc1783d6838a2",
       "heading": "section",
       "order": 249
     },
@@ -1777,14 +1777,14 @@
     {
       "id": "OLP-0254",
       "path": "content/turing-machines/machines-computations/introduction.tex",
-      "sha256": "72b439299906ff95ae859481b3cc4303a5a7bec3051d7c1ed26ef1af2c5436b9",
+      "sha256": "c856bc03322fd34c3ee0b59a31c7562cadb4c8c4b87abdfde3e27a624327a193",
       "heading": "section",
       "order": 254
     },
     {
       "id": "OLP-0255",
       "path": "content/turing-machines/machines-computations/representing-tms.tex",
-      "sha256": "f2f6c751e1494d0270eba038f798df7fbf41057f07a9f2528a7fe43d772699bc",
+      "sha256": "c8999885b7658015954e7735f4e890e6dbbdd4c22f671cb2a4d0c91c5fd7beaa",
       "heading": "section",
       "order": 255
     },
@@ -1805,7 +1805,7 @@
     {
       "id": "OLP-0258",
       "path": "content/turing-machines/machines-computations/unary-numbers.tex",
-      "sha256": "7c8e16a3212cf072494e41f894bc611fa474f29ccdd4ce7caca2729ef294245b",
+      "sha256": "ba73c2192130e7d30ca3952333e0979308b6187a8f3023763cb454bb05b44ed2",
       "heading": "section",
       "order": 258
     },
@@ -1819,7 +1819,7 @@
     {
       "id": "OLP-0260",
       "path": "content/turing-machines/machines-computations/disciplined-machines.tex",
-      "sha256": "ef81cb70ea09083d02bd89999931d55671126733ea9e312575a3894f98783f34",
+      "sha256": "115d187b240ec9aeb7f39c36ec277ea15773baf0cf65e1e15b714b9dbe9a1011",
       "heading": "section",
       "order": 260
     },
@@ -1861,35 +1861,35 @@
     {
       "id": "OLP-0266",
       "path": "content/turing-machines/undecidability/enumerating-tms.tex",
-      "sha256": "eb4baa9eca562f255c2906a61a09ac9630246f98a9edf470269a96767292ccf8",
+      "sha256": "f152bd0ca73702c42c391a6d41305c99b3a59e2f59028ae5d9864cc1418e2b0d",
       "heading": "section",
       "order": 266
     },
     {
       "id": "OLP-0267",
       "path": "content/turing-machines/undecidability/universal-tm.tex",
-      "sha256": "56e6d2379b2759c17671b9ff0e029835f4408854a7772c54aa93f140bb46a111",
+      "sha256": "2f5067a07db78e69a7bf9d2ab7cc95ab2bf3b1719a793b931055937c55db177b",
       "heading": "section",
       "order": 267
     },
     {
       "id": "OLP-0268",
       "path": "content/turing-machines/undecidability/halting-problem.tex",
-      "sha256": "ee19fa3f890dfeb70eba34cd35d37eacac32467276502e74545b83db4fcecab2",
+      "sha256": "b17440fd7d5d0c8f41a48d283aef9b9b61b018c080d57dddf1d110c3e5d51058",
       "heading": "section",
       "order": 268
     },
     {
       "id": "OLP-0269",
       "path": "content/turing-machines/undecidability/decision-problem.tex",
-      "sha256": "f3da12d18833a8371e2c4692fc63713fc30e7c946def42d0d72793d5cfd33756",
+      "sha256": "7261701f005b626334c7b0d035bc0629ff72fd42593dec227bcd123e232537d2",
       "heading": "section",
       "order": 269
     },
     {
       "id": "OLP-0270",
       "path": "content/turing-machines/undecidability/representing-tms.tex",
-      "sha256": "bfeba5727f610b068a633384c42ff680ee0db006979341c13e93b6c8a7cab3b4",
+      "sha256": "bf0db3643de930057ec2d806deb709e82b29fa16ac52758b233acb0559dc57c2",
       "heading": "section",
       "order": 270
     },
@@ -1931,21 +1931,21 @@
     {
       "id": "OLP-0276",
       "path": "content/incompleteness/introduction/historical-background.tex",
-      "sha256": "9105db16874c33581dda5b958491622e62ab4661f886b4bd1225fd0407a74b93",
+      "sha256": "71f43d350f53e02f41231a32202cebb2b98e21d7fcec2d643b15405d13830cd8",
       "heading": "section",
       "order": 276
     },
     {
       "id": "OLP-0277",
       "path": "content/incompleteness/introduction/definitions.tex",
-      "sha256": "25a0bd07f836e2d691c331b06abc53e8a66f4e624301dc25bfde5a2abd5232a4",
+      "sha256": "20963efddf12ed2f0afbdabce437fbaa52475118365c4245bb46769e837f8087",
       "heading": "section",
       "order": 277
     },
     {
       "id": "OLP-0278",
       "path": "content/incompleteness/introduction/overview.tex",
-      "sha256": "bcdf83a9e6a2ed5e5423caf34c6205f62d6ecd7c2447123a3aa8e3d4920534c5",
+      "sha256": "28b3ee8ba0194d67e946774a30c7941f959e314b15c187c63ec0f922eed2665b",
       "heading": "section",
       "order": 278
     },
@@ -1980,7 +1980,7 @@
     {
       "id": "OLP-0283",
       "path": "content/incompleteness/arithmetization-syntax/coding-terms.tex",
-      "sha256": "cb0eb3856bfcba3baec133a8b2ca287d24d915ecfa45dc78ac68d5b4d0663b33",
+      "sha256": "2c37e1caba5584ad65db51fdf007ac336d7488e8aa859cc6c224728d06a79928",
       "heading": "section",
       "order": 283
     },
@@ -2001,21 +2001,21 @@
     {
       "id": "OLP-0286",
       "path": "content/incompleteness/arithmetization-syntax/proofs-in-lk.tex",
-      "sha256": "c6ba02c958bd6f547a0ce2111d4deae7ae6e24911c4579a2950c4302de95fcf2",
+      "sha256": "aa73da213d7f60b1faf365297751dba8f592b21a4599dae1d20df6fad5609f72",
       "heading": "section",
       "order": 286
     },
     {
       "id": "OLP-0287",
       "path": "content/incompleteness/arithmetization-syntax/proofs-in-nd.tex",
-      "sha256": "3373fc48ae032be3340d1a67ccc5d55f35d2e1500a04d569ff399f68e5abedef",
+      "sha256": "1e541a936db0342fd8af5c4b35698d4deea9ec6f4bc4e39176d05fe1db74351d",
       "heading": "section",
       "order": 287
     },
     {
       "id": "OLP-0288",
       "path": "content/incompleteness/arithmetization-syntax/proofs-in-ax.tex",
-      "sha256": "31b992e159554f3d981acd76c3401967896a74e8d6c802284c49c3836fc23d82",
+      "sha256": "e8b4b55108723ee15dbdb76ed1fdb59a793712a7151303e1de767d23b80fa75c",
       "heading": "section",
       "order": 288
     },
@@ -2043,7 +2043,7 @@
     {
       "id": "OLP-0292",
       "path": "content/incompleteness/representability-in-q/beta-function.tex",
-      "sha256": "08730b49e7b702a98b24e3d65552080ea9c8cdc33b7eb4fe7bfc9ebb8d6f6bd4",
+      "sha256": "63b3d9495c90e7fe39d5bdb79e1da73dec3e40d6f51fb0f667a43c82d1d20907",
       "heading": "section",
       "order": 292
     },
@@ -2141,7 +2141,7 @@
     {
       "id": "OLP-0306",
       "path": "content/incompleteness/theories-computability/computably-axiomatizable.tex",
-      "sha256": "9cfd13ec033a60e8d02251b0ff4e57215e324e71298d51b04f37ee724be6976e",
+      "sha256": "4564642135d9e823a8cf81a1325d451e5ffba19febc39e70a01b890c86fe710e",
       "heading": "section",
       "order": 306
     },
@@ -2190,7 +2190,7 @@
     {
       "id": "OLP-0313",
       "path": "content/incompleteness/incompleteness-provability/introduction.tex",
-      "sha256": "33f378dbecdbd956c6050b5ee402e5515dbc3001091462a500ef62ec55b9a713",
+      "sha256": "01be4fc3dfb75a554011f977ee86b2e612f8048e305bfa9adc375c4a2fe4224e",
       "heading": "section",
       "order": 313
     },
@@ -2316,7 +2316,7 @@
     {
       "id": "OLP-0331",
       "path": "content/second-order-logic/metatheory/introduction.tex",
-      "sha256": "b51c72fe82214850789180f37fbfd35e1d682c622db368e6a31848b46b566d61",
+      "sha256": "9595711c88aa45e91e3d940902a2bcae94fb688fd8d300f4cc390fde1cbe8529",
       "heading": "section",
       "order": 331
     },
@@ -2330,7 +2330,7 @@
     {
       "id": "OLP-0333",
       "path": "content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex",
-      "sha256": "76c913986f5f3ed8a47f79589a6c12dfbf4740617230d5d9ad4a3973af50a5f7",
+      "sha256": "5e053d4ee058854c9e38b9b9d10e7df139bddbc58ca4138a4b992a4f46e6042d",
       "heading": "section",
       "order": 333
     },
@@ -2379,7 +2379,7 @@
     {
       "id": "OLP-0340",
       "path": "content/second-order-logic/sol-and-set-theory/power-of-continuum.tex",
-      "sha256": "b0f7cf0c8edce7b70d01aa6e369f9cd47c2d03c76b0dc254150dc18adac651f3",
+      "sha256": "65fdafb9a3902681e1f91a0c909d7a7e04975239ca263492c52fa952a7eb6d92",
       "heading": "section",
       "order": 340
     },
@@ -2701,7 +2701,7 @@
     {
       "id": "OLP-0386",
       "path": "content/many-valued-logic/syntax-and-semantics/connectives.tex",
-      "sha256": "637300ff8e9134ad18c5863049a816bc08a17ff6ee6ea4fc72d4b02a4bbfe3df",
+      "sha256": "7eab6544894bc849f8e35b6c465ed4de08e1dffec200dc929a9af4ffebc8431f",
       "heading": "section",
       "order": 386
     },
@@ -2827,14 +2827,14 @@
     {
       "id": "OLP-0404",
       "path": "content/many-valued-logic/sequent-calculus/rules-and-proofs.tex",
-      "sha256": "ff71a576e7df831925f131fb129d2264f4d08d6eedd190d624e1ae8f2f0f2e0d",
+      "sha256": "7493efe95f1becea22b369156e34f721bc684f2c5371fcca22a574bef18b077c",
       "heading": "section",
       "order": 404
     },
     {
       "id": "OLP-0405",
       "path": "content/many-valued-logic/sequent-calculus/structural-rules.tex",
-      "sha256": "22e50c61a871e171a69c27f80eed829f7446aa08cb16cc30950ea1fe583bc2ac",
+      "sha256": "58094085fd55736aa5b61305d4d313e18d906667e1983ddd461f45f83227fec9",
       "heading": "section",
       "order": 405
     },
@@ -2862,7 +2862,7 @@
     {
       "id": "OLP-0409",
       "path": "content/normal-modal-logic/syntax-and-semantics/introduction.tex",
-      "sha256": "d8ca12a8369d7f70a521db77c532a7e36d173b80df95b161762c9040a1507368",
+      "sha256": "e1f7ea6bce8a1803bdfebbc8ff4b2fb82a24a96bc475e3a786dc269eb9a6f7de",
       "heading": "section",
       "order": 409
     },
@@ -2981,7 +2981,7 @@
     {
       "id": "OLP-0426",
       "path": "content/normal-modal-logic/frame-definability/second-order-definability.tex",
-      "sha256": "66a6b279b0be5bd58b0126468e1c7b38b3c1ddfd4f8156db56bae72db8c90ae3",
+      "sha256": "a4a7d969b4f90a4c5bafc4d496ef9bdafa56371ca2c699a04a3fa0ccffacddc0",
       "heading": "section",
       "order": 426
     },
@@ -2995,7 +2995,7 @@
     {
       "id": "OLP-0428",
       "path": "content/normal-modal-logic/axioms-systems/introduction.tex",
-      "sha256": "6849a8766e419e41f99c377651a7743e03038dea28331241ca587734ee04c64a",
+      "sha256": "a5fb937099cd36d26344312a433d5bcfd834fe29d5087b81409501165c468222",
       "heading": "section",
       "order": 428
     },
@@ -3051,7 +3051,7 @@
     {
       "id": "OLP-0436",
       "path": "content/normal-modal-logic/axioms-systems/soundness.tex",
-      "sha256": "cc189405feff573ece0ac4be5f3e5d5cb52b59c3c85b266f4a1a1d88aaec34cc",
+      "sha256": "cae359fb14e4fb52964e38a9e43c163be684d467e9321b107cc5c357cb0b0752",
       "heading": "section",
       "order": 436
     },
@@ -3079,7 +3079,7 @@
     {
       "id": "OLP-0440",
       "path": "content/normal-modal-logic/axioms-systems/consistency.tex",
-      "sha256": "1452d6ddbfb72aa9cf429fc630e3fd9e1e0b92b7d85fec181729b5f82202026c",
+      "sha256": "74c41742445f4655db3905831e58786f933dce598793c29565c1c8de8cf8f440",
       "heading": "section",
       "order": 440
     },
@@ -3107,21 +3107,21 @@
     {
       "id": "OLP-0444",
       "path": "content/normal-modal-logic/completeness/lindenbaums-lemma.tex",
-      "sha256": "596c8149e7385ffd5b807acd3d9e0d68fcd9e21d96a93074596a3c068a67d1f6",
+      "sha256": "7473f3b71936e650932df6f835d8812265cc1f0133fc5c17de90ee2d46c9c1c8",
       "heading": "section",
       "order": 444
     },
     {
       "id": "OLP-0445",
       "path": "content/normal-modal-logic/completeness/modalities-ccs.tex",
-      "sha256": "6396bdf925cc0ec2f2d0f5d599e70441dbbc9d9417e36b77d65a5ba5d308febb",
+      "sha256": "221df316b2cc8f5536dbe7bc6465231f2e9053ad4636376cb33cb73478ed505c",
       "heading": "section",
       "order": 445
     },
     {
       "id": "OLP-0446",
       "path": "content/normal-modal-logic/completeness/canonical-models.tex",
-      "sha256": "e006de43b4f8b623dfb04c14ff90af15aa4fd470d693b3595d4c3b5ef588d5b4",
+      "sha256": "5a5ef7b7ad6b3d84a0ef7f9bc6d9f1668e625eb82c17bcd368225aa8c21adcc8",
       "heading": "section",
       "order": 446
     },
@@ -3142,7 +3142,7 @@
     {
       "id": "OLP-0449",
       "path": "content/normal-modal-logic/completeness/frame-completeness.tex",
-      "sha256": "3743b7b8e44394e45e7cfcbc14075c9b43b2163bb04ff17008b90149a263dc72",
+      "sha256": "b4e0c9825b938ddb1443e3234199b4c667d5d30d58642f4a29c3481282ba80a3",
       "heading": "section",
       "order": 449
     },
@@ -3156,7 +3156,7 @@
     {
       "id": "OLP-0451",
       "path": "content/normal-modal-logic/filtrations/introduction.tex",
-      "sha256": "76e012eaa6357f3b32b96d902c7306a5f034b77199e4f36899a5eaaeacc5985f",
+      "sha256": "5bd523f1be289bb61006729f707565e2604162d9707ebd2deff813a6e363c907",
       "heading": "section",
       "order": 451
     },
@@ -3282,7 +3282,7 @@
     {
       "id": "OLP-0469",
       "path": "content/normal-modal-logic/tableaux/countermodels.tex",
-      "sha256": "d2e89b493d52b86d0f28442f585dfc057bbacbd3cb2217665ea9c1d4a73cfd68",
+      "sha256": "172374581bc85f45aa719038c71f7bd2a728fe48924259cff670ad9def61960a",
       "heading": "section",
       "order": 469
     },
@@ -3296,7 +3296,7 @@
     {
       "id": "OLP-0471",
       "path": "content/normal-modal-logic/sequent-calculus/introduction.tex",
-      "sha256": "bb26a1a6e04e270a5501880670a84847fa25ab5e80388d24707c8e356c55c0ba",
+      "sha256": "fe11b782bb323f95e5fd2d5f9b703f31e959f7f6c710454799981efa0013becc",
       "heading": "section",
       "order": 471
     },
@@ -3310,7 +3310,7 @@
     {
       "id": "OLP-0473",
       "path": "content/normal-modal-logic/sequent-calculus/proofs-in-K.tex",
-      "sha256": "53dc107c1df6108b7428096dd5125632759ac22e82972bdec23c15f76d33fa70",
+      "sha256": "7f5435a3edf9c5dd36dbbd210ba81a426c261fc1bce6c3975419e350edd5d208",
       "heading": "section",
       "order": 473
     },
@@ -3366,7 +3366,7 @@
     {
       "id": "OLP-0481",
       "path": "content/applied-modal-logic/temporal-logic/possible-histories.tex",
-      "sha256": "87aab11e8439a43da4e2934282d08ed8cb73dd3f10f262904b72aaecb11415be",
+      "sha256": "ea834c8667df0cacf6d3298806fa4dbfdf6b71929481ecabddd66f9a1b8251e1",
       "heading": "section",
       "order": 481
     },
@@ -3387,7 +3387,7 @@
     {
       "id": "OLP-0484",
       "path": "content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex",
-      "sha256": "25901ea6e9c9413c18a6b830db86b8f02773661c1ded77d5ec669e4b6d8120d0",
+      "sha256": "62770d6e65a0543561db109936774080bd173631ae8a1c18e6220155ff866ccf",
       "heading": "section",
       "order": 484
     },
@@ -3401,14 +3401,14 @@
     {
       "id": "OLP-0486",
       "path": "content/applied-modal-logic/epistemic-logic/truth-at-w.tex",
-      "sha256": "c7d33faf028241fc0f36d86056de9157e4e1a950bf0b1b1953ae07d96b549073",
+      "sha256": "5853309c5212abee5a10155d918606e2752bb91643968830bbb0043a1d772d1f",
       "heading": "section",
       "order": 486
     },
     {
       "id": "OLP-0487",
       "path": "content/applied-modal-logic/epistemic-logic/properties-accessibility.tex",
-      "sha256": "1acc8d319e4370f5cbd44cbe833b5c594cd0395ab5e391655bf2ccc133174185",
+      "sha256": "06c717a905f98aa9add00ffca13e0c18bf6e89ac0212f7b410846b5626dcb2e6",
       "heading": "section",
       "order": 487
     },
@@ -3464,7 +3464,7 @@
     {
       "id": "OLP-0495",
       "path": "content/intuitionistic-logic/introduction/bhk-interpretation.tex",
-      "sha256": "6cd77cf56cb059ee7d074d5bd94892d05b938e2f0718e8773e624f169f6ec9f1",
+      "sha256": "92d25b7f3bc1df3d29569f665b5ce088f5b109a93556f4b79509afb90605859c",
       "heading": "section",
       "order": 495
     },
@@ -3597,14 +3597,14 @@
     {
       "id": "OLP-0514",
       "path": "content/intuitionistic-logic/tableaux/proofs.tex",
-      "sha256": "52f2fe81a85410dba6b2b0d77383a8600aa21526e9076251207f4f31263e8ebe",
+      "sha256": "6fe79df9d66cd9455d6b99a2651d86658c4f8274b58404ea2b2563c4fbb99185",
       "heading": "section",
       "order": 514
     },
     {
       "id": "OLP-0515",
       "path": "content/intuitionistic-logic/tableaux/soundness.tex",
-      "sha256": "dadaa42a8fd21e101944985f3f222b57ee169d18b0fb2a57a11a48a4402a4c3e",
+      "sha256": "594cb9926ed0281b59a2359299e699950c4f71cf9a94061b2c6ed4cf2505a0be",
       "heading": "section",
       "order": 515
     },
@@ -3646,7 +3646,7 @@
     {
       "id": "OLP-0521",
       "path": "content/counterfactuals/introduction/counterfactuals.tex",
-      "sha256": "54acb685ec0466d5191c425c90648fc524263556e2d68d0f98e8aaba988adcec",
+      "sha256": "13c485f537e6c01ca8107233018eb4300d295a5990049a794cf394d88ba3c377",
       "heading": "section",
       "order": 521
     },
@@ -3667,14 +3667,14 @@
     {
       "id": "OLP-0524",
       "path": "content/counterfactuals/minimal-change-semantics/sphere-models.tex",
-      "sha256": "913a2db1b3ca74e757e83877ae9012d209d0911302ff8ce1101b500327c24b90",
+      "sha256": "46873fbcdcdc2f555781865aca318a11805e89c4d49ae09d86f9aeebc32aba6c",
       "heading": "section",
       "order": 524
     },
     {
       "id": "OLP-0525",
       "path": "content/counterfactuals/minimal-change-semantics/true-false.tex",
-      "sha256": "89dc05b82e43079b556db07d1121f86756cd1943d306d9fdfe413e802f401aca",
+      "sha256": "5213f82c0c0929db300cc912e57e48177536b9a3d52cb9ff5b4979b142aa47e1",
       "heading": "section",
       "order": 525
     },
@@ -3702,7 +3702,7 @@
     {
       "id": "OLP-0529",
       "path": "content/set-theory/set-theory.tex",
-      "sha256": "86689242b0f3ccb42206fc413f2379e4038927683ce7a9a481e9d2e5c0f3e5bc",
+      "sha256": "c056447ddcf3e4acc8efb1eb17b80765b00871dfaf4aef9da1e12c39aee52188",
       "heading": "part",
       "order": 529
     },
@@ -3737,7 +3737,7 @@
     {
       "id": "OLP-0534",
       "path": "content/set-theory/story/cumulative-approach.tex",
-      "sha256": "a1066dc8443f184714b68187b7ad6634b3bee300c17e5ce4723d12712c72bcdb",
+      "sha256": "09970a01bafbc9066da106dddcb3700fe01d58b2fba2bdd42704a1334953aeb5",
       "heading": "section",
       "order": 534
     },
@@ -3772,7 +3772,7 @@
     {
       "id": "OLP-0539",
       "path": "content/set-theory/z/separation.tex",
-      "sha256": "cb3bd85ebe256b5229388a97099362eaab6307cb55501e6d61fe3c13a9440a3f",
+      "sha256": "c9db374a69421bafcd8fbcd29ba86cbbb87566890db84beb18b16fc0ef5c5d61",
       "heading": "section",
       "order": 539
     },
@@ -3786,7 +3786,7 @@
     {
       "id": "OLP-0541",
       "path": "content/set-theory/z/pairs.tex",
-      "sha256": "f23be0354115b0685ef9c4f0b9269fa20442d2ede3df261d87a5af668730bccb",
+      "sha256": "fc3b3f8bf5cc2052c19d2a2285aa6c369cb80f5234d3a22e9022f5d2eea17e3a",
       "heading": "section",
       "order": 541
     },
@@ -3807,7 +3807,7 @@
     {
       "id": "OLP-0544",
       "path": "content/set-theory/z/milestone.tex",
-      "sha256": "5ea3f00d330720e42a1c3e4e399c196571947eb1666638215b8fc4c78be2a79e",
+      "sha256": "01f8695e3695bc81110bf2982a70d8d2e0523b3270e6fdcd733af0b2de67ac9e",
       "heading": "section",
       "order": 544
     },
@@ -3821,7 +3821,7 @@
     {
       "id": "OLP-0546",
       "path": "content/set-theory/z/arbintersections.tex",
-      "sha256": "9d1d2aae642e4abb04e8bcf504d56d38a50ae7262ffd1d3647975d3ebf0fdeb6",
+      "sha256": "7306667178cc96780deaf70a7a2fff6d5cd6d7982543ab161a62f7817f5869e1",
       "heading": "section",
       "order": 546
     },
@@ -3926,7 +3926,7 @@
     {
       "id": "OLP-0561",
       "path": "content/set-theory/spine/stagesbasics.tex",
-      "sha256": "12194033179ae4734fce3589b47a07aabb9dba9cfa47628a47cf283164f44780",
+      "sha256": "dfea3b4d754666d4530be3375de08ea9cacd2903cafa3eb60abb56d4149242bb",
       "heading": "section",
       "order": 561
     },
@@ -3940,7 +3940,7 @@
     {
       "id": "OLP-0563",
       "path": "content/set-theory/spine/zf.tex",
-      "sha256": "854905f3cc83c6edf5a37980117ebc0dbccc2bd0bdae16c43d938b7058bd9e24",
+      "sha256": "09d673e543ce7f371c7f5aa0c259802d4e2d70b6bb419d3a79cdf39e8e2a8496",
       "heading": "section",
       "order": 563
     },
@@ -3989,7 +3989,7 @@
     {
       "id": "OLP-0570",
       "path": "content/set-theory/replacement/absinf.tex",
-      "sha256": "d72bb75f3b35a85757381a6a1267ae6a79492765d23e5eeecfcc68f9e7fa4799",
+      "sha256": "e094d4045662251066973cf332e998850c32a5fce2d2aa04a943d4269ebb0eba",
       "heading": "section",
       "order": 570
     },
@@ -4031,7 +4031,7 @@
     {
       "id": "OLP-0576",
       "path": "content/set-theory/ord-arithmetic/addition.tex",
-      "sha256": "be8f485fef00ccfda48ad19ef58f523511094d56a5d67dc3e1c4ba00aede6339",
+      "sha256": "362d8469f9741787b0bd529cb5b97099a5d407218dab6bbf0e6d86ad058fa5f7",
       "heading": "section",
       "order": 576
     },
@@ -4178,7 +4178,7 @@
     {
       "id": "OLP-0597",
       "path": "content/set-theory/choice/countablechoice.tex",
-      "sha256": "eaf0d0d47539e929731637a122b29bae9aa36f20f1e623aa5e4ec74ca82fa103",
+      "sha256": "26181ad77d83c2faedc503f846c7bf8bd2897bc6f65e96251f65f1828ff8bd39",
       "heading": "section",
       "order": 597
     },
@@ -4192,7 +4192,7 @@
     {
       "id": "OLP-0599",
       "path": "content/set-theory/choice/banach.tex",
-      "sha256": "b4e64bf8e986e18c5860496e33d34a307c3f30ede2601fdc3987b52da65083ce",
+      "sha256": "9bcdabd3c5ffe6afaa42ecca9a88b8d20c47a1585bd50e9102b8ba7353e6599f",
       "heading": "section",
       "order": 599
     },
@@ -4220,7 +4220,7 @@
     {
       "id": "OLP-0700",
       "path": "content/proof-theory/sequent-calculus/introduction.tex",
-      "sha256": "04a9c1f67aaa532886975b5db4bc8d88c287c4425a5fd7ff7e01ee615c351f1d",
+      "sha256": "dc68c0a1f41ff11bd701a30d3f8277a0bfe90b8af3576e3ca332f7fde56d5841",
       "heading": "section",
       "order": 603
     },
@@ -4248,14 +4248,14 @@
     {
       "id": "OLP-0702",
       "path": "content/proof-theory/sequent-calculus/proof-examples.tex",
-      "sha256": "b4750d957deb8f0d34b9aec56188fe5fc6bf5a772a401da74f64fa1c1be34c5b",
+      "sha256": "79aa59f742819828a8028379df66258897f01d500aa76b6eef8dd90ef5687500",
       "heading": "section",
       "order": 607
     },
     {
       "id": "OLP-0699",
       "path": "content/proof-theory/sequent-calculus/interpretation-rules.tex",
-      "sha256": "45eaa6c693204dd88a9ebdb4d60763263beef15913a3da9fc716d09a73378749",
+      "sha256": "c643303f7e63ce4149f4a79d13a97cbf7f905b95d037339ac8c5c972b324019b",
       "heading": "section",
       "order": 608
     },
@@ -4269,7 +4269,7 @@
     {
       "id": "OLP-0703",
       "path": "content/proof-theory/sequent-calculus/quantifiers.tex",
-      "sha256": "2a02f936b7bf65d9c7b62d0f9f8a57b1dfd423d0043c0c0c456c0fc7c89e7d47",
+      "sha256": "e790865794980e185659d77c81ca3eea010f407ef44dfc0b4bbef3b4651407b7",
       "heading": "section",
       "order": 610
     },
@@ -4311,28 +4311,28 @@
     {
       "id": "OLP-0656",
       "path": "content/proof-theory/cut-elimination/ce-topmost.tex",
-      "sha256": "2f4632f2ce5705b90f46c8e50fda8819138c840bd94cc6144fcf9f58be2127ab",
+      "sha256": "19ffe525d1dcb8ce128d64048f7ccc98224142d4d55c4bdd1b6d4e866b7fcfb4",
       "heading": "section",
       "order": 616
     },
     {
       "id": "OLP-0655",
       "path": "content/proof-theory/cut-elimination/ce-largest.tex",
-      "sha256": "184b91fa7c7beacfc09710ba4a94b8a649429996e4969179cb4e7e887ec3b411",
+      "sha256": "98ff7e6dc09b889b7e332144a0ce94f3d8e0bf59dd143f0cd0860c1ee5cd0504",
       "heading": "section",
       "order": 617
     },
     {
       "id": "OLP-0661",
       "path": "content/proof-theory/cut-elimination/midsequent.tex",
-      "sha256": "801dcd1b90a4cf28b921f2785b0c83e93c8d761d161944d240d3f4763cf1e5cb",
+      "sha256": "ecc39eefaee8d7015796ec6871b67701ab5e07f744b761e4c05d9830198d0871",
       "heading": "section",
       "order": 618
     },
     {
       "id": "OLP-0658",
       "path": "content/proof-theory/cut-elimination/interpolation.tex",
-      "sha256": "1ce38382de8d1e6858e235ecc8f025ab7bd2128437c1a55f538208d22438d336",
+      "sha256": "e27c08158db6a7d643e62c162dc7a9269166bc9dcd7c98097183f0e5859b4a42",
       "heading": "section",
       "order": 619
     },
@@ -4353,7 +4353,7 @@
     {
       "id": "OLP-0668",
       "path": "content/proof-theory/natural-deduction/rules-proofs.tex",
-      "sha256": "503b004dc71a4926bc9b40e6ffcfd820f6f49dacf069d7bf8674523d845424f7",
+      "sha256": "f1311f57eb2983a7144e8673d8be9ed93cb72110e727877eea54ce9fff2d63cf",
       "heading": "section",
       "order": 622
     },
@@ -4367,7 +4367,7 @@
     {
       "id": "OLP-0669",
       "path": "content/proof-theory/natural-deduction/sequents.tex",
-      "sha256": "e5f55cf275f56e832555ff8281296f92cbc0bbeaf466793d42421cba0b876d9a",
+      "sha256": "f45dc0a8197cf546c95c84d57876f8106fff44740ee17d995c4fa9da87568f83",
       "heading": "section",
       "order": 624
     },
@@ -4381,7 +4381,7 @@
     {
       "id": "OLP-0665",
       "path": "content/proof-theory/natural-deduction/quantifiers.tex",
-      "sha256": "33097e833e38fce5b2cedddcf67e270478b4d3a102bf9f82eef51cd3f6e0415a",
+      "sha256": "ed5deebddad8e6c4d58dbf3fe38af554b11c78fe5ea356c60c0a95bd0f443ee1",
       "heading": "section",
       "order": 626
     },
@@ -4430,7 +4430,7 @@
     {
       "id": "OLP-0675",
       "path": "content/proof-theory/normalization/permutations.tex",
-      "sha256": "61215bcf8089694fdc595c47d26e9c74774c348dc718758a177941a6d984f168",
+      "sha256": "1186483eae797471b1f913153282b8f504a6dd80f3e257bedc5fc957799cf95d",
       "heading": "section",
       "order": 633
     },
@@ -4444,35 +4444,35 @@
     {
       "id": "OLP-0673",
       "path": "content/proof-theory/normalization/normalization-thm.tex",
-      "sha256": "01c68ee9459ec193dd7428c62098f6e8adcfc8f880de76128452637480855657",
+      "sha256": "18fe71a3ad91f6a82d9564deea212be57630624bdcfb61fcd1570e99b22945cb",
       "heading": "section",
       "order": 635
     },
     {
       "id": "OLP-0678",
       "path": "content/proof-theory/normalization/translations.tex",
-      "sha256": "6f21d5922e9c2d2fe644365143d97237c461e8d3ff7e0b78ff9bf26b161ddcef",
+      "sha256": "930849307d76ccb809d15fce4cca38ecf536ed8ba2baec437102b3c1ace1d9dd",
       "heading": "section",
       "order": 636
     },
     {
       "id": "OLP-0690",
       "path": "content/proof-theory/propositions-as-types/propositions-as-types.tex",
-      "sha256": "5a4c9f179d946ad29bfde1260e6ca23da80c1a543119cd5ef62710a39b4a07e6",
+      "sha256": "dc01ded4107978aeed8c7f774b5aa6875976c592ce75a38f34088bbe0458ccfe",
       "heading": "chapter",
       "order": 637
     },
     {
       "id": "OLP-0686",
       "path": "content/proof-theory/propositions-as-types/introduction.tex",
-      "sha256": "0ba4f73ee6a9679b212f182021542297c8a65dd294573e54a47d85346a5627ed",
+      "sha256": "446203a8903b6a4605ea8504e1ae123188981421ef70a47e93e7224c45902f75",
       "heading": "section",
       "order": 638
     },
     {
       "id": "OLP-0688",
       "path": "content/proof-theory/propositions-as-types/proof-terms.tex",
-      "sha256": "0ea1aa7554945b9a489d86f24de6095e21758caa2849fb6349fa288287d11f2b",
+      "sha256": "12c6c6513bfbe00145dbcbb08521dc800e9a64dcbf120bfca27c565b83f79bda",
       "heading": "section",
       "order": 639
     },
@@ -4514,7 +4514,7 @@
     {
       "id": "OLP-0691",
       "path": "content/proof-theory/propositions-as-types/reduction.tex",
-      "sha256": "bc1304f8c41dcd6d6221b85954c34c14afc6c4bf6211262c8e45a3d2d77c10e6",
+      "sha256": "043345f4f25504d7c6fde08ff8f6561776beed2a8710e2a3be06a1ec2389cfc0",
       "heading": "section",
       "order": 645
     },
@@ -4528,7 +4528,7 @@
     {
       "id": "OLP-0687",
       "path": "content/proof-theory/propositions-as-types/normalization.tex",
-      "sha256": "4f674e14c12e0dcebe1dea2d8ba828ca1c94b2e790f561dc7b2778a646ca807f",
+      "sha256": "e536a3be00d25e62c6be628f257c061c6f6c22e49a2a6fdab67584d478e3ddc9",
       "heading": "section",
       "order": 647
     },
@@ -4570,7 +4570,7 @@
     {
       "id": "OLP-0606",
       "path": "content/methods/proofs/inference-patterns.tex",
-      "sha256": "8ae4e8629d70a3ce994699e77ce90542b2fe7b0bad1331f242e88850a17700e0",
+      "sha256": "b3423bf2b5feb0f90c89a280b390e62427ed3db250662bdb7669fe4400c0caaf",
       "heading": "section",
       "order": 653
     },
@@ -4661,7 +4661,7 @@
     {
       "id": "OLP-0619",
       "path": "content/methods/induction/relations.tex",
-      "sha256": "981d15b3e0c0273ff4d789b4ad8dc106a3d6515c709e24e61b8d945cb23c93c0",
+      "sha256": "c1f1e92a3139876a2a92f90f110207247b9f65030056f6fcebb0715f05cbdc21",
       "heading": "section",
       "order": 666
     },
@@ -4766,21 +4766,21 @@
     {
       "id": "OLP-0634",
       "path": "content/history/set-theory/infinitesimals.tex",
-      "sha256": "6f2707676eda9dc55f7aa44ae45a7ff5a1ea9dac08121aa8bf21e84d5872d69b",
+      "sha256": "4f06805bf880dba268ae6a636a64f778b72e0441dcaa7fd968ac803799b10184",
       "heading": "section",
       "order": 681
     },
     {
       "id": "OLP-0635",
       "path": "content/history/set-theory/limits.tex",
-      "sha256": "a38ff133d9fc445ea3225a2901395506eb2c209515b52dee9f4f07aaedfde007",
+      "sha256": "277c8499ce68ad7df8c3bdf51a96bfca12065f9bcb74ef31a0361800644b4aa2",
       "heading": "section",
       "order": 682
     },
     {
       "id": "OLP-0636",
       "path": "content/history/set-theory/pathologies.tex",
-      "sha256": "1c03bb74dacf42014e8a7277a57e499a80384469afddb3c22cec280363ed0496",
+      "sha256": "9d0db47496238057c21b5d011f41d4be3f31fd975c901cd154f9ef027c6d6a3e",
       "heading": "section",
       "order": 683
     },
@@ -4794,14 +4794,14 @@
     {
       "id": "OLP-0638",
       "path": "content/history/set-theory/cantor-plane.tex",
-      "sha256": "f58183e222c78d3cef45c863ec158fe94701251671cfccfe3add3f2b075aabc6",
+      "sha256": "0c0812d93673e73bf3dbb0e5e8a0c90a724df98ea298d274651b412652eee35d",
       "heading": "section",
       "order": 685
     },
     {
       "id": "OLP-0639",
       "path": "content/history/set-theory/hilbert-curve.tex",
-      "sha256": "bebb82885ee5cfe62f45e007cd6977178f2cb730f4a2c4301f9368100b0698e2",
+      "sha256": "0bf5466cfb865c02e1c05958c9724b4e832ae85c3f12357b8baa1b2aeef6d72c",
       "heading": "section",
       "order": 686
     },
@@ -4843,7 +4843,7 @@
     {
       "id": "OLP-0645",
       "path": "content/first-order-logic/syntax-and-semantics/introduction.tex",
-      "sha256": "b4cddc50467f6684ed9a414c57fcb61fe52522b1d16473834c2c9aa2e47da168",
+      "sha256": "3fc085175b9b0c10980318c2de4959de6791d01013f9e17745845f6640c28108",
       "heading": "section",
       "order": 692
     },
@@ -4857,7 +4857,7 @@
     {
       "id": "OLP-0647",
       "path": "content/incompleteness/representability-in-q/c-representable.tex",
-      "sha256": "433584048d6df252711b45af8042ea5c6aa372bcb87e591e07439d2d4358ae22",
+      "sha256": "82af08684f04972029656c820b482aee741594a685904ad49819ce161795e21f",
       "heading": "section",
       "order": 694
     },
@@ -4899,14 +4899,14 @@
     {
       "id": "OLP-0653",
       "path": "content/model-theory/basics/nonstandard-arithmetic.tex",
-      "sha256": "f9b19f1b2d574d87905cbb089973d084f6432a0d92dc503afffc9342af6d6921",
+      "sha256": "1f9d9af09981ebca32e21d6cd4faddd698d754b0a985bcdbf426278cca2f3d06",
       "heading": "body",
       "order": 700
     },
     {
       "id": "OLP-0654",
       "path": "content/normal-modal-logic/syntax-and-semantics/normal-modal-logics.tex",
-      "sha256": "09f96a50cec39854f9a0c039e1081e979d45d1e2214542e075defe294e158e25",
+      "sha256": "86c045f3bc5bf49484a442f790f486096ab691e6e894b54fd966c41f4d6154d4",
       "heading": "section",
       "order": 701
     },
@@ -4927,7 +4927,7 @@
     {
       "id": "OLP-0680",
       "path": "content/proof-theory/proof-search/introduction.tex",
-      "sha256": "2a999133776cf9e44b10cf5b37eebcb44831b07d227610d4bd08961466c41d25",
+      "sha256": "8ddea1703c5660c0ac8ccebd9bf0f1e336e249658985953c495be90f3abb1d89",
       "heading": "section",
       "order": 704
     },
@@ -4948,7 +4948,7 @@
     {
       "id": "OLP-0684",
       "path": "content/proof-theory/proof-search/tableaux.tex",
-      "sha256": "a1928878b2922660bc339f2a8e0f6f4c57776a2474c486c2f4a335e989fcfff2",
+      "sha256": "ebe45b2d82aa9329796972732ac764521401a1542828549d55a2c2d1c5caff0c",
       "heading": "section",
       "order": 707
     },
@@ -5004,7 +5004,7 @@
     {
       "id": "OLP-0715",
       "path": "content/propositional-logic/syntax-and-semantics/soundness.tex",
-      "sha256": "bf4a9a0f099ef003f62efdcdbe060626a51c28c8503392d2f2d95514b51e14a1",
+      "sha256": "8d7aeede225230774fea85714966ce1f90807f39a8910696d413dfee5c057f68",
       "heading": "section",
       "order": 715
     },
@@ -5025,7 +5025,7 @@
     {
       "id": "OLP-0718",
       "path": "content/sets-functions-relations/inductive-defs-proofs/introduction.tex",
-      "sha256": "e10a2cbcc76bdf44c07be53655c9e7be394a2e8063151def2d53c4821dc3f363",
+      "sha256": "5d390aa0488c555926094691806970cddc4c78f5a2d8a585b759a09af38b6b7d",
       "heading": "section",
       "order": 718
     },

@@ -27,9 +27,9 @@ latexmk -xelatex basics
 
 Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. The 2e19d095 English baseline hash records that commit; separately documented proposed corrections are part of the translation's provenance.
+Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the historical `2e19d095` baseline hashes; the current `content/` tree follows accepted upstream English commit `a699128f` (with unaccepted proposals returned to `a699128f` in `v2.0.1-olp-a699128f`).
 
-The original credits and licenses remain in this repository. This migration and its added documentation are AI-produced by GPT-6 Astra Pro in ChatGPT; the effort setting was not exposed. No human review is claimed.
+The original credits and licenses remain in this repository. AI-translated by GPT-5.6 Sol, GPT-6 Sol, and GPT-6 Astra (OpenAI Codex), at reasoning effort ultra; earlier sync, EPUB build, and layout migration by GPT-6 Astra (ChatGPT Pro mode); Open Logic `a699128f` restoration, typography/shaping repairs, visual verification, and packaging by Gemini 4 Neon (Google) at extra high effort; coordination and review by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed.
 
 ## Provenance and earlier instructions
 
@@ -48,7 +48,7 @@ The commands above use the current common layout. Historical release and packagi
 
 [Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
 
-This documentation was finalized by GPT-6 Astra, ChatGPT Pro mode, OLP_WHOLE_FINISH. AI-produced; no human review is claimed. New documentation: CC BY 4.0.
+This documentation was finalized by GPT-6 Astra (ChatGPT Pro mode) and updated for `v2.0.1-olp-a699128f` by Gemini 4 Neon (Google) at extra high effort with Claude Opus 5.5 (Anthropic) at effort max. AI-translated / AI-produced; no independent human or native-speaker review is claimed. New documentation: CC BY 4.0.
 
 
 ## வெளியீட்டுக் கோப்புகள் / Output filenames (26.12)
