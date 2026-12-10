@@ -1,0 +1,167 @@
+% Finite current-reader source reservations; new code MIT.
+\ProvidesFile{open-logic-finish8-consolidated-boundaries.sty}[2026/12/08 OLP finite current reader boundaries]
+\makeatletter
+\providecommand*\OLPTaCurrentReaderMode{none}
+\newcommand*\OLPTaConsolidatedReserveAt[9]{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{#1}} and
+  test {\ifdefstring{\theolpart}{#2}} and
+  test {\ifdefstring{\theolchapter}{#3}} and
+  test {\ifdefstring{\theolsection}{#4}}}{%
+  \ifnum\inputlineno=#5\relax
+   \ifcsdef{OLPTaConsolidatedSeen:#7}{}{\csgdef{OLPTaConsolidatedSeen:#7}{0}}%
+   \csnumgdef{OLPTaConsolidatedSeen:#7}{\csuse{OLPTaConsolidatedSeen:#7}+1}%
+   \ifnum\csuse{OLPTaConsolidatedSeen:#7}=#6\relax
+    \ifcsdef{OLPTaConsolidatedDone:#7}{}{%
+     \csgdef{OLPTaConsolidatedDone:#7}{1}%
+     \typeout{OLP-TA8-CONSOLIDATED #7 mode=#1 unit=#2:#3:#4 line=#5 occurrence=#6 reserve=#8 page=\thepage}%
+     \ifnum#9=1\relax
+      \vadjust pre{\Needspace{#8\baselineskip}}%
+     \else
+      \Needspace{#8\baselineskip}%
+     \fi
+    }%
+   \fi
+  \fi
+ }{}%
+}
+\AddToHook{begindocument/end}[olp-ta8-consolidated-boundaries]{%
+\BeforeBeginEnvironment{ex}{%
+ % F8-TA-CURRENT-PL-9-7-FIRST-DISPLAY
+ \OLPTaConsolidatedReserveAt{complete}{pl}{seq}{pro}{156}{1}{F8-TA-CONSOLIDATED-001}{14}{0}%
+ % F8-TA-CURRENT-FOL-20-31-INITIAL-TREE
+ \OLPTaConsolidatedReserveAt{complete}{fol}{ntd}{ide}{64}{1}{F8-TA-CONSOLIDATED-014}{26}{0}%
+ % F8-TA-DEBUG-23-24-CONSTRUCTION-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{fol}{com}{com}{173}{1}{F8-TA-CONSOLIDATED-044}{26}{0}%
+}%
+\BeforeBeginEnvironment{prop}{%
+ % F8-TA-CURRENT-PL-9-15-EXERCISE-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{pl}{seq}{ptn}{145}{1}{F8-TA-CONSOLIDATED-002}{8}{0}%
+ % F8-TA-CURRENT-PL-10-13-EXERCISE-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{pl}{ntd}{ptn}{122}{1}{F8-TA-CONSOLIDATED-006}{14}{0}%
+ % F8-TA-CURRENT-PL-11-17-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{pl}{tab}{prv}{85}{1}{F8-TA-CONSOLIDATED-008}{12}{0}%
+ % F8-TA-CURRENT-PL-11-19-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{pl}{tab}{ppr}{27}{1}{F8-TA-CONSOLIDATED-009}{26}{0}%
+ % F8-TA-CURRENT-FOL-19-20-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{fol}{seq}{prv}{83}{1}{F8-TA-CONSOLIDATED-011}{20}{0}%
+ % F8-TA-CURRENT-FOL-19-23-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{fol}{seq}{ppr}{61}{1}{F8-TA-CONSOLIDATED-012}{24}{0}%
+ % F8-TA-CURRENT-29-14-CLOSURE-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{cmp}{rec}{exa}{181}{1}{F8-TA-CONSOLIDATED-017}{18}{0}%
+ % F8-TA-CURRENT-51-12-STATEMENT-PROOF-BOUNDARY
+ \OLPTaConsolidatedReserveAt{complete}{nml}{prf}{prk}{19}{1}{F8-TA-CONSOLIDATED-021}{12}{0}%
+ % F8-TA-CURRENT-69-8-STATEMENT-PROOF-BOUNDARY
+ \OLPTaConsolidatedReserveAt{complete}{sth}{ord-arithmetic}{add}{226}{1}{F8-TA-CONSOLIDATED-025}{10}{0}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P1023-PROP78-8-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{mth}{prf}{ex1}{20}{1}{F8-TA-CONSOLIDATED-031}{14}{0}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P1078-PROP83-11-STATEMENT-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{fol}{com}{mcs}{61}{1}{F8-TA-CONSOLIDATED-032}{26}{0}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P1086-PROP84-10-STATEMENT-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{mvl}{seq}{prf}{91}{1}{F8-TA-CONSOLIDATED-033}{12}{0}%
+ % F8-TA-CURRENT-DEBUG-PL-11-20-PROOF
+ \OLPTaConsolidatedReserveAt{debug}{pl}{tab}{ppr}{79}{1}{F8-TA-CONSOLIDATED-037}{18}{0}%
+ % F8-TA-CURRENT-DEBUG-FOL-20-21-PROOF
+ \OLPTaConsolidatedReserveAt{debug}{fol}{ntd}{prv}{109}{1}{F8-TA-CONSOLIDATED-038}{14}{0}%
+ % F8-TA-DEBUG-22-21-STATEMENT-PROOF-BOUNDARY
+ \OLPTaConsolidatedReserveAt{debug}{fol}{axd}{ptn}{146}{1}{F8-TA-CONSOLIDATED-043}{16}{0}%
+ % F8-TA-DEBUG-CURRENT-71-16-STATEMENT-PROOF
+ \OLPTaConsolidatedReserveAt{debug}{sth}{card-arithmetic}{expotough}{94}{1}{F8-TA-CONSOLIDATED-053}{10}{0}%
+ % F8-TA-DEBUG-CURRENT-73-8-STATEMENT-PROOF
+ \OLPTaConsolidatedReserveAt{debug}{mth}{prf}{ex1}{20}{1}{F8-TA-CONSOLIDATED-058}{14}{0}%
+}%
+\AddToHook{para/begin}[olp-ta8-consolidated-para]{%
+ % F8-TA-CURRENT-PL-9-22-FIRST-TREE
+ \OLPTaConsolidatedReserveAt{complete}{pl}{seq}{ppr}{39}{1}{F8-TA-CONSOLIDATED-003}{14}{1}%
+ % F8-TA-CURRENT-PL-9-25-IMPL-R-TREE
+ \OLPTaConsolidatedReserveAt{complete}{pl}{seq}{sou}{195}{1}{F8-TA-CONSOLIDATED-004}{12}{1}%
+ % F8-TA-CURRENT-PL-9-25-IMPL-L-TREE
+ \OLPTaConsolidatedReserveAt{complete}{pl}{seq}{sou}{337}{1}{F8-TA-CONSOLIDATED-005}{14}{1}%
+ % F8-TA-CURRENT-PL-10-16-LAST-TREE
+ \OLPTaConsolidatedReserveAt{complete}{pl}{ntd}{prv}{66}{1}{F8-TA-CONSOLIDATED-007}{14}{1}%
+ % F8-TA-CURRENT-FOL-19-28-SINGLE-PREMISE-LIST
+ \OLPTaConsolidatedReserveAt{complete}{fol}{seq}{sou}{76}{1}{F8-TA-CONSOLIDATED-013}{20}{1}%
+ % F8-TA-CURRENT-21-24-SECOND-TABLEAUX-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{fol}{tab}{ppr}{155}{1}{F8-TA-CONSOLIDATED-015}{20}{1}%
+ % F8-TA-CURRENT-65-4-STAGES-CONTINUE-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{sth}{z}{pairs}{29}{1}{F8-TA-CONSOLIDATED-022}{12}{1}%
+ % F8-TA-CURRENT-66-9-ORDERTYPE-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{sth}{ordinals}{ordtype}{9}{1}{F8-TA-CONSOLIDATED-023}{12}{1}%
+ % F8-TA-CURRENT-66-32-LSUB-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{sth}{ordinals}{opps}{73}{1}{F8-TA-CONSOLIDATED-024}{16}{1}%
+ % F8-TA-CURRENT-69-10-EQUIVALENCE-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{sth}{ord-arithmetic}{using-addition}{82}{1}{F8-TA-CONSOLIDATED-026}{24}{1}%
+ % F8-TA-CURRENT-69-12-RECURSIVE-EQUATIONS-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{sth}{ord-arithmetic}{mult}{42}{1}{F8-TA-CONSOLIDATED-027}{16}{1}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P0891-EXPONENTIATION-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{sth}{card-arithmetic}{expotough}{9}{1}{F8-TA-CONSOLIDATED-028}{20}{1}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P0895-FIXEDPOINT-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{sth}{card-arithmetic}{fix}{99}{1}{F8-TA-CONSOLIDATED-029}{14}{1}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P0987-REDUCTION-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{pt}{nor}{red}{34}{1}{F8-TA-CONSOLIDATED-030}{26}{1}%
+ % F8-TA-CURRENT-DEBUG-6-7-INTRODUCTION
+ \OLPTaConsolidatedReserveAt{debug}{sfr}{infinite}{induction}{42}{1}{F8-TA-CONSOLIDATED-036}{16}{1}%
+ % F8-TA-CURRENT-DEBUG-FOL-20-27-MULTIPLE-PREMISE-LIST
+ \OLPTaConsolidatedReserveAt{debug}{fol}{ntd}{sou}{231}{1}{F8-TA-CONSOLIDATED-039}{18}{1}%
+ % F8-TA-DEBUG-21-26-SECOND-TABLEAU-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{fol}{tab}{qpr}{86}{1}{F8-TA-CONSOLIDATED-040}{14}{1}%
+ % F8-TA-DEBUG-22-10-DERIVATION-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{fol}{axd}{pro}{63}{1}{F8-TA-CONSOLIDATED-042}{22}{1}%
+ % F8-TA-DEBUG-61-5-INTERPRETATION-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{int}{tab}{sou}{168}{1}{F8-TA-CONSOLIDATED-046}{12}{1}%
+ % F8-TA-DEBUG-CURRENT-70-5-CHAPTER-TAIL
+ \OLPTaConsolidatedReserveAt{debug}{sth}{cardinals}{hp}{109}{1}{F8-TA-CONSOLIDATED-050}{10}{1}%
+ % F8-TA-DEBUG-CURRENT-71-2-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{sth}{card-arithmetic}{opps}{38}{1}{F8-TA-CONSOLIDATED-051}{24}{1}%
+ % F8-TA-DEBUG-CURRENT-71-13-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{sth}{card-arithmetic}{simp}{149}{1}{F8-TA-CONSOLIDATED-052}{16}{1}%
+ % F8-TA-DEBUG-CURRENT-71-20-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{sth}{card-arithmetic}{ch}{71}{1}{F8-TA-CONSOLIDATED-054}{14}{1}%
+ % F8-TA-DEBUG-CURRENT-72-5-WEAKER-FORM-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{sth}{choice}{countablechoice}{139}{1}{F8-TA-CONSOLIDATED-056}{24}{1}%
+ % F8-TA-DEBUG-CURRENT-72-6-RESULT-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{sth}{choice}{justifications}{30}{1}{F8-TA-CONSOLIDATED-057}{12}{1}%
+ % F8-TA-DEBUG-CURRENT-73-8-SECOND-CASE-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{mth}{prf}{ex1}{206}{1}{F8-TA-CONSOLIDATED-059}{14}{1}%
+ % F8-TA-DEBUG-CURRENT-73-9-CASES-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{mth}{prf}{ex2}{71}{1}{F8-TA-CONSOLIDATED-060}{14}{1}%
+}%
+\AddToHook{cmd/olsection/before}[olp-ta8-consolidated-section]{%
+ % F8-TA-CURRENT-PL-12-2-HEADING
+ \OLPTaConsolidatedReserveAt{complete}{pl}{axd}{prp}{14}{1}{F8-TA-CONSOLIDATED-010}{20}{0}%
+ % F8-TA-CURRENT-22-2-SECTION-HEADING
+ \OLPTaConsolidatedReserveAt{complete}{fol}{axd}{prp}{14}{1}{F8-TA-CONSOLIDATED-016}{20}{0}%
+ % F8-TA-CURRENT-41-10-SECTION-HEADING
+ \OLPTaConsolidatedReserveAt{complete}{lam}{int}{com}{11}{1}{F8-TA-CONSOLIDATED-019}{16}{0}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P1109-SECTION85-6-HEADING
+ \OLPTaConsolidatedReserveAt{complete}{sol}{syn}{lan}{12}{1}{F8-TA-CONSOLIDATED-035}{22}{0}%
+}%
+\BeforeBeginEnvironment{lem}{%
+ % F8-TA-CURRENT-30-25-EQUIVALENCE-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{cmp}{thy}{fix}{63}{1}{F8-TA-CONSOLIDATED-018}{16}{0}%
+ % F8-TA-CONSOLIDATED-COMPLETE-P1093-LEMMA84-20-STATEMENT-PROOF
+ \OLPTaConsolidatedReserveAt{complete}{pt}{ps}{cpl}{88}{1}{F8-TA-CONSOLIDATED-034}{14}{0}%
+ % F8-TA-DEBUG-66-5-STATEMENT-PROOF-BOUNDARY
+ \OLPTaConsolidatedReserveAt{debug}{sth}{ordinals}{iso}{27}{1}{F8-TA-CONSOLIDATED-047}{10}{0}%
+ % F8-TA-DEBUG-66-10-STATEMENT-PROOF-BOUNDARY
+ \OLPTaConsolidatedReserveAt{debug}{sth}{ordinals}{iso}{106}{1}{F8-TA-CONSOLIDATED-048}{14}{0}%
+}%
+\BeforeBeginEnvironment{defn}{%
+ % F8-TA-CURRENT-42-19-COMPATIBILITY-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{complete}{lam}{syn}{alp}{30}{1}{F8-TA-CONSOLIDATED-020}{12}{0}%
+}%
+\BeforeBeginEnvironment{prob}{%
+ % F8-TA-DEBUG-21-9-EXERCISE-ANNOUNCEMENT
+ \OLPTaConsolidatedReserveAt{debug}{fol}{tab}{ide}{101}{1}{F8-TA-CONSOLIDATED-041}{12}{0}%
+}%
+\BeforeBeginEnvironment{thm}{%
+ % F8-TA-DEBUG-39-5-STATEMENT-PROOF-BOUNDARY
+ \OLPTaConsolidatedReserveAt{debug}{sol}{met}{nax}{26}{1}{F8-TA-CONSOLIDATED-045}{12}{0}%
+ % F8-TA-DEBUG-CURRENT-72-9-STATEMENT-PROOF
+ \OLPTaConsolidatedReserveAt{debug}{sth}{choice}{countablechoice}{60}{1}{F8-TA-CONSOLIDATED-055}{12}{0}%
+}%
+\BeforeBeginEnvironment{cor}{%
+ % F8-TA-DEBUG-CURRENT-66-24-STATEMENT-PROOF
+ \OLPTaConsolidatedReserveAt{debug}{sth}{ordinals}{replacement}{51}{1}{F8-TA-CONSOLIDATED-049}{12}{0}%
+}%
+}%
+\makeatother

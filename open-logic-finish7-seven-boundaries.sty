@@ -1,0 +1,56 @@
+% Seven observed Tamil current-v5 debug boundaries; new code MIT.
+\ProvidesFile{open-logic-finish7-seven-boundaries.sty}[2026/12/07 OLP finite Tamil boundaries]
+\makeatletter
+\newcommand*\OLPTaSevenUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+ test {\ifdefstring{\theolchapter}{#2}} and
+ test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTaSevenReserve[3]{%
+ \ifcsname OLPTaSevenDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTaSevenDone:#1\endcsname{1}%
+  \typeout{OLP-TA7-BOUNDARY #1 page=\thepage\space line=\the\inputlineno}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenLine[5]{%
+ \ifnum\inputlineno<#1\relax\else
+  \ifnum\inputlineno>#2\relax\else
+   \OLPTaSevenReserve{#3}{#4}{#5}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenAt[8]{%
+ \OLPTaSevenUnitTF{#1}{#2}{#3}{\OLPTaSevenLine{#4}{#5}{#6}{#7}{#8}}{}}
+\AddToHook{begindocument/end}[olp-ta-f7-seven-boundaries]{%
+\AddToHook{para/begin}[olp-ta-f7-seven-paragraphs]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenAt{sth}{z}{nat}{25}{26}{F6-TA202}{20}{1}%
+  \OLPTaSevenAt{fol}{ntd}{prq}{29}{30}{F6-TA241}{22}{1}%
+  \OLPTaSevenAt{fol}{ntd}{ide}{85}{87}{F6-TA244}{28}{1}%
+ }{}%
+}%
+\AddToHook{cmd/olsection/before}[olp-ta-f7-seven-olsection]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenAt{his}{set}{hilbertcurve}{12}{12}{F6-TA203}{26}{0}%
+ }{}%
+}%
+\AddToHook{cmd/item/before}[olp-ta-f7-seven-item]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenAt{fol}{ntd}{ppr}{84}{84}{F6-TA242}{24}{0}%
+  \OLPTaSevenAt{fol}{ntd}{sou}{237}{238}{F6-TA243}{24}{0}%
+ }{}%
+}%
+\NewCommandCopy\OLPTaSevenOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{z}}}%
+   {\OLPTaSevenLine{9}{9}{F6-TA201}{32}{0}}{}%
+ }{}%
+ \IfNoValueTF{#1}
+  {\OLPTaSevenOriginalChapter{#2}{#3}{#4}}
+  {\OLPTaSevenOriginalChapter[#1]{#2}{#3}{#4}}}
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f7-seven-boundaries}{after}{olp-ta-f6-v4-boundaries}
+\makeatother

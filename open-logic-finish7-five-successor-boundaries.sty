@@ -1,0 +1,70 @@
+% Four source-bound recovered Tamil vertical boundaries plus one scoped math action; new code MIT.
+\ProvidesFile{open-logic-finish7-five-successor-boundaries.sty}[2026/12/07 OLP finite Tamil boundaries]
+\makeatletter
+\newcommand*\OLPTaSevenSuccessorUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+ test {\ifdefstring{\theolchapter}{#2}} and
+ test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTaSevenSuccessorReserve[3]{%
+ \ifcsname OLPTaSevenSuccessorDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTaSevenSuccessorDone:#1\endcsname{1}%
+  \typeout{OLP-TA7-SUCCESSOR #1 page=\thepage\space line=\the\inputlineno}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenSuccessorLine[5]{%
+ \ifnum\inputlineno<#1\relax\else
+  \ifnum\inputlineno>#2\relax\else
+   \OLPTaSevenSuccessorReserve{#3}{#4}{#5}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenSuccessorAt[8]{%
+ \OLPTaSevenSuccessorUnitTF{#1}{#2}{#3}{\OLPTaSevenSuccessorLine{#4}{#5}{#6}{#7}{#8}}{}}
+\newcommand*\OLPTaSevenSuccessorMathAt[6]{%
+ \OLPTaSevenSuccessorUnitTF{#1}{#2}{#3}{%
+  \ifnum\inputlineno<#4\relax\else
+   \ifnum\inputlineno>#5\relax\else
+    \ifcsname OLPTaSevenSuccessorDone:#6\endcsname\else
+     \expandafter\gdef\csname OLPTaSevenSuccessorDone:#6\endcsname{1}%
+     \typeout{OLP-TA7-SUCCESSOR #6 page=\thepage\space line=\the\inputlineno}%
+     \binoppenalty=10000\relax
+     \relpenalty=10000\relax
+    \fi
+   \fi
+  \fi
+ }{}}
+\AddToHook{begindocument/end}[olp-ta-f7-successor-boundaries]{%
+\AddToHook{cmd/item/before}[olp-ta-f7-successor-item]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenSuccessorAt{pl}{ntd}{ppr}{116}{116}{F7-TA001}{24}{0}%
+  \OLPTaSevenSuccessorAt{pl}{ntd}{sou}{68}{69}{F7-TA002}{20}{0}%
+ }{}%
+}%
+\AddToHook{para/begin}[olp-ta-f7-successor-paragraphs]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenSuccessorAt{fol}{tab}{qrl}{63}{66}{F7-TA003}{18}{1}%
+ }{}%
+}%
+\BeforeBeginEnvironment{axiom}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenSuccessorAt{sth}{ordinals}{replacement}{22}{22}{F7-TA004}{12}{0}%
+ }{}%
+}%
+\AtBeginEnvironment{prob}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenSuccessorMathAt{sth}{ord-arithmetic}{expo}{68}{68}{F7-TA005}%
+ }{}%
+}%
+\NewCommandCopy\OLPTaSevenSuccessorOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+ }{}%
+ \IfNoValueTF{#1}
+  {\OLPTaSevenSuccessorOriginalChapter{#2}{#3}{#4}}
+  {\OLPTaSevenSuccessorOriginalChapter[#1]{#2}{#3}{#4}}}
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f7-successor-boundaries}{after}{olp-ta-f7-seven-boundaries}
+\makeatother

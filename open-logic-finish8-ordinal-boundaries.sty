@@ -1,0 +1,28 @@
+% Two exact Tamil ordinal announcement boundaries; new code MIT.
+\ProvidesFile{open-logic-finish8-ordinal-boundaries.sty}[2026/12/08 OLP Tamil ordinal boundaries]
+\makeatletter
+\newcommand*\OLPTaEightOrdinalAt[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{sth}} and
+ test {\ifdefstring{\theolchapter}{ordinals}} and
+ test {\ifdefstring{\theolsection}{#1}}}{%
+  \ifnum\inputlineno<#2\relax\else
+   \ifnum\inputlineno>#3\relax\else
+    \ifcsname OLPTaEightOrdinalDone:#4\endcsname\else
+     \expandafter\gdef\csname OLPTaEightOrdinalDone:#4\endcsname{1}%
+     \typeout{OLP-TA8-ORDINAL #4 page=\thepage\space line=\the\inputlineno}%
+     \vadjust pre{\Needspace{#5\baselineskip}}%
+    \fi
+   \fi
+  \fi
+ }{}%
+}
+\AddToHook{begindocument/end}[olp-ta-f8-ordinal-boundaries]{%
+ \AddToHook{para/begin}[olp-ta-f8-ordinal-paragraphs]{%
+  \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+   \OLPTaEightOrdinalAt{basic}{124}{125}{F7-TA022}{12}%
+   \OLPTaEightOrdinalAt{opps}{20}{22}{F7-TA023}{16}%
+  }{}%
+ }%
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f8-ordinal-boundaries}{after}{olp-ta-f7-v9five-boundaries}
+\makeatother

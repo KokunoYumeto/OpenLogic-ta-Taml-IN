@@ -18,57 +18,57 @@ SECTIONS = [
     {
         "title": "கணங்கள், தொடர்புகள், சார்புகள் மற்றும் எண்கணிதக் கட்டமைப்புகள்",
         "roots": [
-            "translation/content/sets-functions-relations/sets/sets.tex",
-            "translation/content/sets-functions-relations/relations/relations-complete.tex",
-            "translation/content/sets-functions-relations/functions/functions.tex",
-            "translation/content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex",
-            "translation/content/sets-functions-relations/arithmetization/arithmetization.tex",
-            "translation/content/sets-functions-relations/infinite/infinite.tex",
+            "content/sets-functions-relations/sets/sets.tex",
+            "content/sets-functions-relations/relations/relations-complete.tex",
+            "content/sets-functions-relations/functions/functions.tex",
+            "content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex",
+            "content/sets-functions-relations/arithmetization/arithmetization.tex",
+            "content/sets-functions-relations/infinite/infinite.tex",
         ],
         "notes": [
-            "translation/sets-notes.tex",
-            "translation/relations-notes.tex",
-            "translation/functions-notes.tex",
-            "translation/size-notes.tex",
-            "translation/arithmetization-notes.tex",
-            "translation/infinite-notes.tex",
+            "edition/previous-drivers/sets-notes.tex",
+            "edition/previous-drivers/relations-notes.tex",
+            "edition/previous-drivers/functions-notes.tex",
+            "edition/previous-drivers/size-notes.tex",
+            "edition/previous-drivers/arithmetization-notes.tex",
+            "edition/previous-drivers/infinite-notes.tex",
         ],
         "bibliography": True,
     },
     {
         "title": "நிறுவல் முறைமைகள்: தொடர்கணிதம், இயற்கை வருவித்தல், அட்டவணை மரங்கள்",
         "roots": [
-            "translation/content/first-order-logic/proof-systems/proof-systems.tex",
-            "translation/content/first-order-logic/sequent-calculus/sequent-calculus.tex",
-            "translation/content/first-order-logic/natural-deduction/natural-deduction.tex",
-            "translation/content/first-order-logic/tableaux/tableaux.tex",
+            "content/first-order-logic/proof-systems/proof-systems.tex",
+            "content/first-order-logic/sequent-calculus/sequent-calculus.tex",
+            "content/first-order-logic/natural-deduction/natural-deduction.tex",
+            "content/first-order-logic/tableaux/tableaux.tex",
         ],
     },
     {
         "title": "அடிகோள் வருவித்தல்",
         "roots": [
-            "translation/content/first-order-logic/axiomatic-deduction/axiomatic-deduction.tex"
+            "content/first-order-logic/axiomatic-deduction/axiomatic-deduction.tex"
         ],
     },
     {
         "title": "கணிப்புத்தன்மை",
-        "roots": ["translation/content/computability/computability.tex"],
+        "roots": ["content/computability/computability.tex"],
     },
     {
         "title": "டியூரிங் பொறிகள்",
-        "roots": ["translation/content/turing-machines/turing-machines.tex"],
+        "roots": ["content/turing-machines/turing-machines.tex"],
     },
     {
         "title": "முழுமையின்மையும் எண்கணிதமாக்கலும்",
         "roots": [
-            "translation/content/incompleteness/introduction/introduction.tex",
-            "translation/content/incompleteness/arithmetization-syntax/arithmetization-syntax.tex",
+            "content/incompleteness/introduction/introduction.tex",
+            "content/incompleteness/arithmetization-syntax/arithmetization-syntax.tex",
         ],
     },
     {
         "title": "ராபின்சன் Q இல் பிரதிநிதித்துவப்படுத்தல்",
         "roots": [
-            "translation/content/incompleteness/representability-in-q/representability-in-q.tex"
+            "content/incompleteness/representability-in-q/representability-in-q.tex"
         ],
     },
 ]
@@ -84,8 +84,8 @@ SUPPORT = {
     "upstream/sty/ptolemaicastronomy.sty": "olt-ptolemaicastronomy.sty",
     "upstream/open-logic-config.sty": "olt-open-logic-config.sty",
     "upstream/open-logic-envs.sty": "olt-open-logic-envs.sty",
-    "translation/tamil-config.sty": "olt-tamil-config.sty",
-    "translation/tamil-pdf-math.sty": "olt-tamil-pdf-math.sty",
+    "edition/previous-drivers/translation/tamil-config.sty": "olt-tamil-config.sty",
+    "edition/previous-drivers/translation/tamil-pdf-math.sty": "olt-tamil-pdf-math.sty",
     "upstream/bib/open-logic.bib": "olt-open-logic.bib",
     "upstream/bib/natbib-oup.bst": "olt-natbib-oup.bst",
 }
@@ -140,7 +140,7 @@ manifest = {
     )
 }
 manifest_by_translation_path = {
-    "translation/" + row["source_path"]: row for row in manifest.values()
+    '' + row["source_path"]: row for row in manifest.values()
 }
 
 translation_paths: set[str] = set()

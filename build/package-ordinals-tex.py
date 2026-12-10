@@ -10,7 +10,7 @@ import subprocess
 REPO = Path(__file__).resolve().parents[1]
 STATE = Path(r"C:\interlanguage-task-state\openlogic-ta-Taml-IN")
 SOURCE_COMMIT = "449c3bfb90971941eb59715863f31e8e752434ba"
-ROOT = "translation/content/set-theory/ordinals/ordinals.tex"
+ROOT = "content/set-theory/ordinals/ordinals.tex"
 OUTPUT = REPO / "release" / "openlogic-ta-Taml-IN-set-theory-ordinals-11-units.tex"
 
 SUPPORT = {
@@ -24,8 +24,8 @@ SUPPORT = {
     "upstream/sty/ptolemaicastronomy.sty": "olt-ord-ptolemaicastronomy.sty",
     "upstream/open-logic-config.sty": "olt-ord-open-logic-config.sty",
     "upstream/open-logic-envs.sty": "olt-ord-open-logic-envs.sty",
-    "translation/tamil-config.sty": "olt-ord-tamil-config.sty",
-    "translation/tamil-pdf-math.sty": "olt-ord-tamil-pdf-math.sty",
+    "edition/previous-drivers/translation/tamil-config.sty": "olt-ord-tamil-config.sty",
+    "edition/previous-drivers/translation/tamil-pdf-math.sty": "olt-ord-tamil-pdf-math.sty",
     "upstream/bib/open-logic.bib": "olt-ord-open-logic.bib",
     "upstream/bib/natbib-oup.bst": "olt-ord-natbib-oup.bst",
 }
@@ -74,7 +74,7 @@ manifest = {
     )
 }
 manifest_by_translation_path = {
-    "translation/" + row["source_path"]: row for row in manifest.values()
+    '' + row["source_path"]: row for row in manifest.values()
 }
 
 translation_paths: set[str] = set()
@@ -208,16 +208,16 @@ mapping_lines.extend(
 )
 mapping = "\n".join(mapping_lines)
 
-master = git_blob("build/tamil-set-theory-ordinals.tex").decode("utf-8")
+master = git_blob("edition/previous-drivers/build/tamil-set-theory-ordinals.tex").decode("utf-8")
 master = master.replace(r"\newcommand{\olpath}{../upstream}", r"\newcommand{\olpath}{.}")
 master = master.replace(r"\input{\olpath/sty/open-logic.sty}", r"\input{olt-ord-open-logic.sty}")
-master = master.replace(r"\input{../translation/tamil-config.sty}", r"\input{olt-ord-tamil-config.sty}")
+master = master.replace(r"\input{../edition/previous-drivers/translation/tamil-config.sty}", r"\input{olt-ord-tamil-config.sty}")
 master = master.replace(
-    r"\input{../translation/tamil-pdf-math.sty}",
+    r"\input{../edition/previous-drivers/translation/tamil-pdf-math.sty}",
     r"\input{olt-ord-tamil-pdf-math.sty}" + "\n" + mapping,
 )
 master = master.replace(
-    r"\subfile{../translation/content/set-theory/ordinals/ordinals.tex}",
+    r"\subfile{../content/set-theory/ordinals/ordinals.tex}",
     r"\TAIncludePath{content/set-theory/ordinals/ordinals.tex}",
 )
 master = master.replace(
@@ -270,8 +270,8 @@ receipt = {
         "accepted_pdf_replaced": False,
     },
     "reader_master": {
-        "source_path": "build/tamil-set-theory-ordinals.tex",
-        "source_sha256": sha256(git_blob("build/tamil-set-theory-ordinals.tex")),
+        "source_path": "edition/previous-drivers/build/tamil-set-theory-ordinals.tex",
+        "source_sha256": sha256(git_blob("edition/previous-drivers/build/tamil-set-theory-ordinals.tex")),
         "assembled_executable_sha256": sha256(master.encode("utf-8")),
     },
     "asset": {

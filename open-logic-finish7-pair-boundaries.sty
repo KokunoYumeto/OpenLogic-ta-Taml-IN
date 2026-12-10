@@ -1,0 +1,42 @@
+% Two whole-review source-bound Tamil debug boundaries; new code MIT.
+\ProvidesFile{open-logic-finish7-pair-boundaries.sty}[2026/12/07 OLP finite Tamil boundaries]
+\makeatletter
+\newcommand*\OLPTaSevenPairUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+ test {\ifdefstring{\theolchapter}{#2}} and
+ test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTaSevenPairReserve[3]{%
+ \ifcsname OLPTaSevenPairDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTaSevenPairDone:#1\endcsname{1}%
+  \typeout{OLP-TA7-PAIR #1 page=\thepage\space line=\the\inputlineno}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenPairLine[5]{%
+ \ifnum\inputlineno<#1\relax\else
+  \ifnum\inputlineno>#2\relax\else
+   \OLPTaSevenPairReserve{#3}{#4}{#5}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenPairAt[8]{%
+ \OLPTaSevenPairUnitTF{#1}{#2}{#3}{\OLPTaSevenPairLine{#4}{#5}{#6}{#7}{#8}}{}}
+\AddToHook{begindocument/end}[olp-ta-f7-pair-boundaries]{%
+\AddToHook{para/begin}[olp-ta-f7-pair-paragraphs]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenPairAt{fol}{tab}{pro}{98}{105}{F7-TA009}{20}{1}%
+  \OLPTaSevenPairAt{sth}{z}{power}{32}{32}{F7-TA010}{10}{1}%
+ }{}%
+}%
+\NewCommandCopy\OLPTaSevenPairOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+ }{}%
+ \IfNoValueTF{#1}
+  {\OLPTaSevenPairOriginalChapter{#2}{#3}{#4}}
+  {\OLPTaSevenPairOriginalChapter[#1]{#2}{#3}{#4}}}
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f7-pair-boundaries}{after}{olp-ta-f7-successor-boundaries}
+\makeatother

@@ -10,8 +10,8 @@ import subprocess
 REPO = Path(__file__).resolve().parents[1]
 STATE = Path(r"C:\interlanguage-task-state\openlogic-ta-Taml-IN")
 SOURCE_COMMIT = "3d20aea0980eddfb823c4e4c9aedf84b4eaedbe3"
-ROOT = "translation/content/set-theory/spine/spine.tex"
-MASTER = "build/tamil-set-theory-spine.tex"
+ROOT = "content/set-theory/spine/spine.tex"
+MASTER = "edition/previous-drivers/build/tamil-set-theory-spine.tex"
 OUTPUT = REPO / "release" / "openlogic-ta-Taml-IN-set-theory-stages-ranks-7-units.tex"
 PDF = REPO / "readers" / "set-theory-stages-ranks-ta-Taml-IN.pdf"
 PDF_SHA256 = "a22bd7308a8c725f70eca6e1262401d43f5fda37743f9cc7f64fd6826bc0c58d"
@@ -27,8 +27,8 @@ SUPPORT = {
     "upstream/sty/ptolemaicastronomy.sty": "olt-spine-ptolemaicastronomy.sty",
     "upstream/open-logic-config.sty": "olt-spine-open-logic-config.sty",
     "upstream/open-logic-envs.sty": "olt-spine-open-logic-envs.sty",
-    "translation/tamil-config.sty": "olt-spine-tamil-config.sty",
-    "translation/tamil-pdf-math.sty": "olt-spine-tamil-pdf-math.sty",
+    "edition/previous-drivers/translation/tamil-config.sty": "olt-spine-tamil-config.sty",
+    "edition/previous-drivers/translation/tamil-pdf-math.sty": "olt-spine-tamil-pdf-math.sty",
     "upstream/bib/open-logic.bib": "olt-spine-open-logic.bib",
     "upstream/bib/natbib-oup.bst": "olt-spine-natbib-oup.bst",
 }
@@ -74,7 +74,7 @@ manifest = {
     )
 }
 manifest_by_path = {
-    "translation/" + row["source_path"]: row for row in manifest.values()
+    '' + row["source_path"]: row for row in manifest.values()
 }
 translation_paths: set[str] = set()
 
@@ -198,13 +198,13 @@ mapping = "\n".join(mapping_lines)
 master = git_blob(MASTER).decode("utf-8")
 master = master.replace(r"\newcommand{\olpath}{../upstream}", r"\newcommand{\olpath}{.}")
 master = master.replace(r"\input{\olpath/sty/open-logic.sty}", r"\input{olt-spine-open-logic.sty}")
-master = master.replace(r"\input{../translation/tamil-config.sty}", r"\input{olt-spine-tamil-config.sty}")
+master = master.replace(r"\input{../edition/previous-drivers/translation/tamil-config.sty}", r"\input{olt-spine-tamil-config.sty}")
 master = master.replace(
-    r"\input{../translation/tamil-pdf-math.sty}",
+    r"\input{../edition/previous-drivers/translation/tamil-pdf-math.sty}",
     r"\input{olt-spine-tamil-pdf-math.sty}" + "\n" + mapping,
 )
 master = master.replace(
-    r"\subfile{../translation/content/set-theory/spine/spine.tex}",
+    r"\subfile{../content/set-theory/spine/spine.tex}",
     r"\TAIncludePath{content/set-theory/spine/spine.tex}",
 )
 master = master.replace(

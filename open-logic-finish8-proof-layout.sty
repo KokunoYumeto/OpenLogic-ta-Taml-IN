@@ -1,0 +1,13 @@
+% SPDX-License-Identifier: MIT
+% Exact current-source paragraph endpoint; no prose or formula replacement.
+\ProvidesFile{open-logic-finish8-proof-layout.sty}
+\newcommand*\OLPTaEightProofEndpoint{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{pl}} and
+  test {\ifdefstring{\theolchapter}{ntd}} and
+  test {\ifdefstring{\theolsection}{sou}}}{%
+  \ifnum\inputlineno=298\relax
+   \typeout{OLP-TA8-PROOF-END pl:ntd:sou;line=\the\inputlineno}%
+   \unskip\nobreak\hfill\nobreak\openbox\NoEndMark
+  \fi}{}%
+}
+\AddToHook{para/end}{\OLPTaEightProofEndpoint}

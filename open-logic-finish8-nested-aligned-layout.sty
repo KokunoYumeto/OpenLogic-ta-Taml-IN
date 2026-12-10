@@ -1,0 +1,16 @@
+% SPDX-License-Identifier: MIT
+% Preserve the aligned rows and select their final-row baseline at two proof endpoints.
+\ProvidesFile{open-logic-finish8-nested-aligned-layout.sty}
+\makeatletter
+\newcommand\OLPTaEightBottomAligned[1][b]{\start@aligned{#1}\m@ne}
+\newcommand*\OLPTaEightAlignedEndpoint{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{lam}} and test {\ifdefstring{\theolchapter}{syn}} and test {\ifdefstring{\theolsection}{sub}}}{%
+  \ifboolexpr{test {\ifnumequal{\inputlineno}{92}} or test {\ifnumequal{\inputlineno}{133}}}{%
+   \let\aligned@a\OLPTaEightBottomAligned
+   \typeout{OLP-TA8-ALIGNED-END lam:syn:sub;line=\the\inputlineno}%
+  }{}%
+ }{}%
+}
+\pretocmd{\aligned}{\OLPTaEightAlignedEndpoint}{}{%
+ \PackageError{olp-finish8-nested-aligned}{Expected aligned entry absent}{Review the bound environment before adapting it.}}
+\makeatother

@@ -16,7 +16,7 @@ DESTINATION = REPO / "release" / "openlogic-ta-Taml-IN-complete-source.zip"
 SOURCE_REVISION = "9620cc73f9c8e0ad003c514a5d3748f29611c4c0"
 ZIP_TIME = (2026, 9, 28, 0, 0, 0)
 SUPPORT = [
-    "build/tamil-complete.tex", "build/tamil-source-companion.tex",
+    "edition/previous-drivers/build/tamil-complete.tex", "edition/previous-drivers/build/tamil-source-companion.tex",
     "build/tamil-complete-direct.tex", "build/tamil-source-companion-direct.tex",
     "build/tamil-complete-722-direct.tex", "build/tamil-complete-722-direct.qa.json",
     "build/build-tamil.ps1", "build/build-epub-html.ps1",

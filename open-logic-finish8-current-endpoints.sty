@@ -1,0 +1,50 @@
+% SPDX-License-Identifier: MIT
+% Exact current-source proof paragraphs and inline-math endpoints.
+\ProvidesFile{open-logic-finish8-current-endpoints.sty}
+\newcommand*\OLPTaCurrentEndpointSquare[1]{%
+ \ifcsdef{OLPTaCurrentEndpointDone:#1}{}{%
+  \csgdef{OLPTaCurrentEndpointDone:#1}{1}%
+  \typeout{OLP-TA8-CURRENT-ENDPOINT #1 mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}%
+  \unskip\nobreak\hfill\nobreak\openbox\NoEndMark
+ }%
+}
+\newcommand*\OLPTaCurrentEndpointParagraph{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{complete}} and
+  test {\ifdefstring{\theolpart}{pl}} and
+  test {\ifdefstring{\InTheoType}{proof}}}{%
+  \ifinner\else
+   \ifboolexpr{test {\ifdefstring{\theolchapter}{axd}} and
+    test {\ifdefstring{\theolsection}{sou}} and
+    test {\ifnumequal{\inputlineno}{87}}}{%
+     \OLPTaCurrentEndpointSquare{F8-TA-V3-COMPLETE-12-30-PROOF-END-MARKER}%
+   }{}%
+   \ifboolexpr{test {\ifdefstring{\theolchapter}{com}} and
+    test {\ifdefstring{\theolsection}{mod}} and
+    test {\ifnumequal{\inputlineno}{261}}}{%
+     \iftag{prvIf}{\iftag{probIf}{\iftag{prvIff}{}{%
+      \OLPTaCurrentEndpointSquare{F8-TA-V3-COMPLETE-13-5-PROOF-END-MARKER}%
+     }}{}}{}%
+   }{}%
+  \fi
+ }{}%
+}
+\AddToHook{para/end}{\OLPTaCurrentEndpointParagraph}
+\newcommand*\OLPTaCurrentInlineEndpoint{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{debug}} and
+  test {\ifdefstring{\theolpart}{sth}} and
+  test {\ifdefstring{\theolchapter}{ordinals}} and
+  test {\ifdefstring{\theolsection}{basic}} and
+  test {\ifnumequal{\inputlineno}{83}}}{%
+   \relpenalty=10000\relax\binoppenalty=10000\relax
+   \typeout{OLP-TA8-CURRENT-INLINE F8-TA-V3-DEBUG-66-17-FINAL-OPERAND mode=debug unit=sth:ordinals:basic line=\the\inputlineno}%
+ }{}%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{complete}} and
+  test {\ifdefstring{\theolpart}{sth}} and
+  test {\ifdefstring{\theolchapter}{ord-arithmetic}} and
+  test {\ifdefstring{\theolsection}{expo}} and
+  test {\ifdefstring{\InTheoType}{probd}}}{%
+   \relpenalty=10000\relax\binoppenalty=10000\relax
+   \typeout{OLP-TA8-CURRENT-INLINE F8-TA-V3-COMPLETE-69-4-CLOSING-DELIMITER mode=complete unit=sth:ord-arithmetic:expo deferred=probd line=\the\inputlineno}%
+ }{}%
+}
+\everymath\expandafter{\the\everymath\OLPTaCurrentInlineEndpoint}

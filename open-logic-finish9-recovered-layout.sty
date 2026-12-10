@@ -1,0 +1,139 @@
+% SPDX-License-Identifier: MIT
+% Exact current-source Tamil layout candidates; no translated source edits.
+\ProvidesFile{open-logic-finish9-recovered-layout.sty}[2026/12/09 bounded Tamil reader layout]
+\makeatletter
+\newcommand*\OLPTaFNineAt[6]{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{#1}} and
+  test {\ifdefstring{\theolpart}{#2}} and
+  test {\ifdefstring{\theolchapter}{#3}} and
+  test {\ifdefstring{\theolsection}{#4}} and
+  test {\ifnumequal{\inputlineno}{#5}}}{#6}{}%
+}
+\newcommand*\OLPTaFNineNote[1]{%
+ \typeout{OLP-TA9-LAYOUT #1 mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}%
+}
+\newcommand*\OLPTaFNineReserve[2]{%
+ \ifcsdef{OLPTaFNineDone:#1}{}{%
+  \csgdef{OLPTaFNineDone:#1}{1}%
+  \OLPTaFNineNote{#1}%
+  \ifhmode\vadjust pre{\Needspace{#2\baselineskip}}%
+  \else\Needspace{#2\baselineskip}\fi
+ }%
+}
+% Short entire inline expressions only; this setting is local to the math group.
+\newcommand*\OLPTaFNineShortMath[1]{%
+ \relpenalty=10000\relax\binoppenalty=10000\relax
+ \OLPTaFNineNote{#1}%
+}
+% Keep only the less-than relation with its bound. Other relation penalties remain.
+\newcommand*\OLPTaFNineBound[1]{%
+ \mathchardef\OLPTaFNineLess=\mathcode`\<\relax
+ \mathcode`\<="8000\relax
+ \begingroup\lccode`\~=`\<\lowercase{\endgroup\def~}{\OLPTaFNineLess\nobreak}%
+ \OLPTaFNineNote{#1}%
+}
+\NewCommandCopy\OLPTaFNineOriginalProves\Proves
+\newcommand*\OLPTaFNineProves[1]{%
+ \RenewDocumentCommand\Proves{t{/} o}{%
+  \IfBooleanTF{##1}{%
+   \IfNoValueTF{##2}{\OLPTaFNineOriginalProves/}{\OLPTaFNineOriginalProves/[##2]}%
+  }{%
+   \IfNoValueTF{##2}{\OLPTaFNineOriginalProves}{\OLPTaFNineOriginalProves[##2]}%
+  }\nobreak}%
+ \OLPTaFNineNote{#1}%
+}
+\NewCommandCopy\OLPTaFNineOriginalBredpar\bredpar
+\newcommand*\OLPTaFNineReduction[1]{%
+ \def\bredpar{\OLPTaFNineOriginalBredpar\nobreak}%
+ \OLPTaFNineNote{#1}%
+}
+\NewCommandCopy\OLPTaFNineOriginalEqual\equal
+\newcommand*\OLPTaFNineEquivalence[1]{%
+ \RenewDocumentCommand\equal{o}{%
+  \IfNoValueTF{##1}{\OLPTaFNineOriginalEqual}{\OLPTaFNineOriginalEqual[##1]}\nobreak}%
+ \OLPTaFNineNote{#1}%
+}
+\NewCommandCopy\OLPTaFNineOriginalTabular\tabular
+\newcommand*\OLPTaFNineTableBottom[1]{%
+ \def\tabular{\@ifnextchar[{\OLPTaFNineOriginalTabular}{\OLPTaFNineOriginalTabular[b]}}%
+ \OLPTaFNineNote{#1}%
+}
+\newcommand*\OLPTaFNineCalculation[1]{%
+ \OLPTaFNineNote{#1 old-interdisplay=\the\interdisplaylinepenalty}%
+ \predisplaypenalty=10000\relax
+ \allowdisplaybreaks[1]%
+}
+% ntheorem's final-row hook runs while the align row is still active.
+\newcommand*\OLPTaFNinePrepareFinalAlign{%
+ \iftag{prvIf}{\iftag{prvIff}{}{%
+  \def\SetOnlyEndMark{%
+   \global\tag@true
+   \gdef\df@tag{\maketag@@@{\openbox}}%
+   \NoEndMark
+   \OLPTaFNineNote{COMPLETE-49-15-INDUCTION-PROOF-ENDPOINT}%
+  }%
+ }}{}%
+}
+
+\AddToHook{begindocument/end}[olp-ta-f9-layout]{%
+ \AddToHook{para/begin}[olp-ta-f9-layout]{%
+ \OLPTaFNineAt{complete}{cmp}{rec}{par}{35}{\OLPTaFNineReserve{COMPLETE-29-15-TWO-OPERATIONS}{6}}%
+ \OLPTaFNineAt{complete}{cmp}{thy}{eqc}{157}{\OLPTaFNineReserve{COMPLETE-30-10-ANNOUNCEMENT}{7}}%
+ \OLPTaFNineAt{complete}{tur}{mac}{hal}{48}{\OLPTaFNineReserve{COMPLETE-31-16-REJECT-STATE-PARAGRAPH}{14}}%
+ \OLPTaFNineAt{complete}{tur}{mac}{var}{75}{\OLPTaFNineReserve{COMPLETE-31-9-VARIANT-CLAIM}{6}}%
+ \OLPTaFNineAt{debug}{lam}{syn}{fv}{52}{\OLPTaFNineReserve{DEBUG-42-10-DEFINITION-ANNOUNCEMENT}{10}}%
+ \OLPTaFNineAt{complete}{inc}{inp}{lob}{72}{\OLPTaFNineReserve{COMPLETE-37-10-ARGUMENT-ANNOUNCEMENT}{8}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{lob}{72}{\OLPTaFNineReserve{DEBUG-37-10-ARGUMENT-ANNOUNCEMENT}{8}}%
+ \OLPTaFNineAt{debug}{inc}{tcp}{int}{34}{\OLPTaFNineReserve{DEBUG-36-1-THEORY-DEFINITION-BOUNDARY}{6}}%
+ \OLPTaFNineAt{debug}{inc}{tcp}{cqn}{52}{\OLPTaFNineReserve{DEBUG-36-5-RELATION-ANNOUNCEMENT}{6}}%
+ }%
+ \BeforeBeginEnvironment{thm}{%
+ \OLPTaFNineAt{complete}{cmp}{thy}{hlt}{25}{\OLPTaFNineReserve{COMPLETE-30-6-STATEMENT-BOUNDARY}{10}}%
+ }%
+ \BeforeBeginEnvironment{ex}{%
+ \OLPTaFNineAt{complete}{tur}{mac}{hal}{27}{\OLPTaFNineReserve{COMPLETE-31-16-EXAMPLE-INTRODUCTION}{14}}%
+ }%
+ \BeforeBeginEnvironment{defn}{%
+ \OLPTaFNineAt{complete}{tur}{und}{rep}{63}{\OLPTaFNineReserve{COMPLETE-32-9-DEFINITION-LIST}{8}}%
+ \OLPTaFNineAt{debug}{lam}{syn}{trm}{19}{\OLPTaFNineReserve{DEBUG-42-1-DEFINITION-ANNOUNCEMENT}{7}}%
+ }%
+ \AddToHook{cmd/]/after}[olp-ta-f9-layout]{%
+ \OLPTaFNineAt{complete}{lam}{int}{pr}{111}{\OLPTaFNineReserve{COMPLETE-41-11-BASE-LIST}{6}}%
+ }%
+ \AfterEndEnvironment{align*}{%
+ \OLPTaFNineAt{debug}{inc}{art}{plk}{50}{\OLPTaFNineReserve{DEBUG-34-13-RULE-TABLE-ANNOUNCEMENT}{14}}%
+ }%
+ \everymath\expandafter{\the\everymath
+ \OLPTaFNineAt{debug}{inc}{req}{rpc}{69}{\OLPTaFNineProves{DEBUG-35-4-INLINE-CONCLUSION-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{req}{bre}{84}{\OLPTaFNineShortMath{DEBUG-35-14-INLINE-CONCLUSION-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{req}{bre}{170}{\OLPTaFNineShortMath{DEBUG-35-16-INLINE-SUM-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{req}{min}{262}{\OLPTaFNineBound{DEBUG-35-26-INLINE-BOUND-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{s1c}{30}{\OLPTaFNineBound{DEBUG-35-32-INLINE-BOUND-WRAPS}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{s1c}{34}{\OLPTaFNineBound{DEBUG-35-32-INLINE-BOUND-WRAPS}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{s1c}{163}{\OLPTaFNineShortMath{DEBUG-35-35-INLINE-CONCLUSION-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{s1c}{169}{\OLPTaFNineShortMath{DEBUG-35-36-INLINE-VALUATION-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{tcp}{ins}{18}{\OLPTaFNineShortMath{DEBUG-36-8-INLINE-SET-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{tcp}{inc}{46}{\OLPTaFNineShortMath{DEBUG-36-9-INLINE-CONTRADICTION-PAGEBREAK}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{tar}{66}{\OLPTaFNineShortMath{DEBUG-37-13-INLINE-COMPUTATION-WRAP}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{ros}{47}{\OLPTaFNineShortMath{DEBUG-37-7-INLINE-REFUTATION-WRAP}}%
+ \OLPTaFNineAt{debug}{lam}{cr}{pb}{99}{\OLPTaFNineReduction{DEBUG-43-6-INLINE-REDUCTION-WRAP}}%
+ \OLPTaFNineAt{debug}{lam}{cr}{pb}{101}{\OLPTaFNineReduction{DEBUG-43-6-INLINE-REDUCTION-WRAP}}%
+ \OLPTaFNineAt{debug}{lam}{ldf}{fp}{167}{\OLPTaFNineEquivalence{DEBUG-44-6-INLINE-EQUIVALENCE-WRAP}}%
+ }%
+ \AtBeginEnvironment{align}{%
+ \OLPTaFNineAt{complete}{inc}{inp}{lob}{107}{\OLPTaFNineCalculation{COMPLETE-37-10-PROOF-CALCULATION}}%
+ \OLPTaFNineAt{debug}{inc}{inp}{lob}{107}{\OLPTaFNineCalculation{DEBUG-37-10-PROOF-CALCULATION}}%
+ }%
+ \AtBeginEnvironment{center}{%
+ \OLPTaFNineAt{debug}{mvl}{inf}{luk}{53}{\OLPTaFNineTableBottom{DEBUG-47-2-TABLE-PROOF-ENDPOINT}}%
+ \OLPTaFNineAt{complete}{mvl}{inf}{god}{57}{\OLPTaFNineTableBottom{COMPLETE-47-5-TABLE-PROOF-ENDPOINT}}%
+ \OLPTaFNineAt{debug}{mvl}{inf}{god}{57}{\OLPTaFNineTableBottom{DEBUG-47-5-TABLE-PROOF-ENDPOINT}}%
+ }%
+ \AtBeginEnvironment{align*}{%
+ \OLPTaFNineAt{complete}{nml}{syn}{tau}{125}{\OLPTaFNinePrepareFinalAlign}%
+ }%
+ \AddToHook{cmd/olsection/before}[olp-ta-f9-layout]{%
+ \OLPTaFNineAt{debug}{nml}{syn}{sch}{12}{\OLPTaFNineReserve{DEBUG-49-9-SECTION-HEADING}{9}}%
+ }%
+}%
+\makeatother

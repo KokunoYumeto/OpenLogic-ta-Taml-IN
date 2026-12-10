@@ -1,0 +1,219 @@
+% Finite current-reader source reservations; new code MIT.
+\ProvidesFile{open-logic-finish8-current-boundaries.sty}[2026/12/08 OLP finite current reader boundaries]
+\makeatletter
+\providecommand*\OLPTaCurrentReaderMode{none}
+\newcommand*\OLPTaCurrentReserveAt[9]{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{#1}} and
+  test {\ifdefstring{\theolpart}{#2}} and
+  test {\ifdefstring{\theolchapter}{#3}} and
+  test {\ifdefstring{\theolsection}{#4}}}{%
+  \ifnum\inputlineno=#5\relax
+   \ifcsdef{OLPTaCurrentSeen:#7}{}{\csgdef{OLPTaCurrentSeen:#7}{0}}%
+   \csnumgdef{OLPTaCurrentSeen:#7}{\csuse{OLPTaCurrentSeen:#7}+1}%
+   \ifnum\csuse{OLPTaCurrentSeen:#7}=#6\relax
+    \ifcsdef{OLPTaCurrentDone:#7}{}{%
+     \csgdef{OLPTaCurrentDone:#7}{1}%
+     \typeout{OLP-TA8-CURRENT #7 mode=#1 unit=#2:#3:#4 line=#5 occurrence=#6 reserve=#8 page=\thepage}%
+     \ifnum#9=1\relax
+      \vadjust pre{\Needspace{#8\baselineskip}}%
+     \else
+      \Needspace{#8\baselineskip}%
+     \fi
+    }%
+   \fi
+  \fi
+ }{}%
+}
+\AddToHook{begindocument/end}[olp-ta8-current-boundaries]{%
+\AddToHook{cmd/olsection/before}[olp-ta8-current-section]{%
+ % TA-F8-DEBUG-DEDUCTION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{pl}{axd}{ded}{17}{1}{F8-TA-CURRENT-001}{10}{0}%
+ % TA-F8-DEBUG-FOL-SOUNDNESS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{fol}{ntd}{sou}{14}{1}{F8-TA-CURRENT-002}{10}{0}%
+ % TA-F8-DEBUG-IDENTITY-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{fol}{ntd}{ide}{12}{1}{F8-TA-CURRENT-003}{10}{0}%
+ % TA-F8-DEBUG-TABLEAU-QUANTIFIERS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{fol}{tab}{qpr}{11}{1}{F8-TA-CURRENT-004}{10}{0}%
+ % TA-F8-DEBUG-TABLEAU-IDENTITY-SOUNDNESS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{fol}{tab}{sid}{12}{1}{F8-TA-CURRENT-005}{10}{0}%
+ % TA-F8-DEBUG-AXIOMATIC-PROVING-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{fol}{axd}{pro}{14}{1}{F8-TA-CURRENT-006}{10}{0}%
+ % TA-F8-DEBUG-INFINITY-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sth}{z}{infinity-again}{11}{1}{F8-TA-CURRENT-007}{10}{0}%
+ % TA-F8-DEBUG-ORDINAL-EXPONENTIATION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sth}{ord-arithmetic}{expo}{11}{1}{F8-TA-CURRENT-008}{10}{0}%
+ % TA-F8-DEBUG-CARDINAL-ORDINALS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sth}{cardinals}{cardsasords}{7}{1}{F8-TA-CURRENT-009}{10}{0}%
+ % TA-F8-DEBUG-PL-AXIOMATIC-RULES-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{pl}{axd}{rul}{14}{1}{F8-TA-CURRENT-010}{10}{0}%
+ % TA-F8-DEBUG-FREE-VARS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{fol}{syn}{fvs}{12}{1}{F8-TA-CURRENT-011}{10}{0}%
+ % TA-F8-DEBUG-SOL-ARITHMETIC-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sol}{met}{spa}{13}{1}{F8-TA-CURRENT-012}{10}{0}%
+ % TA-F8-DEBUG-SOL-LOWENHEIM-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sol}{met}{lst}{13}{1}{F8-TA-CURRENT-013}{10}{0}%
+ % TA-F8-DEBUG-ABSINF-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sth}{replacement}{absinf}{7}{1}{F8-TA-CURRENT-014}{10}{0}%
+ % TA-F8-DEBUG-COUNTABLECHOICE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sth}{choice}{countablechoice}{7}{1}{F8-TA-CURRENT-015}{10}{0}%
+ % F8-TA-COMPLETE-17-2-INTRODUCTION-BOUNDARY
+ \OLPTaCurrentReserveAt{complete}{fol}{mat}{exs}{13}{1}{F8-TA-CURRENT-053}{12}{0}%
+}%
+\BeforeBeginEnvironment{prop}{%
+ % TA-F8-DEBUG-BASIC-PROP66.22-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{sth}{ordinals}{basic}{204}{1}{F8-TA-CURRENT-016}{8}{0}%
+ % TA-F8-DEBUG-CARDARITH-PROP71.2-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{sth}{card-arithmetic}{opps}{53}{1}{F8-TA-CURRENT-017}{10}{0}%
+ % TA-F8-DEBUG-CARDARITH-PROP71.13-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{sth}{card-arithmetic}{simp}{154}{1}{F8-TA-CURRENT-018}{10}{0}%
+ % TA-F8-DEBUG-CARDARITH-PROP71.20-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{sth}{card-arithmetic}{ch}{74}{1}{F8-TA-CURRENT-019}{10}{0}%
+ % F8-TA-COMPLETE-22-19-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{fol}{axd}{ptn}{83}{1}{F8-TA-CURRENT-034}{10}{0}%
+ % F8-TA-COMPLETE-CARDINAL-MONOTONICITY-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{sth}{card-arithmetic}{opps}{74}{1}{F8-TA-CURRENT-043}{14}{0}%
+ % F8-TA-COMPLETE-71-23-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{sth}{card-arithmetic}{fix}{115}{1}{F8-TA-CURRENT-045}{10}{0}%
+ % F8-TA-COMPLETE-16-19-CONCLUSIONS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{syn}{ass}{283}{1}{F8-TA-CURRENT-051}{14}{0}%
+ % F8-TA-COMPLETE-17-12-STATEMENT-CONTINUATION
+ \OLPTaCurrentReserveAt{complete}{fol}{mat}{siz}{42}{1}{F8-TA-CURRENT-054}{18}{0}%
+ % F8-TA-COMPLETE-19-16-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{ptn}{145}{1}{F8-TA-CURRENT-060}{8}{0}%
+ % F8-TA-COMPLETE-20-19-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{fol}{ntd}{prv}{46}{1}{F8-TA-CURRENT-064}{10}{0}%
+ % F8-TA-COMPLETE-21-19-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{fol}{tab}{prv}{43}{1}{F8-TA-CURRENT-066}{10}{0}%
+}%
+\BeforeBeginEnvironment{thm}{%
+ % TA-F8-DEBUG-CANTOR-PLANE-THM76.1-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{his}{set}{cantorplane}{30}{1}{F8-TA-CURRENT-020}{10}{0}%
+ % TA-F8-DEBUG-ETA-THM42.47-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{lam}{syn}{eta}{68}{1}{F8-TA-CURRENT-021}{10}{0}%
+ % TA-F8-DEBUG-IL-SOUNDNESS-THM61.5-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{int}{tab}{sou}{98}{1}{F8-TA-CURRENT-022}{10}{0}%
+ % F8-TA-COMPLETE-20-27-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{fol}{ntd}{sou}{35}{1}{F8-TA-CURRENT-028}{10}{0}%
+ % F8-TA-COMPLETE-84-16-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{mod}{bas}{nsa}{42}{1}{F8-TA-CURRENT-079}{10}{0}%
+ % F8-TA-COMPLETE-85-4-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{pl}{prp}{com}{75}{1}{F8-TA-CURRENT-083}{12}{0}%
+}%
+\BeforeBeginEnvironment{lem}{%
+ % TA-F8-DEBUG-REFLECTION-LEM68.3-BOUNDARY
+ \OLPTaCurrentReserveAt{debug}{sth}{replacement}{refproofs}{20}{1}{F8-TA-CURRENT-023}{12}{0}%
+ % F8-TA-COMPLETE-66-9-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{sth}{ordinals}{iso}{80}{1}{F8-TA-CURRENT-038}{10}{0}%
+ % F8-TA-COMPLETE-66-14-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{sth}{ordinals}{basic}{14}{1}{F8-TA-CURRENT-039}{10}{0}%
+ % F8-TA-COMPLETE-P0876-LEMMA-LEADIN
+ \OLPTaCurrentReserveAt{complete}{sth}{ord-arithmetic}{using-addition}{86}{1}{F8-TA-CURRENT-047}{18}{0}%
+ % F8-TA-COMPLETE-6-3-LIST-BOUNDARY
+ \OLPTaCurrentReserveAt{complete}{sfr}{infinite}{dedekind}{60}{1}{F8-TA-CURRENT-048}{14}{0}%
+ % TA-COMPLETE-0603-LEMMA-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{lam}{int}{com}{13}{1}{F8-TA-CURRENT-068}{10}{0}%
+ % TA-COMPLETE-0609-LEMMA-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{lam}{syn}{unq}{19}{1}{F8-TA-CURRENT-069}{8}{0}%
+ % TA-COMPLETE-0638-LEMMA-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{lam}{ldf}{prf}{61}{1}{F8-TA-CURRENT-070}{12}{0}%
+ % F8-TA-COMPLETE-73-20-STATEMENT-CONTINUATION
+ \OLPTaCurrentReserveAt{complete}{pt}{seq}{inv}{220}{1}{F8-TA-CURRENT-071}{14}{0}%
+ % F8-TA-COMPLETE-85-3-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{pl}{prp}{com}{23}{1}{F8-TA-CURRENT-082}{16}{0}%
+}%
+\AddToHook{para/begin}[olp-ta8-current-para]{%
+ % TA-F8-DEBUG-DEDEKIND-DEFINITION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{sfr}{infinite}{dedekind}{94}{1}{F8-TA-CURRENT-024}{14}{1}%
+ % TA-F8-DEBUG-SEQUENT-DERIVATION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{pl}{seq}{der}{50}{1}{F8-TA-CURRENT-025}{12}{1}%
+ % F8-TA-COMPLETE-11-19-PROOF-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{pl}{tab}{ppr}{38}{1}{F8-TA-CURRENT-027}{18}{1}%
+ % F8-TA-COMPLETE-SOUNDNESS-DISJUNCTION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{ntd}{sou}{114}{1}{F8-TA-CURRENT-029}{14}{1}%
+ % F8-TA-COMPLETE-QUANTIFIER-COUNTEREXAMPLE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{tab}{qrl}{86}{1}{F8-TA-CURRENT-031}{24}{1}%
+ % F8-TA-COMPLETE-21-23-PROOF-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{tab}{ppr}{88}{1}{F8-TA-CURRENT-032}{16}{1}%
+ % F8-TA-COMPLETE-SEPARATION-CONSEQUENCES-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sth}{z}{sep}{87}{1}{F8-TA-CURRENT-035}{12}{1}%
+ % F8-TA-COMPLETE-INFINITY-DEFINITION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sth}{z}{infinity-again}{56}{1}{F8-TA-CURRENT-036}{16}{1}%
+ % F8-TA-COMPLETE-ALTERNATIVE-INFINITY-AXIOM-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sth}{z}{nat}{25}{1}{F8-TA-CURRENT-037}{12}{1}%
+ % F8-TA-COMPLETE-ORDINAL-PROPERTIES-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sth}{ordinals}{basic}{190}{1}{F8-TA-CURRENT-040}{12}{1}%
+ % F8-TA-COMPLETE-REPLACEMENT-COROLLARY-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sth}{ordinals}{replacement}{42}{1}{F8-TA-CURRENT-041}{16}{1}%
+ % F8-TA-COMPLETE-ORDINAL-EXPONENT-QUOTE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sth}{ord-arithmetic}{expo}{16}{1}{F8-TA-CURRENT-042}{24}{1}%
+ % F8-TA-COMPLETE-CONTINUUM-SPECIAL-CASE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sth}{card-arithmetic}{ch}{117}{1}{F8-TA-CURRENT-044}{14}{1}%
+ % F8-TA-COMPLETE-EXISTENTIAL-PROOF-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{mth}{prf}{pat}{399}{1}{F8-TA-CURRENT-046}{10}{1}%
+ % F8-TA-COMPLETE-17-1-OBSERVATIONS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{mat}{int}{52}{1}{F8-TA-CURRENT-052}{14}{1}%
+ % F8-TA-COMPLETE-18-4-TABLEAU-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{prf}{tab}{51}{1}{F8-TA-CURRENT-055}{22}{1}%
+ % F8-TA-COMPLETE-19-6-DERIVATION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{pro}{60}{1}{F8-TA-CURRENT-057}{22}{1}%
+ % F8-TA-COMPLETE-19-9-NEGATION-TREE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{prq}{44}{1}{F8-TA-CURRENT-059}{14}{1}%
+ % F8-TA-COMPLETE-19-20-PROOF-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{prv}{89}{1}{F8-TA-CURRENT-061}{14}{1}%
+ % F8-TA-COMPLETE-19-23-PROOF-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{ppr}{70}{1}{F8-TA-CURRENT-062}{16}{1}%
+ % F8-TA-COMPLETE-19-28-WEAKENING-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{sou}{79}{1}{F8-TA-CURRENT-063}{16}{1}%
+ % F8-TA-COMPLETE-21-8-CONJUNCTION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{tab}{prq}{166}{1}{F8-TA-CURRENT-065}{16}{1}%
+ % F8-TA-COMPLETE-75-13-CASES-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{pt}{nat}{tni}{30}{1}{F8-TA-CURRENT-072}{14}{1}%
+ % F8-TA-COMPLETE-78-3-REFORMULATION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{mth}{prf}{def}{86}{1}{F8-TA-CURRENT-073}{24}{1}%
+ % F8-TA-COMPLETE-78-10-CONSEQUENCE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{mth}{prf}{con}{67}{1}{F8-TA-CURRENT-074}{10}{1}%
+ % F8-TA-COMPLETE-83-3-CASE5-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{axd}{prv}{120}{1}{F8-TA-CURRENT-075}{10}{1}%
+ % F8-TA-COMPLETE-84-1-EXAMPLE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{inc}{req}{cre}{65}{1}{F8-TA-CURRENT-077}{12}{1}%
+ % F8-TA-COMPLETE-84-11-TREE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{mvl}{seq}{prf}{113}{1}{F8-TA-CURRENT-078}{14}{1}%
+ % F8-TA-COMPLETE-85-3-RULES-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{int}{pty}{snd}{65}{1}{F8-TA-CURRENT-081}{20}{1}%
+ % F8-TA-COMPLETE-85-6-FAMILIES-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sol}{syn}{lan}{14}{1}{F8-TA-CURRENT-084}{16}{1}%
+ % F8-TA-COMPLETE-85-8-DEFINITION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sfr}{ind}{int}{20}{1}{F8-TA-CURRENT-085}{16}{1}%
+ % F8-TA-COMPLETE-87-1-CASE-A-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{sfr}{set}{prf}{41}{1}{F8-TA-CURRENT-086}{20}{1}%
+}%
+\BeforeBeginEnvironment{ex}{%
+ % TA-F8-DEBUG-COMPACTNESS-EXAMPLE-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{debug}{fol}{com}{com}{173}{2}{F8-TA-CURRENT-026}{24}{0}%
+ % F8-TA-COMPLETE-20-31-DERIVATION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{ntd}{ide}{42}{1}{F8-TA-CURRENT-030}{14}{0}%
+ % F8-TA-COMPLETE-22-11-DERIVATION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{axd}{pro}{88}{1}{F8-TA-CURRENT-033}{20}{0}%
+ % F8-TA-COMPLETE-19-8-DERIVATION-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{pro}{253}{1}{F8-TA-CURRENT-058}{16}{0}%
+}%
+\BeforeBeginEnvironment{defn}{%
+ % F8-TA-COMPLETE-9-3-CONDITIONS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{pl}{seq}{der}{25}{1}{F8-TA-CURRENT-049}{14}{0}%
+ % F8-TA-COMPLETE-12-5-AXIOMS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{pl}{axd}{prp}{17}{1}{F8-TA-CURRENT-050}{14}{0}%
+ % F8-TA-COMPLETE-19-3-CONDITIONS-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{seq}{der}{25}{1}{F8-TA-CURRENT-056}{14}{0}%
+ % F8-TA-COMPLETE-22-5-AXIOMS-INTRODUCTION
+ \OLPTaCurrentReserveAt{complete}{fol}{axd}{prp}{17}{1}{F8-TA-CURRENT-067}{14}{0}%
+}%
+\BeforeBeginEnvironment{proof}{%
+ % F8-TA-COMPLETE-83-11-PROOF-ANNOUNCEMENT
+ \OLPTaCurrentReserveAt{complete}{fol}{com}{mcs}{83}{1}{F8-TA-CURRENT-076}{10}{0}%
+}%
+\BeforeBeginEnvironment{cor}{%
+ % F8-TA-COMPLETE-84-21-STATEMENT-PROOF
+ \OLPTaCurrentReserveAt{complete}{pt}{ps}{cpl}{215}{1}{F8-TA-CURRENT-080}{10}{0}%
+}%
+}%
+\makeatother

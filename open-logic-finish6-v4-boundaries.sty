@@ -1,0 +1,76 @@
+% Twenty-two observed Tamil v4 successor boundaries; new code MIT.
+\ProvidesFile{open-logic-finish6-v4-boundaries.sty}[2026/12/07 OLP finite Tamil boundaries]
+\makeatletter
+\newcommand*\OLPTaSixVFourUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+ test {\ifdefstring{\theolchapter}{#2}} and
+ test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTaSixVFourReserve[3]{%
+ \ifcsname OLPTaSixVFourDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTaSixVFourDone:#1\endcsname{1}%
+  \typeout{OLP-TA6-V4 #1 page=\thepage\space line=\the\inputlineno}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSixVFourLine[5]{%
+ \ifnum\inputlineno<#1\relax\else
+  \ifnum\inputlineno>#2\relax\else
+   \OLPTaSixVFourReserve{#3}{#4}{#5}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSixVFourAt[8]{%
+ \OLPTaSixVFourUnitTF{#1}{#2}{#3}{\OLPTaSixVFourLine{#4}{#5}{#6}{#7}{#8}}{}}
+\AddToHook{begindocument/end}[olp-ta-f6-v4-boundaries]{%
+\AddToHook{para/begin}[olp-ta-f6-v4-paragraphs]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixVFourAt{int}{sem}{top}{46}{47}{F6-TA101}{16}{1}%
+  \OLPTaSixVFourAt{sth}{story}{blv}{23}{23}{F6-TA103}{36}{1}%
+  \OLPTaSixVFourAt{sth}{z}{sep}{58}{58}{F6-TA104}{16}{1}%
+  \OLPTaSixVFourAt{sth}{replacement}{refproofs}{110}{114}{F6-TA105}{22}{1}%
+  \OLPTaSixVFourAt{sth}{card-arithmetic}{ch}{117}{122}{F6-TA106}{20}{1}%
+  \OLPTaSixVFourAt{mth}{ind}{int}{36}{41}{F6-TA107}{18}{1}%
+  \OLPTaSixVFourAt{mvl}{seq}{int}{54}{63}{F6-TA121}{26}{1}%
+  \OLPTaSixVFourAt{cmp}{thy}{apf}{24}{30}{F6-TA124}{22}{1}%
+  \OLPTaSixVFourAt{fol}{ntd}{pro}{117}{120}{F6-TA141}{24}{1}%
+  \OLPTaSixVFourAt{fol}{ntd}{pro}{200}{201}{F6-TA142}{22}{1}%
+  \OLPTaSixVFourAt{fol}{ntd}{ide}{105}{107}{F6-TA147}{24}{1}%
+  \OLPTaSixVFourAt{fol}{tab}{qrl}{86}{93}{F6-TA148}{30}{1}%
+  \OLPTaSixVFourAt{fol}{tab}{der}{60}{61}{F6-TA149}{16}{1}%
+ }{}%
+}%
+\AddToHook{cmd/olsection/before}[olp-ta-f6-v4-olsection]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixVFourAt{sth}{story}{approach}{11}{11}{F6-TA102}{26}{0}%
+  \OLPTaSixVFourAt{nml}{com}{ccs}{12}{12}{F6-TA122}{26}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{proof}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixVFourAt{mvl}{inf}{luk}{49}{49}{F6-TA123}{20}{0}%
+  \OLPTaSixVFourAt{fol}{ntd}{ptn}{88}{88}{F6-TA143}{26}{0}%
+  \OLPTaSixVFourAt{fol}{ntd}{prv}{25}{25}{F6-TA144}{24}{0}%
+  \OLPTaSixVFourAt{fol}{ntd}{prv}{114}{114}{F6-TA145}{26}{0}%
+ }{}%
+}%
+\AddToHook{cmd/item/before}[olp-ta-f6-v4-item]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixVFourAt{fol}{ntd}{sou}{161}{161}{F6-TA146}{18}{0}%
+ }{}%
+}%
+\NewCommandCopy\OLPTaSixVFourOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{his}} and test {\ifstrequal{#3}{set}}}%
+   {\OLPTaSixVFourLine{9}{9}{F6-TA108}{30}{0}}{}%
+  \ifboolexpr{test {\ifstrequal{#2}{fol}} and test {\ifstrequal{#3}{axd}}}%
+   {\OLPTaSixVFourLine{11}{11}{F6-TA150}{36}{0}}{}%
+ }{}%
+ \IfNoValueTF{#1}
+  {\OLPTaSixVFourOriginalChapter{#2}{#3}{#4}}
+  {\OLPTaSixVFourOriginalChapter[#1]{#2}{#3}{#4}}}
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f6-v4-boundaries}{after}{olp-ta-f6-successor-boundaries}
+\makeatother

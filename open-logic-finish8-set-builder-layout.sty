@@ -1,0 +1,16 @@
+% SPDX-License-Identifier: MIT
+% Preserve the complete paragraph-box condition and enclose its full height.
+\ProvidesFile{open-logic-finish8-set-builder-layout.sty}
+\makeatletter
+\NewCommandCopy\OLPTaEightOriginalSetabs\Setabs
+\RenewDocumentCommand\Setabs{m m}{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{cmp}} and
+  test {\ifdefstring{\theolchapter}{thy}} and
+  test {\ifdefstring{\theolsection}{rce}}}{%
+  \ifnum\inputlineno=129\relax
+   \typeout{OLP-TA8-SET-BUILDER cmp:thy:rce;line=\the\inputlineno}%
+   \left\{#1 : \vcenter{\hbox{$\m@th #2$}}\right\}%
+  \else\OLPTaEightOriginalSetabs{#1}{#2}\fi
+ }{\OLPTaEightOriginalSetabs{#1}{#2}}%
+}
+\makeatother

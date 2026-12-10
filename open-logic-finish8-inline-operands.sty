@@ -1,0 +1,16 @@
+% SPDX-License-Identifier: MIT
+% Preserve the five exact inline formulas as unbroken math lists.
+\ProvidesFile{open-logic-finish8-inline-operands.sty}
+\newcommand*\OLPTaEightInlineOperands{%
+ \ifboolexpr{
+  (test {\ifdefstring{\theolpart}{int}} and test {\ifdefstring{\theolchapter}{sc}} and test {\ifdefstring{\theolsection}{tru}} and test {\ifnumequal{\inputlineno}{20}}) or
+  (test {\ifdefstring{\theolpart}{inc}} and test {\ifdefstring{\theolchapter}{req}} and test {\ifdefstring{\theolsection}{cre}} and test {\ifnumequal{\inputlineno}{22}}) or
+  (test {\ifdefstring{\theolpart}{sth}} and test {\ifdefstring{\theolchapter}{z}} and test {\ifdefstring{\theolsection}{union}} and test {\ifnumequal{\inputlineno}{18}}) or
+  (test {\ifdefstring{\theolpart}{sth}} and test {\ifdefstring{\theolchapter}{z}} and test {\ifdefstring{\theolsection}{power}} and test {\ifnumequal{\inputlineno}{36}}) or
+  (test {\ifdefstring{\theolpart}{sth}} and test {\ifdefstring{\theolchapter}{ordinals}} and test {\ifdefstring{\theolsection}{iso}} and test {\ifnumequal{\inputlineno}{133}})
+ }{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-OPERANDS \theolpart:\theolchapter:\theolsection;line=\the\inputlineno}%
+ }{}%
+}
+\everymath\expandafter{\the\everymath\OLPTaEightInlineOperands}

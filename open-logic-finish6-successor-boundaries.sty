@@ -1,0 +1,87 @@
+% Twenty-five observed Tamil v3 successor boundaries; new code MIT.
+\ProvidesFile{open-logic-finish6-successor-boundaries.sty}[2026/12/07 OLP finite Tamil boundaries]
+\makeatletter
+\newcommand*\OLPTaSixSuccessorUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+ test {\ifdefstring{\theolchapter}{#2}} and
+ test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTaSixSuccessorReserve[3]{%
+ \ifcsname OLPTaSixSuccessorDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTaSixSuccessorDone:#1\endcsname{1}%
+  \typeout{OLP-TA6-SUCCESSOR #1 page=\thepage\space line=\the\inputlineno}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSixSuccessorLine[5]{%
+ \ifnum\inputlineno<#1\relax\else
+  \ifnum\inputlineno>#2\relax\else
+   \OLPTaSixSuccessorReserve{#3}{#4}{#5}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSixSuccessorAt[8]{%
+ \OLPTaSixSuccessorUnitTF{#1}{#2}{#3}{\OLPTaSixSuccessorLine{#4}{#5}{#6}{#7}{#8}}{}}
+\AddToHook{begindocument/end}[olp-ta-f6-successor-boundaries]{%
+\AddToHook{para/begin}[olp-ta-f6-successor-paragraphs]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixSuccessorAt{sth}{card-arithmetic}{expotough}{60}{63}{F6-TA001}{18}{1}%
+  \OLPTaSixSuccessorAt{fol}{prf}{ntd}{60}{67}{F6-TA002}{26}{1}%
+  \OLPTaSixSuccessorAt{sth}{ord-arithmetic}{add}{37}{37}{F6-TA004}{16}{1}%
+  \OLPTaSixSuccessorAt{fol}{com}{mod}{105}{105}{F6-TA010}{16}{1}%
+  \OLPTaSixSuccessorAt{sth}{ordinals}{wo}{32}{33}{F6-TA011}{16}{1}%
+  \OLPTaSixSuccessorAt{int}{tab}{sou}{188}{188}{F6-TA014}{18}{1}%
+  \OLPTaSixSuccessorAt{mvl}{seq}{prl}{44}{45}{F6-TA020}{18}{1}%
+  \OLPTaSixSuccessorAt{inc}{req}{min}{30}{31}{F6-TA021}{18}{1}%
+  \OLPTaSixSuccessorAt{fol}{byd}{il}{38}{43}{F6-TA031}{20}{1}%
+ }{}%
+}%
+\AddToHook{cmd/olsection/before}[olp-ta-f6-successor-olsection]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixSuccessorAt{fol}{ntd}{der}{14}{14}{F6-TA003}{22}{0}%
+  \OLPTaSixSuccessorAt{fol}{ntd}{ptn}{14}{14}{F6-TA005}{28}{0}%
+  \OLPTaSixSuccessorAt{sth}{story}{rus}{11}{11}{F6-TA012}{26}{0}%
+  \OLPTaSixSuccessorAt{cnt}{min}{cpo}{13}{13}{F6-TA013}{24}{0}%
+  \OLPTaSixSuccessorAt{int}{tab}{prf}{12}{12}{F6-TA015}{36}{0}%
+  \OLPTaSixSuccessorAt{mvl}{thr}{god}{12}{12}{F6-TA019}{30}{0}%
+ }{}%
+}%
+\AddToHook{cmd/item/before}[olp-ta-f6-successor-item]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixSuccessorAt{fol}{ntd}{ppr}{116}{116}{F6-TA006}{24}{0}%
+  \OLPTaSixSuccessorAt{fol}{tab}{ppr}{105}{105}{F6-TA008}{26}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{prop}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixSuccessorAt{fol}{tab}{ppr}{27}{27}{F6-TA007}{14}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{prob}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixSuccessorAt{fol}{axd}{pro}{130}{130}{F6-TA009}{16}{0}%
+  \OLPTaSixSuccessorAt{int}{int}{ntd}{248}{248}{F6-TA017}{16}{0}%
+  \OLPTaSixSuccessorAt{aml}{el}{trw}{83}{83}{F6-TA018}{16}{0}%
+ }{}%
+}%
+\AddToHook{cmd/subsection/before}[olp-ta-f6-successor-subsection]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixSuccessorAt{int}{int}{ntd}{144}{144}{F6-TA016}{28}{0}%
+  \OLPTaSixSuccessorAt{mvl}{seq}{prl}{117}{117}{F6-TA050}{30}{0}%
+ }{}%
+}%
+\NewCommandCopy\OLPTaSixSuccessorOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{sol}} and test {\ifstrequal{#3}{set}}}%
+   {\OLPTaSixSuccessorLine{10}{10}{F6-TA025}{36}{0}}{}%
+  \ifboolexpr{test {\ifstrequal{#2}{nml}} and test {\ifstrequal{#3}{prf}}}%
+   {\OLPTaSixSuccessorLine{9}{9}{F6-TA056}{28}{0}}{}%
+ }{}%
+ \IfNoValueTF{#1}
+  {\OLPTaSixSuccessorOriginalChapter{#2}{#3}{#4}}
+  {\OLPTaSixSuccessorOriginalChapter[#1]{#2}{#3}{#4}}}
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f6-successor-boundaries}{after}{olp-ta-f6-boundaries}
+\makeatother

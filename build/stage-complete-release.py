@@ -101,7 +101,7 @@ with zipfile.ZipFile(source_path) as archive:
                  "build/assemble-complete-722-reader.py", "build/assemble-complete-722-epub.py",
                  "build/assemble-complete-722-tex.py", "build/audit-complete-722-reader.py",
                  "build/stage-complete-release.py",
-                 "build/tamil-complete.tex", "build/tamil-source-companion.tex",
+                 "edition/previous-drivers/build/tamil-complete.tex", "edition/previous-drivers/build/tamil-source-companion.tex",
                  "build/tamil-complete-direct.tex", "build/tamil-source-companion-direct.tex",
                  "build/tamil-complete-722-direct.tex", "build/tamil-complete-722-direct.qa.json",
                  "build/complete-722-pdf-navigation-qa.json",

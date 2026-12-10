@@ -1,0 +1,12 @@
+english	translation	forms	token	set_in	uses	decision
+Stages-are-key	கணங்கள் படிநிலைகளில் தோன்றுகின்றன	"{""macro_body"": ""\\emph{கணங்கள் படிநிலைகளில் தோன்றுகின்றன}""}"	\stageshier	open-logic-config.sty	6	NATIVE_HELPERS.json:stageshier; preserved_active_definition
+Stages-are-ordered	படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன}""}"	\stagesord	open-logic-config.sty	3	NATIVE_HELPERS.json:stagesord; preserved_active_definition
+Stages-accumulate	படிநிலைகள் திரள்கின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் திரள்கின்றன}""}"	\stagesacc	open-logic-config.sty	7	NATIVE_HELPERS.json:stagesacc; preserved_active_definition
+Stages-keep-going	படிநிலைகள் தொடர்கின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் தொடர்கின்றன}""}"	\stagessucc	open-logic-config.sty	5	NATIVE_HELPERS.json:stagessucc; preserved_active_definition
+Stages-hit-infinity	படிநிலைகள் முடிவிலியை அடைகின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் முடிவிலியை அடைகின்றன}""}"	\stagesinf	open-logic-config.sty	5	NATIVE_HELPERS.json:stagesinf; preserved_active_definition
+Limitation-of-size	அளவு-வரம்பு	"{""macro_body"": ""\\emph{அளவு-வரம்பு}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	படிநிலைகள் தீராதவை	"{""macro_body"": ""\\emph{படிநிலைகள் தீராதவை}""}"	\stagesinex	open-logic-config.sty	2	NATIVE_HELPERS.json:stagesinex; preserved_active_definition
+Stages-are-super-cofinal	கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு	"{""macro_body"": ""\\emph{கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு}""}"	\stagescofin	open-logic-config.sty	1	NATIVE_HELPERS.json:stagescofin; preserved_active_definition
+is atomic	$#3$ அணு வாய்பாடு: 	"{""macro_body"": ""$#3$ அணு வாய்பாடு: ""}"	\indcase*	open-logic-config.sty	2	NATIVE_HELPERS.json:indcase*; preserved_active_definition
+exercise.	பயிற்சி.	"{""macro_body"": ""பயிற்சி.""}"	\indcase!	open-logic-config.sty	3	NATIVE_HELPERS.json:indcase!; preserved_active_definition
+equation	சமன்பாடு	"{""singular"": ""சமன்பாடு"", ""plural"": ""சமன்பாடுகள்"", ""capital_singular"": ""சமன்பாடு"", ""capital_plural"": ""சமன்பாடுகள்""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

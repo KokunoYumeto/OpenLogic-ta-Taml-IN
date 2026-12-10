@@ -1,0 +1,133 @@
+{
+  "schema": "olp-bounded-page-repairs/1",
+  "language": "ta",
+  "source_witnesses": [
+    {
+      "path": "content/many-valued-logic/sequent-calculus/propositional-rules.tex",
+      "sha256": "b84eebbddd35ce5453a3a11dddbfc70e505a2b8977f8b2e0718cd14b7d66cffe",
+      "content_bytes_unchanged": true,
+      "origin": "translation/content/many-valued-logic/sequent-calculus/propositional-rules.tex",
+      "proof_counts_per_frame": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "frame_sha256": [
+        "a9a419114580462bb5298a2faad7682e9a212cdc86b4063e802ae76ffde3c6a8",
+        "9a1c3d032836df997271a532d9d2bc9d2221dea79fae24b37f18ef52b370908a",
+        "3bb20059c6d04d80a2a544b1b52c55790d5d8e79057da32f292e5664717f7351",
+        "2a78d10921bb716f42c95a855718dedd7f905483340c56f205039de6761aecb3",
+        "699cb95c665b163ff57d5b5aed0dcca9feee58d0bb8c4d098c2537757abca1a5",
+        "e32b3d23d13dbe53d1ccb28a1642ccdd92b5966ae9bd3a438aa06e65c73274a9",
+        "5fcb4336262de9ab273d4e1fe07ea82baf327bede7d6b5c6b430447accf14827"
+      ]
+    },
+    {
+      "path": "content/sets-functions-relations/arithmetization/rationals.tex",
+      "sha256": "39568c7322c61ad47b244a39953c2bb1ae03ac3916238fa63a7dc97df6203ad1",
+      "content_bytes_unchanged": true,
+      "origin": "translation/content/sets-functions-relations/arithmetization/rationals.tex",
+      "exact_occurrences": 1,
+      "source_line": 72,
+      "literal": "\\equivrep{a, b}{\\Ratequiv} \\leq \\equivrep{c, d}{\\Ratequiv} &\\text{ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, }\n\t\\equivrep{c, d}{\\Ratequiv} - \\equivrep{a, b}{\\Ratequiv} =\n\t\\equivrep{i_\\Int, j_\\Int}{\\Ratequiv}",
+      "align_star_count": 1,
+      "intertext_count": 1
+    },
+    {
+      "path": "content/set-theory/replacement/finiteaxiomatizability.tex",
+      "sha256": "d93067364e1cb3e23b38812f928861350e3a3ae97a9e1b2b07a9be5cbd038f48",
+      "content_bytes_unchanged": true,
+      "origin": "translation/content/set-theory/replacement/finiteaxiomatizability.tex",
+      "exact_occurrences": 1,
+      "source_line": 34,
+      "literal": "\\theta^X \\land X\\ne\\emptyset \\land X\\text{ கடப்புப் பண்புடையது} \\land (\\forall Y \\in X)((Y\\ne\\emptyset\\land Y\\text{ கடப்புப் பண்புடையது})\\lif \\lnot \\theta^{Y})"
+    }
+  ],
+  "repairs": [
+    {
+      "kind": "frame-space-reservation",
+      "path": "content/many-valued-logic/sequent-calculus/propositional-rules.tex",
+      "namespace": [
+        "mvl",
+        "seq",
+        "prl"
+      ],
+      "reserved_space": "16\\baselineskip",
+      "source_change": null,
+      "reason": "Measured split proof frame crosses the text-area bottom",
+      "observed_overflow_pt": 2.27997
+    },
+    {
+      "kind": "captured-display-partition",
+      "path": "content/sets-functions-relations/arithmetization/rationals.tex",
+      "namespace": [
+        "sfr",
+        "arith",
+        "rat"
+      ],
+      "old_partition": "\\equivrep{a, b}{\\Ratequiv} \\leq \\equivrep{c, d}{\\Ratequiv} &\\text{ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, }\n\t\\equivrep{c, d}{\\Ratequiv} - \\equivrep{a, b}{\\Ratequiv} =\n\t\\equivrep{i_\\Int, j_\\Int}{\\Ratequiv}",
+      "new_partition": "\\equivrep{a, b}{\\Ratequiv} \\leq \\equivrep{c, d}{\\Ratequiv} &\\text{ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, }\\\\\n\t&\\equivrep{c, d}{\\Ratequiv} - \\equivrep{a, b}{\\Ratequiv} =\n\t\\equivrep{i_\\Int, j_\\Int}{\\Ratequiv}",
+      "insertions": [
+        {
+          "original_character_offset": 113,
+          "new_character_offset": 113,
+          "inserted": "\\\\"
+        },
+        {
+          "original_character_offset": 115,
+          "new_character_offset": 117,
+          "inserted": "&"
+        }
+      ],
+      "inverse_recovers_original_exactly": true,
+      "source_change": null,
+      "expected_matches_per_unit": 1
+    },
+    {
+      "kind": "captured-display-partition",
+      "path": "content/set-theory/replacement/finiteaxiomatizability.tex",
+      "namespace": [
+        "sth",
+        "replacement",
+        "finiteaxiomatizability"
+      ],
+      "old_partition": "\\theta^X \\land X\\ne\\emptyset \\land X\\text{ கடப்புப் பண்புடையது} \\land (\\forall Y \\in X)((Y\\ne\\emptyset\\land Y\\text{ கடப்புப் பண்புடையது})\\lif \\lnot \\theta^{Y})",
+      "new_partition": "\\begin{aligned}&\\theta^X \\land X\\ne\\emptyset \\land X\\text{ கடப்புப் பண்புடையது}\\\\\n& \\land (\\forall Y \\in X)((Y\\ne\\emptyset\\land Y\\text{ கடப்புப் பண்புடையது})\\lif \\lnot \\theta^{Y})\\end{aligned}",
+      "insertions": [
+        {
+          "original_character_offset": 0,
+          "new_character_offset": 0,
+          "inserted": "\\begin{aligned}&"
+        },
+        {
+          "original_character_offset": 63,
+          "new_character_offset": 79,
+          "inserted": "\\\\\n&"
+        },
+        {
+          "original_character_offset": 159,
+          "new_character_offset": 179,
+          "inserted": "\\end{aligned}"
+        }
+      ],
+      "inverse_recovers_original_exactly": true,
+      "source_change": null,
+      "expected_matches_per_unit": 1
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "open-logic-remaining-layout.sty",
+      "sha256": "68f08a42247decb9ebf6a448fc77d9d38eef45839819b5f9315124b8c7923aee"
+    },
+    {
+      "path": "open-logic-page-layout.sty",
+      "sha256": "8961d584b10e09e649c73435e852b5dfb9ebe267cf1a1e1d43d931ab5ede328c"
+    }
+  ],
+  "scope": "Generation and exact source invariants only. Native execution and rendered-page review have separate reports."
+}

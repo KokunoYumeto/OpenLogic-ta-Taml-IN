@@ -1,0 +1,79 @@
+% Bounded reader page remedies; new code MIT.
+
+% Reserve room only in the measured many-valued rule unit.
+\AtBeginEnvironment{defish}{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{mvl}} and test {\ifdefstring{\theolchapter}{seq}} and test {\ifdefstring{\theolsection}{prl}}}{%
+  \typeout{OLP-REMAINING-FRAME ta mvl/seq/prl; reserve=\the\dimexpr16\baselineskip\relax}%
+  \Needspace{16\baselineskip}}{}%
+}
+
+\long\def\OLPRemainingOldAlign{\equivrep{a, b}{\Ratequiv} \leq \equivrep{c, d}{\Ratequiv} &\text{ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, }
+	\equivrep{c, d}{\Ratequiv} - \equivrep{a, b}{\Ratequiv} =
+	\equivrep{i_\Int, j_\Int}{\Ratequiv}}
+\long\def\OLPRemainingNewAlign{\equivrep{a, b}{\Ratequiv} \leq \equivrep{c, d}{\Ratequiv} &\text{ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, }\\
+	&\equivrep{c, d}{\Ratequiv} - \equivrep{a, b}{\Ratequiv} =
+	\equivrep{i_\Int, j_\Int}{\Ratequiv}}
+\long\def\OLPRemainingOldDisplay{\theta^X \land X\ne\emptyset \land X\text{ கடப்புப் பண்புடையது} \land (\forall Y \in X)((Y\ne\emptyset\land Y\text{ கடப்புப் பண்புடையது})\lif \lnot \theta^{Y})}
+\long\def\OLPRemainingNewDisplay{\begin{aligned}&\theta^X \land X\ne\emptyset \land X\text{ கடப்புப் பண்புடையது}\\
+& \land (\forall Y \in X)((Y\ne\emptyset\land Y\text{ கடப்புப் பண்புடையது})\lif \lnot \theta^{Y})\end{aligned}}
+
+\ExplSyntaxOn
+\tl_new:N \l_olp_remaining_body_tl
+\tl_new:N \l_olp_remaining_old_tl
+\tl_new:N \l_olp_remaining_prefix_tl
+\tl_new:N \l_olp_remaining_tail_tl
+\seq_new:N \l_olp_remaining_matches_seq
+\cs_generate_variant:Nn \seq_set_split:Nnn { NnV }
+\cs_new_protected:Npn \OLPRemainingRunAlign #1 {
+ \begin{OLPRemainingOriginalAlign}#1\end{OLPRemainingOriginalAlign}
+}
+\cs_new_protected:Npn \OLPRemainingRewriteTail #1#2\OLPRemainingTailEnd {
+ \tl_set:Nn \l_olp_remaining_tail_tl {#2}
+ \tl_trim_spaces:N \l_olp_remaining_tail_tl
+ \tl_set:NV \l_olp_remaining_old_tl \OLPRemainingOldAlign
+ \tl_if_eq:NNTF \l_olp_remaining_tail_tl \l_olp_remaining_old_tl {
+  \tl_put_right:Nn \l_olp_remaining_prefix_tl {\intertext{#1}}
+  \tl_put_right:NV \l_olp_remaining_prefix_tl \OLPRemainingNewAlign
+  \typeout{OLP-REMAINING-PARTITION~ta~rationals;~matches=1}
+  \exp_args:NV \OLPRemainingRunAlign \l_olp_remaining_prefix_tl
+ }{\PackageError{olp-remaining-layout}{Rational~row~witness~changed}{The~source~must~be~reaudited.}}
+}
+\cs_new_protected:Npn \OLPRemainingAdaptAlign #1 {
+ \tl_set:Nn \l_olp_remaining_body_tl {#1}
+ \seq_set_split:NnV \l_olp_remaining_matches_seq {\intertext} \l_olp_remaining_body_tl
+ \int_compare:nNnTF {\seq_count:N \l_olp_remaining_matches_seq} = {2} {
+  \seq_pop_left:NN \l_olp_remaining_matches_seq \l_olp_remaining_prefix_tl
+  \seq_pop_left:NN \l_olp_remaining_matches_seq \l_olp_remaining_tail_tl
+  \exp_after:wN \OLPRemainingRewriteTail \l_olp_remaining_tail_tl \OLPRemainingTailEnd
+ }{\PackageError{olp-remaining-layout}{Rational~intertext~arity~changed}{Expected~one~intertext~argument.}}
+}
+\cs_new_protected:Npn \OLPRemainingRunDisplay #1 {
+ \OLPRemainingOriginalDisplayOpen #1\OLPRemainingOriginalDisplayClose
+}
+\cs_new_protected:Npn \OLPRemainingAdaptDisplay #1 {
+ \tl_set:Nn \l_olp_remaining_body_tl {#1}
+ \tl_trim_spaces:N \l_olp_remaining_body_tl
+ \tl_set:NV \l_olp_remaining_old_tl \OLPRemainingOldDisplay
+ \tl_if_eq:NNT \l_olp_remaining_body_tl \l_olp_remaining_old_tl {
+  \tl_set:NV \l_olp_remaining_body_tl \OLPRemainingNewDisplay
+  \typeout{OLP-REMAINING-PARTITION~ta~finiteaxiomatizability;~matches=1}
+ }
+ \exp_args:NV \OLPRemainingRunDisplay \l_olp_remaining_body_tl
+}
+\ExplSyntaxOff
+\long\def\OLPRemainingCaptureDisplay#1\]{\OLPRemainingAdaptDisplay{#1}}
+\AddToHook{begindocument/end}{%
+ \NewEnvironmentCopy{OLPRemainingOriginalAlign}{align*}%
+ \RenewDocumentEnvironment{align*}{+b}{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{sfr}} and
+   test {\ifdefstring{\theolchapter}{arith}} and
+   test {\ifdefstring{\theolsection}{rat}}}{%
+   \OLPRemainingAdaptAlign{#1}}{\OLPRemainingRunAlign{#1}}}{\ignorespacesafterend}%
+ \NewCommandCopy\OLPRemainingOriginalDisplayOpen\[%
+ \NewCommandCopy\OLPRemainingOriginalDisplayClose\]%
+ \RenewDocumentCommand\[{}{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{sth}} and
+   test {\ifdefstring{\theolchapter}{replacement}} and
+   test {\ifdefstring{\theolsection}{finiteaxiomatizability}}}{%
+   \OLPRemainingCaptureDisplay}{\OLPRemainingOriginalDisplayOpen}}%
+}

@@ -1,0 +1,107 @@
+file	line	kind	before	after	reason
+edition/previous-drivers/translation/tamil-config.sty	0	archive	translation/tamil-config.sty	edition/previous-drivers/translation/tamil-config.sty	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/translation/tamil-reader-rendering.sty	0	archive	translation/tamil-reader-rendering.sty	edition/previous-drivers/translation/tamil-reader-rendering.sty	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/translation/tamil-pdf-math.sty	0	archive	translation/tamil-pdf-math.sty	edition/previous-drivers/translation/tamil-pdf-math.sty	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-completeness.tex	0	archive	build/tamil-completeness.tex	edition/previous-drivers/build/tamil-completeness.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-source-companion.tex	0	archive	build/tamil-source-companion.tex	edition/previous-drivers/build/tamil-source-companion.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-set-theory-ordinals.tex	0	archive	build/tamil-set-theory-ordinals.tex	edition/previous-drivers/build/tamil-set-theory-ordinals.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-batch001.tex	0	archive	build/tamil-batch001.tex	edition/previous-drivers/build/tamil-batch001.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-axiomatic-deduction.tex	0	archive	build/tamil-axiomatic-deduction.tex	edition/previous-drivers/build/tamil-axiomatic-deduction.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-recursive-functions.tex	0	archive	build/tamil-recursive-functions.tex	edition/previous-drivers/build/tamil-recursive-functions.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-representability-in-q.tex	0	archive	build/tamil-representability-in-q.tex	edition/previous-drivers/build/tamil-representability-in-q.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-cumulative.tex	0	archive	build/tamil-cumulative.tex	edition/previous-drivers/build/tamil-cumulative.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-sfr.tex	0	archive	build/tamil-sfr.tex	edition/previous-drivers/build/tamil-sfr.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-incompleteness-provability.tex	0	archive	build/tamil-incompleteness-provability.tex	edition/previous-drivers/build/tamil-incompleteness-provability.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-pl-syn.tex	0	archive	build/tamil-pl-syn.tex	edition/previous-drivers/build/tamil-pl-syn.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-reference-alphabets.tex	0	archive	build/tamil-reference-alphabets.tex	edition/previous-drivers/build/tamil-reference-alphabets.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-set-theory-z.tex	0	archive	build/tamil-set-theory-z.tex	edition/previous-drivers/build/tamil-set-theory-z.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-incompleteness-arithmetization.tex	0	archive	build/tamil-incompleteness-arithmetization.tex	edition/previous-drivers/build/tamil-incompleteness-arithmetization.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-set-theory-replacement.tex	0	archive	build/tamil-set-theory-replacement.tex	edition/previous-drivers/build/tamil-set-theory-replacement.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-set-theory-spine.tex	0	archive	build/tamil-set-theory-spine.tex	edition/previous-drivers/build/tamil-set-theory-spine.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-turing-machines.tex	0	archive	build/tamil-turing-machines.tex	edition/previous-drivers/build/tamil-turing-machines.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-computability.tex	0	archive	build/tamil-computability.tex	edition/previous-drivers/build/tamil-computability.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-proof-systems-sequent.tex	0	archive	build/tamil-proof-systems-sequent.tex	edition/previous-drivers/build/tamil-proof-systems-sequent.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-complete.tex	0	archive	build/tamil-complete.tex	edition/previous-drivers/build/tamil-complete.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-set-theory-story.tex	0	archive	build/tamil-set-theory-story.tex	edition/previous-drivers/build/tamil-set-theory-story.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/build/tamil-set-theory-ord-arithmetic.tex	0	archive	build/tamil-set-theory-ord-arithmetic.tex	edition/previous-drivers/build/tamil-set-theory-ord-arithmetic.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/README.before-instruction-migration.md	42	path	build/tamil-set-theory-ord-arithmetic.tex	edition/previous-drivers/build/tamil-set-theory-ord-arithmetic.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	42	path	translation/content/set-theory/ord-arithmetic/ord-arithmetic.tex	content/set-theory/ord-arithmetic/ord-arithmetic.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	43	path	translation/content/set-theory/cardinals/cardinals.tex	content/set-theory/cardinals/cardinals.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	44	path	translation/content/set-theory/card-arithmetic/card-arithmetic.tex	content/set-theory/card-arithmetic/card-arithmetic.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	45	path	translation/content/set-theory/choice/choice.tex	content/set-theory/choice/choice.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	46	path	translation/content/methods/proofs/proofs.tex	content/methods/proofs/proofs.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	47	path	translation/content/methods/induction/induction.tex	content/methods/induction/induction.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	48	path	translation/content/history/biographies/biographies.tex	content/history/biographies/biographies.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	49	path	translation/content/history/set-theory/set-theory.tex	content/history/set-theory/set-theory.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	50	path	build/tamil-reference-alphabets.tex	edition/previous-drivers/build/tamil-reference-alphabets.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	50	path	translation/content/reference/reference.tex	content/reference/reference.tex	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	53	path	translation/content	content	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	53	path	build/tamil-set-theory-ord-arithmetic.tex	edition/previous-drivers/build/tamil-set-theory-ord-arithmetic.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	53	path	translation/content/set-theory/ord-arithmetic/ord-arithmetic.tex	content/set-theory/ord-arithmetic/ord-arithmetic.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	54	path	translation/content/set-theory/cardinals/cardinals.tex	content/set-theory/cardinals/cardinals.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	55	path	translation/content/set-theory/card-arithmetic/card-arithmetic.tex	content/set-theory/card-arithmetic/card-arithmetic.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	56	path	translation/content/set-theory/choice/choice.tex	content/set-theory/choice/choice.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	57	path	translation/content/methods/proofs/proofs.tex	content/methods/proofs/proofs.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	58	path	translation/content/methods/induction/induction.tex	content/methods/induction/induction.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	59	path	translation/content/history/biographies/biographies.tex	content/history/biographies/biographies.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	60	path	translation/content/history/set-theory/set-theory.tex	content/history/set-theory/set-theory.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	61	path	build/tamil-reference-alphabets.tex	edition/previous-drivers/build/tamil-reference-alphabets.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	61	path	translation/content/reference/reference.tex	content/reference/reference.tex	Exact origin map or verified uniform directory move
+edition/README.en.before-instruction-migration.md	63	path	translation/content	content	Exact origin map or verified uniform directory move
+epub-build/check_changed_passages.py	103	dynamic-path-join	repo/'translation'	repo	Resolve current/archived inputs through the exact LIVE_PATH_MAP.json origin map
+epub-build/build_epub_html.py	54	dynamic-path-join	repo/'translation'/f.relative_to(overlay)	_olp_live_path(repo, f.relative_to(overlay))	Resolve current/archived inputs through the exact LIVE_PATH_MAP.json origin map
+epub-build/build_epub_html.py	18	dynamic-path-join	repo/'translation'	repo	Resolve current/archived inputs through the exact LIVE_PATH_MAP.json origin map
+epub-build/source_layout_repairs.py	18	path	translation/content/sets-functions-relations/relations/graphs.tex	content/sets-functions-relations/relations/graphs.tex	Exact origin map or verified uniform directory move
+epub-build/source_layout_repairs.py	33	path	translation/content/computability/recursive-functions/examples.tex	content/computability/recursive-functions/examples.tex	Exact origin map or verified uniform directory move
+build/stage-complete-release.py	104	path	build/tamil-complete.tex	edition/previous-drivers/build/tamil-complete.tex	Exact origin map or verified uniform directory move
+build/stage-complete-release.py	104	path	build/tamil-source-companion.tex	edition/previous-drivers/build/tamil-source-companion.tex	Exact origin map or verified uniform directory move
+build/build-epub-html.ps1	75	path	translation\content	content	Exact origin map or verified uniform directory move
+build/build-epub-html.ps1	174	path	translation/tamil-pdf-math.sty	edition/previous-drivers/translation/tamil-pdf-math.sty	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	13	path	translation/content/set-theory/ordinals/ordinals.tex	content/set-theory/ordinals/ordinals.tex	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	27	path	translation/tamil-config.sty	edition/previous-drivers/translation/tamil-config.sty	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	28	path	translation/tamil-pdf-math.sty	edition/previous-drivers/translation/tamil-pdf-math.sty	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	211	path	build/tamil-set-theory-ordinals.tex	edition/previous-drivers/build/tamil-set-theory-ordinals.tex	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	214	path	translation/tamil-config.sty	edition/previous-drivers/translation/tamil-config.sty	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	216	path	translation/tamil-pdf-math.sty	edition/previous-drivers/translation/tamil-pdf-math.sty	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	220	path	translation/content/set-theory/ordinals/ordinals.tex	content/set-theory/ordinals/ordinals.tex	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	273	path	build/tamil-set-theory-ordinals.tex	edition/previous-drivers/build/tamil-set-theory-ordinals.tex	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	274	path	build/tamil-set-theory-ordinals.tex	edition/previous-drivers/build/tamil-set-theory-ordinals.tex	Exact origin map or verified uniform directory move
+build/package-ordinals-tex.py	77	split-path	"""translation/"" + row[""source_path""]"	"'' + row[""source_path""]"	Ledger path already begins content/ in the migrated locale root
+build/package-cumulative-tex.py	21	path	translation/content/sets-functions-relations/sets/sets.tex	content/sets-functions-relations/sets/sets.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	22	path	translation/content/sets-functions-relations/relations/relations-complete.tex	content/sets-functions-relations/relations/relations-complete.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	23	path	translation/content/sets-functions-relations/functions/functions.tex	content/sets-functions-relations/functions/functions.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	24	path	translation/content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex	content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	25	path	translation/content/sets-functions-relations/arithmetization/arithmetization.tex	content/sets-functions-relations/arithmetization/arithmetization.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	26	path	translation/content/sets-functions-relations/infinite/infinite.tex	content/sets-functions-relations/infinite/infinite.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	29	path	translation/sets-notes.tex	edition/previous-drivers/sets-notes.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	30	path	translation/relations-notes.tex	edition/previous-drivers/relations-notes.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	31	path	translation/functions-notes.tex	edition/previous-drivers/functions-notes.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	32	path	translation/size-notes.tex	edition/previous-drivers/size-notes.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	33	path	translation/arithmetization-notes.tex	edition/previous-drivers/arithmetization-notes.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	34	path	translation/infinite-notes.tex	edition/previous-drivers/infinite-notes.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	41	path	translation/content/first-order-logic/proof-systems/proof-systems.tex	content/first-order-logic/proof-systems/proof-systems.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	42	path	translation/content/first-order-logic/sequent-calculus/sequent-calculus.tex	content/first-order-logic/sequent-calculus/sequent-calculus.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	43	path	translation/content/first-order-logic/natural-deduction/natural-deduction.tex	content/first-order-logic/natural-deduction/natural-deduction.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	44	path	translation/content/first-order-logic/tableaux/tableaux.tex	content/first-order-logic/tableaux/tableaux.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	50	path	translation/content/first-order-logic/axiomatic-deduction/axiomatic-deduction.tex	content/first-order-logic/axiomatic-deduction/axiomatic-deduction.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	55	path	translation/content/computability/computability.tex	content/computability/computability.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	59	path	translation/content/turing-machines/turing-machines.tex	content/turing-machines/turing-machines.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	64	path	translation/content/incompleteness/introduction/introduction.tex	content/incompleteness/introduction/introduction.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	65	path	translation/content/incompleteness/arithmetization-syntax/arithmetization-syntax.tex	content/incompleteness/arithmetization-syntax/arithmetization-syntax.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	71	path	translation/content/incompleteness/representability-in-q/representability-in-q.tex	content/incompleteness/representability-in-q/representability-in-q.tex	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	87	path	translation/tamil-config.sty	edition/previous-drivers/translation/tamil-config.sty	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	88	path	translation/tamil-pdf-math.sty	edition/previous-drivers/translation/tamil-pdf-math.sty	Exact origin map or verified uniform directory move
+build/package-cumulative-tex.py	143	split-path	"""translation/"" + row[""source_path""]"	"'' + row[""source_path""]"	Ledger path already begins content/ in the migrated locale root
+build/package-spine-tex.py	13	path	translation/content/set-theory/spine/spine.tex	content/set-theory/spine/spine.tex	Exact origin map or verified uniform directory move
+build/package-spine-tex.py	14	path	build/tamil-set-theory-spine.tex	edition/previous-drivers/build/tamil-set-theory-spine.tex	Exact origin map or verified uniform directory move
+build/package-spine-tex.py	30	path	translation/tamil-config.sty	edition/previous-drivers/translation/tamil-config.sty	Exact origin map or verified uniform directory move
+build/package-spine-tex.py	31	path	translation/tamil-pdf-math.sty	edition/previous-drivers/translation/tamil-pdf-math.sty	Exact origin map or verified uniform directory move
+build/package-spine-tex.py	201	path	translation/tamil-config.sty	edition/previous-drivers/translation/tamil-config.sty	Exact origin map or verified uniform directory move
+build/package-spine-tex.py	203	path	translation/tamil-pdf-math.sty	edition/previous-drivers/translation/tamil-pdf-math.sty	Exact origin map or verified uniform directory move
+build/package-spine-tex.py	207	path	translation/content/set-theory/spine/spine.tex	content/set-theory/spine/spine.tex	Exact origin map or verified uniform directory move
+build/package-spine-tex.py	77	split-path	"""translation/"" + row[""source_path""]"	"'' + row[""source_path""]"	Ledger path already begins content/ in the migrated locale root
+build/package-complete-source.py	19	path	build/tamil-complete.tex	edition/previous-drivers/build/tamil-complete.tex	Exact origin map or verified uniform directory move
+build/package-complete-source.py	19	path	build/tamil-source-companion.tex	edition/previous-drivers/build/tamil-source-companion.tex	Exact origin map or verified uniform directory move
+epub/package_epub.py	289	dynamic-path-join	"repo / ""translation"""	repo	Resolve current/archived inputs through the exact LIVE_PATH_MAP.json origin map
+edition/README.en.original.md	0	readme-original-archive	README.en.md	edition/README.en.original.md	Exact original SHA256 dc0b1391a578eefffea1be09970f08f38b6cb63c85b7d79c3128911808167ae1
+edition/README.original.md	0	readme-original-archive	README.md	edition/README.original.md	Exact original SHA256 4111f6cda0290c625a54389a71d7481860573e07da1d86854f0d8ae958fbf3a2

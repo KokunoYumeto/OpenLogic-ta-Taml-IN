@@ -1,0 +1,21 @@
+% SPDX-License-Identifier: MIT
+% Select the existing closure-node baseline at the bound proof endpoints.
+\ProvidesFile{open-logic-finish8-tableau-endpoint.sty}
+\newif\ifOLPTaEightTableauEnd
+\NewCommandCopy\OLPTaEightOriginalTableau\oltableau
+\newcommand*\OLPTaEightLowerTableau{\center\tableau{before drawing tree={for tree={if content={\forestregister{close with}}{baseline}{}}}}}
+\renewcommand*\oltableau{%
+ \OLPTaEightTableauEndfalse
+ \let\OLPTaEightChosenTableau\OLPTaEightOriginalTableau
+ \ifboolexpr{(test {\ifdefstring{\theolpart}{fol}} or test {\ifdefstring{\theolpart}{pl}}) and test {\ifdefstring{\theolchapter}{tab}}}{%
+  \ifboolexpr{test {\ifdefstring{\theolsection}{ptn}} and test {\ifnumequal{\inputlineno}{81}}}{\OLPTaEightTableauEndtrue}{}%
+  \ifboolexpr{test {\ifdefstring{\theolsection}{qpr}} and test {\ifnumequal{\inputlineno}{86}}}{\OLPTaEightTableauEndtrue}{}%
+  \ifboolexpr{test {\ifdefstring{\theolsection}{ppr}} and (test {\ifnumequal{\inputlineno}{65}} or test {\ifnumequal{\inputlineno}{118}} or test {\ifnumequal{\inputlineno}{169}})}{\OLPTaEightTableauEndtrue}{}%
+ }{}%
+ \ifOLPTaEightTableauEnd
+  \let\OLPTaEightChosenTableau\OLPTaEightLowerTableau
+  \typeout{OLP-TA8-TABLEAU-END \theolpart:\theolchapter:\theolsection;line=\the\inputlineno}%
+ \fi
+ \OLPTaEightChosenTableau}
+\xpatchcmd{\endoltableau}{\endtableau\endcenter}{\endtableau\ifOLPTaEightTableauEnd\space\fi\endcenter}{}{%
+ \PackageError{olp-finish8-tableau-endpoint}{Expected closing tokens absent}{Review the bound environment before adapting it.}}

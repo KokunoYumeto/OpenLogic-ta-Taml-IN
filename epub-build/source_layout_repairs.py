@@ -15,7 +15,7 @@ def norm(s):return ''.join(s.split())
 def apply_source_layout_repairs(root,overlay,slug):
  before=norm(''.join(root.itertext()));images=[n.get('src') for n in root.xpath('.//*[@src]')];report={'graph_intertext':[],'tower_text_label':[],'counterfactual_relation_tokens':0,'generic_proof_alternatives_localized':0}
  if slug=='complete-main':
-  repo=Path(overlay).parents[3];source=repo/'translation/content/sets-functions-relations/relations/graphs.tex';text=source.read_text();matches=list(re.finditer(r'\\intertext\{இது ',text));assert len(matches)==1
+  repo=Path(overlay).parents[3];source=repo/'content/sets-functions-relations/relations/graphs.tex';text=source.read_text();matches=list(re.finditer(r'\\intertext\{இது ',text));assert len(matches)==1
   content,end=balanced(text,matches[0].start()+len(r'\intertext'));parts=content.split('$');assert len(parts)==5
   assert norm(parts[1])==r"\tuple{V',E}" and norm(parts[3])==r"V'=\{1,2,3\}"
   candidates=root.xpath('.//x:table[contains(@class,"math-image-table")]//m:mstyle[@class="intertext"]',namespaces=NS);assert len(candidates)==1
@@ -30,7 +30,7 @@ def apply_source_layout_repairs(root,overlay,slug):
   assert norm(''.join(old.itertext()))==norm(''.join(flow.itertext()))
   old.getparent().replace(old,flow)
   report['graph_intertext'].append({'unit':'OLP-0017','source':source.relative_to(repo).as_posix(),'source_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),'source_intertext':content,'preserved_formula_sources':[parts[1],parts[3]],'formulas_preserved':2,'native_mathml_roots_before':1,'native_mathml_roots_after':2,'source_prose_spaces_restored':True})
-  source=repo/'translation/content/computability/recursive-functions/examples.tex';text=source.read_text();assert text.count(r"\raisebox{1ex}{\text {$y$ $2$'s}}") ==1
+  source=repo/'content/computability/recursive-functions/examples.tex';text=source.read_text();assert text.count(r"\raisebox{1ex}{\text {$y$ $2$'s}}") ==1
   towers=root.xpath('.//m:math[.//m:mo[text()="⋰"]]',namespaces=NS);assert len(towers)==1;tower=towers[0];nodes=list(tower);assert [norm(''.join(n.itertext())) for n in nodes[-5:]]==['}','y','2','’','s']
   brace,y,two,quote,s=nodes[-5:];brace_position=tower.index(brace);tail=s.tail
   for n in [brace,y,two,quote,s]:tower.remove(n)

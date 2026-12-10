@@ -1,0 +1,30 @@
+{
+  "edition": "ta",
+  "count_method": "Number of current content files containing the exact written rendering, after TeX line comments are removed. Token rows separately count exact token syntax, including its article/capital modifiers. No case folding, Unicode normalization or synonym expansion is performed.",
+  "registers": [
+    {
+      "path": "evidence/sync-20261130/TERMS_USED.tsv",
+      "sha256": "3d2a0e67e61f2ec280afdd33310013947c0b84783836f3bd48f7e35dfc9f65d0",
+      "bytes": 115669,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 65,
+      "term_records": 65,
+      "new_rows": 54,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    },
+    {
+      "path": "evidence/term-decisions.jsonl",
+      "sha256": "99887cd7abc4c54aa422d4ffd97aad66d37832c3ef1979c0d64398a1b6a0abc9",
+      "bytes": 269429,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 298,
+      "term_records": 298,
+      "new_rows": 298,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    }
+  ]
+}

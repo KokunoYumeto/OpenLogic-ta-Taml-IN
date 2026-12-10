@@ -1,0 +1,14 @@
+% SPDX-License-Identifier: MIT
+% Exact current-source final exercise paragraph; preserve every proof case.
+\ProvidesFile{open-logic-finish8-axiomatic-proof-end.sty}
+\newcommand*\OLPTaEightAxiomaticEndpoint{%
+ \ifboolexpr{(test {\ifdefstring{\theolpart}{fol}} or test {\ifdefstring{\theolpart}{pl}}) and test {\ifdefstring{\theolchapter}{axd}} and test {\ifdefstring{\theolsection}{prv}}}{%
+  \iftag{probIf}{%
+   \ifnum\inputlineno=168\relax
+    \typeout{OLP-TA8-AXIOMATIC-END \theolpart:axd:prv;line=\the\inputlineno}%
+    \unskip\nobreak\hfill\nobreak\openbox\NoEndMark
+   \fi
+  }{}%
+ }{}%
+}
+\AddToHook{para/end}{\OLPTaEightAxiomaticEndpoint}

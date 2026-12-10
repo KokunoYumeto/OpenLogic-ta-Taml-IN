@@ -1,0 +1,434 @@
+english	translation	forms	token	set_in	uses	decision
+height	உயரம்	"{""singular"": ""உயரம்"", ""plural"": ""உயரங்கள்"", ""capital singular"": ""உயரம்"", ""capital plural"": ""உயரங்கள்""}"	height	open-logic-config.sty:21	11	
+hp		"{""singular"": ""hp"", ""plural"": ""hp""}"	hp		2	Inherited English definition; current token occurrence count is in uses
+depth	ஆழம்	"{""singular"": ""ஆழம்"", ""plural"": ""ஆழங்கள்"", ""capital singular"": ""ஆழம்"", ""capital plural"": ""ஆழங்கள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	depth	open-logic-config.sty:22	1	
+language	மொழி	"{""singular"": ""மொழி"", ""plural"": ""மொழிகள்"", ""capital singular"": ""மொழி"", ""capital plural"": ""மொழிகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	language	open-logic-config.sty:159	17	
+formula	வாய்பாடு	"{""singular"": ""வாய்பாடு"", ""plural"": ""வாய்பாடுகள்"", ""capital singular"": ""வாய்பாடு"", ""capital plural"": ""வாய்பாடுகள்"", ""p-gen"": ""வாய்பாடுகளின்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	formula	open-logic-config.sty:10	248	
+subformula	உட்வாய்பாடு	"{""singular"": ""உட்வாய்பாடு"", ""plural"": ""உட்வாய்பாடுகள்"", ""capital singular"": ""உட்வாய்பாடு"", ""capital plural"": ""உட்வாய்பாடுகள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	subformula	open-logic-config.sty:161	3	
+sentence	வாக்கியம்	"{""singular"": ""வாக்கியம்"", ""plural"": ""வாக்கியங்கள்"", ""capital singular"": ""வாக்கியம்"", ""capital plural"": ""வாக்கியங்கள்"", ""s-acc"": ""வாக்கியத்தை"", ""p-acc"": ""வாக்கியங்களை"", ""s-accum"": ""வாக்கியத்தையும்"", ""p-accum"": ""வாக்கியங்களையும்"", ""s-gen"": ""வாக்கியத்தின்"", ""p-gen"": ""வாக்கியங்களின்"", ""s-dat"": ""வாக்கியத்திற்கு"", ""p-dat"": ""வாக்கியங்களுக்கு"", ""s-loc"": ""வாக்கியத்தில்"", ""p-loc"": ""வாக்கியங்களில்"", ""s-abl"": ""வாக்கியத்திலிருந்து"", ""p-abl"": ""வாக்கியங்களிலிருந்து"", ""s-ins"": ""வாக்கியத்தால்"", ""p-ins"": ""வாக்கியங்களால்"", ""s-com"": ""வாக்கியத்துடன்"", ""p-com"": ""வாக்கியங்களுடன்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	sentence	open-logic-config.sty:41	120	
+variable	மாறி	"{""singular"": ""மாறி"", ""plural"": ""மாறிகள்"", ""capital singular"": ""மாறி"", ""capital plural"": ""மாறிகள்"", ""p-dat"": ""மாறிகளுக்குப்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	variable	open-logic-config.sty:74	42	
+propositional variable	கூற்று மாறி	"{""singular"": ""கூற்று மாறி"", ""plural"": ""கூற்று மாறிகள்"", ""capital singular"": ""கூற்று மாறி"", ""capital plural"": ""கூற்று மாறிகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	propositional variable	open-logic-config.sty:89	38	
+constant symbol	மாறிலிக் குறி	"{""singular"": ""மாறிலிக் குறி"", ""plural"": ""மாறிலிக் குறிகள்"", ""capital singular"": ""மாறிலிக் குறி"", ""capital plural"": ""மாறிலிக் குறிகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	constant	open-logic-config.sty:76	76	
+predicate symbol	பயனிலைக் குறி	"{""singular"": ""பயனிலைக் குறி"", ""plural"": ""பயனிலைக் குறிகள்"", ""capital singular"": ""பயனிலைக் குறி"", ""capital plural"": ""பயனிலைக் குறிகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	predicate	open-logic-config.sty:77	50	
+function symbol	சார்புக் குறி	"{""singular"": ""சார்புக் குறி"", ""plural"": ""சார்புக் குறிகள்"", ""capital singular"": ""சார்புக் குறி"", ""capital plural"": ""சார்புக் குறிகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	function	open-logic-config.sty:78	46	
+logical operator	செயலி	"{""singular"": ""செயலி"", ""plural"": ""செயலிகள்"", ""capital singular"": ""செயலி"", ""capital plural"": ""செயலிகள்"", ""p-dat"": ""செயலிகளுக்குச்""}"	operator	open-logic-config.sty:95	5	
+main operator	முதன்மைச் செயலி	"{""singular"": ""முதன்மைச் செயலி"", ""plural"": ""முதன்மைச் செயலிகள்"", ""capital singular"": ""முதன்மைச் செயலி"", ""capital plural"": ""முதன்மைச் செயலிகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	main operator	open-logic-config.sty:81	12	evidence/sync-20261130/TERMS_USED.tsv:19
+free for	இடைநிறுத்தத்தக்கது	"{""singular"": ""இடைநிறுத்தத்தக்கது"", ""plural"": ""இடைநிறுத்தத்தக்கவை"", ""capital singular"": ""இடைநிறுத்தத்தக்கது"", ""capital plural"": ""இடைநிறுத்தத்தக்கவை""}"	free for	open-logic-config.sty:87	4	
+identity predicate	ஒன்றாதல்	"{""singular"": ""ஒன்றாதல்"", ""plural"": ""ஒன்றாதல்கள்"", ""capital singular"": ""ஒன்றாதல்"", ""capital plural"": ""ஒன்றாதல்கள்""}"	identity	open-logic-config.sty:99	17	
+conditional	நிபந்தனைக் கூற்று	"{""singular"": ""நிபந்தனைக் கூற்று"", ""plural"": ""நிபந்தனைக் கூற்றுகள்"", ""capital singular"": ""நிபந்தனைக் கூற்று"", ""capital plural"": ""நிபந்தனைக் கூற்றுகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	conditional	open-logic-config.sty:91	8	
+biconditional	இரு நிபந்தனைக் கூற்று	"{""singular"": ""இரு நிபந்தனைக் கூற்று"", ""plural"": ""இரு நிபந்தனைக் கூற்றுகள்"", ""capital singular"": ""இரு நிபந்தனைக் கூற்று"", ""capital plural"": ""இரு நிபந்தனைக் கூற்றுகள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	biconditional	open-logic-config.sty:92	10	
+falsity	பொய்மை	"{""singular"": ""பொய்மை"", ""plural"": ""பொய்மைகள்"", ""capital singular"": ""பொய்மை"", ""capital plural"": ""பொய்மைகள்""}"	falsity	open-logic-config.sty:93	8	
+truth	மெய்மை	"{""singular"": ""மெய்மை"", ""plural"": ""மெய்மைகள்"", ""capital singular"": ""மெய்மை"", ""capital plural"": ""மெய்மைகள்""}"	truth	open-logic-config.sty:94	7	
+structure	கட்டமைப்பு	"{""singular"": ""கட்டமைப்பு"", ""plural"": ""கட்டமைப்புகள்"", ""capital singular"": ""கட்டமைப்பு"", ""capital plural"": ""கட்டமைப்புகள்"", ""p-loc"": ""கட்டமைப்புகளில்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	structure	open-logic-config.sty:97	91	
+valuation	மெய்மதிப்பு ஒதுக்கீடு	"{""singular"": ""மெய்மதிப்பு ஒதுக்கீடு"", ""plural"": ""மெய்மதிப்பு ஒதுக்கீடுகள்"", ""capital singular"": ""மெய்மதிப்பு ஒதுக்கீடு"", ""capital plural"": ""மெய்மதிப்பு ஒதுக்கீடுகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	valuation	open-logic-config.sty:90	27	
+domain	பொருட்களம்	"{""singular"": ""பொருட்களம்"", ""plural"": ""பொருட்களங்கள்"", ""capital singular"": ""பொருட்களம்"", ""capital plural"": ""பொருட்களங்கள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	domain	open-logic-config.sty:79	32	
+value	மதிப்பு	"{""singular"": ""மதிப்பு"", ""plural"": ""மதிப்புகள்"", ""capital singular"": ""மதிப்பு"", ""capital plural"": ""மதிப்புகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	value	open-logic-config.sty:80	4	
+relational model	தொடர்புசார் மாதிரி	"{""singular"": ""தொடர்புசார் மாதிரி"", ""plural"": ""தொடர்புசார் மாதிரிகள்"", ""capital singular"": ""தொடர்புசார் மாதிரி"", ""capital plural"": ""தொடர்புசார் மாதிரிகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	relational model	open-logic-config.sty:34	4	
+derivation	வருவித்தல்	"{""singular"": ""வருவித்தல்"", ""plural"": ""வருவித்தல்கள்"", ""capital singular"": ""வருவித்தல்"", ""capital plural"": ""வருவித்தல்கள்"", ""s-acc"": ""வருவித்தலை"", ""p-acc"": ""வருவித்தல்களை"", ""s-gen"": ""வருவித்தலின்"", ""p-gen"": ""வருவித்தல்களின்"", ""s-loc"": ""வருவித்தலில்"", ""p-loc"": ""வருவித்தல்களில்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	derivation	open-logic-config.sty:12	121	evidence/sync-20261130/TERMS_USED.tsv:11
+derive	வருவிக்க	"{""singular"": ""வருவிக்க"", ""plural"": ""வருவிக்க"", ""capital singular"": ""வருவிக்க"", ""capital plural"": ""வருவிக்க""}"	derive	open-logic-config.sty:64	37	
+derivable	வருவிக்கத்தக்க	"{""singular"": ""வருவிக்கத்தக்க"", ""plural"": ""வருவிக்கத்தக்க"", ""capital singular"": ""வருவிக்கத்தக்க"", ""capital plural"": ""வருவிக்கத்தக்க""}"	derivable	open-logic-config.sty:65	40	
+derivability	வருவிக்கத்தக்கதன்மை	"{""singular"": ""வருவிக்கத்தக்கதன்மை"", ""plural"": ""வருவிக்கத்தக்கதன்மை"", ""capital singular"": ""வருவிக்கத்தக்கதன்மை"", ""capital plural"": ""வருவிக்கத்தக்கதன்மை"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	derivability	open-logic-config.sty:37	31	
+non-derivability	வருவிக்கவியலாமை	"{""singular"": ""வருவிக்கவியலாமை"", ""plural"": ""வருவிக்கவியலாமை"", ""capital singular"": ""வருவிக்கவியலாமை"", ""capital plural"": ""வருவிக்கவியலாமை""}"	nonderivability	open-logic-config.sty:40	4	
+derivation	நிறுவல்	"{""singular"": ""நிறுவல்"", ""plural"": ""நிறுவல்கள்"", ""capital singular"": ""நிறுவல்"", ""capital plural"": ""நிறுவல்கள்"", ""article"": """", ""capital article"": """"}"	proof	open-logic-config.sty:13	37	
+derive	நிறுவல்	"{""singular"": ""நிறுவல்"", ""plural"": ""நிறுவல்"", ""capital singular"": ""நிறுவல்"", ""capital plural"": ""நிறுவல்""}"	prove	open-logic-config.sty:16	13	
+deriving	நிறுவல்	"{""singular"": ""நிறுவல்"", ""plural"": ""நிறுவல்"", ""capital singular"": ""நிறுவல்"", ""capital plural"": ""நிறுவல்""}"	proving	open-logic-config.sty:17	3	
+derivable	நிறுவத்தக்க	"{""singular"": ""நிறுவத்தக்க"", ""plural"": ""நிறுவத்தக்க"", ""capital singular"": ""நிறுவத்தக்க"", ""capital plural"": ""நிறுவத்தக்க""}"	provable	open-logic-config.sty:18	5	
+derivability	நிறுவத்தக்கதன்மை	"{""singular"": ""நிறுவத்தக்கதன்மை"", ""plural"": ""நிறுவத்தக்கதன்மை"", ""capital singular"": ""நிறுவத்தக்கதன்மை"", ""capital plural"": ""நிறுவத்தக்கதன்மை""}"	provability	open-logic-config.sty:19	0	
+non-derivability	நிறுவவியலாமை	"{""singular"": ""நிறுவவியலாமை"", ""plural"": ""நிறுவவியலாமை"", ""capital singular"": ""நிறுவவியலாமை"", ""capital plural"": ""நிறுவவியலாமை""}"	nonprovability	open-logic-config.sty:20	0	
+introduction	அறிமுகம்	"{""singular"": ""அறிமுகம்"", ""plural"": ""அறிமுகங்கள்"", ""capital singular"": ""அறிமுகம்"", ""capital plural"": ""அறிமுகங்கள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	introduction	open-logic-config.sty:25	8	
+elimination	நீக்கல்	"{""singular"": ""நீக்கல்"", ""plural"": ""நீக்கல்கள்"", ""capital singular"": ""நீக்கல்"", ""capital plural"": ""நீக்கல்கள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	elimination	open-logic-config.sty:28	9	
+tableau	அட்டவணை மரம்	"{""singular"": ""அட்டவணை மரம்"", ""plural"": ""அட்டவணை மரங்கள்"", ""capital singular"": ""அட்டவணை மரம்"", ""capital plural"": ""அட்டவணை மரங்கள்"", ""s-gen"": ""அட்டவணை மரத்தின்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	tableau	open-logic-config.sty:66	27	
+signed formula	குறியிட்ட வாய்பாடு	"{""singular"": ""குறியிட்ட வாய்பாடு"", ""plural"": ""குறியிட்ட வாய்பாடுகள்"", ""capital singular"": ""குறியிட்ட வாய்பாடு"", ""capital plural"": ""குறியிட்ட வாய்பாடுகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	signed formula	open-logic-config.sty:68	14	
+complete	நிறைவான	"{""singular"": ""நிறைவான"", ""plural"": ""நிறைவான"", ""capital singular"": ""நிறைவான"", ""capital plural"": ""நிறைவான"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	complete	open-logic-config.sty:88	10	
+axiomatizable	அடிகோளாக்கத்தக்க	"{""singular"": ""அடிகோளாக்கத்தக்க"", ""plural"": ""அடிகோளாக்கத்தக்க"", ""capital singular"": ""அடிகோளாக்கத்தக்க"", ""capital plural"": ""அடிகோளாக்கத்தக்க"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	axiomatizable	open-logic-config.sty:154	11	
+axiomatized	அடிகோளாக்கப்பட்ட	"{""singular"": ""அடிகோளாக்கப்பட்ட"", ""plural"": ""அடிகோளாக்கப்பட்ட"", ""capital singular"": ""அடிகோளாக்கப்பட்ட"", ""capital plural"": ""அடிகோளாக்கப்பட்ட""}"	axiomatized	open-logic-config.sty:157	1	
+axiomatizability	அடிகோளாக்கத்தன்மை	"{""singular"": ""அடிகோளாக்கத்தன்மை"", ""plural"": ""அடிகோளாக்கத்தன்மை"", ""capital singular"": ""அடிகோளாக்கத்தன்மை"", ""capital plural"": ""அடிகோளாக்கத்தன்மை""}"	axiomatizability	open-logic-config.sty:158	2	
+represents	பிரதிநிதித்துவப்படுத்துகிறது	"{""singular"": ""பிரதிநிதித்துவப்படுத்துகிறது"", ""plural"": ""பிரதிநிதித்துவப்படுத்துகின்றன"", ""capital singular"": ""பிரதிநிதித்துவப்படுத்துகிறது"", ""capital plural"": ""பிரதிநிதித்துவப்படுத்துகின்றன""}"	represents	open-logic-config.sty:160	3	
+representable		"{""singular"": ""representable"", ""plural"": ""representable""}"	representable		0	Inherited English definition; current token occurrence count is in uses
+discharge	விடுவித்தல்	"{""singular"": ""விடுவித்தல்"", ""plural"": ""விடுவித்தல்கள்"", ""capital singular"": ""விடுவித்தல்"", ""capital plural"": ""விடுவித்தல்கள்""}"	discharge	open-logic-config.sty:69	5	
+discharged	விடுவிக்கப்பட்ட	"{""singular"": ""விடுவிக்கப்பட்ட"", ""plural"": ""விடுவிக்கப்பட்ட"", ""capital singular"": ""விடுவிக்கப்பட்ட"", ""capital plural"": ""விடுவிக்கப்பட்ட""}"	discharged	open-logic-config.sty:70	8	
+undischarged	விடுவிக்கப்படாத	"{""singular"": ""விடுவிக்கப்படாத"", ""plural"": ""விடுவிக்கப்படாத"", ""capital singular"": ""விடுவிக்கப்படாத"", ""capital plural"": ""விடுவிக்கப்படாத"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	undischarged	open-logic-config.sty:71	13	
+enumerable	எண்ணிடத்தக்க	"{""singular"": ""எண்ணிடத்தக்க"", ""plural"": ""எண்ணிடத்தக்க"", ""capital singular"": ""எண்ணிடத்தக்க"", ""capital plural"": ""எண்ணிடத்தக்க"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	enumerable	open-logic-config.sty:139	35	
+non-enumerable	எண்ணிடத்தகாத	"{""singular"": ""எண்ணிடத்தகாத"", ""plural"": ""எண்ணிடத்தகாத"", ""capital singular"": ""எண்ணிடத்தகாத"", ""capital plural"": ""எண்ணிடத்தகாத"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	nonenumerable	open-logic-config.sty:140	18	
+denumerable	எண்ணிடத்தக்க	"{""singular"": ""எண்ணிடத்தக்க"", ""plural"": ""எண்ணிடத்தக்க"", ""capital singular"": ""எண்ணிடத்தக்க"", ""capital plural"": ""எண்ணிடத்தக்க"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	denumerable	open-logic-config.sty:100	23	
+element	உறுப்பு	"{""singular"": ""உறுப்பு"", ""plural"": ""உறுப்புகள்"", ""capital singular"": ""உறுப்பு"", ""capital plural"": ""உறுப்புகள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்"", ""s-um"": ""உறுப்பும்"", ""p-um"": ""உறுப்புகளும்"", ""s-pred"": ""உறுப்பாக"", ""p-pred"": ""உறுப்புகளாக"", ""s-acc"": ""உறுப்பை"", ""p-acc"": ""உறுப்புகளை"", ""s-gen"": ""உறுப்பின்"", ""p-gen"": ""உறுப்புகளின்"", ""s-loc"": ""உறுப்பில்"", ""p-loc"": ""உறுப்புகளில்""}"	element	open-logic-config.sty:9	112	
+injective	ஒன்றுக்கொன்றான	"{""singular"": ""ஒன்றுக்கொன்றான"", ""plural"": ""ஒன்றுக்கொன்றான"", ""capital singular"": ""ஒன்றுக்கொன்றான"", ""capital plural"": ""ஒன்றுக்கொன்றான"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	injective	open-logic-config.sty:137	20	
+injection	ஒன்றுக்கொன்றான சார்பு	"{""singular"": ""ஒன்றுக்கொன்றான சார்பு"", ""plural"": ""ஒன்றுக்கொன்றான சார்புகள்"", ""capital singular"": ""ஒன்றுக்கொன்றான சார்பு"", ""capital plural"": ""ஒன்றுக்கொன்றான சார்புகள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	injection	open-logic-config.sty:146	15	
+surjective	மேற்கோர்த்தல்	"{""singular"": ""மேற்கோர்த்தல்"", ""plural"": ""மேற்கோர்த்தல்"", ""capital singular"": ""மேற்கோர்த்தல்"", ""capital plural"": ""மேற்கோர்த்தல்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	surjective	open-logic-config.sty:138	18	
+surjection	மேற்கோர்த்தல் சார்பு	"{""singular"": ""மேற்கோர்த்தல் சார்பு"", ""plural"": ""மேற்கோர்த்தல் சார்புகள்"", ""capital singular"": ""மேற்கோர்த்தல் சார்பு"", ""capital plural"": ""மேற்கோர்த்தல் சார்புகள்"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	surjection	open-logic-config.sty:147	7	
+bijective	இருபுற	"{""singular"": ""இருபுற"", ""plural"": ""இருபுற"", ""capital singular"": ""இருபுற"", ""capital plural"": ""இருபுற"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	bijective	open-logic-config.sty:145	7	
+bijection	இருபுறச் சார்பு	"{""singular"": ""இருபுறச் சார்பு"", ""plural"": ""இருபுறச் சார்புகள்"", ""capital singular"": ""இருபுறச் சார்பு"", ""capital plural"": ""இருபுறச் சார்புகள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	bijection	open-logic-config.sty:148	23	
+decidable	தீர்மானிக்கத்தக்க	"{""singular"": ""தீர்மானிக்கத்தக்க"", ""plural"": ""தீர்மானிக்கத்தக்க"", ""capital singular"": ""தீர்மானிக்கத்தக்க"", ""capital plural"": ""தீர்மானிக்கத்தக்க"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	decidable	open-logic-config.sty:151	4	
+computably enumerable	கணிக்கத்தக்கவாறு எண்ணிடத்தக்க	"{""singular"": ""கணிக்கத்தக்கவாறு எண்ணிடத்தக்க"", ""plural"": ""கணிக்கத்தக்கவாறு எண்ணிடத்தக்க"", ""capital singular"": ""கணிக்கத்தக்கவாறு எண்ணிடத்தக்க"", ""capital plural"": ""கணிக்கத்தக்கவாறு எண்ணிடத்தக்க""}"	computably enumerable	open-logic-config.sty:149	5	
+c.e.\@	க.வ.எ.	"{""singular"": ""க.வ.எ."", ""plural"": ""க.வ.எ."", ""capital singular"": ""க.வ.எ."", ""capital plural"": ""க.வ.எ.""}"	c.e.	open-logic-config.sty:150	5	
+argument		"{""singular"": ""argument"", ""plural"": ""arguments""}"	argument		0	Inherited English definition; current token occurrence count is in uses
+parameter	அளவுரு	"{""singular"": ""அளவுரு"", ""plural"": ""அளவுருக்கள்"", ""capital singular"": ""அளவுரு"", ""capital plural"": ""அளவுருக்கள்"", ""article"": ""ஓர்"", ""capital article"": ""ஓர்""}"	parameter	open-logic-config.sty:31	1	
+$\lambd$-define	லாம்டா-வரையறுக்கிறது	"{""singular"": ""லாம்டா-வரையறுக்கிறது"", ""plural"": ""லாம்டா-வரையறுக்கின்றன"", ""capital singular"": ""லாம்டா-வரையறுக்கிறது"", ""capital plural"": ""லாம்டா-வரையறுக்கின்றன""}"	lambda define	open-logic-config.sty:162	11	
+$\lambd$-defined	லாம்டா-வரையறுக்கப்பட்ட	"{""singular"": ""லாம்டா-வரையறுக்கப்பட்ட"", ""plural"": ""லாம்டா-வரையறுக்கப்பட்ட"", ""capital singular"": ""லாம்டா-வரையறுக்கப்பட்ட""}"	lambda defined	open-logic-config.sty:163	6	
+$\lambd$-definable	லாம்டா-வரையறுக்கத்தக்க	"{""singular"": ""லாம்டா-வரையறுக்கத்தக்க"", ""plural"": ""லாம்டா-வரையறுக்கத்தக்க"", ""capital singular"": ""லாம்டா-வரையறுக்கத்தக்க"", ""article"": ""ஒரு"", ""capital article"": ""ஒரு""}"	lambda definable	open-logic-config.sty:164	12	
+red	சிவப்பு	"{""singular"": ""சிவப்பு"", ""plural"": ""சிவப்பு"", ""initial_singular"": ""சிவப்பு"", ""initial_plural"": ""சிவப்பு""}"	colorC	open-logic-finish8-color-tokens.sty	7	Tamil diagram-colour token proposed after complete source and authority reading; exact current source-token occurrence census is bound in color-tokens-v1/CANDIDATE.json.
+blue	நீல	"{""singular"": ""நீல"", ""plural"": ""நீல"", ""initial_singular"": ""நீல"", ""initial_plural"": ""நீல""}"	colorD	open-logic-finish8-color-tokens.sty	1	Tamil diagram-colour token proposed after complete source and authority reading; exact current source-token occurrence census is bound in color-tokens-v1/CANDIDATE.json.
+green	பச்சை	"{""singular"": ""பச்சை"", ""plural"": ""பச்சை"", ""initial_singular"": ""பச்சை"", ""initial_plural"": ""பச்சை""}"	colorE	open-logic-finish8-color-tokens.sty	3	Tamil diagram-colour token proposed after complete source and authority reading; exact current source-token occurrence census is bound in color-tokens-v1/CANDIDATE.json.
+research fellowship	ஆய்வு உதவித்தொகை				1	evidence/sync-20261130/TERMS_USED.tsv:2
+Post (personal name)	போஸ்ட்				1	evidence/sync-20261130/TERMS_USED.tsv:3
+punched tape	துளையிடப்பட்ட நாடா				1	evidence/sync-20261130/TERMS_USED.tsv:4
+Tommy Flowers (personal name)	டாமி ஃபிளவர்ஸ்				1	evidence/sync-20261130/TERMS_USED.tsv:5
+generator (of a group)	உருவாக்கி				35	evidence/sync-20261130/TERMS_USED.tsv:6
+potent	ஆற்றலுடைய				3	evidence/sync-20261130/TERMS_USED.tsv:7
+continuously	தொடர்ச்சியாக				5	evidence/sync-20261130/TERMS_USED.tsv:8
+free variable	கட்டற்ற மாறி				28	evidence/sync-20261130/TERMS_USED.tsv:9
+index	சுட்டெண்				26	evidence/sync-20261130/TERMS_USED.tsv:10
+identity reflexivity / identity substitution	!!{identity} தற்சுட்டு விதி / பதிலீட்டு விதி				0	evidence/sync-20261130/TERMS_USED.tsv:12
+eigenvariable condition	தனிமாறி நிபந்தனை				28	evidence/sync-20261130/TERMS_USED.tsv:13
+recursive expansion	மறுநிகழ்வாக விரிவாக்குக				5	evidence/sync-20261130/TERMS_USED.tsv:14; evidence/sync-20261130/TERMS_USED.tsv:15
+eigenconstants	தனிமாறிகளாகப் பயன்படுத்திய மாறிலிகள்				0	evidence/sync-20261130/TERMS_USED.tsv:16
+finite universal closure	முடிவுறு பொதுஅளவையடை மூடல்				0	evidence/sync-20261130/TERMS_USED.tsv:17
+Skolemization	ஸ்கோலெமாக்கம்				1	evidence/sync-20261130/TERMS_USED.tsv:18
+tautology	மெய்மம்				17	evidence/sync-20261130/TERMS_USED.tsv:20
+modeling	மாதிரியாக்குதல்				0	evidence/sync-20261130/TERMS_USED.tsv:21
+admissible contraction	அனுமதிக்கத்தக்க சுருக்கல்				0	evidence/sync-20261130/TERMS_USED.tsv:22
+strong induction	வலுவான தொகுத்தறிதல்				3	evidence/sync-20261130/TERMS_USED.tsv:23
+postorder	தன் பின் வரிசை				3	evidence/sync-20261130/TERMS_USED.tsv:24
+tuple	வரிசைத் தொகுதி				5	evidence/sync-20261130/TERMS_USED.tsv:25; evidence/sync-20261130/TERMS_USED.tsv:26
+head position	வாசி-எழுது தலையின் இடம்				1	evidence/sync-20261130/TERMS_USED.tsv:27
+free variable occurrence	கட்டற்ற நிலையில் நிகழ்தல்				0	evidence/sync-20261130/TERMS_USED.tsv:28
+stroke	கோடு				18	evidence/sync-20261130/TERMS_USED.tsv:29; evidence/sync-20261130/TERMS_USED.tsv:30
+successor-growth axiom	அடுத்தெண்-வளர்ச்சி அடிகோள்				0	evidence/sync-20261130/TERMS_USED.tsv:31
+derivability conditions	வருவிக்கத்தக்கதன்மை நிபந்தனைகள்				0	evidence/sync-20261130/TERMS_USED.tsv:32
+omega-consistency / Rosser	ω-முரணின்மை / ரோஸர்				0	evidence/sync-20261130/TERMS_USED.tsv:33
+leftmost-outermost reduction / normalization theorem	இடக்கோடியில் உள்ள வெளிப்புற ரெடெக்ஸை முதலில் குறைக்கும் முறை / இயல்பாக்கத் தேற்றம்				0	evidence/sync-20261130/TERMS_USED.tsv:34
+strict partial operations	அவசியமான மதிப்புகளின் வரையறுக்கப்படாமையைப் பாதுகாக்கும் செயல்கள்				0	evidence/sync-20261130/TERMS_USED.tsv:35
+binding tree / binding pointer	கட்டுப்பிணைப்பு மரம் / கட்டுப்பிணைப்புக் குறிப்பு				0	evidence/sync-20261130/TERMS_USED.tsv:36
+strong induction / overlap of beta and eta	வலுவான தொகுத்தறிதல் / ஒன்றுடன் ஒன்று குறுக்கிடும் நேர்வுகள்				0	evidence/sync-20261130/TERMS_USED.tsv:37
+Curry's paradoxical combinator	கரியின் முரணுரைச் சேர்ப்பான்				1	evidence/sync-20261130/TERMS_USED.tsv:38
+sublanguage	துணைமொழி				5	evidence/sync-20261130/TERMS_USED.tsv:39; evidence/sync-20261130/TERMS_USED.tsv:40; evidence/sync-20261130/TERMS_USED.tsv:41; evidence/sync-20261130/TERMS_USED.tsv:42; evidence/sync-20261130/TERMS_USED.tsv:43; evidence/sync-20261130/TERMS_USED.tsv:45
+truth-functional modal operators	மெய்ம்மதிப்புச் சார்ந்த மாதிரிச் செயலிகள்				0	evidence/sync-20261130/TERMS_USED.tsv:44
+tautological instance	மெய்ம நிகழ்வு				8	evidence/sync-20261130/TERMS_USED.tsv:46
+primitive connective	மூல இணைப்பி				3	evidence/sync-20261130/TERMS_USED.tsv:47; evidence/sync-20261130/TERMS_USED.tsv:49
+extremal constructions	எல்லைநிலைக் கட்டமைப்புகள்				0	evidence/sync-20261130/TERMS_USED.tsv:48
+truth constant	மெய்மை மாறிலி				1	evidence/sync-20261130/TERMS_USED.tsv:50
+primitive biconditional	மூல இரு நிபந்தனைக் கூற்று				1	evidence/sync-20261130/TERMS_USED.tsv:51
+constructively verified	கட்டுமான முறையில் உறுதிப்படுத்தப்பட்டது				1	evidence/sync-20261130/TERMS_USED.tsv:52
+closest S-world	மிக நெருங்கிய $S$-உலகம்				0	evidence/sync-20261130/TERMS_USED.tsv:53
+semantics	பொருண்மையியல்				40	evidence/sync-20261130/TERMS_USED.tsv:54
+accessibility class	அணுகுறவு வகுப்பு				1	evidence/sync-20261130/TERMS_USED.tsv:55
+set-coded hierarchy recursion	கணமாகக் குறியீடாக்கப்பட்ட படிநிலைமுறை மீள்வரையறை				1	evidence/sync-20261130/TERMS_USED.tsv:56
+relative consistency	சார்புநிலை முரணின்மை				1	evidence/sync-20261130/TERMS_USED.tsv:57
+domain / codomain	சார்பகம் / துணைச்சார்பகம்				0	evidence/sync-20261130/TERMS_USED.tsv:58
+normalized rotation-invariant length measure	வட்டவரையின் மொத்த நீளத்தை ஒன்றாகக் கொண்ட, சுழற்சியால் மாறாத நீள அளவு				0	evidence/sync-20261130/TERMS_USED.tsv:59
+binary connective	இரும இணைப்பி				2	evidence/sync-20261130/TERMS_USED.tsv:60
+electromechanical machinery	மின்சாரத்தால் இயங்கும் இயந்திரவியல் பொறிகள்				0	evidence/sync-20261130/TERMS_USED.tsv:61
+full professorship	முழுநிலைப் பேராசிரியர் பதவி				1	evidence/sync-20261130/TERMS_USED.tsv:62
+parameterization	அளவுருவாக்கம்				0	evidence/sync-20261130/TERMS_USED.tsv:63
+continuous polygonal map	நேர்கோட்டுத் துண்டுகளாலான தொடர்ச்சியான படமாக்கல்				1	evidence/sync-20261130/TERMS_USED.tsv:64
+uniformly Cauchy / uniform convergence	சீராகக் கோஷி பண்பை உடைய / சீரான குவிதல்				0	evidence/sync-20261130/TERMS_USED.tsv:65
+compactness of the unit interval	அலகு இடைவெளியின் இறுக்கத்தன்மை				0	evidence/sync-20261130/TERMS_USED.tsv:66
+set	கணம்				274	evidence/term-decisions.jsonl:1
+element/member	உறுப்பு				109	evidence/term-decisions.jsonl:2
+empty set	வெற்றுக் கணம்				7	evidence/term-decisions.jsonl:3
+subset	உட்கணம்				37	evidence/term-decisions.jsonl:4
+proper subset	தகு உட்கணம்				2	evidence/term-decisions.jsonl:5
+power set	அடுக்குக் கணம்				4	evidence/term-decisions.jsonl:6
+extensionality	உறுப்புசார் சமத்துவம்				11	evidence/term-decisions.jsonl:7
+logic	தருக்கவியல்				19	evidence/term-decisions.jsonl:8
+if and only if	அப்போதும் அப்போது மட்டுமே				133	evidence/term-decisions.jsonl:9
+perfect number	நிறைவெண்				1	evidence/term-decisions.jsonl:10
+set theory	கணக்கோட்பாடு				8	evidence/term-decisions.jsonl:11
+string / alphabet	சரம் / எழுத்துக்கணம்				0	evidence/term-decisions.jsonl:12
+sequence	தொடர்முறை				10	evidence/term-decisions.jsonl:13
+continuum	தொடர்ச்சித் தொகுதி				1	evidence/term-decisions.jsonl:14
+comprehension	பண்புவழிக் கணமாக்கல்				5	evidence/term-decisions.jsonl:15
+Russell paradox / contradiction	ரஸ்ஸலின் முரண்பாடு / முரண்				0	evidence/term-decisions.jsonl:16
+axiom / naive	அடிகோள் / முறைசாராத				0	evidence/term-decisions.jsonl:17
+union / intersection / disjoint	சேர்ப்பு / வெட்டு / வெட்டாக் கணங்கள்				0	evidence/term-decisions.jsonl:18
+Cartesian product / ordered pair	கார்டீசியன் பெருக்கம் / வரிசைப்படுத்தப்பட்ட ஜோடி				0	evidence/term-decisions.jsonl:19
+tuple / recursive definition	வரிசைத் தொகுதி / மறுநிகழ்வு வரையறை				0	evidence/term-decisions.jsonl:20
+set difference / index set	கண வேறுபாடு / குறியீட்டுக் கணம்				0	evidence/term-decisions.jsonl:21
+induction / mathematical induction / proof	தொகுத்தறிதல் / கணிதத் தொகுத்தறிதல் முறை / நிறுவல்				0	evidence/term-decisions.jsonl:22
+relation / binary relation	தொடர்பு / இருமத் தொடர்பு				0	evidence/term-decisions.jsonl:23
+domain / range / codomain	சார்பகம் / வீச்சகம் / துணைச்சார்பகம்				0	evidence/term-decisions.jsonl:24
+reflexive / symmetric / transitive	தற்சுட்டு / சமச்சீர் / கடப்பு				0	evidence/term-decisions.jsonl:25
+equivalence relation	சமானத் தொடர்பு				13	evidence/term-decisions.jsonl:26
+identity relation / order relation	ஒன்றாதல் தொடர்பு / வரிசைத் தொடர்பு				0	evidence/term-decisions.jsonl:27
+irreflexive / antisymmetric / asymmetric	எங்கும் தற்சுட்டற்ற / எதிர்சமச்சீர் / முழுச் சமச்சீரின்மை				0	evidence/term-decisions.jsonl:28
+connectivity (relation)	ஒப்பிடத்தக்க பண்பு				4	evidence/term-decisions.jsonl:29
+equivalence class / quotient	சமான வகுப்பு / ஈவுக் கணம்				0	evidence/term-decisions.jsonl:30
+modular arithmetic	மட்டு எண்கணிதம்				0	evidence/term-decisions.jsonl:31
+metaphysical identity / predicate / singular term	மெய்ப்பொருளியல் சார்ந்த ஒன்றாதல் / பயனிலை / தனிப்பொருட் சொல்				0	evidence/term-decisions.jsonl:32
+set-theoretic reductionism	கணக்கோட்பாட்டுச் சுருக்கவாதம்				0	evidence/term-decisions.jsonl:33
+preorder / partial order / linear order	முன்வரிசை / பகுதி வரிசை / நேரியல் வரிசை				0	evidence/term-decisions.jsonl:34
+graph / directed graph / vertex / edge	கோட்டுரு / திசை கோட்டுரு / முனை / விளிம்பு				0	evidence/term-decisions.jsonl:35
+tree / root / branch	மரவுரு / வேர் / கிளை				0	evidence/term-decisions.jsonl:36
+least element / well-order / chain	மீச்சிறு உறுப்பு / நன்கு வரிசைப்படுத்தல் / சங்கிலி				0	evidence/term-decisions.jsonl:37
+successor / predecessor / initial segment	அடுத்துறுப்பு / முந்துறுப்பு / தொடக்கத் துண்டு				0	evidence/term-decisions.jsonl:38
+inverse / relative product / restriction / application of relation	தலைகீழ்த் தொடர்பு / சார்புப் பெருக்கம் / கட்டுப்படுத்தல் / செயல்படுத்தல்				0	evidence/term-decisions.jsonl:39
+reflexive closure / transitive closure	தற்சுட்டு அடைவு / கடப்பு அடைவு				0	evidence/term-decisions.jsonl:40
+formula / derivation / completeness / computability	வாய்பாடு / வருவித்தல் / நிறைவு / கணிப்புத்தன்மை				0	evidence/term-decisions.jsonl:41
+integer / whole number / natural number	முழு, முழுக்கள் / முழு எண், முழு எண்கள் / இயல் எண்				0	evidence/term-decisions.jsonl:42
+numerical successor/predecessor versus tree cover	தொடரி / முன்னி; மரவுருவில் அடுத்துறுப்பு / முந்துறுப்பு				0	evidence/term-decisions.jsonl:43
+sequence / closure: recovered alternatives	தொடர் / அடைவு பண்பு				0	evidence/term-decisions.jsonl:44
+function / mapping / argument / value	சார்பு / இணைப்பு / உள்ளீட்டுறுப்பு / மதிப்பு				0	evidence/term-decisions.jsonl:45
+function extensionality	சார்புகளின் மதிப்புசார் சமத்துவம்				0	evidence/term-decisions.jsonl:46
+injective / surjective	ஒன்றுக்கொன்றான / மேற்கோர்த்தல்				0	evidence/term-decisions.jsonl:47
+inverse relation: additional native attestation	நேர்மாறு				8	evidence/term-decisions.jsonl:48
+bijection / bijective / one-to-one correspondence	ஒன்றுக்கொன்றான மேற்கோர்த்தல் சார்பு / ஒன்றுக்கொன்றான மேற்கோர்த்தல் / ஒன்றுக்கொன்று ஒத்திசைவு				0	evidence/term-decisions.jsonl:49
+graph of a function / image of a set	சார்பின் கோட்டுரு / கணத்தின் பிம்பம்				0	evidence/term-decisions.jsonl:50
+bijection: revised contextual attestation	இருபுறச் சார்பு				7	evidence/term-decisions.jsonl:51
+composition of functions	சார்புகளின் சேர்ப்பு				4	evidence/term-decisions.jsonl:52
+inverse / left inverse / right inverse of function	நேர்மாறு / இடது நேர்மாறு / வலது நேர்மாறு				0	evidence/term-decisions.jsonl:53
+partial / total function; serial relation	பகுதிச் சார்பு / முழுச் சார்பு; தொடர் பண்புள்ள தொடர்பு				0	evidence/term-decisions.jsonl:54
+Axiom of Choice	தேர்வு அடிகோள்				1	evidence/term-decisions.jsonl:55
+enumerable / countable set	எண்ணிடத்தக்க கணம்				1	evidence/term-decisions.jsonl:56
+enumeration / uncountable	பட்டியலாக்கம் / எண்ணிடத்தகாத				0	evidence/term-decisions.jsonl:57
+size of a set	கணத்தின் அளவு				1	evidence/term-decisions.jsonl:58
+ceiling function	மேல்முழுச் சார்பு				0	evidence/term-decisions.jsonl:59
+Cantor zig-zag / array / row / column	காண்டோரின் வளைவழி / அட்டவணை / கிடைவரிசை / நெடுவரிசை				0	evidence/term-decisions.jsonl:60
+pairing function / encode / code / decode	ஜோடியாக்கச் சார்பு / குறியாக்கு / குறியெண் / குறிவிலக்கு				0	evidence/term-decisions.jsonl:61
+cofinite / truth function	இணைமுடிவுறு / வாய்மைச் சார்பு				0	evidence/term-decisions.jsonl:62
+triangular number	முக்கோண எண்				1	evidence/term-decisions.jsonl:63
+Cantor diagonal method / diagonalization	காண்டோரின் மூலைவிட்ட முறை / மூலைவிட்டமாக்கம்				0	evidence/term-decisions.jsonl:64
+infinite binary sequence / non-gappy	முடிவுறாத இருமத் தொடர் / இடைவெளியற்ற				0	evidence/term-decisions.jsonl:65
+reduction (enumerability proof)	குறைத்தல்				25	evidence/term-decisions.jsonl:66
+equinumerous / equinumerosity	எண்ணொத்த / எண்ணொத்த தன்மை				0	evidence/term-decisions.jsonl:67
+cardinal no-larger / strictly smaller / Cantor theorem	அளவில் பெரிதல்ல / அளவில் சிறியது / காண்டோரின் தேற்றம்				0	evidence/term-decisions.jsonl:68
+Schroder-Bernstein theorem	ஷ்ரோடர்--பெர்ன்ஸ்டைன் தேற்றம்				3	evidence/term-decisions.jsonl:69
+arithmetization: construction of number systems in naive set theory	எண்முறைமைகளின் கணக்கோட்பாட்டுக் கட்டமைப்பு				1	evidence/term-decisions.jsonl:70
+ordered field / completeness property / upper bound / least upper bound / continuum	வரிசைப்படுத்தப்பட்ட புலம் / முழுமைப் பண்பு / மேல்வரம்பு / மீச்சிறு மேல்வரம்பு / தொடரகம்				0	evidence/term-decisions.jsonl:71
+Dedekind cut / proper initial segment / greatest lower bound	டெடெகிண்ட் வெட்டு / தகு தொடக்கத் துண்டு / மீப்பெரு கீழ்வரம்பு				0	evidence/term-decisions.jsonl:72
+commutative ring / ordered ring / ordered field; associativity, commutativity, identity, inverse, distributivity, trichotomy	பரிமாற்று வளையம் / வரிசைப்படுத்தப்பட்ட வளையம் / வரிசைப்படுத்தப்பட்ட புலம்; சேர்ப்புப் பண்பு / பரிமாற்றுப் பண்பு / சமனி / நேர்மாறு / பங்கீட்டுப் பண்பு / முக்கூற்றுப் பண்பு				0	evidence/term-decisions.jsonl:73
+Cauchy sequence / limit / tends to zero / monotone increasing or decreasing / decimal expansion	கோஷி தொடர் / எல்லை / பூச்சியத்தை அணுகுதல் / ஒருபோக்காக அதிகரித்தல் அல்லது குறைதல் / தசம விரிவாக்கம்				0	evidence/term-decisions.jsonl:74
+Dedekind infinite / Hilbert hotel	டெடெகிண்ட்-முடிவுறாத / ஹில்பர்ட்டின் விடுதி				0	evidence/term-decisions.jsonl:75
+Dedekind algebra / f-closed / closure under a function	டெடெகிண்ட் இயற்கணிதம் / f-மூடப்பட்டது / ஒரு சார்பின் கீழான மூடல்				0	evidence/term-decisions.jsonl:76
+propositional logic / statement / propositional variable	கூற்றுத் தருக்கவியல் / கூற்று / கூற்று மாறி				0	evidence/term-decisions.jsonl:77
+truth value / true / false / truth table	மெய்மதிப்பு / மெய் / பொய் / மெய்மை அட்டவணை				0	evidence/term-decisions.jsonl:78
+logical connective / negation / conjunction / disjunction	தருக்க இணைப்பு / மறுப்பு / இணையல் / பிரிப்பிணைவு				0	evidence/term-decisions.jsonl:79
+conditional / biconditional	நிபந்தனைக் கூற்று / இரு நிபந்தனைக் கூற்று				0	evidence/term-decisions.jsonl:80
+formula / atomic formula / compound formula	வாய்பாடு / அணு வாய்பாடு / கூட்டுவாய்பாடு				0	evidence/term-decisions.jsonl:81
+valuation / evaluation function	மெய்மதிப்பு ஒதுக்கீடு / மதிப்பீட்டுச் சார்பு				0	evidence/term-decisions.jsonl:82
+satisfaction / satisfiable / unsatisfiable	நிறைவுறுத்தல் / நிறைவுறத்தக்க / நிறைவுற இயலாத				0	evidence/term-decisions.jsonl:83
+tautology / contradiction / contingent	மெய்மம் / முரண்பாடு / நிச்சயமின்மையான				0	evidence/term-decisions.jsonl:84
+semantic entailment / semantic notions / semantic deduction theorem	பொருண்மைப் பின்விளைவு / பொருண்மைக் கருத்துகள் / பொருண்மை நிறுவல் தேற்றம்				0	evidence/term-decisions.jsonl:85
+unique readability / parsing / formation sequence	தனித்த வாசிப்புத்தன்மை / கட்டமைப்புப் பகுப்பாய்வு / அமைப்புத் தொடர்முறை				0	evidence/term-decisions.jsonl:86
+uniform substitution / local determination / monotonicity	சீரான பிரதியீடு / உள்ளூர் தீர்மானிப்பு / ஒருபோக்குத்தன்மை				0	evidence/term-decisions.jsonl:87
+derivation / proof / inference	வருவித்தல் / நிறுவல் / அனுமானம்				0	evidence/term-decisions.jsonl:88
+premise / conclusion / assumption / hypothesis / discharge	முன்கோள் / முடிவு / எடுகோள் / கருதுகோள் / விடுவித்தல்				0	evidence/term-decisions.jsonl:89
+axiom / axiom schema / axiomatic derivation	அடிகோள் / அடிகோள் வார்ப்புரு / அடிகோள் வருவித்தல்				0	evidence/term-decisions.jsonl:90
+sequent / sequent calculus / initial sequent	தொடரணி / தொடரணிக் கணியம் / தொடக்கத் தொடரணி				0	evidence/term-decisions.jsonl:91
+natural deduction / introduction rule / elimination rule	இயல்பான வருவித்தல் / அறிமுக விதி / நீக்கல் விதி				0	evidence/term-decisions.jsonl:92
+tableau / truth tree / signed formula / closed branch / open branch	அட்டவணை மரம் / மெய்மை மரம் / குறியிட்ட வாய்பாடு / மூடிய கிளை / திறந்த கிளை				0	evidence/term-decisions.jsonl:93
+soundness / completeness	சரித்தன்மை / நிறைவு				0	evidence/term-decisions.jsonl:94
+consistency / inconsistency	முரணின்மை / முரணுடைமை				0	evidence/term-decisions.jsonl:95
+quantifier	அளவையடை				65	evidence/term-decisions.jsonl:96
+antecedent / succedent / end-sequent	முன்தொடர் / பின்தொடர் / இறுதித் தொடரணி				0	evidence/term-decisions.jsonl:97
+logical rule / structural rule / weakening / contraction / exchange / cut	தருக்க விதி / கட்டமைப்பு விதி / தளர்த்தல் / சுருக்கல் / இடமாற்றம் / வெட்டு				0	evidence/term-decisions.jsonl:98
+eigenvariable / eigenvariable condition	தனிமாறி / தனிமாறி நிபந்தனை				0	evidence/term-decisions.jsonl:99
+variable / constant symbol / closed term / main operator	மாறி / மாறிலிக் குறி / மூடிய சொல் / முதன்மைச் செயலி				0	evidence/term-decisions.jsonl:100
+proof-theoretic notion / theorem / provability / nonderivability / compactness	நிறுவல்-கோட்பாட்டுக் கருத்து / தேற்றம் / வருவிக்கத்தக்கதன்மை / வருவிக்கவியலாமை / இறுக்கத்தன்மை				0	evidence/term-decisions.jsonl:101
+valid sequent / satisfaction of a sequent / induction hypothesis	செல்லுபடியான தொடரணி / தொடரணியை நிறைவுறுத்தல் / தொகுத்தறிதல் கருதுகோள்				0	evidence/term-decisions.jsonl:102
+substitutability of identicals / Leibniz's Law / identity inference rule	ஒன்றானவற்றின் பிரதியிடத்தக்கதன்மை / லைப்னிட்சின் விதி / ஒன்றாதல் அனுமான விதி				0	evidence/term-decisions.jsonl:103
+modus ponens	மோடஸ் போனென்ஸ்				10	evidence/term-decisions.jsonl:104
+deduction theorem / generalized deduction theorem	கழித்தல் தேற்றம் / பொதுமைப்படுத்திய கழித்தல் தேற்றம்				0	evidence/term-decisions.jsonl:105
+free for (capture-avoiding substitutability)	இடைநிறுத்தத்தக்கது				0	evidence/term-decisions.jsonl:106
+complete set / complete consistent set	நிறைவான கணம் / நிறைவான முரணற்ற கணம்				0	evidence/term-decisions.jsonl:107
+saturated set / Henkin expansion / witness constant	செறிவுற்ற கணம் / ஹென்கின் விரிவாக்கம் / சான்று மாறிலிக் குறி				0	evidence/term-decisions.jsonl:108
+term model / truth lemma / quotient term model	சொல் மாதிரி / மெய்மை துணைத்தேற்றம் / பகுத்தொகுதிச் சொல் மாதிரி				0	evidence/term-decisions.jsonl:109
+model existence result / Löwenheim–Skolem theorem	மாதிரி இருப்பு முடிவு / லோவென்ஹைம்–ஸ்கோலம் தேற்றம்				0	evidence/term-decisions.jsonl:110
+structure domain / predicate symbol / function symbol / denotation value	பொருட்களம் / பயனிலைக் குறி / சார்புக் குறி / மதிப்பு				0	evidence/term-decisions.jsonl:111
+first-order logic / quantificational logic / predicate logic / metalogical investigation	முதல்தர தருக்கம் / அளவையடைத் தருக்கம் / பயனிலைத் தருக்கம் / மேல்தருக்கவியல் ஆய்வு				0	evidence/term-decisions.jsonl:112
+computability / computable / decidable	கணிப்புத்தன்மை / கணிக்கத்தக்க / தீர்மானிக்கத்தக்க				0	evidence/term-decisions.jsonl:113
+recursive definition / primitive recursion / partial recursive function / general recursive function	மீள்வரையறை / முதன்மை மீள்வரையறை / பகுதி மீள்வரையறைச் சார்பு / பொதுவான மீள்வரையறைச் சார்பு				0	evidence/term-decisions.jsonl:114
+characteristic function / bounded quantification / bounded minimization / projection function	சிறப்பியல்புச் சார்பு / வரம்பிட்ட அளவையிடல் / வரம்பிட்ட சிறுமமாக்கல் / வீழ்த்தல் சார்பு				0	evidence/term-decisions.jsonl:115
+computation index / normal form / halting problem / Church–Turing thesis	கணக்கீட்டுச் சுட்டெண் / இயல்புவடிவம் / நிற்றல் சிக்கல் / சர்ச்–டியூரிங் முன்வைப்பு				0	evidence/term-decisions.jsonl:116
+computably enumerable / semi-decidable / domain / range	கணிக்கத்தக்கவாறு எண்ணிடத்தக்க / அரைத் தீர்மானிக்கத்தக்க / வரையறைப்புலம் / வீச்சு				0	evidence/term-decisions.jsonl:117
+many-one reduction / one-one reduction / Turing reducibility / Karp reducibility / Cook reducibility	பலவற்றுக்கு ஒன்று குறைத்தல் / ஒன்றுக்கு ஒன்று குறைத்தல் / டியூரிங் குறைத்தன்மை / கார்ப் குறைத்தன்மை / குக் குறைத்தன்மை				0	evidence/term-decisions.jsonl:118
+complete computably enumerable set / index set / Rice's theorem / totality	முழுமையான கணிக்கத்தக்கவாறு எண்ணிடத்தக்க கணம் / சுட்டெண் கணம் / ரைஸின் தேற்றம் / முழுமைத்தன்மை				0	evidence/term-decisions.jsonl:119
+fixed point / self-reference / diagonal function / combinator	நிலைப்புள்ளி / தன்குறிப்பு / மூலைவிட்டச் சார்பு / சேர்ப்பான்				0	evidence/term-decisions.jsonl:120
+Turing machine / tape / read-write head / transition function / instruction set	டியூரிங் பொறி / நாடா / வாசி-எழுது தலை / நிலைமாற்றுச் சார்பு / கட்டளைத் தொகுதி				0	evidence/term-decisions.jsonl:121
+configuration / initial configuration / run / halt / output	அமைவுநிலை / தொடக்க அமைவுநிலை / இயக்கம் / நிற்றல் / வெளியீடு				0	evidence/term-decisions.jsonl:122
+unary representation / binary representation / disciplined machine / halting state	ஒருமக் குறிப்பிடல் / இருமக் குறிப்பிடல் / ஒழுங்குக்குட்பட்ட பொறி / நிற்றல் நிலை				0	evidence/term-decisions.jsonl:123
+deterministic / non-deterministic / simulation / computational complexity	தீர்மானிக்கப்பட்ட / தீர்மானமற்ற / உருவகப்படுத்தல் / கணக்கீட்டுச் சிக்கல்தன்மை				0	evidence/term-decisions.jsonl:124
+standard Turing machine / index / universal Turing machine / decode	தரநிலை டியூரிங் பொறி / சுட்டெண் / அனைத்தளாவிய டியூரிங் பொறி / குறிவிலக்கு				0	evidence/term-decisions.jsonl:125
+halting function / halting problem / diagonal argument / unsolvable	நிற்றல் சார்பு / நிற்றல் சிக்கல் / மூலைவிட்ட வாதம் / தீர்க்கவியலாத				0	evidence/term-decisions.jsonl:126
+decision problem / validity / satisfiability / semi-decidable	தீர்மானச் சிக்கல் / ஏற்புடைமை / நிறைவுறத்தக்கதன்மை / அரைத் தீர்மானிக்கத்தக்க				0	evidence/term-decisions.jsonl:127
+finite satisfiability / finite validity / Trakhtenbrot's theorem	முடிவுறு நிறைவுறத்தக்கதன்மை / முடிவுறு ஏற்புடைமை / ட்ராக்டென்ப்ரோட்டின் தேற்றம்				0	evidence/term-decisions.jsonl:128
+formalization / theory / standard model of arithmetic / true arithmetic	முறைப்படுத்தல் / கோட்பாடு / எண்கணிதத்தின் தரநிலை மாதிரி / மெய் எண்கணிதம்				0	evidence/term-decisions.jsonl:129
+axiomatized / axiomatizable / induction schema / Robinson Q / Peano arithmetic	அடிகோளாக்கப்பட்ட / அடிகோளாக்கத்தக்க / தொகுத்தறிதல் வார்ப்புரு / ராபின்சனின் Q / பியானோ எண்கணிதம்				0	evidence/term-decisions.jsonl:130
+representability / independent sentence / Gödel sentence / arithmetization of syntax	பிரதிநிதித்துவப்படுத்தல் / சார்பற்ற வாக்கியம் / கோடல் வாக்கியம் / தொடரமைப்பின் எண்கணிதமாக்கம்				0	evidence/term-decisions.jsonl:131
+provability predicate / consistency statement / Hilbert's program / logicism / intuitionism / finitary method	வருவிக்கத்தக்கதன்மைப் பயனிலை / முரணின்மைக் கூற்று / ஹில்பர்டின் திட்டம் / தருக்கவாதம் / உள்ளுணர்வியம் / முடிவுறுமுறை				0	evidence/term-decisions.jsonl:132
+symbol code / Gödel number / formation sequence / flatten / syntactic substitution	குறிக் குறியீடு / கோடல் எண் / அமைப்புத் தொடர் / தட்டையாக்கு / தொடரமைப்புப் பதிலீடு				0	evidence/term-decisions.jsonl:133
+derivation code / end-sequent / immediate subderivation / last-rule code / eigenvariable condition / proof predicate	வருவிப்புக் குறியீடு / இறுதித் தொடரணி / உடனடி உட்வருவித்தல் / கடைசி-விதிக் குறியீடு / தனிமாறி நிபந்தனை / நிறுவல் பயனிலை				0	evidence/term-decisions.jsonl:134
+discharge label / open assumption / assumption occurrence / correctness predicate	விடுவிப்புச் சிட்டை / திறந்த எடுகோள் / எடுகோள் நிகழ்வு / சரியான-அனுமானப் பயனிலை				0	evidence/term-decisions.jsonl:135
+axiomatic derivation / axiom schema instance / modus ponens justification / nested conditional / deduction-theorem proof code	அடிகோள் முறை வருவித்தல் / அடிகோள் வார்ப்புரு நேர்வு / modus ponens நியாயப்படுத்தல் / உள்ளமை நிபந்தனைவாக்கியம் / வருவித்தல்-தேற்ற நிறுவல் குறியீடு				0	evidence/term-decisions.jsonl:136
+regular minimization / beta function / relatively prime / congruent modulo / Sunzi's theorem	ஒழுங்கான சிறுமமாக்கல் / பீட்டா சார்பு / சார்பகா / மட்டு … க்கு ஒருங்கிசைவு உடைய / சுன்சுவின் தேற்றம்				0	evidence/term-decisions.jsonl:137
+omega-consistent / bounded existential formula / bounded universal formula / Delta-zero formula / Sigma-one formula / Pi-one formula / Sigma-one completeness	ω-முரணற்ற / வரம்பிட்ட இருத்தலளவை வாய்பாடு / வரம்பிட்ட அனைத்தளவை வாய்பாடு / Δ₀ வாய்பாடு / Σ₁ வாய்பாடு / Π₁ வாய்பாடு / Σ₁ நிறைவு				0	evidence/term-decisions.jsonl:138
+complete theory / computably inseparable / universal computable relation / interpretation of a theory	முழுமையான கோட்பாடு / கணிக்கத்தக்கவாறு பிரிக்கவியலாத / அனைத்தளாவிய கணிக்கத்தக்க உறவு / கோட்பாட்டின் பொருள்கோள்				0	evidence/term-decisions.jsonl:139
+incompleteness theorem / Gödel sentence / Rosser provability / omega-consistency	முழுமையின்மைத் தேற்றம் / கோடல் வாக்கியம் / ரோஸர் நிறுவத்தக்கதன்மை / ω-முரணின்மை				0	evidence/term-decisions.jsonl:140
+derivability conditions / reflection principle / Löb's theorem / fixed-point lemma	வருவிக்கத்தக்கதன்மை நிபந்தனைகள் / பிரதிபலிப்புக் கொள்கை / லோபின் தேற்றம் / நிலைப்புள்ளித் துணைத்தேற்றம்				0	evidence/term-decisions.jsonl:141
+Tarski's undefinability theorem / truth predicate / satisfaction relation / definable	டார்ஸ்கியின் வரையறுக்கவியலாமைத் தேற்றம் / மெய்மைப் பயனிலை / நிறைவுறுத்தல் உறவு / வரையறுக்கத்தக்க				0	evidence/term-decisions.jsonl:142
+second-order logic / object variable / relation variable / function variable / standard semantics	இரண்டாம்தரத் தருக்கம் / பொருள் மாறி / உறவு மாறி / சார்பு மாறி / தரநிலை பொருள்கோள்				0	evidence/term-decisions.jsonl:143
+expressive power / transitive closure / definable relation	வெளிப்படுத்தும் ஆற்றல் / இடைமாறல் மூடல் / வரையறுக்கத்தக்க உறவு				0	evidence/term-decisions.jsonl:144
+Dedekind infinite / countable domain / pure second-order logic	டெடெகிண்ட் முடிவிலா / எண்ணிடத்தக்க பொருட்களம் / தூய இரண்டாம்தரத் தருக்கம்				0	evidence/term-decisions.jsonl:145
+metatheory / axiomatizable / compactness / finitely satisfiable	மீக்கோட்பாடு / அடிகோளாக்கத்தக்க / இறுக்கத்தன்மை / முடிவுறுமுறையில் நிறைவுறுத்தத்தக்க				0	evidence/term-decisions.jsonl:146
+second-order arithmetic / induction axiom / categorical / nonstandard number	இரண்டாம்தர எண்கணிதம் / தொகுத்தறிதல் அடிகோள் / ஒரே சமஅமைப்புவகை உடைய / தரநிலையல்லாத எண்				0	evidence/term-decisions.jsonl:147
+Löwenheim–Skolem theorem / downward / upward / uncountable model	லோவென்ஹைம்–ஸ்கோலம் தேற்றம் / கீழ்நோக்கிய / மேல்நோக்கிய / எண்ணிடவியலாத மாதிரி				0	evidence/term-decisions.jsonl:148
+cardinality / equinumerous / aleph-zero / aleph-one	எண்மை / சமஎண்ணிக்கை உடைய / அலெஃப்-பூச்சியம் / அலெஃப்-ஒன்று				0	evidence/term-decisions.jsonl:149
+powerset coding / R-codes / continuum cardinality / Continuum Hypothesis	அடுக்குக்கணக் குறியீடாக்கம் / R-குறியீடாக்குகிறது / தொடரகத்தின் எண்மை / தொடரகக் கருதுகோள்				0	evidence/term-decisions.jsonl:150
+third-order logic / set of sets / unique code / cardinal comparison	மூன்றாம்தரத் தருக்கம் / கணங்களின் கணம் / தனித்த குறியீடு / எண்மை ஒப்பீடு				0	evidence/term-decisions.jsonl:151
+lambda calculus / lambda abstraction / application / typed and untyped lambda calculus	லாம்டா கலனம் / லாம்டா அருவமாக்கம் / செயல்படுத்தல் / வகையிட்ட மற்றும் வகையிடப்படாத லாம்டா கலனம்				0	evidence/term-decisions.jsonl:152
+lambda term / alpha-equivalent / bound and free variable / capture-avoiding substitution	லாம்டா சொல் / α-சமானம் / கட்டுண்ட மற்றும் கட்டற்ற மாறி / பிடிப்பைத் தவிர்க்கும் இடைநிறுத்தல்				0	evidence/term-decisions.jsonl:153
+beta contraction / redex / contractum / beta reduction / beta normal form / Church–Rosser property	β-சுருக்கல் / ரெடெக்ஸ் / சுருக்கவிளைவு / β-குறைத்தல் / β-இயல்புவடிவம் / சர்ச்–ரோசர் பண்பு				0	evidence/term-decisions.jsonl:154
+currying / Church numeral / iterator / lambda-definable function	கரியாக்கம் / சர்ச் எண்ணுரு / மீள்செயல்படுத்தி / லாம்டா-வரையறுக்கத்தக்க சார்பு				0	evidence/term-decisions.jsonl:155
+eta contraction / eta conversion / extensionality / parallel beta reduction / beta-complete development	η-சுருக்கல் / η-மாற்றம் / விரிவுநிலை / இணைநிலை β-குறைத்தல் / β-முழுமை வளர்த்தல்				0	evidence/term-decisions.jsonl:156
+Church-encoded pair / selector / access function	சர்ச்-குறியாக்கப்பட்ட ஜோடி / தேர்வி / அணுகுச் சார்பு				0	evidence/term-decisions.jsonl:157
+many-valued logic / designated truth value / truth-value matrix / arity / determinateness operator	பல்மதிப்புத் தருக்கம் / நியமிக்கப்பட்ட மெய்மதிப்பு / மெய்மதிப்பு அணி / இடவெண் / தீர்மானத்தன்மைச் செயலி				0	evidence/term-decisions.jsonl:158
+sublogic / common classical fragment	உட்தருக்கம் / பொதுச் செவ்வியல் துணைமொழி				0	evidence/term-decisions.jsonl:159
+three-valued logic / undefined or unknown truth value / strong and weak Kleene logic / Łukasiewicz logic / Gödel logic	மும்மதிப்புத் தருக்கம் / வரையறுக்கப்படாத அல்லது அறியப்படாத மெய்மதிப்பு / வலு மற்றும் மெல் க்ளீனி தருக்கம் / லூகாசியேவிச் தருக்கம் / கோடல் தருக்கம்				0	evidence/term-decisions.jsonl:160
+future contingent / modal possibility and necessity / logic of paradox / logic of nonsense / paraconsistent / principle of explosion	எதிர்கால நிச்சயமற்ற / மாதிரி கூடுதன்மை மற்றும் கட்டாயத்தன்மை / முரணுரையின் தருக்கம் / பொருளின்மையின் தருக்கம் / முரண்பொறைத் தருக்கம் / வெடிப்புக் கொள்கை				0	evidence/term-decisions.jsonl:161
+infinite-valued logic / m-valued logic / evenly spaced truth values / fuzzy logic	முடிவிலா மதிப்புத் தருக்கம் / m-மதிப்புத் தருக்கம் / சீரான இடைவெளியில் அமைந்த மெய்மதிப்புகள் / மங்கல் தருக்கம்				0	evidence/term-decisions.jsonl:162
+infinite-valued Łukasiewicz logic / infinite-valued Gödel logic / Gödel–Dummett logic / linearity schema	முடிவிலா மதிப்பு லூகாசியேவிச் தருக்கம் / முடிவிலா மதிப்பு கோடல் தருக்கம் / கோடல்--டம்மெட் தருக்கம் / நேரியத் திட்டவடிவம்				0	evidence/term-decisions.jsonl:163
+n-sided sequent / n-sided sequent calculus / position corresponding to a truth value / initial sequent	n-பக்கத் தொடரணி / n-பக்கத் தொடரணிக் கணியம் / ஒரு மெய்மதிப்பிற்கு ஒத்த இடம் / தொடக்கத் தொடரணி				0	evidence/term-decisions.jsonl:164
+structural rules / weakening / contraction / exchange / cut rule / characteristic truth function	கட்டமைப்பு விதிகள் / தளர்த்தல் / சுருக்கல் / இடமாற்றம் / வெட்டு விதி / பண்புறுத்தும் வாய்மைச் சார்பு				0	evidence/term-decisions.jsonl:165
+normal modal logic / modal proposition / modality / possibility / necessity / modal-free	இயல்பான வாய்ப்புநிலைத் தருக்கம் / வாய்ப்புநிலைக் கூற்று / வாய்ப்புநிலை / சாத்தியத்தன்மை / இன்றியமையாமை / வாய்ப்புநிலையற்ற				0	evidence/term-decisions.jsonl:166
+possible world / accessibility relation / Kripke semantics / relational structure / alethic, epistemic and dynamic logic / correspondence theory / modal schema	சாத்தியமான உலகம் / அணுகுறவு / கிரிப்கே பொருண்மையியல் / தொடர்புக் கட்டமைப்பு / மெய்மையியல், அறிவுநிலை மற்றும் இயக்கநிலைத் தருக்கம் / ஒத்திசைவுக் கோட்பாடு / வாய்ப்புநிலைத் திட்டவடிவம்				0	evidence/term-decisions.jsonl:167
+simultaneous substitution / iterated substitution / instance / substitution instance	ஒரேநேரப் பதிலீடு / அடுத்தடுத்த பதிலீடு / நிகழ்வு / பதிலீட்டு நிகழ்வு				0	evidence/term-decisions.jsonl:168
+relational model / relational semantics / truth at a world / truth in a model / accessible from / vacuously true / modal duality	தொடர்புசார் மாதிரி / தொடர்புசார் பொருண்மையியல் / ஓர் உலகில் மெய்மை / ஒரு மாதிரியில் மெய்மை / இலிருந்து அணுகத்தக்கது / வெறுமைவழி மெய் / வாய்ப்புநிலை இருமைத்தன்மை				0	evidence/term-decisions.jsonl:169
+modal validity / valid in a class of models / tautology / tautological instance / schema / characteristic formula / closed under modus ponens	வாய்ப்புநிலைச் செல்லுபடித்தன்மை / மாதிரிகளின் ஒரு வகுப்பில் செல்லுபடியாகும் / மெய்மம் / மெய்ம நிகழ்வு / திட்டவடிவம் / பண்புறுத்தும் வாய்பாடு / மோடஸ் போனென்ஸின் கீழ் மூடப்பட்டது				0	evidence/term-decisions.jsonl:170
+entailment / entails / counterexample / class of models / reflexive model	பின்விளைவு / இலிருந்து பின்விளைகிறது / எதிரெடுத்துக்காட்டு / மாதிரிகளின் வகுப்பு / தற்சுட்டு மாதிரி				0	evidence/term-decisions.jsonl:171
+frame / based on a frame / validity in a frame / frame definability / correspondence fact	சட்டகம் / சட்டகத்தை அடிப்படையாகக் கொண்ட / சட்டகத்தில் செல்லுபடித்தன்மை / சட்டக வரையறுக்கத்தன்மை / ஒத்திசைவு உண்மை				0	evidence/term-decisions.jsonl:172
+euclidean relation / weakly dense / weakly connected / weakly directed / diamond property / confluence	யூக்ளிடியப் பண்புள்ள தொடர்பு / தளர்வாக அடர்ந்த / தளர்வாக இணைந்த / தளர்வாகத் திசைப்படுத்தப்பட்ட / வைரப் பண்பு / சங்கமம்				0	evidence/term-decisions.jsonl:173
+first-order definable / converse well-founded / universal frame / Loeb formula / standard translation / monadic second-order definable	முதல்தரத்தில் வரையறுக்கத்தக்க / எதிர்திசையில் நன்கு நிறுவப்பட்ட / அனைத்துத் தொடர்புச் சட்டகம் / லோப் வாய்பாடு / தரநிலை மொழிபெயர்ப்பு / ஓரிட இரண்டாம்தரத்தில் வரையறுக்கத்தக்க				0	evidence/term-decisions.jsonl:174
+Hilbert-type derivation system / necessitation / normal modal logic / minimal normal modal logic / modal system	ஹில்பர்ட் வகை வருவித்தல் முறைமை / இன்றியமையாக்கல் / இயல்பான வாய்ப்புநிலைத் தருக்கம் / குறைந்தபட்ச இயல்பான வாய்ப்புநிலைத் தருக்கம் / வாய்ப்புநிலை அமைப்பு				0	evidence/term-decisions.jsonl:175
+derived rule / rewriting / schematic derivability / dual formula / equivalent axiomatization	பெறப்பட்ட விதி / மீளெழுதுதல் / திட்டவடிவமுறை வருவிக்கத்தக்கதன்மை / இருமை வாய்பாடு / நிகரான அடிகோளாக்கம்				0	evidence/term-decisions.jsonl:176
+sound derivation system / system distinction / derivability from a set / deductively closed / canonical model	சரியான வருவித்தல் முறைமை / அமைப்பு வேறுபாடு / ஒரு கணத்திலிருந்து வருவிக்கத்தக்கதன்மை / வருவித்தலின் கீழ் மூடப்பட்ட / நியம மாதிரி				0	evidence/term-decisions.jsonl:177
+filtration / finite model property / closed under subformulas / modally closed	வடிகட்டல் / முடிவுறு மாதிரிப் பண்பு / துணைவாய்பாடுகளின் கீழ் மூடப்பட்ட / வாய்ப்புநிலையில் மூடப்பட்ட				0	evidence/term-decisions.jsonl:178
+finest filtration / coarsest filtration / universal model	மிகநுண்ணிய வடிகட்டல் / மிகத்தடித்த வடிகட்டல் / அனைத்துறவு மாதிரி				0	evidence/term-decisions.jsonl:179
+prefix / prefixed signed formula / used prefix / new prefix	முன்னொட்டு / முன்னொட்டுள்ள குறியிட்ட வாய்பாடு / பயன்படுத்தப்பட்ட முன்னொட்டு / புதிய முன்னொட்டு				0	evidence/term-decisions.jsonl:180
+interpretation of prefixes / complete branch / systematic exhaustive tableau / countermodel extraction	முன்னொட்டுகளின் பொருள்கோள் / முழுமையான கிளை / முறையான முழுத்தீர்வான அட்டவணை மரம் / எதிர்மாதிரிக் கட்டமைப்பு				0	evidence/term-decisions.jsonl:181
+hypersequent / cut-free complete hypersequent calculus	மிகைத்தொடரணி / வெட்டற்ற நிறைவான மிகைத்தொடரணிக் கணியம்				0	evidence/term-decisions.jsonl:182
+temporal logic / tense logic / temporal operator / future contingent / open future	காலத் தருக்கம் / வினைக்காலத் தருக்கம் / காலச் செயற்குறி / எதிர்கால நிச்சயமற்ற கூற்று / திறந்த எதிர்காலம்				0	evidence/term-decisions.jsonl:183
+point in time / precedence relation / temporal frame / unbounded past or future	காலப் புள்ளி / முந்துநிலைத் தொடர்பு / காலச் சட்டகம் / கடந்தகாலத்தில் அல்லது எதிர்காலத்தில் வரம்பற்ற				0	evidence/term-decisions.jsonl:184
+since and until operators / possible history / computational path / history-relative truth	முதல் மற்றும் வரை செயற்குறிகள் / சாத்தியமான வரலாறு / கணிப்புப் பாதை / வரலாற்றைச் சார்ந்த மெய்மை				0	evidence/term-decisions.jsonl:185
+epistemic logic / epistemic proposition / doxastic interpretation / epistemic possibility / multi-agent logic	அறிவுநிலைத் தருக்கம் / அறிவுநிலைக் கூற்று / நம்பிக்கைநிலைப் பொருள்கோள் / அறிவுநிலைக் கூடுதன்மை / பன்முகவர் தருக்கம்				0	evidence/term-decisions.jsonl:186
+group knowledge / common knowledge / information state / agent-indexed accessibility	குழு அறிவு / பொதுவறிவு / தகவல் நிலை / முகவரால் சுட்டப்பட்ட அணுகுறவு				0	evidence/term-decisions.jsonl:187
+closure / veridicality / positive introspection / negative introspection	அடைவு / மெய்மைத்தன்மை / நேர்முகத் தன்னோக்கு / எதிர்மறைத் தன்னோக்கு				0	evidence/term-decisions.jsonl:188
+bisimulation / bisimilar / forth and back conditions	இருதிசை ஒப்புறவு / இருதிசை ஒப்புடைய / முன்னோக்கு மற்றும் பின்னோக்கு நிபந்தனைகள்				0	evidence/term-decisions.jsonl:189
+dynamic epistemic logic / public announcement logic / informational event / update / truthful announcement	இயக்க அறிவுநிலைத் தருக்கம் / பொது அறிவிப்புத் தருக்கம் / தகவல்சார் நிகழ்வு / புதுப்பிப்பு / மெய்யான அறிவிப்பு				0	evidence/term-decisions.jsonl:190
+intuitionistic logic / intuitionism / constructive reasoning / constructivism	உள்ளுணர்வுவாதத் தருக்கம் / உள்ளுணர்வியம் / கட்டுமான ஆய்வுமுறை / கட்டுமானவாதம்				0	evidence/term-decisions.jsonl:191
+Brouwer--Heyting--Kolmogorov interpretation / construction / law of excluded middle	பிரௌவர்--ஹெய்ட்டிங்--கொல்மொகோரோவ் பொருள்கோள் / ஆக்கம் / விலக்கப்பட்ட நடுவின் விதி				0	evidence/term-decisions.jsonl:192
+topology / topological space / open set / interior / topological semantics	இடவியல் / இடவியல் வெளி / திறந்த கணம் / உட்பகுதி / இடவியல் பொருண்மையியல்				0	evidence/term-decisions.jsonl:193
+prime set / Lindenbaum's lemma / truth lemma / canonical model / subformula filtration	பகாக் கணம் / லிண்டன்பாமின் துணைத்தேற்றம் / மெய்மைத் துணைத்தேற்றம் / நியம மாதிரி / துணைவாய்பாட்டு வடிகட்டல்				0	evidence/term-decisions.jsonl:194
+material conditional / strict conditional / indicative conditional / subjunctive conditional / counterfactual conditional	பொருள்சார் நிபந்தனைக் கூற்று / கண்டிப்பான நிபந்தனைக் கூற்று / சுட்டுநிலை நிபந்தனைக் கூற்று / ஐயநிலை நிபந்தனைக் கூற்று / உண்மைக்கு மாறான நிபந்தனைக் கூற்று				0	evidence/term-decisions.jsonl:195
+antecedent / consequent / antecedent strengthening / agglomeration / contraposition / chain rule	முன்னிலை / பின்னிலை / முன்னிலையை வலுப்படுத்துதல் / ஒருங்குவித்தல் / எதிர்மறைநேர்மாற்று / சங்கிலி விதி				0	evidence/term-decisions.jsonl:196
+minimal change semantics / closest possible world / ontic analysis / causal reasoning / contingent conditional	குறைந்தபட்ச மாற்றப் பொருண்மையியல் / மிக நெருங்கிய சாத்தியமான உலகம் / இருப்பியல் பகுப்பாய்வு / காரணவியல் பகுத்தறிதல் / நிச்சயமற்ற நிபந்தனைக் கூற்று				0	evidence/term-decisions.jsonl:197
+sphere model / system of spheres / centered / nested / layer / admitting sphere / innermost sphere	கோள மாதிரி / கோளங்களின் அமைப்பு / மையமாகக் கொண்ட / ஒன்றினுள் ஒன்று அடங்கிய / அடுக்கு / ஏற்கும் கோளம் / மிகவுட்புறக் கோளம்				0	evidence/term-decisions.jsonl:198
+truth-functional / vacuously true / non-vacuously true / monotonic conditional / transitive conditional	மெய்ம்மதிப்புச் சார்ந்த / வெறுமைவழி மெய் / வெறுமைவழியல்லாமல் மெய் / ஒருபோக்குத்தன்மையுள்ள நிபந்தனைக் கூற்று / கடப்புத்தன்மையுள்ள நிபந்தனைக் கூற்று				0	evidence/term-decisions.jsonl:199
+predicative / impredicative / vicious-circle principle / simple theory of types	முன்கணிப்புடைய / முன்கணிப்பற்ற / தீய-வட்டக் கொள்கை / எளிய வகைக் கோட்பாடு				0	evidence/term-decisions.jsonl:200
+iterative conception / cumulative-iterative conception / stage / hierarchy	படிநிலைமுறைக் கணக் கருத்தாக்கம் / திரள்வுறும் படிநிலைமுறைக் கணக் கருத்தாக்கம் / படிநிலை / படிநிலை வரிசை				0	evidence/term-decisions.jsonl:201
+urelement / pure set theory / reductive foundational goal	மூலுறுப்பு / தூய கணக் கோட்பாடு / குறைப்புவழி அடித்தள நோக்கம்				0	evidence/term-decisions.jsonl:202
+extension of a concept / value-range / coextensive / Basic Law V	கருத்துருவின் விரிவுநிலை / மதிப்பு-வீச்சு / ஒரே பொருள்களுக்கு நிறைவான / அடிப்படை விதி V				0	evidence/term-decisions.jsonl:203
+naive set theory / naive comprehension / extension of a predicate	முறைசாராக் கணக் கோட்பாடு / முறைசாராப் பண்புவழிக் கணமாக்கல் / பயனிலையின் விரிவுநிலை				0	evidence/term-decisions.jsonl:204
+Scheme of Separation / parameter / universal set	பிரிப்பு அடிகோள் திட்டம் / அளவுரு / அனைத்துமைக் கணம்				0	evidence/term-decisions.jsonl:205
+Zermelo set theory / Z minus	செர்மேலோ கணக் கோட்பாடு / Z நீக்கம்				0	evidence/term-decisions.jsonl:206
+Axiom of Union / Axiom of Pairs / Axiom of Powersets / no last stage	சேர்ப்பு அடிகோள் / ஜோடிகள் அடிகோள் / அடுக்குக்கணங்கள் அடிகோள் / கடைசிப் படிநிலை இல்லை				0	evidence/term-decisions.jsonl:207
+Axiom of Infinity / von Neumann successor / omega / infinite stage / immediate predecessor	முடிவிலி அடிகோள் / ஃபான் நாய்மன் பின்வரிசையுறுப்பு / ஒமேகா / முடிவிலிப் படிநிலை / உடனடி முன்னோடி				0	evidence/term-decisions.jsonl:208
+set-theoretic simulation / Benacerraf problem / alternative representations	கணக்கோட்பாட்டுப் போலமைப்பு / பெனசெராஃப் சிக்கல் / மாற்றுப் பிரதிநிதித்துவங்கள்				0	evidence/term-decisions.jsonl:209
+arbitrary intersection / bounded Separation definition / closure under a function	தன்னிச்சையான வெட்டு / வரம்பிட்ட பிரிப்பு வரையறை / ஒரு சார்பின் கீழான மூடல்				0	evidence/term-decisions.jsonl:210
+ordinal / transfinite ordinal / order type	வரிசையெண் / முடிவிலிக்கடந்த வரிசையெண் / வரிசை வகை				0	evidence/term-decisions.jsonl:211
+well-order / order-isomorphism / proper and improper initial segment	நன்கு வரிசைப்படுத்தல் / வரிசை ஓரினச்சார்பு / தகு மற்றும் தகா தொடக்கத் துண்டு				0	evidence/term-decisions.jsonl:212
+transitive set / transfinite induction / trichotomy for ordinals	கடப்புப் பண்புடைய கணம் / முடிவிலிக்கடந்த தொகுத்தறிதல் / வரிசையெண்களின் முக்கூற்றுப் பண்பு				0	evidence/term-decisions.jsonl:213
+Scheme of Replacement / ZF minus / image under a term	மாற்றீட்டு அடிகோள் திட்டம் / ZF நீக்கம் / ஒரு சொல்லின் கீழான பிம்பக் கணம்				0	evidence/term-decisions.jsonl:214
+successor ordinal / limit ordinal / least strict upper bound	பின்வரிசை வரிசையெண் / எல்லை வரிசையெண் / மீச்சிறு கண்டிப்பான மேல்வரம்பு				0	evidence/term-decisions.jsonl:215
+Burali–Forti paradox / set of all ordinals	புராலி--ஃபோர்ட்டி முரணுரை / எல்லா வரிசையெண்களையும் கொண்ட கணம்				0	evidence/term-decisions.jsonl:216
+stage / rank / V-alpha hierarchy	படிநிலை / தரநிலை / V_α-களின் படிநிலைமுறை				0	evidence/term-decisions.jsonl:217
+transfinite recursion / alpha-approximation / bounded, general and simple recursion	முடிவிலிக்கடந்த மீள்வரையறை / α-தோராயம் / வரம்பிட்ட, பொதுமை மற்றும் எளிய மீள்வரையறை				0	evidence/term-decisions.jsonl:218
+potent set / powerset-closed stage behavior	ஆற்றலுடைய கணம் / அடுக்குக்கணத்தை உள்ளடக்கும் படிநிலைப் பண்பு				0	evidence/term-decisions.jsonl:219
+Foundation / Regularity / transitive closure under membership	அடித்தளம் / ஒழுங்குமை / உறுப்புறவுக் கடப்பு மூடல்				0	evidence/term-decisions.jsonl:220
+membership induction / hereditary formula / set rank	∈-தொகுத்தறிதல் / மரபுவழியான வாய்பாடு / கணத் தரநிலை				0	evidence/term-decisions.jsonl:221
+intrinsic justification / extrinsic justification / desirable consequence	உள்ளார்ந்த நியாயப்படுத்தல் / வெளிப்புற நியாயப்படுத்தல் / விரும்பத்தக்க விளைவு				0	evidence/term-decisions.jsonl:222
+formula relativization / model of a theory / absolute for a transitive set	வாய்பாட்டுச் சார்பாக்கம் / ஒரு கோட்பாட்டின் மாதிரி / கடப்புப் பண்புடைய கணத்துக்கு மாறாதது				0	evidence/term-decisions.jsonl:223
+limitation of size / absolute infinity / stages-inex principle	அளவு-வரம்பு / முற்றுமுடிவிலி / முற்றிலும் முடிவிலாப் பல படிநிலைகள்				0	evidence/term-decisions.jsonl:224
+cofinal with the hierarchy / Reflection Schema / Weak-Reflection	படிநிலைமுறையுடன் இறுதியிணை / பிரதிபலிப்புத் திட்டம் / வலுக்குறைந்த பிரதிபலிப்பு				0	evidence/term-decisions.jsonl:225
+finite axiomatizability / finitely axiomatizable theory / finite extension of Z	முடிவுறு அடிகோளாக்கத்தன்மை / முடிவுறுமுறையில் அடிகோளாக்கத்தக்க கோட்பாடு / Z-இன் முடிவுறு விரிவாக்கம்				0	evidence/term-decisions.jsonl:226
+ordinal arithmetic / ordinal addition	வரிசையெண் எண்கணிதம் / வரிசையெண் கூட்டல்				0	evidence/term-decisions.jsonl:227
+disjoint sum / reverse lexicographic order / order-type sum	வெட்டாக் கூட்டுத்தொகை / தலைகீழ் அகராதி வரிசை / வரிசை வகைக் கூட்டுத்தொகை				0	evidence/term-decisions.jsonl:228
+synthetic versus recursive ordinal addition / associative versus commutative	கட்டமைப்பு வழி எதிர் மீள்வரையறை வழி / சேர்ப்புப் பண்பு எதிர் பரிமாற்றுப் பண்பு				0	evidence/term-decisions.jsonl:229
+ordinal multiplication / reverse-lexicographic product / limit-stage supremum	வரிசையெண் பெருக்கல் / தலைகீழ் அகராதி வரிசையிலான பெருக்கற்பலன் / எல்லைநிலை மீச்சிறு மேல்வரம்பு				0	evidence/term-decisions.jsonl:230
+ordinal exponentiation / finite-support function / largest differing coordinate	வரிசையெண் அடுக்கேற்றம் / முடிவுறு ஆதரவு உடைய சார்பு / வேறுபடும் மீப்பெரு ஆயம்				0	evidence/term-decisions.jsonl:231
+cardinal / cardinality / Cantor's Principle	கண அளவெண் / கணத்தின் அளவு / காண்டோரின் கொள்கை				0	evidence/term-decisions.jsonl:232
+Hume's Principle / predicate position / predicative versus impredicative / neo-Fregean logicists	ஹியூமின் கொள்கை / பயனிலை நிலை / முன்னறிவுறு எதிர் முன்னறிவுறாத / புதுப் ஃபிரேகிய தருக்கவாதிகள்				0	evidence/term-decisions.jsonl:233
+cardinal arithmetic / cardinal addition, multiplication and exponentiation / canonical ordering	கண அளவெண் எண்கணிதம் / கண அளவெண் கூட்டல், பெருக்கல், அடுக்கேற்றம் / நியம வரிசை				0	evidence/term-decisions.jsonl:234
+continuum hypothesis / generalized continuum hypothesis / aleph and beth fixed point / hierarchy width and height	தொடரகக் கருதுகோள் / பொதுமைப்படுத்தப்பட்ட தொடரகக் கருதுகோள் / அலெஃப் மற்றும் பெத் நிலைப்புள்ளி / படிநிலைமுறையின் அகலும் உயரமும்				0	evidence/term-decisions.jsonl:235
+Axiom of Choice / choice function / countable choice / choice set	தேர்வின் அடிகோளம் / தேர்வுச் சார்பு / எண்ணத்தக்க தேர்வு / தேர்வுக் கணம்				0	evidence/term-decisions.jsonl:236
+Tarski–Scott trick / Hartogs' lemma / well-ordering / comparability	டார்ஸ்கி--ஸ்காட் உத்தி / ஹார்டாக்ஸ் துணைத்தேற்றம் / நன்கு வரிசைப்படுத்தல் / ஒப்பிடத்தக்க தன்மை				0	evidence/term-decisions.jsonl:237
+Banach–Tarski paradox / Vitali paradox / free rotation group / measurable set	பனாக்--டார்ஸ்கி முரண்புதிர் / விட்டாலி முரண்புதிர் / கட்டற்ற சுழற்சிக் குழு / அளவிடத்தக்க கணம்				0	evidence/term-decisions.jsonl:238
+proof / derivation system / proposition / theorem / lemma / corollary / hypothesis	நிறுவல் / வருவித்தல் முறைமை / முன்மொழிவு / தேற்றம் / துணைத்தேற்றம் / தொடர்விளைவு / எடுகோள்				0	evidence/term-decisions.jsonl:239
+definition / definiendum / definiens / unpacking definitions	வரையறை / வரையறுக்கப்படுவது / வரையறுக்கும் பகுதி / வரையறையை விரித்துரைத்தல்				0	evidence/term-decisions.jsonl:240
+inference pattern / conditional proof / proof by cases / universal claim / existence claim	உய்த்தறிதல் வடிவம் / நிபந்தனை நிறுவல் / நிகழ்வுகளைப் பிரித்து நிறுவுதல் / அனைத்தையும் பற்றிய கூற்று / இருப்புக் கூற்று				0	evidence/term-decisions.jsonl:241
+proof by contradiction / indirect proof / absorption law	முரண்பாட்டால் நிறுவுதல் / மறைமுக நிறுவல் / உட்கவர் பண்பு				0	evidence/term-decisions.jsonl:242
+simple induction / mathematical induction / structural induction / inductively defined	எளிய தொகுத்தறிதல் / கணிதத் தொகுத்தறிதல் / கட்டமைப்புத் தொகுத்தறிதல் / தொகுத்தறிதல் முறையில் வரையறுக்கப்பட்ட				0	evidence/term-decisions.jsonl:243
+induction basis / induction step / inductive hypothesis / recursive sum sequence	தொகுத்தறிதலின் அடிப்படை நிலை / தொகுத்தறிதலின் அடுத்த படி / தொகுத்தறிதல் எடுகோள் / மறுநிகழ்வாக வரையறுக்கப்பட்ட கூட்டுத்தொடர்				0	evidence/term-decisions.jsonl:244
+strong induction / all-smaller induction / vacuous quantification	வலுவான தொகுத்தறிதல் / சிறிய எல்லா எண்களையும் கொண்ட தொகுத்தறிதல் / வெற்றிடக் கணக்கீடு				0	evidence/term-decisions.jsonl:245
+inductive definition / nice term / supernice term / formation clauses	தொகுத்தறிதல் வரையறை / ஒழுங்கான சொல் / மிக ஒழுங்கான சொல் / அமைப்பு விதிகள்				0	evidence/term-decisions.jsonl:246
+structural induction / proper initial segment / constructor operation	கட்டமைப்புத் தொகுத்தறிதல் / முறையான தொடக்கப் பகுதி / உருவாக்கும் செயல்				0	evidence/term-decisions.jsonl:247
+subterm / bracketless term / unique readability / syntactic depth	துணைச்சொல் / அடைப்பில்லாத சொல் / தனித்த வாசிப்புத்தன்மை / தொடரமைப்பு ஆழம்				0	evidence/term-decisions.jsonl:248
+Noetherian ring / ascending chain condition / descending chain condition / Noetherian induction	நேதரியன் வளையம் / ஏறுவரிசைச் சங்கிலி நிபந்தனை / இறங்குவரிசைச் சங்கிலி நிபந்தனை / நேதரியன் தொகுத்தறிதல்				0	evidence/term-decisions.jsonl:249
+Academic Doctor of Mathematics	கணிதத்திற்கான Academic Doctor தகுதி				1	evidence/term-decisions.jsonl:250
+Diophantine problem / exponential Diophantine problem / Hilbert's tenth problem	டியோஃபான்டைன் சிக்கல் / அடுக்குசார் டியோஃபான்டைன் சிக்கல் / ஹில்பர்ட்டின் பத்தாவது சிக்கல்				0	evidence/term-decisions.jsonl:251
+structural proof theory / natural deduction / sequent calculus	கட்டமைப்புசார் நிறுவல் கோட்பாடு / இயல்பான வருவித்தல் / தொடரணிக் கணியம்				0	evidence/term-decisions.jsonl:252
+infinitesimal / differentiation / derivative / slope / rate of change / limit	நுண்ணளவு / வகையிடல் / வகைக்கெழு / சாய்வு / மாறுபாட்டு வீதம் / எல்லை				0	evidence/term-decisions.jsonl:253
+continuous / differentiable / space-filling curve / binary expansion	தொடர்ச்சியான / வகையிடத்தக்க / வெளிநிரப்பு வளைவு / இரும விரிவாக்கங்கள்				0	evidence/term-decisions.jsonl:254
+punctured neighbourhood / pointwise limit	துளையிடப்பட்ட அண்மை / புள்ளிவாரி எல்லை				0	evidence/term-decisions.jsonl:255
+generalization / weak generalization on constants / strong generalization on constants / change of bound variable	பொதுமைப்படுத்தல் / மாறிலிக் குறிகள் குறித்த பலவீனமான பொதுமைப்படுத்தல் / மாறிலிக் குறிகள் குறித்த வலிமையான பொதுமைப்படுத்தல் / கட்டுண்ட மாறியை மாற்றுதல்				0	evidence/term-decisions.jsonl:256
+maximally consistent set / complete consistent set	அதிகபட்ச முரணற்ற கணம் / நிறைவான முரணற்ற கணம்				0	evidence/term-decisions.jsonl:257
+semantic proposition as set of true worlds / proposition as theorem statement	கூற்று / முன்மொழிவு				0	evidence/term-decisions.jsonl:258
+Church-encoded list accumulator / right fold	திரட்டுச் சார்பு / வலப்புற மடிப்பு				0	evidence/term-decisions.jsonl:259
+standard / non-standard arithmetic model; standard part; block; Z-chain	எண்கணிதத்தின் நிலையான மாதிரி / எண்கணிதத்தின் நிலையற்ற மாதிரி; நிலையான பகுதி; நிலையற்ற தொகுதி; Z-சங்கிலி				0	evidence/term-decisions.jsonl:260
+cut rank / maximal-rank cut / invertibility / proof height	வெட்டுத் தரம் / மிக உயர்ந்த தரமுடைய வெட்டு / மீளாக்கம் / நிறுவல் உயரம்				0	evidence/term-decisions.jsonl:261
+cut height / regular proof / eigenvariable condition	வெட்டு உயரம் / ஒழுங்கானது / தனிமாறி நிபந்தனை				0	evidence/term-decisions.jsonl:262
+cut elimination	வெட்டு நீக்கம்				2	evidence/term-decisions.jsonl:263
+Maehara's Lemma	மாஎஹாராவின் துணைத்தேற்றம்				1	evidence/term-decisions.jsonl:264
+interpolant / Craig interpolation theorem	இடையீட்டி / கிரெய்கின் இடையீட்டுத் தேற்றம்				0	evidence/term-decisions.jsonl:265
+implicit definition / explicit definition / Beth definability	மறைமுக வரையறை / வெளிப்படை வரையறை / பெத் வரையறுக்கத்தக்கமை				0	evidence/term-decisions.jsonl:266
+Robinson joint consistency theorem	ராபின்சனின் கூட்டு முரணின்மைத் தேற்றம்				2	evidence/term-decisions.jsonl:267
+context-sharing cut	சூழலைப் பகிரும் வெட்டு				1	evidence/term-decisions.jsonl:268
+local proof transformation	பகுதிசார்				1	evidence/term-decisions.jsonl:269
+constructive proof-theoretic argument	கட்டுமானத் தன்மை உடையது				1	evidence/term-decisions.jsonl:270
+midsequent / Midsequent Theorem	நடுத்தொடரணி / நடுத்தொடரணித் தேற்றம்				0	evidence/term-decisions.jsonl:271
+prenex form / prenex formula	முன்னிலை அளவையடை வடிவம்				0	evidence/term-decisions.jsonl:272
+Herbrand disjunction / Herbrand's theorem	ஹெர்பிராண்ட் பிரிப்பிணைவு / ஹெர்பிராண்டின் தேற்றம்				0	evidence/term-decisions.jsonl:273
+order of a quantifier inference / order of a proof	வரிசை மதிப்பு				1	evidence/term-decisions.jsonl:274
+grafting proofs / proof grafting	நிறுவல்களை ஒட்டுதல்				1	evidence/term-decisions.jsonl:275
+minimal logic	குறைந்தபட்சத் தருக்கம்				1	evidence/term-decisions.jsonl:276
+regular proof / regular natural deduction proof	ஒழுங்குறு நிறுவல்				1	evidence/term-decisions.jsonl:277
+clean / dirty eigenvariable inference	தூய / தூய்மையற்ற தனிமாறி அனுமானம்				0	evidence/term-decisions.jsonl:278
+principal formula; major premise; minor premise	முதன்மை வாய்ப்பாடு; முதன்முன்கோள்; சிறுமுன்கோள்				0	evidence/term-decisions.jsonl:279
+multiset / multiplicity	பன்மைக் கணம் / நிகழ்வெண்				0	evidence/term-decisions.jsonl:280
+normalization / normal proof / normal form	இயல்பாக்கம் / இயல்பு வடிவ நிறுவல் / இயல்பு வடிவம்				0	evidence/term-decisions.jsonl:281
+permutation conversion / reduction conversion	வரிசைமாற்று உருமாற்றம் / குறைப்பு உருமாற்றம்				0	evidence/term-decisions.jsonl:282
+proof segment / cut segment / cut rank / cut length / maximal cut	நிறுவல் தொடர் / வெட்டு / வெட்டு நிலை / வெட்டு நீளம் / மிகுநிலை வெட்டு				0	evidence/term-decisions.jsonl:283
+branch / main branch of an N2i proof	கிளை / முதன்மைக் கிளை				0	evidence/term-decisions.jsonl:284
+proof search / failure branch	நிறுவல் தேடல் / தோல்விக் கிளை				0	evidence/term-decisions.jsonl:285
+fool-proof proof search algorithm / backtracking	நிறுவல் இருந்தால் தவறாமல் கண்டுபிடிக்கும் நிறுவல் தேடல் படிமுறை / பின்வாங்கித் தேடல்				0	evidence/term-decisions.jsonl:286
+fairness / maximal index in proof search	நியாயமான தேர்வு / மிகப் பெரிய குறியீட்டு எண்				0	evidence/term-decisions.jsonl:287
+Curry–Howard correspondence / proofs as programs / propositions as types / function type / product type / sum type / empty type / type checker	கரி–ஹாவர்டு பொருத்தம் / நிறுவல்கள் நிரல்களாக / கூற்றுகள் வகைகளாக / சார்பு வகை / பெருக்கல் வகை / கூட்டல் வகை / வெற்று வகை / வகைச் சரிபார்ப்பி				0	evidence/term-decisions.jsonl:288
+strong normalization / weak Church–Rosser property / Newman's lemma / local confluence	வலுவான இயல்பாக்கம் / பலவீனச் சர்ச்–ரோசர் பண்பு / நியூமனின் துணைத்தேற்றம் / உள்ளூர் சங்கமம்				0	evidence/term-decisions.jsonl:289
+proof term / term-labelled natural deduction / constructor / destructor / discharge label	நிறுவல் சொல் / சொல்-குறியிட்ட இயல்பான வருவித்தல் / கட்டமைப்பி / பகுப்பி / விடுவிப்பு அடையாளம்				0	evidence/term-decisions.jsonl:290
+a proof term witnesses a formula in a context	சான்றாக அமைகிறது				2	evidence/term-decisions.jsonl:291
+type assignment system	வகை ஒதுக்கீட்டு முறைமை				1	evidence/term-decisions.jsonl:292
+type preservation / progress for typed lambda terms	வகை மாறாமை / முன்னேற்றம்				0	evidence/term-decisions.jsonl:293
+admissible rule / derivable rule / height-preserving admissible rule	அனுமதிக்கத்தக்க விதி / வருவிக்கத்தக்க விதி / உயரம் பேணும் அனுமதிக்கத்தக்க விதி				0	evidence/term-decisions.jsonl:294
+truth-functional connective / conjunctive normal form / exclusive or / NOR / context-sharing rule	மெய்ம்மதிப்புச் சார்ந்த இணைப்பி / இணைவு இயல்புவடிவம் / பிரத்தியேக அல்லது / இரண்டுமன்று / சூழல் பகிரும் விதி				0	evidence/term-decisions.jsonl:295
+active formula / schematic proof / formula depth	செயலுக்குரிய வாய்பாடு / திட்டவடிவ நிறுவல் / வாய்பாட்டின் ஆழம்				0	evidence/term-decisions.jsonl:296
+isomorphism / structure-preserving bijection / successor relation	ஓரினச்சார்பு / உறவு அமைப்பைப் பேணும் இருபுறச் சார்பு / தொடரி உறவு				0	evidence/term-decisions.jsonl:297
+Stages-are-inexhaustible / Stages-are-super-cofinal	படிநிலைகள் தீராதவை / கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு				0	evidence/term-decisions.jsonl:298
+Stages-are-key	கணங்கள் படிநிலைகளில் தோன்றுகின்றன	"{""macro_body"": ""\\emph{கணங்கள் படிநிலைகளில் தோன்றுகின்றன}""}"	\stageshier	open-logic-config.sty	6	NATIVE_HELPERS.json:stageshier; preserved_active_definition
+Stages-are-ordered	படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன}""}"	\stagesord	open-logic-config.sty	3	NATIVE_HELPERS.json:stagesord; preserved_active_definition
+Stages-accumulate	படிநிலைகள் திரள்கின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் திரள்கின்றன}""}"	\stagesacc	open-logic-config.sty	7	NATIVE_HELPERS.json:stagesacc; preserved_active_definition
+Stages-keep-going	படிநிலைகள் தொடர்கின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் தொடர்கின்றன}""}"	\stagessucc	open-logic-config.sty	5	NATIVE_HELPERS.json:stagessucc; preserved_active_definition
+Stages-hit-infinity	படிநிலைகள் முடிவிலியை அடைகின்றன	"{""macro_body"": ""\\emph{படிநிலைகள் முடிவிலியை அடைகின்றன}""}"	\stagesinf	open-logic-config.sty	4	NATIVE_HELPERS.json:stagesinf; preserved_active_definition
+Limitation-of-size	அளவு-வரம்பு	"{""macro_body"": ""\\emph{அளவு-வரம்பு}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	படிநிலைகள் தீராதவை	"{""macro_body"": ""\\emph{படிநிலைகள் தீராதவை}""}"	\stagesinex	open-logic-config.sty	2	NATIVE_HELPERS.json:stagesinex; preserved_active_definition
+Stages-are-super-cofinal	கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு	"{""macro_body"": ""\\emph{கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு}""}"	\stagescofin	open-logic-config.sty	1	NATIVE_HELPERS.json:stagescofin; preserved_active_definition
+is atomic	$#3$ அணு வாய்பாடு: 	"{""macro_body"": ""$#3$ அணு வாய்பாடு: ""}"	\indcase*	open-logic-config.sty	2	NATIVE_HELPERS.json:indcase*; preserved_active_definition
+exercise.	பயிற்சி.	"{""macro_body"": ""பயிற்சி.""}"	\indcase!	open-logic-config.sty	3	NATIVE_HELPERS.json:indcase!; preserved_active_definition
+equation	சமன்பாடு	"{""singular"": ""சமன்பாடு"", ""plural"": ""சமன்பாடுகள்"", ""capital_singular"": ""சமன்பாடு"", ""capital_plural"": ""சமன்பாடுகள்""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

@@ -1,0 +1,105 @@
+{
+  "language": "ta",
+  "witnesses": [
+    {
+      "path": "open-logic-config.sty",
+      "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+      "name_bindings": 4,
+      "caption_keys": [],
+      "conjunction_keys": [
+        "crefpairconjunction",
+        "crefmiddleconjunction",
+        "creflastconjunction",
+        "crefpairgroupconjunction",
+        "crefmiddlegroupconjunction",
+        "creflastgroupconjunction",
+        "crefrangeconjunction"
+      ]
+    },
+    {
+      "path": "open-logic-locale.sty",
+      "sha256": "d5ebe219b0c7173cffb87e38568c66290829a9d60ca994dadb5989e8776755cc",
+      "name_bindings": 0,
+      "caption_keys": [
+        "photocredits",
+        "history",
+        "reading",
+        "appendix",
+        "appendices",
+        "definition",
+        "example",
+        "lemma",
+        "proposition",
+        "corollary",
+        "problem",
+        "problems",
+        "theorem",
+        "remark",
+        "axiom",
+        "note",
+        "case",
+        "convention",
+        "chapter",
+        "part",
+        "table",
+        "proof",
+        "figure",
+        "contents",
+        "bib",
+        "OLP",
+        "OLT",
+        "license",
+        "instigator",
+        "editorialboard",
+        "contributors",
+        "OLTlink"
+      ],
+      "conjunction_keys": []
+    },
+    {
+      "path": "ta/repo/build/tamil-complete.tex",
+      "sha256": "14557ea95fee3ccb90357187f69c1321d58c5ad482465113b01456beb0fc5afc",
+      "name_bindings": 40,
+      "caption_keys": [
+        "photocredits",
+        "history",
+        "reading",
+        "appendix",
+        "appendices",
+        "definition",
+        "example",
+        "lemma",
+        "proposition",
+        "corollary",
+        "problem",
+        "problems",
+        "theorem",
+        "remark",
+        "axiom",
+        "note",
+        "case",
+        "convention",
+        "chapter",
+        "part"
+      ],
+      "conjunction_keys": []
+    }
+  ],
+  "exact_name_bindings": 46,
+  "caption_fallback_keys": [
+    "probd"
+  ],
+  "conjunctions": {
+    "crefpairconjunction": " மற்றும் ",
+    "crefmiddleconjunction": ", ",
+    "creflastconjunction": " மற்றும் ",
+    "crefpairgroupconjunction": " மற்றும் ",
+    "crefmiddlegroupconjunction": ", ",
+    "creflastgroupconjunction": ", மற்றும் ",
+    "crefrangeconjunction": "--"
+  },
+  "new_pair_word": null,
+  "derived_forms": {},
+  "structural_reference_decisions": [],
+  "scope": "Names, finite source-derived structural formats and conjunction initialization only; labels, counters, target selection and translated source bytes are unchanged. Complete and standalone native fixtures test the emitted interface."
+}

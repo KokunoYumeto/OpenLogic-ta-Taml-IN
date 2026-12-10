@@ -100,7 +100,7 @@ def main():
  # resume its own prose. Its continuation lies after that child's marker.
  # Follow only explicit source subfile edges, never arbitrary nearby units.
  children={}
- for f in (repo/'translation').rglob('*.tex'):
+ for f in (repo).rglob('*.tex'):
   raw=f.read_text(encoding='utf-8-sig');ids=set(re.findall(r'^% SEGMENT (OLP-\d{4})-',raw,re.M))
   if len(ids)!=1:continue
   unit=next(iter(ids));children[unit]=[]

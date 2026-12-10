@@ -1,0 +1,14 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{கணங்கள் படிநிலைகளில் தோன்றுகின்றன}}%
+\renewcommand*\stagesord{\emph{படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன}}%
+\renewcommand*\stagesacc{\emph{படிநிலைகள் திரள்கின்றன}}%
+\renewcommand*\stagessucc{\emph{படிநிலைகள் தொடர்கின்றன}}%
+\renewcommand*\stagesinf{\emph{படிநிலைகள் முடிவிலியை அடைகின்றன}}%
+\renewcommand*\limofsize{\emph{அளவு-வரம்பு}}%
+\renewcommand*\stagesinex{\emph{படிநிலைகள் தீராதவை}}%
+\renewcommand*\stagescofin{\emph{கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு}}%
+}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrastamil\endcsname{\OLPNativeHelperNames}

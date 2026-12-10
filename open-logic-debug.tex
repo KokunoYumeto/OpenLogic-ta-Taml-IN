@@ -1,0 +1,128 @@
+% open-logic-debug.tex
+% master file to produce debug version
+% includes all references, markup, etc.
+
+\documentclass{memoir}
+
+% We're compiling from main directory
+% \newcommand{\olpath}{.}
+
+% For a localization, put this file in `locale/<langid>/`
+% Comment out the line above, and uncomment the following line
+\newcommand*{\olpath}{../..}
+
+% For a localization, uncomment the following lines and replace
+% <langid> by the two-character language code and <language> by the
+% babel language name of your translation
+\newcommand*{\ollangid}{ta}
+\newcommand*{\ollanguage}{tamil}
+
+\makeatletter
+\def\GI@githeadinfo@file{\olpath/locale/\ollangid/open-logic-revision.tex}
+\makeatother
+\usepackage{gitinfo2}
+
+\newcommand*{\olreferencelanguage}{english}
+\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
+\providecommand*{\oljobname}{open-logic-debug}
+\input{\olpath/sty/open-logic.sty}
+\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
+\input{\olpath/sty/open-logic-debug.sty}
+
+% all sections have filename & link to GitHub printed
+
+\setsechook{\noindent
+    \hrulefill\par{\hfill
+      \href{\OLTlinkname/blob/master/\olfilebase\olfilename.tex}{\texttt{\olfilebase\olfilename.tex}}}\par}
+
+\renewcommand*{\beforepartskip}{}
+\renewcommand*{\afterpartskip}{}
+\renewcommand*{\clearforchapter}{}
+\nopartblankpage
+\let\cleardoublepage\clearpage
+
+\pagestyle{openlogic}
+
+\begin{document}
+% F4-035: the two observed debug conjunction headings and their own panels.
+\NewCommandCopy\OLPTAFThirtyFiveOriginalSubsection\subsection
+\RenewDocumentCommand\subsection{s o m}{%
+  \IfBooleanF{#1}{\IfNoValueT{#2}{%
+    \ifboolexpr{test {\ifdefstring{\theolchapter}{seq}} and
+      test {\ifdefstring{\theolsection}{prl}} and
+      (test {\ifdefstring{\theolpart}{pl}} or
+       test {\ifdefstring{\theolpart}{fol}})}{%
+      \ifstrequal{#3}{$\land$ க்கான விதிகள்}{%
+        \typeout{OLP-TA-F4-035 \theolpart:seq:prl conjunction source-heading=30}%
+        \Needspace{10\baselineskip}%
+      }{}%
+    }{}%
+  }}%
+  \IfBooleanTF{#1}
+    {\IfNoValueTF{#2}
+      {\OLPTAFThirtyFiveOriginalSubsection*{#3}}
+      {\OLPTAFThirtyFiveOriginalSubsection*[#2]{#3}}}
+    {\IfNoValueTF{#2}
+      {\OLPTAFThirtyFiveOriginalSubsection{#3}}
+      {\OLPTAFThirtyFiveOriginalSubsection[#2]{#3}}}%
+}
+
+% F4-034: the observed Hilbert-hotel title and its own opening paragraph.
+\gpreto\sechook{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{sfr}} and
+    test {\ifdefstring{\theolchapter}{infinite}} and
+    test {\ifdefstring{\theolsection}{hilbert}}}{%
+    \typeout{OLP-TA-F4-034 sfr:infinite:hilbert source-heading=11}%
+    \Needspace{14\baselineskip}%
+  }{}%
+}
+
+% F4-017: exact observed debug heading; original content bytes retained.
+\gpreto\sechook{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{sfr}} and
+    test {\ifdefstring{\theolchapter}{siz}} and
+    test {\ifdefstring{\theolsection}{enm}}}{%
+    \typeout{OLP-TA-F4-017 sfr:siz:enm source-heading=12 runtime-line=\the\inputlineno}%
+    \Needspace{14\baselineskip}%
+  }{}%
+}
+
+
+\begin{titlingpage}
+\begin{raggedleft}
+\HUGE
+\selectfont\bfseries\sffamily
+\MakeUppercase{\OLTname}
+\vskip 3ex
+\normalfont\huge
+தமிழ் — பிழைத்திருத்தப் பதிப்பு
+\ifdefined\ollangid
+  \quad (\texttt{\ollangid})
+\fi
+\vskip 4ex
+\textbf{\href{http://openlogicproject.org/}{\OLPname}}
+\vskip 4ex
+\Large
+பதிப்பு~\gitDescribe{} (\gitBranch)\\
+\gitAuthorDate
+
+\end{raggedleft}
+
+\vfill
+
+\ollicense
+
+\end{titlingpage}
+
+% make links red green
+\hypersetup{urlcolor=[rgb]{0.5,0,0}}
+
+\pagestyle{headings}
+
+\tableofcontents*
+
+% include complete text
+\olimport[content]{content}
+
+\end{document}
+

@@ -1,0 +1,139 @@
+% Finite current V3 transferred-page source reservations; new code MIT.
+\ProvidesFile{open-logic-finish8-current-v3-boundaries-adopted.sty}[2026/12/09 OLP current V3 transferred boundaries]
+\makeatletter
+\providecommand*\OLPTaCurrentReaderMode{none}
+\newcommand*\OLPTaVThreeAdoptedDeferredReserve[8]{%
+ \ifcsdef{OLPTaVThreeAdoptedPrinted:#1}{}{%
+  \csgdef{OLPTaVThreeAdoptedPrinted:#1}{1}%
+  \typeout{OLP-TA8-VTHREEADOPTED-PRINTED #1 mode=#2 unit=#3:#4:#5 source-line=#6 occurrence=#7 reserve=#8 page=\thepage}%
+  \par\Needspace{#8\baselineskip}%
+ }%
+}
+\newcommand*\OLPTaVThreeAdoptedReserveAt[9]{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{#1}} and
+  test {\ifdefstring{\theolpart}{#2}} and
+  test {\ifdefstring{\theolchapter}{#3}} and
+  test {\ifdefstring{\theolsection}{#4}}}{%
+  \ifnum\inputlineno=#5\relax
+   \ifcsdef{OLPTaVThreeAdoptedSeen:#7}{}{\csgdef{OLPTaVThreeAdoptedSeen:#7}{0}}%
+   \csnumgdef{OLPTaVThreeAdoptedSeen:#7}{\csuse{OLPTaVThreeAdoptedSeen:#7}+1}%
+   \ifnum\csuse{OLPTaVThreeAdoptedSeen:#7}=#6\relax
+    \ifcsdef{OLPTaVThreeAdoptedDone:#7}{}{%
+     \csgdef{OLPTaVThreeAdoptedDone:#7}{1}%
+     \typeout{OLP-TA8-VTHREEADOPTED #7 mode=#1 unit=#2:#3:#4 line=#5 occurrence=#6 reserve=#8 page=\thepage}%
+     \ifnum#9=2\relax
+      \Writetofile{\jobname}{\string\OLPTaVThreeAdoptedDeferredReserve{#7}{#1}{#2}{#3}{#4}{#5}{#6}{#8}}%
+     \else\ifnum#9=1\relax
+      \vadjust pre{\Needspace{#8\baselineskip}}%
+     \else
+      \Needspace{#8\baselineskip}%
+     \fi\fi
+    }%
+   \fi
+  \fi
+ }{}%
+}
+\AddToHook{begindocument/end}[olp-ta8-current-vthree-adopted-boundaries]{%
+\AddToHook{para/begin}[olp-ta8-vthree-adopted-para]{%
+ % F8-TA-V3-COMPLETE-48-1-RULES-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{mvl}{seq}{int}{54}{1}{F8-TA-VTHREEADOPTED-001}{20}{1}%
+ % F8-TA-V3-COMPLETE-48-4-GODEL-RULES-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{mvl}{seq}{prl}{167}{1}{F8-TA-VTHREEADOPTED-005}{18}{1}%
+ % F8-TA-V3-COMPLETE-50-1-DEFINITION-CLOSING-PHRASE
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{frd}{int}{48}{1}{F8-TA-VTHREEADOPTED-012}{15}{1}%
+ % F8-TA-V3-COMPLETE-54-2-TABLEAU-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{tab}{rul}{178}{1}{F8-TA-VTHREEADOPTED-022}{15}{1}%
+ % F8-TA-V3-COMPLETE-58-2-LANGUAGE-LIST
+ \OLPTaVThreeAdoptedReserveAt{complete}{int}{int}{syn}{27}{1}{F8-TA-VTHREEADOPTED-032}{15}{1}%
+ % F8-TA-V3-COMPLETE-62-2-QUOTATION-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{cnt}{int}{par}{39}{1}{F8-TA-VTHREEADOPTED-036}{8}{1}%
+ % F8-TA-V3-COMPLETE-63-1-ILLUSTRATION-PARAGRAPH
+ \OLPTaVThreeAdoptedReserveAt{complete}{cnt}{min}{int}{49}{1}{F8-TA-VTHREEADOPTED-038}{25}{1}%
+}%
+\BeforeBeginEnvironment{defn}{%
+ % F8-TA-V3-COMPLETE-48-4-DEFINITION-QUALIFICATION
+ \OLPTaVThreeAdoptedReserveAt{complete}{mvl}{seq}{rul}{58}{1}{F8-TA-VTHREEADOPTED-002}{13}{0}%
+ % F8-TA-V3-COMPLETE-49-4-SUBSTITUTION-FIRST-ITEM
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{syn}{sub}{21}{1}{F8-TA-VTHREEADOPTED-007}{16}{0}%
+ % F8-TA-V3-COMPLETE-49-6-MODEL-COMPONENTS
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{syn}{rel}{20}{1}{F8-TA-VTHREEADOPTED-008}{13}{0}%
+ % F8-TA-V3-COMPLETE-49-7-TRUTH-CLAUSE-LIST
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{syn}{trw}{22}{1}{F8-TA-VTHREEADOPTED-009}{23}{0}%
+ % F8-TA-V3-COMPLETE-51-4-LOGIC-CONDITIONS
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{prf}{nor}{26}{1}{F8-TA-VTHREEADOPTED-018}{15}{0}%
+ % F8-TA-V3-COMPLETE-54-17-FINAL-CLAUSE
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{tab}{cpl}{31}{1}{F8-TA-VTHREEADOPTED-025}{19}{0}%
+ % F8-TA-V3-COMPLETE-57-9-LANGUAGE-FIRST-ITEM
+ \OLPTaVThreeAdoptedReserveAt{complete}{aml}{el}{pal}{23}{1}{F8-TA-VTHREEADOPTED-030}{18}{0}%
+ % F8-TA-V3-COMPLETE-59-2-TRUTH-CLAUSE-LIST
+ \OLPTaVThreeAdoptedReserveAt{complete}{int}{sem}{rel}{36}{1}{F8-TA-VTHREEADOPTED-033}{24}{0}%
+}%
+\AddToHook{cmd/subsection/before}[olp-ta8-vthree-adopted-subsection]{%
+ % F8-TA-V3-COMPLETE-48-4-NEGATION-RULES-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{mvl}{seq}{prl}{20}{1}{F8-TA-VTHREEADOPTED-003}{19}{0}%
+ % F8-TA-V3-COMPLETE-48-4-DISJUNCTION-RULES-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{mvl}{seq}{prl}{90}{1}{F8-TA-VTHREEADOPTED-004}{20}{0}%
+}%
+\AddToHook{cmd/olsection/before}[olp-ta8-vthree-adopted-olsection]{%
+ % F8-TA-V3-COMPLETE-49-1-LANGUAGE-LIST
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{syn}{lan}{12}{1}{F8-TA-VTHREEADOPTED-006}{14}{0}%
+ % F8-TA-V3-COMPLETE-50-5-DEFINITION-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{frd}{fol}{12}{1}{F8-TA-VTHREEADOPTED-015}{22}{0}%
+}%
+\BeforeBeginEnvironment{prob}{%
+ % F8-TA-V3-COMPLETE-49-1-EXERCISE-LIST
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{syn}{trw}{62}{1}{F8-TA-VTHREEADOPTED-010}{17}{2}%
+ % F8-TA-V3-COMPLETE-49-6-EXERCISE-FINAL-ITEM
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{syn}{val}{63}{1}{F8-TA-VTHREEADOPTED-011}{9}{2}%
+ % F8-TA-V3-COMPLETE-50-6-EXERCISE-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{frd}{es5}{53}{1}{F8-TA-VTHREEADOPTED-017}{16}{2}%
+ % F8-TA-V3-COMPLETE-51-4-EXERCISE-FIRST-ITEM
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{prf}{mpr}{92}{1}{F8-TA-VTHREEADOPTED-019}{11}{2}%
+ % F8-TA-V3-COMPLETE-54-3-EXERCISE-FIRST-ITEM
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{tab}{mru}{188}{1}{F8-TA-VTHREEADOPTED-027}{14}{2}%
+ % F8-TA-V3-COMPLETE-55-2-EXERCISE-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{seq}{mru}{367}{1}{F8-TA-VTHREEADOPTED-029}{14}{2}%
+ % F8-TA-V3-COMPLETE-62-1-EXERCISE-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{cnt}{int}{str}{54}{1}{F8-TA-VTHREEADOPTED-037}{12}{2}%
+}%
+\BeforeBeginEnvironment{thm}{%
+ % F8-TA-V3-COMPLETE-50-6-FIRST-PROOF-CASE
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{frd}{def}{31}{1}{F8-TA-VTHREEADOPTED-013}{16}{0}%
+ % F8-TA-V3-COMPLETE-53-5-STATEMENT-PROOF
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{fil}{fil}{56}{1}{F8-TA-VTHREEADOPTED-020}{13}{0}%
+ % F8-TA-V3-COMPLETE-53-19-STATEMENT-SPLIT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{fil}{euc}{104}{1}{F8-TA-VTHREEADOPTED-021}{15}{0}%
+ % F8-TA-V3-COMPLETE-58-1-SHORT-PROOF-CONCLUSION
+ \OLPTaVThreeAdoptedReserveAt{complete}{int}{int}{cr}{46}{1}{F8-TA-VTHREEADOPTED-031}{18}{0}%
+}%
+\BeforeBeginEnvironment{cor}{%
+ % F8-TA-V3-COMPLETE-50-8-STATEMENT-PROOF
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{frd}{def}{113}{1}{F8-TA-VTHREEADOPTED-014}{12}{0}%
+}%
+\BeforeBeginEnvironment{prop}{%
+ % F8-TA-V3-COMPLETE-50-13-FINAL-CLAUSE
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{frd}{es5}{81}{1}{F8-TA-VTHREEADOPTED-016}{13}{0}%
+ % F8-TA-V3-COMPLETE-54-12-FINAL-PROOF-ITEM
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{tab}{msn}{97}{1}{F8-TA-VTHREEADOPTED-023}{17}{0}%
+}%
+\BeforeBeginEnvironment{ex}{%
+ % F8-TA-V3-COMPLETE-54-16-TABLEAU-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{tab}{s5}{66}{1}{F8-TA-VTHREEADOPTED-024}{18}{0}%
+ % F8-TA-V3-COMPLETE-55-2-DERIVATION-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{seq}{prk}{81}{1}{F8-TA-VTHREEADOPTED-028}{23}{0}%
+}%
+\AfterEndEnvironment{oltableau}{%
+ % F8-TA-V3-COMPLETE-54-22-FINAL-EXPANSION-ANNOUNCEMENT
+ \OLPTaVThreeAdoptedReserveAt{complete}{nml}{tab}{cou}{321}{2}{F8-TA-VTHREEADOPTED-026}{25}{0}%
+}%
+\AddToHook{cmd/item/before}[olp-ta8-vthree-adopted-item]{%
+ % F8-TA-V3-COMPLETE-60-2-SEVENTH-CASE-OPENING
+ \OLPTaVThreeAdoptedReserveAt{complete}{int}{sc}{snd}{109}{1}{F8-TA-VTHREEADOPTED-034}{15}{0}%
+}%
+\BeforeBeginEnvironment{lem}{%
+ % F8-TA-V3-COMPLETE-60-4-STATEMENT-PROOF
+ \OLPTaVThreeAdoptedReserveAt{complete}{int}{sc}{lin}{51}{1}{F8-TA-VTHREEADOPTED-035}{18}{0}%
+}%
+}%
+\makeatother
+\endinput

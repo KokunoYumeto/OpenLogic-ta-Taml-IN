@@ -1,0 +1,180 @@
+% Finite current V3 source reservations, following batch01. New code MIT.
+\ProvidesFile{open-logic-finish8-current-v3-boundaries-next.sty}[2026/12/09 OLP current V3 next boundaries]
+\makeatletter
+\providecommand*\OLPTaCurrentReaderMode{none}
+\newcommand*\OLPTaVThreeNextReserveAt[9]{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{#1}} and
+  test {\ifdefstring{\theolpart}{#2}} and
+  test {\ifdefstring{\theolchapter}{#3}} and
+  test {\ifdefstring{\theolsection}{#4}}}{%
+  \ifnum\inputlineno=#5\relax
+   \ifcsdef{OLPTaVThreeNextSeen:#7}{}{\csgdef{OLPTaVThreeNextSeen:#7}{0}}%
+   \csnumgdef{OLPTaVThreeNextSeen:#7}{\csuse{OLPTaVThreeNextSeen:#7}+1}%
+   \ifnum\csuse{OLPTaVThreeNextSeen:#7}=#6\relax
+    \ifcsdef{OLPTaVThreeNextDone:#7}{}{%
+     \csgdef{OLPTaVThreeNextDone:#7}{1}%
+     \typeout{OLP-TA8-VTHREENEXT #7 mode=#1 unit=#2:#3:#4 line=#5 occurrence=#6 reserve=#8 page=\thepage}%
+     \ifnum#9=1\relax\vadjust pre{\Needspace{#8\baselineskip}}%
+     \else\Needspace{#8\baselineskip}\fi
+    }%
+   \fi
+  \fi
+ }{}%
+}
+\newcommand*\OLPTaVThreeNextFileGuard[2]{%
+ \begingroup\edef\OLPTaVThreeNextActualFile{\olfilebase\olfilename}%
+ \edef\OLPTaVThreeNextRequiredFile{\olpath/locale/\ollangid/#1}%
+ \ifx\OLPTaVThreeNextActualFile\OLPTaVThreeNextRequiredFile
+  \endgroup#2%
+ \else\endgroup\fi
+}
+\AddToHook{begindocument/end}[olp-ta8-current-vthree-next-boundaries]{%
+\BeforeBeginEnvironment{cor}{%
+ % F8-TA-V3-COMPLETE-67-21-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{complete}{sth}{spine}{rank}{103}{1}{F8-TA-VTHREENEXT-001}{8}{0}%
+ % F8-TA-V3-COMPLETE-76-6-COROLLARY-QUALIFICATION
+ \OLPTaVThreeNextReserveAt{complete}{pt}{nor}{tr}{29}{1}{F8-TA-VTHREENEXT-037}{16}{0}%
+}%
+\BeforeBeginEnvironment{thm}{%
+ % F8-TA-V3-DEBUG-67-19-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{sth}{spine}{rank}{63}{1}{F8-TA-VTHREENEXT-002}{12}{0}%
+ % F8-TA-V3-COMPLETE-68-5-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{complete}{sth}{replacement}{refproofs}{165}{1}{F8-TA-VTHREENEXT-003}{14}{0}%
+ % F8-TA-V3-COMPLETE-70-14-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{complete}{sth}{cardinals}{classing}{189}{1}{F8-TA-VTHREENEXT-005}{8}{0}%
+ % F8-TA-V3-DEBUG-11-23-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{pl}{tab}{sou}{58}{1}{F8-TA-VTHREENEXT-024}{10}{0}%
+ % F8-TA-V3-DEBUG-24-3-FIRST-CLAUSE
+ \OLPTaVThreeNextReserveAt{debug}{fol}{byd}{il}{156}{1}{F8-TA-VTHREENEXT-052}{8}{0}%
+ % F8-TA-V3-DEBUG-25-26-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{mod}{bas}{dlo}{30}{1}{F8-TA-VTHREENEXT-055}{12}{0}%
+}%
+\BeforeBeginEnvironment{prop}{%
+ % F8-TA-V3-DEBUG-70-13-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{sth}{cardinals}{classing}{172}{1}{F8-TA-VTHREENEXT-004}{10}{0}%
+ % F8-TA-V3-DEBUG-4-8-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{sfr}{siz}{enm}{259}{1}{F8-TA-VTHREENEXT-010}{10}{0}%
+ % F8-TA-V3-DEBUG-11-16-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{pl}{tab}{prv}{43}{1}{F8-TA-VTHREENEXT-014}{12}{0}%
+ % F8-TA-V3-DEBUG-54-18-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{nml}{tab}{cpl}{69}{1}{F8-TA-VTHREENEXT-015}{12}{0}%
+ % F8-TA-V3-DEBUG-58-8-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{int}{int}{ntd}{236}{1}{F8-TA-VTHREENEXT-018}{10}{0}%
+ % F8-TA-V3-DEBUG-59-5-STATEMENT-LIST-BOUNDARY
+ \OLPTaVThreeNextReserveAt{debug}{int}{sem}{sem}{25}{1}{F8-TA-VTHREENEXT-019}{14}{0}%
+ % F8-TA-V3-DEBUG-73-13-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{mth}{prf}{con}{223}{1}{F8-TA-VTHREENEXT-029}{10}{0}%
+ % F8-TA-V3-DEBUG-15-26-FIRST-CASE
+ \OLPTaVThreeNextReserveAt{debug}{fol}{syn}{fseq}{112}{1}{F8-TA-VTHREENEXT-042}{30}{0}%
+ % F8-TA-V3-DEBUG-22-30-PROOF-ITEM
+ \OLPTaVThreeNextReserveAt{debug}{fol}{axd}{ppr}{26}{1}{F8-TA-VTHREENEXT-047}{16}{0}%
+ % F8-TA-V3-DEBUG-23-7-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{fol}{com}{hen}{177}{1}{F8-TA-VTHREENEXT-049}{16}{0}%
+}%
+\AddToHook{para/begin}[olp-ta8-vthree-next-para]{%
+ % F8-TA-V3-COMPLETE-72-1-DEFINITION-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{complete}{sth}{choice}{tarskiscott}{38}{1}{F8-TA-VTHREENEXT-006}{14}{1}%
+ % F8-TA-V3-COMPLETE-72-6-THEOREM-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{complete}{sth}{choice}{woproblem}{44}{1}{F8-TA-VTHREENEXT-007}{10}{1}%
+ % F8-TA-V3-COMPLETE-72-5-INFINITE-EXAMPLE-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{complete}{sth}{choice}{countablechoice}{26}{1}{F8-TA-VTHREENEXT-008}{10}{1}%
+ % F8-TA-V3-COMPLETE-72-20-CIRCLE-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{complete}{sth}{choice}{vitali}{173}{1}{F8-TA-VTHREENEXT-009}{14}{1}%
+ % F8-TA-V3-DEBUG-5-6-ADDITIVE-INVERSE-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{sfr}{arith}{check}{75}{1}{F8-TA-VTHREENEXT-012}{10}{1}%
+ % F8-TA-V3-DEBUG-57-10-FORMATION-LIST-BOUNDARY
+ \OLPTaVThreeNextReserveAt{debug}{aml}{el}{pal}{45}{1}{F8-TA-VTHREENEXT-017}{34}{1}%
+ % F8-TA-V3-DEBUG-63-5-QUOTED-INFERENCE-BOUNDARY
+ \OLPTaVThreeNextReserveAt{debug}{cnt}{min}{tra}{14}{1}{F8-TA-VTHREENEXT-020}{18}{1}%
+ % F8-TA-V3-DEBUG-64-4-CONSISTENCY-EXPLANATION-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{debug}{sth}{story}{approach}{71}{1}{F8-TA-VTHREENEXT-021}{12}{1}%
+ % F8-TA-V3-DEBUG-12-1-REFORMULATION-LIST
+ \OLPTaVThreeNextReserveAt{debug}{pl}{axd}{rul}{81}{1}{F8-TA-VTHREENEXT-025}{15}{1}%
+ % F8-TA-V3-COMPLETE-85-1-ALGORITHM-PARAGRAPH-BEGIN
+ \OLPTaVThreeNextReserveAt{complete}{pt}{ps}{sal}{74}{1}{F8-TA-VTHREENEXT-036}{12}{1}%
+ % F8-TA-V3-COMPLETE-74-7-HERBRAND-TREE-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{complete}{pt}{cut}{mid}{74}{1}{F8-TA-VTHREENEXT-038}{16}{1}%
+ % F8-TA-V3-COMPLETE-73-7-QUANTIFIER-TREE-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{complete}{pt}{seq}{ex}{431}{1}{F8-TA-VTHREENEXT-039}{18}{1}%
+ % F8-TA-V3-DEBUG-18-5-AXIOM-LIST
+ \OLPTaVThreeNextReserveAt{debug}{fol}{prf}{axd}{16}{1}{F8-TA-VTHREENEXT-045}{14}{1}%
+ % F8-TA-V3-DEBUG-24-4-TYPE-FINAL-ITEM
+ \OLPTaVThreeNextReserveAt{debug}{fol}{byd}{hol}{45}{1}{F8-TA-VTHREENEXT-051}{16}{1}%
+ % F8-TA-V3-DEBUG-24-5-SATISFACTION-FIRST-ITEM
+ \OLPTaVThreeNextReserveAt{debug}{fol}{byd}{il}{207}{1}{F8-TA-VTHREENEXT-053}{30}{1}%
+ % F8-TA-V3-DEBUG-26-21-SUCCESSOR-EQUATION
+ \OLPTaVThreeNextReserveAt{debug}{mod}{mar}{cmp}{82}{1}{F8-TA-VTHREENEXT-057}{20}{1}%
+ % F8-TA-V3-DEBUG-29-4-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{cmp}{rec}{prf}{91}{1}{F8-TA-VTHREENEXT-059}{14}{1}%
+}%
+\AddToHook{cmd/]/after}[olp-ta8-vthree-next-displayend]{%
+ % F8-TA-V3-DEBUG-4-12-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{debug}{sfr}{siz}{zigzag}{70}{1}{F8-TA-VTHREENEXT-011}{9}{0}%
+ % F8-TA-V3-COMPLETE-76-1-LENGTH-QUALIFICATION
+ \OLPTaVThreeNextReserveAt{complete}{pt}{nor}{seg}{67}{1}{F8-TA-VTHREENEXT-034}{30}{0}%
+}%
+\BeforeBeginEnvironment{lem}{%
+ % F8-TA-V3-DEBUG-6-8-CLOSURE-LIST
+ \OLPTaVThreeNextReserveAt{debug}{sfr}{infinite}{card-sb}{40}{1}{F8-TA-VTHREENEXT-013}{14}{0}%
+ % F8-TA-V3-DEBUG-67-7-STATEMENT-LIST-BOUNDARY
+ \OLPTaVThreeNextReserveAt{debug}{sth}{spine}{Valphabasic}{17}{1}{F8-TA-VTHREENEXT-026}{16}{0}%
+ % F8-TA-V3-DEBUG-23-12-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{fol}{com}{mod}{178}{1}{F8-TA-VTHREENEXT-050}{12}{0}%
+ % F8-TA-V3-DEBUG-27-3-STATEMENT-PROOF
+ \OLPTaVThreeNextReserveAt{debug}{mod}{int}{sep}{96}{1}{F8-TA-VTHREENEXT-058}{14}{0}%
+}%
+\BeforeBeginEnvironment{defn}{%
+ % F8-TA-V3-DEBUG-56-2-FORMATION-LIST-BOUNDARY
+ \OLPTaVThreeNextReserveAt{debug}{aml}{tl}{sem}{35}{1}{F8-TA-VTHREENEXT-016}{28}{0}%
+ % F8-TA-V3-COMPLETE-74-1-CUT-HEIGHT-DEFINITION
+ \OLPTaVThreeNextReserveAt{complete}{pt}{cut}{top}{14}{1}{F8-TA-VTHREENEXT-033}{18}{0}%
+ % F8-TA-V3-COMPLETE-77-1-EIGHTH-CLAUSE-FLOAT
+ \OLPTaVThreeNextReserveAt{complete}{int}{pty}{ter}{124}{1}{F8-TA-VTHREENEXT-035}{32}{0}%
+ % F8-TA-V3-DEBUG-23-5-INDUCTIVE-DISPLAY
+ \OLPTaVThreeNextReserveAt{debug}{fol}{com}{hen}{57}{1}{F8-TA-VTHREENEXT-048}{18}{0}%
+ % F8-TA-V3-DEBUG-25-8-FINAL-CLAUSE
+ \OLPTaVThreeNextReserveAt{debug}{mod}{bas}{iso}{38}{1}{F8-TA-VTHREENEXT-054}{26}{0}%
+}%
+\BeforeBeginEnvironment{prob}{%
+ % F8-TA-V3-DEBUG-11-2-EXERCISE-LIST
+ \OLPTaVThreeNextReserveAt{debug}{pl}{tab}{pro}{446}{1}{F8-TA-VTHREENEXT-022}{30}{0}%
+ % F8-TA-V3-DEBUG-16-2-EXERCISE-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{debug}{fol}{syn}{sat}{425}{1}{F8-TA-VTHREENEXT-044}{20}{0}%
+ % F8-TA-V3-DEBUG-21-5-FIRST-ITEM
+ \OLPTaVThreeNextReserveAt{debug}{fol}{tab}{prq}{362}{1}{F8-TA-VTHREENEXT-046}{12}{0}%
+ % F8-TA-V3-DEBUG-26-2-FINAL-SENTENCE
+ \OLPTaVThreeNextReserveAt{debug}{mod}{mar}{nst}{52}{1}{F8-TA-VTHREENEXT-056}{23}{0}%
+}%
+\AddToHook{cmd/item/before}[olp-ta8-vthree-next-item]{%
+ % F8-TA-V3-DEBUG-11-21-CASE2-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{debug}{pl}{tab}{ppr}{155}{1}{F8-TA-VTHREENEXT-023}{22}{0}%
+ % F8-TA-V3-COMPLETE-74-5-CASE4-TREE-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{complete}{pt}{cut}{inv}{265}{1}{F8-TA-VTHREENEXT-040}{22}{0}%
+ % F8-TA-V3-DEBUG-15-9-FINAL-CASE
+ \OLPTaVThreeNextReserveAt{debug}{fol}{syn}{unq}{97}{1}{F8-TA-VTHREENEXT-041}{8}{0}%
+}%
+\AddToHook{cmd/olsection/before}[olp-ta8-vthree-next-olsection]{%
+ % F8-TA-V3-DEBUG-67-4-SOURCE-BANNER-HEADING
+ \OLPTaVThreeNextReserveAt{debug}{sth}{spine}{foundation}{8}{1}{F8-TA-VTHREENEXT-027}{14}{0}%
+ % F8-TA-V3-DEBUG-76-2-SOURCE-BANNER-HEADING
+ \OLPTaVThreeNextReserveAt{debug}{his}{set}{limits}{12}{1}{F8-TA-VTHREENEXT-032}{14}{0}%
+}%
+\AddToHook{cmd/olchapter/before}[olp-ta8-vthree-next-olchapter]{%
+ % F8-TA-V3-DEBUG-68-CHAPTER-OPENING
+ \OLPTaVThreeNextFileGuard{content/set-theory/replacement/replacement}{\OLPTaVThreeNextReserveAt{debug}{udf}{udf}{udf}{9}{1}{F8-TA-VTHREENEXT-028}{20}{0}}%
+}%
+\AfterEndEnvironment{align*}{%
+ % F8-TA-V3-DEBUG-74-2-ANNOUNCEMENT
+ \OLPTaVThreeNextReserveAt{debug}{mth}{ind}{inN}{149}{1}{F8-TA-VTHREENEXT-030}{10}{0}%
+}%
+\BeforeBeginEnvironment{reading}{%
+ % F8-TA-V3-DEBUG-75-ROBINSON-FURTHER-READING
+ \OLPTaVThreeNextReserveAt{debug}{his}{bio}{rob}{88}{1}{F8-TA-VTHREENEXT-031}{16}{0}%
+}%
+\BeforeBeginEnvironment{ex}{%
+ % F8-TA-V3-DEBUG-16-12-STRUCTURE-LIST
+ \OLPTaVThreeNextReserveAt{debug}{fol}{syn}{sat}{190}{1}{F8-TA-VTHREENEXT-043}{18}{0}%
+}%
+}%
+\makeatother
+\endinput

@@ -1,0 +1,132 @@
+% Fifty-eight observed Tamil debug boundaries; new code MIT.
+\ProvidesFile{open-logic-finish6-boundaries.sty}[2026/12/07 OLP finite Tamil boundaries]
+\makeatletter
+\newcommand*\OLPTaSixUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+ test {\ifdefstring{\theolchapter}{#2}} and
+ test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTaSixReserve[3]{%
+ \ifcsname OLPTaSixDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTaSixDone:#1\endcsname{1}%
+  \typeout{OLP-TA6-BOUNDARY #1 page=\thepage\space line=\the\inputlineno}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSixLine[5]{%
+ \ifnum\inputlineno<#1\relax\else
+  \ifnum\inputlineno>#2\relax\else
+   \OLPTaSixReserve{#3}{#4}{#5}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSixAt[8]{%
+ \OLPTaSixUnitTF{#1}{#2}{#3}{\OLPTaSixLine{#4}{#5}{#6}{#7}{#8}}{}}
+\AddToHook{begindocument/end}[olp-ta-f6-boundaries]{%
+\AddToHook{para/begin}[olp-ta-f6-paragraphs]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{fol}{int}{sat}{76}{80}{F5-TA046}{24}{1}%
+  \OLPTaSixAt{fol}{syn}{unq}{23}{26}{F5-TA047}{14}{1}%
+  \OLPTaSixAt{fol}{prf}{tab}{51}{52}{F5-TA050}{30}{1}%
+  \OLPTaSixAt{fol}{seq}{srl}{72}{74}{F5-TA051}{18}{1}%
+  \OLPTaSixAt{fol}{ntd}{pro}{61}{68}{F5-TA055}{24}{1}%
+  \OLPTaSixAt{fol}{ntd}{prq}{55}{59}{F5-TA056}{24}{1}%
+  \OLPTaSixAt{fol}{ntd}{prv}{66}{69}{F5-TA057}{22}{1}%
+  \OLPTaSixAt{fol}{tab}{pro}{315}{317}{F5-TA059}{30}{1}%
+  \OLPTaSixAt{fol}{tab}{ide}{59}{60}{F5-TA060}{18}{1}%
+  \OLPTaSixAt{fol}{byd}{sol}{117}{117}{F5-TA061}{14}{1}%
+  \OLPTaSixAt{inc}{tcp}{con}{53}{54}{F5-TA066}{16}{1}%
+  \OLPTaSixAt{mvl}{seq}{prl}{143}{143}{F5-TA072}{28}{1}%
+  \OLPTaSixAt{nml}{prf}{der}{133}{134}{F5-TA074}{16}{1}%
+  \OLPTaSixAt{nml}{tab}{rul}{178}{180}{F5-TA075}{22}{1}%
+  \OLPTaSixAt{nml}{tab}{sou}{237}{237}{F5-TA077}{16}{1}%
+  \OLPTaSixAt{int}{int}{cr}{39}{44}{F5-TA080}{20}{1}%
+  \OLPTaSixAt{cnt}{min}{cpo}{15}{17}{F5-TA083}{14}{1}%
+  \OLPTaSixAt{sth}{story}{rus}{13}{16}{F5-TA084}{20}{1}%
+  \OLPTaSixAt{sth}{story}{blv}{63}{64}{F5-TA085}{14}{1}%
+  \OLPTaSixAt{sth}{ordinals}{iso}{126}{127}{F5-TA087}{18}{1}%
+  \OLPTaSixAt{sth}{replacement}{refproofs}{124}{126}{F5-TA090}{18}{1}%
+  \OLPTaSixAt{sth}{replacement}{finiteaxiomatizability}{62}{62}{F5-TA091}{16}{1}%
+  \OLPTaSixAt{sth}{ord-arithmetic}{add}{164}{165}{F5-TA093}{18}{1}%
+  \OLPTaSixAt{sth}{ord-arithmetic}{mult}{63}{66}{F5-TA094}{22}{1}%
+  \OLPTaSixAt{sth}{ord-arithmetic}{expo}{39}{44}{F5-TA095}{24}{1}%
+  \OLPTaSixAt{sth}{cardinals}{cardsasords}{48}{50}{F5-TA096}{18}{1}%
+  \OLPTaSixAt{sth}{cardinals}{classing}{43}{44}{F5-TA097}{18}{1}%
+  \OLPTaSixAt{sth}{card-arithmetic}{simp}{57}{57}{F5-TA098}{16}{1}%
+  \OLPTaSixAt{sth}{choice}{vitali}{121}{125}{F5-TA099}{38}{1}%
+  \OLPTaSixAt{sth}{choice}{vitali}{296}{311}{F5-TA100}{36}{1}%
+  \OLPTaSixAt{mth}{prf}{cnt}{20}{20}{F5-TA101}{18}{1}%
+  \OLPTaSixAt{his}{set}{pathology}{65}{75}{F5-TA102}{44}{1}%
+  \OLPTaSixAt{his}{set}{hilbertcurve}{35}{37}{F5-TA103}{18}{1}%
+ }{}%
+}%
+\BeforeBeginEnvironment{prob}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{fol}{mat}{exr}{108}{108}{F5-TA048}{18}{0}%
+  \OLPTaSixAt{mvl}{thr}{luk}{208}{208}{F5-TA068}{14}{0}%
+  \OLPTaSixAt{mvl}{thr}{god}{114}{114}{F5-TA069}{14}{0}%
+  \OLPTaSixAt{nml}{tab}{prk}{88}{88}{F5-TA076}{14}{0}%
+ }{}%
+}%
+\AddToHook{cmd/olsection/before}[olp-ta-f6-olsection]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{fol}{prf}{ntd}{14}{14}{F5-TA049}{18}{0}%
+  \OLPTaSixAt{inc}{art}{cod}{12}{12}{F5-TA064}{18}{0}%
+  \OLPTaSixAt{mvl}{inf}{luk}{13}{13}{F5-TA070}{18}{0}%
+  \OLPTaSixAt{int}{int}{bhk}{12}{12}{F5-TA081}{24}{0}%
+  \OLPTaSixAt{sth}{ordinals}{idea}{7}{7}{F5-TA086}{20}{0}%
+  \OLPTaSixAt{sth}{replacement}{ref}{7}{7}{F5-TA088}{22}{0}%
+ }{}%
+}%
+\AddToHook{cmd/item/before}[olp-ta-f6-item]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{fol}{seq}{sou}{79}{79}{F5-TA052}{18}{0}%
+  \OLPTaSixAt{fol}{seq}{sou}{318}{318}{F5-TA053}{18}{0}%
+  \OLPTaSixAt{tur}{und}{rep}{99}{99}{F5-TA063}{18}{0}%
+ }{}%
+}%
+\AddToHook{cmd/subsection/before}[olp-ta-f6-subsection]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{fol}{ntd}{qrl}{37}{37}{F5-TA054}{22}{0}%
+  \OLPTaSixAt{mvl}{seq}{prl}{63}{63}{F5-TA071}{28}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{ex}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{fol}{tab}{pro}{178}{178}{F5-TA058}{26}{0}%
+  \OLPTaSixAt{nml}{seq}{mru}{252}{301}{F5-TA078}{18}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{prop}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{nml}{frd}{def}{159}{159}{F5-TA073}{14}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{proof}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSixAt{sth}{replacement}{refproofs}{31}{31}{F5-TA089}{34}{0}%
+ }{}%
+}%
+\NewCommandCopy\OLPTaSixOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{tur}} and test {\ifstrequal{#3}{und}}}%
+   {\OLPTaSixLine{10}{10}{F5-TA062}{24}{0}}{}%
+  \ifboolexpr{test {\ifstrequal{#2}{inc}} and test {\ifstrequal{#3}{req}}}%
+   {\OLPTaSixLine{10}{10}{F5-TA065}{24}{0}}{}%
+  \ifboolexpr{test {\ifstrequal{#2}{sol}} and test {\ifstrequal{#3}{met}}}%
+   {\OLPTaSixLine{10}{10}{F5-TA067}{24}{0}}{}%
+  \ifboolexpr{test {\ifstrequal{#2}{aml}} and test {\ifstrequal{#3}{el}}}%
+   {\OLPTaSixLine{9}{9}{F5-TA079}{36}{0}}{}%
+  \ifboolexpr{test {\ifstrequal{#2}{int}} and test {\ifstrequal{#3}{sc}}}%
+   {\OLPTaSixLine{9}{9}{F5-TA082}{46}{0}}{}%
+  \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{ord-arithmetic}}}%
+   {\OLPTaSixLine{9}{9}{F5-TA092}{24}{0}}{}%
+ }{}%
+ \IfNoValueTF{#1}
+  {\OLPTaSixOriginalChapter{#2}{#3}{#4}}
+  {\OLPTaSixOriginalChapter[#1]{#2}{#3}{#4}}}
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f6-boundaries}{after}{olp-ta-f5-boundaries}
+\makeatother

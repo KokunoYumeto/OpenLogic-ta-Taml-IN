@@ -1,0 +1,40 @@
+% Biconditional, verum are defined symbols
+
+\tagtrue{defIff,defTrue}
+\tagfalse{prvIff,prvTrue}
+
+% I'll leave cases for conditional, universal quantifier, diamond as exercises
+
+\tagtrue{probAnd,probIf,probAll,probDiamond}
+
+% Locale complete-build configuration.
+
+% Finite current-reader source reservations; new code MIT.
+\def\OLPTaCurrentReaderMode{complete}
+\input{open-logic-finish8-current-boundaries.sty}
+
+% Individually bound successor-reader reservations; new code MIT.
+\input{open-logic-finish8-consolidated-boundaries.sty}
+
+% Finish 8 exact source-bound endpoint and inline-layout adapters.
+\input{\olpath/locale/\ollangid/open-logic-finish8-inline-operands.sty}
+\input{\olpath/locale/\ollangid/open-logic-finish8-valuation-annotation.sty}
+\input{\olpath/locale/\ollangid/open-logic-finish8-enumeration-proof-end.sty}
+
+% Source-bound V3 current reader reservations.
+\input{open-logic-finish8-current-v3-boundaries.sty}
+
+% Current-source paragraph and inline endpoint controls.
+\input{\olpath/locale/\ollangid/open-logic-finish8-current-endpoints.sty}
+
+% Exact further V3 current reader boundary reservations.
+\input{open-logic-finish8-current-v3-boundaries-next.sty}
+
+% Bounded current-source inline and table endpoint controls.
+\input{\olpath/locale/\ollangid/open-logic-finish8-inline-followup.sty}
+
+% Exact transferred-page source reservations in the current reader.
+\input{open-logic-finish8-current-v3-boundaries-adopted.sty}
+
+% Exact recovered-page Tamil layout controls; new code MIT.
+\input{\olpath/locale/\ollangid/open-logic-finish9-recovered-layout.sty}

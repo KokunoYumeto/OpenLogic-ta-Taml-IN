@@ -286,7 +286,7 @@ def segment_inventory(repo: Path, reader: dict, visible_text: str,
             source_manifest[record["unit_id"]] = record
 
     unit_blocks: dict[str, list[tuple[Path, str, str]]] = {}
-    for path in sorted((repo / "translation").rglob("*.tex")):
+    for path in sorted((repo).rglob("*.tex")):
         raw = path.read_text(encoding="utf-8-sig")
         matches = list(SEGMENT_RE.finditer(raw))
         for index, match in enumerate(matches):

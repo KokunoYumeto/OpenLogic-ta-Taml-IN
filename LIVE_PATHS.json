@@ -1,0 +1,176 @@
+{
+  "schema": "olp-live-paths/1",
+  "language": "ta",
+  "inventory_rows": 32,
+  "audit_rows": 45,
+  "dispositions": {
+    "archived-modified-documentation": 2,
+    "live-script": 10,
+    "archived-driver": 25,
+    "not-supplied": 4,
+    "archived-original-documentation": 2,
+    "live-documentation": 2
+  },
+  "changed_live_files": [
+    "README.en.md",
+    "README.md",
+    "build/build-epub-html.ps1",
+    "build/package-complete-source.py",
+    "build/package-cumulative-tex.py",
+    "build/package-ordinals-tex.py",
+    "build/package-spine-tex.py",
+    "build/stage-complete-release.py",
+    "epub-build/build_epub_html.py",
+    "epub-build/check_changed_passages.py",
+    "epub-build/source_layout_repairs.py",
+    "epub/package_epub.py"
+  ],
+  "archived_drivers": [
+    {
+      "old_path": "translation/tamil-config.sty",
+      "new_path": "edition/previous-drivers/translation/tamil-config.sty",
+      "sha256": "bf5dad52c859cf4a3134a2418bc47ec51114691865c33e469ac06b940b1524e8"
+    },
+    {
+      "old_path": "translation/tamil-reader-rendering.sty",
+      "new_path": "edition/previous-drivers/translation/tamil-reader-rendering.sty",
+      "sha256": "2c9a7622527e7b43ba0e457cb7f404d3e40c2ca87952409a42294ab371a67f16"
+    },
+    {
+      "old_path": "translation/tamil-pdf-math.sty",
+      "new_path": "edition/previous-drivers/translation/tamil-pdf-math.sty",
+      "sha256": "cf8a47f4729b413ba3fb82e328ef2cb54ee0eadaf93e382ad5c8267f8a4d9d40"
+    },
+    {
+      "old_path": "build/tamil-completeness.tex",
+      "new_path": "edition/previous-drivers/build/tamil-completeness.tex",
+      "sha256": "5843f8a2006e72033b77566f9435544878a8086a4bdc6807abfab765e6daf376"
+    },
+    {
+      "old_path": "build/tamil-source-companion.tex",
+      "new_path": "edition/previous-drivers/build/tamil-source-companion.tex",
+      "sha256": "ee7d6725ca036b4aa0700b727b7379bcf290abc5c8312a157056e44d8c92e46b"
+    },
+    {
+      "old_path": "build/tamil-set-theory-ordinals.tex",
+      "new_path": "edition/previous-drivers/build/tamil-set-theory-ordinals.tex",
+      "sha256": "787ff2d1d88395eeba523ec7ff3f6ec9a7fa5b45bfebc4ede8c35c222ae2ebaa"
+    },
+    {
+      "old_path": "build/tamil-batch001.tex",
+      "new_path": "edition/previous-drivers/build/tamil-batch001.tex",
+      "sha256": "b23f9575347629a3feeeb7f6f2e955f46383f8b70a6f8f98cc275b237b45aff7"
+    },
+    {
+      "old_path": "build/tamil-axiomatic-deduction.tex",
+      "new_path": "edition/previous-drivers/build/tamil-axiomatic-deduction.tex",
+      "sha256": "46e63520ff2e1ab1998d5fc5ce465a342608975f72bd047ed79c6cfd747c4899"
+    },
+    {
+      "old_path": "build/tamil-recursive-functions.tex",
+      "new_path": "edition/previous-drivers/build/tamil-recursive-functions.tex",
+      "sha256": "06c75556fd0320b31fd9213c081b6a424ad6ab9f1f14ad96dd1bcfad24283862"
+    },
+    {
+      "old_path": "build/tamil-representability-in-q.tex",
+      "new_path": "edition/previous-drivers/build/tamil-representability-in-q.tex",
+      "sha256": "9dc2142961037da2773b49bba0681a12b7938809ef67eb622ede452dc51d5fa8"
+    },
+    {
+      "old_path": "build/tamil-cumulative.tex",
+      "new_path": "edition/previous-drivers/build/tamil-cumulative.tex",
+      "sha256": "dc2291eb61b1d7eaef66c2c61eec6a784693ee4a5bb1b22814595d8cd8acbc59"
+    },
+    {
+      "old_path": "build/tamil-sfr.tex",
+      "new_path": "edition/previous-drivers/build/tamil-sfr.tex",
+      "sha256": "f3df10b5e0429a713fe6a3184b012e003c99b9c1e3ec254af286313903fc5654"
+    },
+    {
+      "old_path": "build/tamil-incompleteness-provability.tex",
+      "new_path": "edition/previous-drivers/build/tamil-incompleteness-provability.tex",
+      "sha256": "57062045aae2694e7073990a4dc6c8a3ec131f418b04e9608cebe70659f5879a"
+    },
+    {
+      "old_path": "build/tamil-pl-syn.tex",
+      "new_path": "edition/previous-drivers/build/tamil-pl-syn.tex",
+      "sha256": "df8e5ed384b928598d78b70a79bc745c05684f42bf432fb6a2072d368455572b"
+    },
+    {
+      "old_path": "build/tamil-reference-alphabets.tex",
+      "new_path": "edition/previous-drivers/build/tamil-reference-alphabets.tex",
+      "sha256": "c1b0c9c923fb260faf0f1482e44714a0b18de083d99492aa5480ae507cdd25bb"
+    },
+    {
+      "old_path": "build/tamil-set-theory-z.tex",
+      "new_path": "edition/previous-drivers/build/tamil-set-theory-z.tex",
+      "sha256": "ee51a27d74995b906fc9d37471732377e6972ad5fd71e436fc6c1c12a8036b6a"
+    },
+    {
+      "old_path": "build/tamil-incompleteness-arithmetization.tex",
+      "new_path": "edition/previous-drivers/build/tamil-incompleteness-arithmetization.tex",
+      "sha256": "a76e4ace3f7c9aa1c5f177a027638decd547f070402b4315d5aa42addf717c0e"
+    },
+    {
+      "old_path": "build/tamil-set-theory-replacement.tex",
+      "new_path": "edition/previous-drivers/build/tamil-set-theory-replacement.tex",
+      "sha256": "a42016418d75d771a03366f912781bba86b9ce5e223fc02e33c983bb746f65ce"
+    },
+    {
+      "old_path": "build/tamil-set-theory-spine.tex",
+      "new_path": "edition/previous-drivers/build/tamil-set-theory-spine.tex",
+      "sha256": "2d42f79c05de159ab99fe5bff1beb0bb40eb4f930171dc1664e6071adb796d24"
+    },
+    {
+      "old_path": "build/tamil-turing-machines.tex",
+      "new_path": "edition/previous-drivers/build/tamil-turing-machines.tex",
+      "sha256": "9d945c5f34233b4349baef059b99dd8f696502f4298064114fe3cf876a90f162"
+    },
+    {
+      "old_path": "build/tamil-computability.tex",
+      "new_path": "edition/previous-drivers/build/tamil-computability.tex",
+      "sha256": "db456ae02ac3d0f9c5fdaf49c269bb335f2b5a66f4d36fcccd07125ca5f287bf"
+    },
+    {
+      "old_path": "build/tamil-proof-systems-sequent.tex",
+      "new_path": "edition/previous-drivers/build/tamil-proof-systems-sequent.tex",
+      "sha256": "d23ead682fcbb6c3bc2526b8a19eb5c6eb50e7b4758e4480c23f3590dca2b57e"
+    },
+    {
+      "old_path": "build/tamil-complete.tex",
+      "new_path": "edition/previous-drivers/build/tamil-complete.tex",
+      "sha256": "14557ea95fee3ccb90357187f69c1321d58c5ad482465113b01456beb0fc5afc"
+    },
+    {
+      "old_path": "build/tamil-set-theory-story.tex",
+      "new_path": "edition/previous-drivers/build/tamil-set-theory-story.tex",
+      "sha256": "de57d4f8de57414e68e22cb4a34fd97e242d1029bf557a88397179d6feef7560"
+    },
+    {
+      "old_path": "build/tamil-set-theory-ord-arithmetic.tex",
+      "new_path": "edition/previous-drivers/build/tamil-set-theory-ord-arithmetic.tex",
+      "sha256": "238d892d809eeedb366adc6d1472a2dca78d38b5e660ecd58372e70c770f8c06"
+    }
+  ],
+  "historical_evidence_changed": [],
+  "unresolved_live_content_references": [],
+  "release_urls_policy": "All HTTP(S) URL bytes retained; local active paths are mapped independently",
+  "execution_scope": "Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool",
+  "archived_documentation": [
+    {
+      "old_path": "README.en.md",
+      "path": "edition/README.en.original.md",
+      "sha256": "dc0b1391a578eefffea1be09970f08f38b6cb63c85b7d79c3128911808167ae1",
+      "bytes": 21210,
+      "exact_original_move": true
+    },
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "4111f6cda0290c625a54389a71d7481860573e07da1d86854f0d8ae958fbf3a2",
+      "bytes": 35728,
+      "exact_original_move": true
+    }
+  ],
+  "readme_migration": "README_MIGRATION.json"
+}

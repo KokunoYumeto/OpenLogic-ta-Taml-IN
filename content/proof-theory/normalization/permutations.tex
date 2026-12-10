@@ -1,0 +1,421 @@
+% SEGMENT OLP-0675-S01
+% Part: proof-theory
+% Chapter: normalization
+% Section: permutations
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[ta]{pt}{nor}{per}
+
+\olsection{வரிசைமாற்று உருமாற்றங்கள்}
+
+\Log{N1i} இல் உள்ள வெட்டுகள்,  !!a{elimination} விதியின்
+முதன்முன்கோளில் முடியும் தொடர்கள். இயல்பாக்க நிறுவலின்
+ஒரு நேர்வில், மிகுநிலை வெட்டுகளின் நீளத்தையும் அதன் மூலம்
+!!{proof} இன் வெட்டு நீளத்தையும் குறைக்க வேண்டும்.
+நீளம் $>1$ கொண்ட வெட்டு பல வழிகளில் முடிவடையலாம்.
+அந்த வெட்டில் $!A$ இன் கடைசி !!{formula} நிகழ்வு
+(\Elim{\lor} அல்லது \Elim{\lexists}) இன் முடிவா
+என்பதையும், அது எந்த !!{elimination} அனுமானத்தின்
+முதன்முன்கோளாக உள்ளது என்பதையும் இது பொறுத்தது.
+
+% SEGMENT OLP-0675-S02
+எடுத்துக்காட்டாக, தொடர்புடைய அனுமானங்கள் \Elim{\lor},
+\Elim{\land} ஆகவும், $!A \ident !B \lor !C$ ஆகவும்,
+துணை-!!{proof}~$\delta_1$ பின்வருமாறு முடிவதாகவும் இருக்கட்டும்:
+\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DisplayProof
+\]
+வெட்டின் கடைசி !!{formula} நிகழ்வான~$!A_n$,
+\Elim{\lor} இன் முடிவான கீழுள்ள $!B \land !C$ ஆகும்.
+அதற்கு முந்தைய !!{formula} நிகழ்வான~$!A_{n-1}$,
+\Elim{\lor} இன் சிறுமுன்கோள்களில் ஒன்றாகும்.
+
+% SEGMENT OLP-0675-S03
+இந்த வெட்டின் நீளத்தைக் குறைக்க, \Elim{\lor} மற்றும்
+\Elim{\land} அனுமானங்களின் வரிசையை மாற்றலாம்
+(வரிசைமாற்றலாம்). அதாவது $\delta$ இல் உள்ள
+துணைநிறுவல்~$\delta_1$ ஐப் பின்வருவதாக மாற்றுகிறோம்:
+\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B$}
+\DisplayProof
+\]
+\Elim{\lor} க்குக் கீழே உள்ள \Elim{\land} இன்
+முன்கோளில் முடிந்த வெட்டுகள், இப்போது \Elim{\lor}
+இன் சிறுமுன்கோள்களுக்கு மேலுள்ள \Elim{\land}
+அனுமானங்களில் ஒன்றின் முன்கோளில் முடிகின்றன.
+அதாவது ஒத்த ஒவ்வொரு தொடரின் நீளமும்~$1$ குறைந்துள்ளது. ஓர் எடுகோளாக
+மட்டும் மாறும் தொடர் இனி வெட்டாக இல்லாமலும் போகலாம்.
+
+மேலும், $\delta_2$, $\delta_3$, $\delta_4$ இவற்றில்
+முழுவதுமாகவோ, அல்லது $\delta$ இல் $\delta_1$ க்கு
+முற்றிலும் வெளியிலோ அமைந்துள்ள எந்த வெட்டும் மாறாது:
+அதே !!{formula}s இடம்பெறுகின்றன; அதே அனுமானங்கள்
+வழியாகச் செல்கிறது. ஆகவே $\delta$ இன் ஒத்த வெட்டுக்கு
+இருந்த அதே நிலையும் நீளமும் இதற்கும் உண்டு. எனவே
+வெட்டு நிலை உயராது. மாற்றப்பட்ட வெட்டு மிகுநிலையானால், வெட்டு நிலை
+குறையும் அல்லது அது மாறாமல் வெட்டு நீளம் குறையும்.
+
+\begin{prob}
+ஒரு வரிசைமாற்று உருமாற்றத்துக்குப் பின் குறைந்தது ஒரு தொடர்~$1$ அளவு
+குறுகும்; அது வெட்டாக இல்லாமலும் போகலாம். மிகுநிலை வெட்டில் \Elim{\land}
+ஐ~\Elim{\lor} வழியாக நகர்த்தி வெட்டு நிலை மாறாமல் இருப்பதாகக் கொள்வோம்.
+குறைந்தது இரண்டு மிகுநிலைத் தொடர்கள் குறுகும் அல்லது மறையும்; ஆகவே வெட்டு
+நீளம் குறைந்தது~$2$ குறையும். இந்த நேர்வில் அது~$2$ ஐவிட அதிகமாகக்
+குறையலாமா? இத்தகைய வரிசைமாற்றால் அதற்குப் பதிலாக வெட்டு \emph{நிலை}
+குறையலாமா?
+\end{prob}
+
+ !!a{elimination} விதியை \Elim{\lor} அல்லது
+\Elim{\lexists} விதிக்கு மேலே நகர்த்தும் செயல்
+\emph{வரிசைமாற்று உருமாற்றம்} எனப்படும். சில விதி
+இணைகளுக்கான வடிவங்கள்
+\olref{tab:permutation-conversions} இல்
+தரப்பட்டுள்ளன. (மீதியுள்ளவைப் பயிற்சிகளாக
+விடப்பட்டுள்ளன.)
+
+% SEGMENT OLP-0675-S04
+% \begin{table}
+% \begin{multline*}
+% \shoveleft{\AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$!B \land !C$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$!B \land !C$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$!B \land !C$}
+% \RightLabel{\Elim{\land}[1]}
+% \UnaryInfC{$!B$}
+% \DisplayProof}\\
+% \shoveright{\longrightarrow\ 
+% \AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$!B \land !C$}
+% \RightLabel{\Elim{\land}[1]}
+% \UnaryInfC{$!B$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$!B \land !C$}
+% \RightLabel{\Elim{\land}[1]}
+% \UnaryInfC{$!B$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$!B$}
+% \DisplayProof}
+% \\
+% \shoveleft{\AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$!B \lif !C$}
+% \AxiomC{$!B$}
+% \RightLabel{\Elim{\lif}}
+% \BinaryInfC{$!C$}
+% \DisplayProof}\\
+% \shoveright{\longrightarrow\ 
+% \AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \AxiomC{$!B$}
+% \RightLabel{\Elim{\lif}}
+% \BinaryInfC{$!C$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \AxiomC{$!B$}
+% \RightLabel{\Elim{\lif}}
+% \BinaryInfC{$!C$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$!C$}
+% \DisplayProof}
+% \\
+% \shoveleft{\AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$!B \lif !C$}
+% \AxiomC{$!B$}
+% \RightLabel{\Elim{\lif}}
+% \BinaryInfC{$!C$}
+% \DisplayProof}\\
+% \shoveright{\longrightarrow\ 
+% \AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \AxiomC{$!B$}
+% \RightLabel{\Elim{\lif}}
+% \BinaryInfC{$!C$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$!B \lif !C$}
+% \AxiomC{$!B$}
+% \RightLabel{\Elim{\lif}}
+% \BinaryInfC{$!C$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$!C$}
+% \DisplayProof}
+% \\
+% \shoveleft{\AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$\lforall[x][!B(x)]$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$\lforall[x][!B(x)]$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$\lforall[x][!B(x)]$}
+% \RightLabel{\Elim{\lforall}}
+% \UnaryInfC{$!B(t)$}
+% \DisplayProof}\\
+% \shoveright{\longrightarrow\ 
+% \AxiomC{$!D \lor !E$}
+% \AxiomC{$\Discharge{!D}{x}$}
+% \shortDeduce
+% \DeduceC{$\lforall[x][!B(x)]$}
+% \RightLabel{\Elim{\lforall}}
+% \UnaryInfC{$!B(t)$}
+% \AxiomC{$\Discharge{!E}{y}$}
+% \shortDeduce
+% \DeduceC{$\lforall[x][!B(x)]$}
+% \RightLabel{\Elim{\lforall}}
+% \UnaryInfC{$!B(t)$}
+% \DischargeRule{\Elim{\lor}}{x\,y}
+% \TrinaryInfC{$!B(t)$}
+% \DisplayProof}
+% \end{multline*}
+% \caption{Some permutation conversions for \Log{N1i}.}
+% \ollabel{tab:permutation-conversions}
+% \end{table}
+
+{\small
+\begin{longtable}{@{}l@{}}
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \land !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \land !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DisplayProof
+$\longrightarrow$\\[6ex]
+\quad\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B$}
+\DisplayProof
+\\[10ex]
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DisplayProof
+$\longrightarrow$\\[6ex]
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+\\[10ex]
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$\lforall[x][!B(x)]$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$\lforall[x][!B(x)]$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$\lforall[x][!B(x)]$}
+\RightLabel{\Elim{\lforall}}
+\UnaryInfC{$!B(t)$}
+\DisplayProof
+\quad$\longrightarrow$\\*[8ex]
+\quad\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$\lforall[x][!B(x)]$}
+\RightLabel{\Elim{\lforall}}
+\UnaryInfC{$!B(t)$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$\lforall[x][!B(x)]$}
+\RightLabel{\Elim{\lforall}}
+\UnaryInfC{$!B(t)$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B(t)$}
+\DisplayProof
+\\
+\caption{\Log{N1i} இன் சில வரிசைமாற்று உருமாற்றங்கள்.}
+\ollabel{tab:permutation-conversions}
+\end{longtable}
+}
+
+% SEGMENT OLP-0675-S05
+\begin{prob}
+\Elim{\lor} ஐத் தொடர்ந்து \Elim{\lor} அல்லது
+\Elim{\lnot} வரும்போது பொருந்தும் வரிசைமாற்று
+உருமாற்றங்களைக் கொடுக்கவும்.
+\end{prob}
+
+\begin{prob}
+\Elim{\lexists} ஐத் தொடர்ந்து \Elim{\exists}
+வரும்போது பொருந்தும் வரிசைமாற்று உருமாற்றங்களைக்
+கொடுக்கவும். இந்த நேர்வில் எந்தத் தனிமாறி
+நிபந்தனையும் ஏன் மீறப்படவில்லை என்பதை விளக்கவும்.
+\end{prob}
+
+% SEGMENT OLP-0675-S06
+வரிசைமாற்று உருமாற்றத்தைப் பயன்படுத்தும்போது
+அறியாமல் தனிமாறி நிபந்தனையை மீறிவிடவில்லை என்பதை
+உறுதிசெய்துகொள்வோம். பின்வருவதைக் கருதுக:
+\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DisplayProof
+\]
+% SEGMENT OLP-0675-S07
+இதற்குப் பதிலாகப் பின்வருவதை வைக்கவும்
+\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+\]
+% SEGMENT OLP-0675-S08
+தனிமாறி~$c$, எடுத்துக்காட்டாக~$!D$ இல்
+இடம்பெறலாம் என நாம் கவலைப்படலாம். ஏனெனில்,
+முதலில் இருந்த~$\Elim{\lexists}$ க்கு மேலே
+$!D$ எடுகோள் விடுவிக்கப்படுகிறது; அதனால் அசல்
+!!{proof} இல் அந்த எடுகோள் \Elim{\exists}
+அனுமானத்தின் முதன்முன்கோளுக்கு மேலே திறந்த
+எடுகோளாக இல்லை. எனவே அங்கே தனிமாறி நிபந்தனை
+நிறைவேறுகிறது. ஆனால் புதிய !!{proof} இல்,
+\Elim{\lexists} அனுமானங்களுக்குப் பின்னரே $!D$
+விடுவிக்கப்படுகிறது; ஆகவே அந்நிபந்தனை மீறப்படும்
+போலத் தோன்றுகிறது. இருப்பினும் நாம் கருதும்
+!!{proof}s ஒழுங்குறுவன என்பதை நினைவில் கொள்ளவும்:
+ஒவ்வொரு தனிமாறியும் ஒரே ஓர் அனுமானத்தின் தனிமாறியாக
+இருக்கிறது; முழு !!{proof} இலும் \Elim{\lexists}
+இன் சிறுமுன்கோளுக்கு மேலே மட்டுமே இடம்பெறுகிறது.
+குறிப்பாக, $c$ ஆனது $\delta_3$ இலோ $\delta_4$
+இலோ இடம்பெற முடியாது.
+
+
+% SEGMENT OLP-0675-S09
+இந்த எடுத்துக்காட்டு மற்றொன்றையும் காட்டுகிறது: புதிய !!{proof} இல்
+$\delta_5$ இன் இரு பிரதிகள் இருப்பதைக் கவனிக்கவும். $\delta_5$ இல்
+மிகுநிலை வெட்டு இருந்தால், வெட்டு நீளத்தை நாம் குறைக்க\emph{வில்லை}
+என்பதே இதன் பொருள்!{} ஆகவே $\delta_5$ இல் மிகுநிலை வெட்டு இல்லை என்று
+தெரிந்தபோது மட்டுமே வரிசைமாற்ற உருமாற்றத்தைப் பயன்படுத்தக் கவனமாக
+இருக்க வேண்டும். எப்போதும் \emph{மிக மேலுள்ள} மிகுநிலை வெட்டைத்
+தேர்ந்தெடுப்பதன் மூலம் இதை உறுதிசெய்வோம்; அதாவது உள்-!!{proof} இல்
+(இந்த நேர்வில்~$\delta_1$ இல்) அந்த உள்-!!{proof} இன் கடைசி அனுமானத்திற்கு
+மேலே முடியும் மிகுநிலை வெட்டு எதுவும் இல்லாத ஒரு மிகுநிலை வெட்டு.
+இதனால் $\delta_5$ இல் (அல்லது $\delta_2$, $\delta_3$, $\delta_4$ இல்)
+வேறு மிகுநிலை வெட்டுகள் இருப்பதற்கான வாய்ப்பு விலக்கப்படுகிறது.
+
+\end{document}

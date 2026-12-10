@@ -72,7 +72,7 @@ if($Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
   # base is a one-argument macro. Braces preserve the same math atom and are
   # inserted only in generated EPUB inputs, never the frozen translation.
   $scriptRegex=[regex]::new('([_^])\\([A-Za-z]+)\{([^{}]*)\}')
-  $sourceFiles=@(Get-ChildItem -LiteralPath (Join-Path $repo 'translation\content') -Recurse -File -Filter '*.tex' | Sort-Object FullName)
+  $sourceFiles=@(Get-ChildItem -LiteralPath (Join-Path $repo 'content') -Recurse -File -Filter '*.tex' | Sort-Object FullName)
   $basenameCounts=@{}
   foreach($file in $sourceFiles){
     if(-not $basenameCounts.ContainsKey($file.BaseName)){$basenameCounts[$file.BaseName]=0}
@@ -171,7 +171,7 @@ if($Master -eq 'tamil-complete.tex' -and $ReaderSlug -eq 'complete-main'){
   $overrideTeX+="`n"+'\AtBeginDocument{\let\TAEpubOriginalSubfile\subfile\let\subfile\TAEpubSubfile}'
   $masterText=$masterText.Replace($logicStyle+"`n"+$proofEnd+"`n"+$proofMath+"`n"+$proofAlt,$logicStyle+"`n"+$proofEnd+"`n"+$proofMath+"`n"+$proofAlt+"`n"+$overrideTeX)
 }
-$pdfMath='\input{../translation/tamil-pdf-math.sty}'
+$pdfMath='\input{../edition/previous-drivers/translation/tamil-pdf-math.sty}'
 if($masterText.IndexOf($pdfMath,[StringComparison]::Ordinal) -ge 0){
   $masterText=$masterText.Replace($pdfMath,'% EPUB uses native MathML; PDF ActualText wrappers are intentionally omitted.')
 }

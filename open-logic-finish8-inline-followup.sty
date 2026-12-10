@@ -1,0 +1,44 @@
+% SPDX-License-Identifier: MIT
+% Bounded unchanged-source inline operands and bottom-row table endpoints.
+\ProvidesFile{open-logic-finish8-inline-followup.sty}
+\newcommand*\OLPTaFollowupInline{
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{debug}} and test {\ifdefstring{\theolpart}{cmp}} and test {\ifdefstring{\theolchapter}{thy}} and test {\ifdefstring{\theolsection}{rce}} and (test {\ifnumequal{\inputlineno}{129}})}{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-FOLLOWUP RICE-FINAL-COMPARISON mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}
+ }{}%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{debug}} and test {\ifdefstring{\theolpart}{inc}} and test {\ifdefstring{\theolchapter}{req}} and test {\ifdefstring{\theolsection}{rpc}} and (test {\ifnumequal{\inputlineno}{34}})}{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-FOLLOWUP REPRESENTATION-EQUALITY mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}
+ }{}%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{debug}} and test {\ifdefstring{\theolpart}{inc}} and test {\ifdefstring{\theolchapter}{req}} and test {\ifdefstring{\theolsection}{min}} and (test {\ifnumequal{\inputlineno}{208}})}{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-FOLLOWUP MINIMIZATION-FINAL-EQUALITY mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}
+ }{}%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{complete}} and test {\ifdefstring{\theolpart}{lam}} and test {\ifdefstring{\theolchapter}{syn}} and test {\ifdefstring{\theolsection}{alp}} and (test {\ifnumequal{\inputlineno}{237}} or test {\ifnumequal{\inputlineno}{285}})}{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-FOLLOWUP ALPHA-FINAL-OPERAND mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}
+ }{}%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{complete}} and test {\ifdefstring{\theolpart}{pt}} and test {\ifdefstring{\theolchapter}{seq}} and test {\ifdefstring{\theolsection}{rp}} and (test {\ifnumequal{\inputlineno}{238}})}{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-FOLLOWUP PROOF-HEIGHT-EQUALITY mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}
+ }{}%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{debug}} and test {\ifdefstring{\theolpart}{int}} and test {\ifdefstring{\theolchapter}{tab}} and test {\ifdefstring{\theolsection}{int}} and (test {\ifnumequal{\inputlineno}{33}})}{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-FOLLOWUP INITIAL-TABLEAU-SET mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}
+ }{}%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{debug}} and test {\ifdefstring{\theolpart}{sth}} and test {\ifdefstring{\theolchapter}{cardinals}} and test {\ifdefstring{\theolsection}{classing}} and (test {\ifnumequal{\inputlineno}{141}} or test {\ifnumequal{\inputlineno}{145}})}{%
+  \relpenalty=10000\relax\binoppenalty=10000\relax
+  \typeout{OLP-TA8-INLINE-FOLLOWUP CARDINAL-MEMBERSHIP mode=\OLPTaCurrentReaderMode unit=\theolpart:\theolchapter:\theolsection line=\the\inputlineno}
+ }{}%
+}
+\everymath\expandafter{\the\everymath\OLPTaFollowupInline}
+\makeatletter
+\NewCommandCopy\OLPTaFollowupOriginalTabular\tabular
+\newcommand*\OLPTaFollowupTableBottom{%
+ \ifboolexpr{test {\ifdefstring{\OLPTaCurrentReaderMode}{complete}} and test {\ifdefstring{\theolpart}{mvl}} and test {\ifdefstring{\theolchapter}{inf}} and test {\ifdefstring{\theolsection}{luk}} and test {\ifdefstring{\InTheoType}{proof}} and test {\ifnumequal{\inputlineno}{53}}}{%
+  \def\tabular{\@ifnextchar[{\OLPTaFollowupOriginalTabular}{\OLPTaFollowupOriginalTabular[b]}}%
+  \typeout{OLP-TA8-TABLE-BOTTOM mvl:inf:luk line=\the\inputlineno}
+ }{}%
+}
+\AtBeginEnvironment{center}{\OLPTaFollowupTableBottom}
+\makeatother

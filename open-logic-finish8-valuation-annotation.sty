@@ -1,0 +1,34 @@
+% SPDX-License-Identifier: MIT
+% Put the exact final justification on its own aligned row.
+\ProvidesFile{open-logic-finish8-valuation-annotation.sty}
+\NewCommandCopy\OLPTaEightValuationOriginalText\text
+\long\def\OLPTaEightValuationAnnotation{$\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$ இன் வரையறையின்படி}
+\long\def\OLPTaEightValuationRow#1{\\ &\qquad\OLPTaEightValuationOriginalText{#1}}
+\def\OLPTaEightValuationPart{fol}
+\def\OLPTaEightValuationChapter{syn}
+\def\OLPTaEightValuationSection{ext}
+\def\OLPTaEightValuationCheckPart{%
+ \ifx\theolpart\OLPTaEightValuationPart
+  \expandafter\OLPTaEightValuationCheckChapter
+ \else\expandafter\OLPTaEightValuationOriginalText\fi}
+\def\OLPTaEightValuationCheckChapter{%
+ \ifx\theolchapter\OLPTaEightValuationChapter
+  \expandafter\OLPTaEightValuationCheckSection
+ \else\expandafter\OLPTaEightValuationOriginalText\fi}
+\def\OLPTaEightValuationCheckSection{%
+ \ifx\theolsection\OLPTaEightValuationSection
+  \expandafter\OLPTaEightValuationCheckLine
+ \else\expandafter\OLPTaEightValuationOriginalText\fi}
+\def\OLPTaEightValuationCheckLine{%
+ \ifnum\inputlineno=110 %
+  \expandafter\OLPTaEightValuationSelectedText
+ \else\expandafter\OLPTaEightValuationOriginalText\fi}
+\long\def\OLPTaEightValuationSelectedText#1{%
+ \let\OLPTaEightValuationChosenText\OLPTaEightValuationOriginalText
+ \long\def\OLPTaEightValuationArgument{#1}%
+ \ifx\OLPTaEightValuationArgument\OLPTaEightValuationAnnotation
+  \let\OLPTaEightValuationChosenText\OLPTaEightValuationRow
+  \typeout{OLP-TA8-VALUATION-ANNOTATION fol:syn:ext;line=\the\inputlineno}%
+ \fi
+ \OLPTaEightValuationChosenText{#1}}
+\protected\def\text{\OLPTaEightValuationCheckPart}

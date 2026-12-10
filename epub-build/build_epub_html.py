@@ -1,6 +1,22 @@
 #!/usr/bin/env python3
 """Portable Linux port of build/build-epub-html.ps1; source-preserving overlays."""
 from __future__ import annotations
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import argparse, collections, datetime, hashlib, json, os, re, shutil, subprocess, time
 from pathlib import Path
 from recover_stmary_glyph import recover as recover_stmary
@@ -15,7 +31,7 @@ def main():
  root=repo/'epub'/'work'/a.slug;aux=root/'aux';html=root/'html';overlay=root/'adapter-translation'
  if not a.reuse:
   if root.exists():shutil.rmtree(root)
-  aux.mkdir(parents=True);html.mkdir();shutil.copytree(repo/'translation',overlay)
+  aux.mkdir(parents=True);html.mkdir();shutil.copytree(repo,overlay)
   manifest=[]; seen=set(); script_repairs=0
   for f in sorted(overlay.rglob('*')):
    if not f.is_file():continue
@@ -51,7 +67,7 @@ def main():
     s=s.replace(r'\begin{maxwidth}','').replace(r'\end{maxwidth}','')
    if f.suffix=='.sty':s=s.replace('{Cambria}','{DejaVu Serif}').replace('{Times New Roman}','{DejaVu Serif}')
    if s!=raw:
-    f.write_text(s,encoding='utf-8');manifest.append({'path':f.relative_to(overlay).as_posix(),'source_sha256':digest(repo/'translation'/f.relative_to(overlay)),'adapter_sha256':digest(f)})
+    f.write_text(s,encoding='utf-8');manifest.append({'path':f.relative_to(overlay).as_posix(),'source_sha256':digest(_olp_live_path(repo, f.relative_to(overlay))),'adapter_sha256':digest(f)})
   if a.slug=='complete-main':assert script_repairs==65,script_repairs
   text=(repo/'build'/master).read_text(encoding='utf-8-sig')
   text=text.replace('../translation','../epub/work/'+a.slug+'/adapter-translation')

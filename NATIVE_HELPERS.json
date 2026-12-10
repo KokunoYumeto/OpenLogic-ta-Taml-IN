@@ -1,0 +1,295 @@
+{
+  "language": "ta",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "கணங்கள் படிநிலைகளில் தோன்றுகின்றன",
+      "macro_body": "\\emph{கணங்கள் படிநிலைகளில் தோன்றுகின்றன}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 196,
+        "excerpt": "\\renewcommand\\stageshier{\\emph{கணங்கள் படிநிலைகளில் தோன்றுகின்றன}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "0529a1985e933f807616941cdeda0e620e9903768933896b4a41cd31bb60caec",
+        "line": 17,
+        "excerpt": "\\item[] \\stageshier. ஒவ்வொரு கணமும் ஏதோ ஒரு படிநிலையில் உருவாகிறது.\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "612591ea172f834bfa71c18a17acdec92b489f4f20be45603d0c3ae17fa28f9c"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "கணங்கள் படிநிலைகளில் தோன்றுகின்றன"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன",
+      "macro_body": "\\emph{படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 197,
+        "excerpt": "\\renewcommand\\stagesord{\\emph{படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "0529a1985e933f807616941cdeda0e620e9903768933896b4a41cd31bb60caec",
+        "line": 18,
+        "excerpt": "\\item[] \\stagesord. படிநிலைகள் வரிசைப்படுத்தப்பட்டுள்ளன: சில படிநிலைகள்\nமற்றவற்றுக்கு \\emph{முன்பாக} வருகின்றன.\\footnote{படிநிலைகள்\n\\emph{நன்கு வரிசைப்படுத்தப்பட்டுள்ளன} என்று உண்மையில் நாம் மறைமுகமாக\nஎடுகோள்கிறோம். இதன் பொருள் என்ன என்பது \\olref[ordinals][]{chap} இல்\nவிளக்கப்படுகிறது. இது ஒரு கணிசமான எடுகோள். உண்மையில்,\n\\citet{Scott1974} உருவாக்கிய மிகவும் நுட்பமான ஓர் உத்தியைப் பயன்படுத்தி,\nஇந்த எடுகோளை \\emph{தவிர்த்து}, பின்னர் அதனை \\emph{வருவிக்கலாம்}. (ஒரு\nதொடக்கப் படிநிலை இருப்பதாக நாம் ஏன் கருத வேண்டும் என்பதையும் இது\nவிளக்கும்.) அதை இங்கு விரிவாகக் கூற முடியாது; மேலும் அறிய\n\\citet{ButtonLT1} ஐப் பார்க்கவும்.}\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "612591ea172f834bfa71c18a17acdec92b489f4f20be45603d0c3ae17fa28f9c"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "படிநிலைகள் வரிசைப்படுத்தப்படுகின்றன"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "படிநிலைகள் திரள்கின்றன",
+      "macro_body": "\\emph{படிநிலைகள் திரள்கின்றன}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 198,
+        "excerpt": "\\renewcommand\\stagesacc{\\emph{படிநிலைகள் திரள்கின்றன}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "0529a1985e933f807616941cdeda0e620e9903768933896b4a41cd31bb60caec",
+        "line": 28,
+        "excerpt": "\\item[] \\stagesacc. எந்தப் படிநிலை $S$ க்கும், படிநிலை~$S$ க்கு\n\\emph{முன்பு} உருவான எந்தக் கணங்களுக்கும்: அந்தக் கணங்களைத் துல்லியமாக\nஉறுப்புகளாகக் கொண்ட ஒரு கணம் படிநிலை~$S$ இல் உருவாகிறது. படிநிலை~$S$\nஇல் வேறெதுவும் உருவாகாது.\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "612591ea172f834bfa71c18a17acdec92b489f4f20be45603d0c3ae17fa28f9c"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "படிநிலைகள் திரள்கின்றன"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "படிநிலைகள் தொடர்கின்றன",
+      "macro_body": "\\emph{படிநிலைகள் தொடர்கின்றன}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 199,
+        "excerpt": "\\renewcommand\\stagessucc{\\emph{படிநிலைகள் தொடர்கின்றன}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "f23be0354115b0685ef9c4f0b9269fa20442d2ede3df261d87a5af668730bccb",
+        "line": 35,
+        "excerpt": "\\item[] \\stagessucc. கடைசிப் படிநிலை இல்லை.\n",
+        "origin": "translation/content/set-theory/z/pairs.tex",
+        "origin_sha256": "31786ab8f85ef58b5716d3bd151308417a74b8b2fb0d56e13ef1c0d161ce7f63"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "படிநிலைகள் தொடர்கின்றன"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "படிநிலைகள் முடிவிலியை அடைகின்றன",
+      "macro_body": "\\emph{படிநிலைகள் முடிவிலியை அடைகின்றன}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 200,
+        "excerpt": "\\renewcommand\\stagesinf{\\emph{படிநிலைகள் முடிவிலியை அடைகின்றன}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "c6248a8b72d704b73bf7ddf0f7cbcea63903e7e5d942ab74ecbeb3482aed7606",
+        "line": 120,
+        "excerpt": "\\item[] \\stagesinf. ஒரு முடிவிலிப் படிநிலை உள்ளது. அதாவது, (a) முதல்\n\tபடிநிலையாக இல்லாததும், (b) தனக்கு முந்திய சில படிநிலைகளைக் கொண்டதும்,\n\tஆனால் (c) உடனடி முன்னோடி இல்லாததுமான ஒரு படிநிலை உள்ளது.\n",
+        "origin": "translation/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "750b729e3eec387a32dbf0689c098be664bbed8bc6aa280870b79bcfae0c791b"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "படிநிலைகள் முடிவிலியை அடைகின்றன"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "அளவு-வரம்பு",
+      "macro_body": "\\emph{அளவு-வரம்பு}",
+      "status": "exact_native_section_title",
+      "source": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "b38bf1cdbaeffb34b3b41993f697f7a4396930cf2b429e053784f76efea80117",
+        "line": 7,
+        "excerpt": "\\olsection{அளவு-வரம்பு}",
+        "origin": "translation/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "e4241ecdda5e5b59af537c9d9c8baae6b0fd8809202284007f56170390129e2a"
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "b38bf1cdbaeffb34b3b41993f697f7a4396930cf2b429e053784f76efea80117",
+        "line": 7,
+        "excerpt": "\\olsection{அளவு-வரம்பு}",
+        "origin": "translation/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "e4241ecdda5e5b59af537c9d9c8baae6b0fd8809202284007f56170390129e2a"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "அளவு-வரம்பு"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "படிநிலைகள் தீராதவை",
+      "macro_body": "\\emph{படிநிலைகள் தீராதவை}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 201,
+        "excerpt": "\\renewcommand\\stagesinex{\\emph{படிநிலைகள் தீராதவை}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "408bf7710277466096cd75809b230f569fe3e25a6c575a7c1871d60521f6ee6c",
+        "line": 25,
+        "excerpt": "\\item[] \\stagesinex. முற்றிலும் முடிவிலாப் பல படிநிலைகள் உள்ளன;\n\tபடிநிலைமுறை சாத்தியமான அளவெல்லாம் உயரமானது.\n",
+        "origin": "translation/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "6fffea7b61a5078f6e8f19916eecebe20c8c34b7b43016a7c105aa74c371e014"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "படிநிலைகள் தீராதவை"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு",
+      "macro_body": "\\emph{கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 202,
+        "excerpt": "\\renewcommand\\stagescofin{\\emph{கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "408bf7710277466096cd75809b230f569fe3e25a6c575a7c1871d60521f6ee6c",
+        "line": 80,
+        "excerpt": "\\item[] \\stagescofin. $A$ ஒரு கணமாகவும், ஒவ்வொரு $x \\in A$ க்கும்\n\t$\\tau(x)$ ஒரு படிநிலையாகவும் இருந்தால், $x \\in A$ ஒவ்வொன்றின்\n\t$\\tau(x)$ க்கும் பின்னால் வரும் ஒரு படிநிலை உள்ளது.\n",
+        "origin": "translation/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "6fffea7b61a5078f6e8f19916eecebe20c8c34b7b43016a7c105aa74c371e014"
+      },
+      "components": {
+        "stage_noun": "படிநிலை",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "கணத்தால் குறிக்கப்படும் படிநிலைகளை மீறும் படிநிலை உண்டு"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ அணு வாய்பாடு: ",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 269,
+        "excerpt": "\\RenewDocumentCommand\\indcase { s t{!} m m +m }{%\n  \\DeclareDocumentMacro \\indfrm {#3}%\n  \\DeclareDocumentMacro \\indfrmp {#3}%\n  \\DeclareDocumentMacro \\indcomplex {#4}%\n  \\IfBooleanTF{#1}{$#3$ அணு வாய்பாடு: }{$#3 \\ident #4$: }%\n  \\IfBooleanTF{#2}{பயிற்சி.}{#5}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact supplied native branch body; #3 remains the formula argument."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "பயிற்சி.",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "71e3e75c0b16ae3d8668eec6c41e56a68d2942959f0baf8d299c4e7bcfbbeba3",
+        "line": 269,
+        "excerpt": "\\RenewDocumentCommand\\indcase { s t{!} m m +m }{%\n  \\DeclareDocumentMacro \\indfrm {#3}%\n  \\DeclareDocumentMacro \\indfrmp {#3}%\n  \\DeclareDocumentMacro \\indcomplex {#4}%\n  \\IfBooleanTF{#1}{$#3$ அணு வாய்பாடு: }{$#3 \\ident #4$: }%\n  \\IfBooleanTF{#2}{பயிற்சி.}{#5}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact supplied native exercise branch, including punctuation."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "சமன்பாடு",
+      "forms": {
+        "singular": "சமன்பாடு",
+        "plural": "சமன்பாடுகள்",
+        "capital_singular": "சமன்பாடு",
+        "capital_plural": "சமன்பாடுகள்"
+      },
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "a8883cafd11c137073ec775521c55df1b6fd8aea1d5ec436892aa332b3f82c76",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact existing native singular/plural declarations, both reference interfaces.",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": " s t{!} m m +m ",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "3c0e06571d30f954ae05611ceef7ce5c48a298b1700cd8e51579922728675812",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

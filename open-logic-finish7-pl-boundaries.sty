@@ -1,0 +1,42 @@
+% Two adjudicated PL tableau Tamil debug boundaries; new code MIT.
+\ProvidesFile{open-logic-finish7-pl-boundaries.sty}[2026/12/07 OLP finite Tamil boundaries]
+\makeatletter
+\newcommand*\OLPTaSevenPLUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+ test {\ifdefstring{\theolchapter}{#2}} and
+ test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTaSevenPLReserve[3]{%
+ \ifcsname OLPTaSevenPLDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTaSevenPLDone:#1\endcsname{1}%
+  \typeout{OLP-TA7-PL #1 page=\thepage\space line=\the\inputlineno}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenPLLine[5]{%
+ \ifnum\inputlineno<#1\relax\else
+  \ifnum\inputlineno>#2\relax\else
+   \OLPTaSevenPLReserve{#3}{#4}{#5}%
+  \fi
+ \fi}
+\newcommand*\OLPTaSevenPLAt[8]{%
+ \OLPTaSevenPLUnitTF{#1}{#2}{#3}{\OLPTaSevenPLLine{#4}{#5}{#6}{#7}{#8}}{}}
+\AddToHook{begindocument/end}[olp-ta-f7-pl-boundaries]{%
+\AddToHook{para/begin}[olp-ta-f7-pl-paragraphs]{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+  \OLPTaSevenPLAt{pl}{tab}{pro}{98}{105}{F7-TA011}{20}{1}%
+  \OLPTaSevenPLAt{pl}{tab}{pro}{315}{317}{F7-TA012}{20}{1}%
+ }{}%
+}%
+\NewCommandCopy\OLPTaSevenPLOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTaBoundaryMode}{debug}{%
+ }{}%
+ \IfNoValueTF{#1}
+  {\OLPTaSevenPLOriginalChapter{#2}{#3}{#4}}
+  {\OLPTaSevenPLOriginalChapter[#1]{#2}{#3}{#4}}}
+}
+\DeclareHookRule{begindocument/end}{olp-ta-f7-pl-boundaries}{after}{olp-ta-f7-pair-boundaries}
+\makeatother
