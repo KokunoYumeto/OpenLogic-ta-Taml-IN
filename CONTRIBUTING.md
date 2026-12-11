@@ -28,7 +28,7 @@ Use the corresponding filename for any part, chapter, or standalone section. The
 
 Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the historical `2e19d095` baseline hashes; the current `content/` tree follows accepted upstream English commit `a699128f` (with unaccepted proposals returned to `a699128f` in `v2.0.1-olp-a699128f`).
 
-The original credits and licenses remain in this repository. AI-translated by GPT-5.6 Sol, GPT-6 Sol, and GPT-6 Astra (OpenAI Codex), at reasoning effort ultra; earlier sync, EPUB build, and layout migration by GPT-6 Astra (ChatGPT Pro mode); Open Logic `a699128f` restoration, typography/shaping repairs, visual verification, and packaging by Gemini 4 Neon (Google) at extra high effort; coordination and review by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed.
+The original credits and licenses remain in this repository. AI-translated by GPT-5.6 Sol and GPT-6 Sol (OpenAI Codex), at reasoning effort ultra (GPT-5.6 Sol: the first 570 units; GPT-6 Sol: the remaining 152 units, the later corrections and the compilation); earlier sync, EPUB build, and layout migration by GPT-6 Astra (ChatGPT Pro mode); Open Logic `a699128f` restoration, typography/shaping repairs, visual verification, and packaging by Gemini 4 Neon (Google) at extra high effort; coordination and review by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed.
 
 
 ## வெளியீட்டுக் கோப்புகள் / Output filenames (26.12)

@@ -41,7 +41,7 @@ XML = "http://www.w3.org/XML/1998/namespace"
 SOURCE_REVISION = "9620cc73f9c8e0ad003c514a5d3748f29611c4c0"
 # 30 Nov 2026 (v1.2.2): the 30 Nov update named on the title page and in the OPF description
 UPDATE_NOTE = '30 நவம்பர் 2026 புதுப்பிப்பு: ஆங்கில மூலத்தின் 2e19d095 திருத்தம் வரையிலான மாற்றங்களும் Open Logic Project-க்கு முன்மொழியப்பட்ட ஆங்கிலத் திருத்தங்களும் தமிழ் உரையில் கொண்டுவரப்பட்டன. இம்மாற்றங்களைக் கொண்டுவந்தது GPT-6.0 Astra (OpenAI), ChatGPT Pro முறை; அவற்றின் ஒருங்கிணைப்பும் சரிபார்ப்பும் Claude Opus 5.5 (Anthropic), effort max. ஆங்கில மூலத்தின் மூன்று பழைய பிழைகளைத் தமிழிலும் திருத்தியது Claude Opus 5.5 (Anthropic), effort max.'
-UPDATE_NOTE += ' இம்மீளோடும் EPUB மின்னூல்களைச் செயற்கை நுண்ணறிவால் மீள்கட்டமைத்தது GPT-6 Astra Pro (OpenAI), ChatGPT Pro முறை; இச்சூழல் சிந்தனை முயற்சியின் அளவை வெளிப்படுத்தவில்லை.'
+UPDATE_NOTE += ' இம்மீளோடும் EPUB மின்னூல்களைச் செயற்கை நுண்ணறிவால் மீள்கட்டமைத்தது GPT-6 Astra (ChatGPT Pro mode).'
 FIXED_ZIP_TIME = (2026, 9, 10, 0, 0, 0)
 TAMIL_RE = re.compile(r"[\u0B80-\u0BFF]+")
 SEGMENT_RE = re.compile(r"^% SEGMENT (OLP-(\d{4})-S\d+)\s*$", re.MULTILINE)

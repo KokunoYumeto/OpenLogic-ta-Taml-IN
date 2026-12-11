@@ -41,7 +41,7 @@ def main():
     target=a.output/(prefix+'-wrapped-caption-800px.png');flow.first.locator('xpath=ancestor::*[local-name()="table"][1]').screenshot(path=str(target),timeout=60000)
     record['screenshots'].append({'file':target.name,'case':'source-caption-reflow-800px','document':path,'metrics':metrics,'sha256':hashlib.sha256(target.read_bytes()).hexdigest()})
     page.set_viewport_size({'width':1400,'height':1000})
-  page.goto((a.work/'OEBPS/title.xhtml').resolve().as_uri(),wait_until='load');page.evaluate('document.fonts.ready');title=page.locator('body').inner_text();assert 'GPT-6 Astra Pro (OpenAI)' in title and 'ChatGPT Pro' in title
+  page.goto((a.work/'OEBPS/title.xhtml').resolve().as_uri(),wait_until='load');page.evaluate('document.fonts.ready');title=page.locator('body').inner_text();assert 'GPT-6 Astra (ChatGPT Pro mode)' in title
   target=a.output/'title-credits.png';page.screenshot(path=str(target),full_page=True);record['screenshots'].append({'file':target.name,'case':'credits','sha256':hashlib.sha256(target.read_bytes()).hexdigest()})
   browser.close()
  (a.output/'BROWSER_CHECK.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n');print(json.dumps({'epub':record['epub'],'images':sum(len(d['images']) for d in record['documents']),'math':sum(d['math'] for d in record['documents']),'screenshots':len(record['screenshots']),'browser':record['browser']}))

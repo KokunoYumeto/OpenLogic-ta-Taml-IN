@@ -5,7 +5,7 @@ import argparse,ast,collections,csv,datetime,hashlib,importlib.util,json,posixpa
 from urllib.parse import urlsplit,unquote
 from lxml import etree
 from build_epub_html import KEYS
-MODEL='GPT-6 Astra Pro (OpenAI); ChatGPT Pro mode; reasoning effort not exposed'
+MODEL='GPT-6 Astra (ChatGPT Pro mode)'
 X='http://www.w3.org/1999/xhtml';M='http://www.w3.org/1998/Math/MathML';O='http://www.idpf.org/2007/opf';D='http://purl.org/dc/elements/1.1/'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def norm(s):return re.sub(r'\s+','',s)
@@ -99,7 +99,7 @@ def main():
    for text in [title,description]:
     assert norm(old.UPDATE_NOTE) in norm(text)
     assert norm(package.UPDATE_NOTE) in norm(text)
-    assert 'GPT-6 Astra Pro (OpenAI)' in text and 'ChatGPT Pro' in text
+    assert 'GPT-6 Astra (ChatGPT Pro mode)' in text
     assert not re.search(r'AI[- ]assisted',text,re.I)
    assert norm(old.ai_disclosure(reader)) in norm(title)
    assert 'Open Logic Project' in title and 'CC BY 4.0' in title
@@ -131,7 +131,7 @@ def main():
    add(slug,2,f"{len(anchors)} unique unit anchors in exact master execution order; source selection matches readers.json. Combined order is main then named appendix. All {len(source_record['files'])} fixed translation/master/AUX/BBL inputs unchanged.")
    add(slug,3,f"{math_count} native MathML roots; {len(svg_names)} valid SVG assets, {diagram_refs} visible XHTML SVG image references and zero mglyph elements; no raw TeX under the edition's validator. Script/fraction/root arities checked; one diagonal power tower and all 27 counterfactual square-arrow tokens checked in main-bearing readers. Chromium156 loads every packaged SVG with positive natural and layout dimensions; representative proof/table/tower/relation screenshots retained.")
    add(slug,4,f"{link_count} local links/resources resolved; every one of {heading_count} content headings occurs in navigation. {len(references)} keyed cross-volume reference occurrences; companion-bearing readers use 23 of the 24 imported labels, each numeral exactly once and each destination verified. The retained fol:seq:ptn:prop:incons import has no current companion occurrence; its main destination is verified. Standalone links explain the separate current main volume.")
-   add(slug,5,"Original Tamil UPDATE_NOTE preserved verbatim after whitespace normalization in title and OPF; original translation model/effort disclosure, Open Logic Project and CC BY 4.0 retained; current GPT-6 Astra Pro/ChatGPT Pro rebuild credit and unavailable-effort disclosure present. Modified metadata: 2026-11-30T00:00:00Z.")
+   add(slug,5,"Original Tamil UPDATE_NOTE preserved verbatim after whitespace normalization in title and OPF; original translation model/effort disclosure, Open Logic Project and CC BY 4.0 retained; current GPT-6 Astra (ChatGPT Pro mode) rebuild credit present. Modified metadata: 2026-11-30T00:00:00Z.")
    add(slug,6,"EPUBCheck 5.3.0: zero errors, warnings or messages in both independent build reports; report hashes and executable hash are in each EPUB-AUDIT record.")
    add(slug,7,"Unmodified edition auditor epub/audit_epub.py passed: current source file hashes, exact source crosswalk, PDF vocabulary parity when required, complete ZIP/manifest/spine/link checks and deterministic ZIP replay. Temporary PDF references regenerated from current source; no claim that they are the published PDFs.")
    add(slug,8,f"Two full fresh conversions from the same attached inputs produce identical {epub.stat().st_size}-byte EPUBs, SHA-256 {h}. SOURCE_DATE_EPOCH=1795996800; TZ=UTC; original fixed ZIP timestamp {package.FIXED_ZIP_TIME} retained.")
