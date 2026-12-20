@@ -1,14 +1,40 @@
-# AI-produced locale build interface; MIT.
-LATEXMK ?= latexmk
-ENGINE = -xelatex
-ALLTEXFILES = open-logic-complete.tex open-logic-debug.tex $(shell find content -name '*.tex' -exec grep -l '^\\documentclass' {} +)
-.PHONY: all everything clean clean-all
-all: open-logic-complete.pdf
-everything:
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode -cd $(ALLTEXFILES)
-%.pdf: %.tex
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode -cd $<
+# Open Logic Project, Tamil localization (clone it as locale/ta of an OpenLogic checkout)
+# Makefile
+
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk on whichever tex file you want to compile
+# The job of this makefile is to compile *everything*
+
+# Requires latexmk https://www.ctan.org/pkg/latexmk/ and XeLaTeX.
+# The file latexmkrc chooses XeLaTeX and adds -ta to the names of the PDFs.
+# The index page also requires pandoc http://pandoc.org/
+
+.PHONY : FORCE_MAKE all everything clean clean-all
+
+ALLTEXFILES = open-logic-debug.tex open-logic-complete.tex \
+	$(shell grep 'INPUT content/.*/.*\.tex' open-logic-debug-ta.fls | uniq | sed 's/INPUT //g' )
+
+ALLPDFFILES = $(ALLTEXFILES:.tex=-ta.pdf)
+
+all: open-logic-debug-ta.pdf open-logic-complete-ta.pdf index.html
+
+everything: $(ALLPDFFILES) index.html
+
+%-ta.pdf : %.tex FORCE_MAKE
+	latexmk -r latexmkrc -cd $<
+
 clean:
-	$(LATEXMK) -c -cd $(ALLTEXFILES)
+	latexmk -r latexmkrc -cd -c $(ALLTEXFILES)
+
 clean-all:
-	$(LATEXMK) -C -cd $(ALLTEXFILES)
+	latexmk -r latexmkrc -cd -C $(ALLTEXFILES)
+
+index.html: FORCE_MAKE
+	cp INDEX.md index-ta.md
+	echo "<h2>பகுதிகள், அத்தியாயங்கள், பிரிவுகள்</h2>" >> index-ta.md
+	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-ta.pdf>/g' >> index-ta.md
+	echo "<p>Git திருத்தம் <code>" >> index-ta.md
+	grep shash .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/\1/' >>index-ta.md
+	grep authsdate .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/(\1)/' >> index-ta.md
+	echo "</code></p>" >> index-ta.md
+	pandoc index-ta.md --template ../../misc/index-template.html -o index.html

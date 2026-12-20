@@ -10,10 +10,8 @@
       {\olfileid[ta]{fol}{com}{mod}}
       {\olfileid[ta]{pl}{com}{mod}}
 
-% SEGMENT OLP-0132-S01
 \olsection{ஒரு மாதிரியின் கட்டமைப்பு}
 
-% SEGMENT OLP-0132-S02
 \begin{explain}
 \iftag{FOL}{இப்போது நாம்~$\eq$ குறித்துக் கவலைப்படவில்லை; அதாவது,~$\eq$ ஐக்
   கொண்டிராத முரணற்ற !!{sentence}s கணம்~$\Gamma$ நிறைவுசெய்யத்தக்கது என்பதை
@@ -36,7 +34,6 @@
   $\pAssign v(\Gamma^*)$ ஐத் தீர்மானிக்குமாறு செய்கிறோம்.}
 \end{explain}
 
-% SEGMENT OLP-0132-S03
 \iftag{FOL}{%
 \begin{defn}[சொல் மாதிரி]
 \ollabel{defn:termmodel}
@@ -77,7 +74,6 @@ $\Gamma^*$ ஆனது !!{formula}s கொண்ட நிறைவான ம�
 \end{defn}
 }
 
-% SEGMENT OLP-0132-S04
 \iftag{FOL}{%
 $\Value{t}{M(\Gamma^*)} = t$ என்பது உண்மையிலேயே பொருந்துகிறது என்பதை இப்போது
 சரிபார்ப்போம்.
@@ -103,7 +99,6 @@ $\Value{t}{M(\Gamma^*)} = t$ என்பது உண்மையிலேய�
 \end{proof}
 }
 
-% SEGMENT OLP-0132-S05
 \iftag{FOL}{%
 \begin{explain}
   \iftag{prvEx}{!!^a{structure}~$\Struct{M}$, இருப்பளவையிட்ட
@@ -119,7 +114,6 @@ $\Value{t}{M(\Gamma^*)} = t$ என்பது உண்மையிலேய�
   முழுதும் அவ்வாறு எட்டப்படுவதால், இது தேவையில்லை. அடுத்த முடிவு இதையே கூறுகிறது.
 \end{explain}
 
-% SEGMENT OLP-0132-S06
 \begin{prop}
 \ollabel{prop:quant-termmodel}
 $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல் மாதிரி என்க.
@@ -133,7 +127,6 @@ $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல்
 \end{tagenumerate}
 \end{prop}
 
-% SEGMENT OLP-0132-S07
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{%
@@ -167,14 +160,12 @@ $\Struct M(\Gamma^*)$ ஆனது~\olref{defn:termmodel} இன் சொல்
 \end{proof}
 }{}
 
-% SEGMENT OLP-0132-S08
 \tagprob[FOL]{probEx,probAll}
 \begin{prob}
 \olref[fol][com][mod]{prop:quant-termmodel} இன் நிறுவலை நிறைவுசெய்க.
 \end{prob}
 \tagendprob
 
-% SEGMENT OLP-0132-S09
 \begin{lem}[மெய்மை துணைத்தேற்றம்]
 \ollabel{lem:truth} \iftag{FOL}{$!A$ ஆனது~$\eq$ ஐக் கொண்டிருக்கவில்லை என்க.
 அப்போது}{}
@@ -182,7 +173,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
 மட்டுமே $!A \in \Gamma^*$.
 \end{lem}
 
-% SEGMENT OLP-0132-S10
 \begin{proof}
 இரு திசைகளையும் ஒரே நேரத்தில், $!A$ மீது தொகுத்தறிதலால் நிறுவுகிறோம்.
 \begin{enumerate}
@@ -207,7 +197,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
     அப்போதும் அப்போது மட்டுமே $p \in \Gamma^*$
     ($\pAssign v(\Gamma^*)$ இன் கட்டமைப்பால்).}}
 
-% SEGMENT OLP-0132-S11
 \tagitem{prvNot}{%
   \indcase{!A}{\lnot !B}
     {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$ அப்போதும்
@@ -219,7 +208,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
     !!{complete} ஆகவும் இருப்பதால், $!B \notin \Gamma^*$ அப்போதும் அப்போது
     மட்டுமே $\lnot !B \in \Gamma^*$.}}{}
 
-% SEGMENT OLP-0132-S12
 \tagitem{prvAnd}{%
 \iftag{probAnd}{%
   \indcase!{!A}{!B \land !C}{}}{%
@@ -233,7 +221,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
     (தொகுத்தறிதல் கருதுகோளின்படி). \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-and}
     படி, அப்போதும் அப்போது மட்டுமே $(!B \land !C) \in \Gamma^*$.}}}{}
 
-% SEGMENT OLP-0132-S13
 \tagitem{prvOr}{%
 \iftag{probOr}{%
   \indcase!{!A}{!B \lor !C}{}}{%
@@ -246,7 +233,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
     கருதுகோளின்படி). \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-or} படி,
     அப்போதும் அப்போது மட்டுமே $(!B \lor !C) \in \Gamma^*$.}}}{}
 
-% SEGMENT OLP-0132-S14
 \tagitem{prvIf}{%
 \iftag{probIf}{%
   \indcase!{!A}{!B \lif !C}{}}{%
@@ -259,7 +245,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
     கருதுகோளின்படி). \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-if} படி,
     அப்போதும் அப்போது மட்டுமே $(!B \lif !C) \in \Gamma^*$.}}}{}
 
-% SEGMENT OLP-0132-S15
 
 \iftag{FOL}{%
 \tagitem{prvAll}{%
@@ -287,7 +272,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ அப்போது�
 \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0132-S16
 \tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}

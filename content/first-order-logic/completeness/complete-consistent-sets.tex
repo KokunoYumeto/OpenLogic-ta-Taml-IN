@@ -1,4 +1,3 @@
-% SEGMENT OLP-0129-S01
 % Part: first-order-logic
 % Chapter: completeness
 % Section: complete-sets
@@ -17,7 +16,6 @@
 
 \olsection{நிறைவான முரணற்ற \usetoken{P}{sentence}-கணங்கள்}
 
-% SEGMENT OLP-0129-S02
 \begin{defn}[நிறைவான கணம்]
 \ollabel{def:complete-set} !!{sentence}s கொண்ட கணம்~$\Gamma$,
 ஒவ்வொரு !!{sentence}~$!A$ க்கும் $!A \in \Gamma$ அல்லது
@@ -25,7 +23,6 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 \emph{!!{complete}} ஆனது.
 \end{defn}
 
-% SEGMENT OLP-0129-S03
 \begin{explain}
 !!^{complete} வாக்கியக் கணங்கள் எந்தக் கேள்வியையும் விடையளிக்காமல் விடுவதில்லை.
 ஒவ்வொரு !!{sentence}~$!A$ க்கும், $!A$ மெய்யா பொய்யா என்பதை~$\Gamma$
@@ -34,7 +31,6 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 உள்ள ஒரு கோட்பாடு எப்போதும் தீர்மானிக்கத்தக்கது.
 \end{explain}
 
-% SEGMENT OLP-0129-S04
 \begin{explain}
 !!^{complete} முரணற்ற கணங்கள் நிறைவு நிறுவலில் முக்கியமானவை. ஏனெனில்,
 முரணற்ற !!{sentence}s கொண்ட ஒவ்வொரு கணம்~$\Gamma$ உம் !!a{complete} முரணற்ற
@@ -56,14 +52,12 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 பண்புகள் தேவைப்படும்.
 \end{explain}
 
-% SEGMENT OLP-0129-S05
 அடுத்து வருவதில் $\Proves$ இன் தற்சுட்டுப் பண்பு, ஒருபோக்குத்தன்மை,
 கடப்புப் பண்பு ஆகியவற்றை மறைமுகமாகப் பலமுறை பயன்படுத்துவோம் (காண்க
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ptn:sec},prfND/{fol:ntd:ptn:sec},prfAX/{fol:axd:ptn:sec},prfTab/{fol:tab:ptn:sec}}}{%
   \tagrefs{prfSC/{pl:seq:ptn:sec},prfND/{pl:ntd:ptn:sec},prfAX/{pl:axd:ptn:sec},prfTab/{pl:tab:ptn:sec}}}).
 
-% SEGMENT OLP-0129-S06
 \begin{prop}
 \ollabel{prop:ccs}
 $\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றதாகவும் உள்ளது என்க. அப்போது:
@@ -82,7 +76,6 @@ $\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றத�
 \end{enumerate}
 \end{prop}
 
-% SEGMENT OLP-0129-S07
 \begin{proof}
 பின்வரும் அனைத்திலும் $\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றதாகவும் உள்ளது
 எனக் கொள்வோம்.
@@ -104,7 +97,6 @@ $\Gamma$ ஆனது !!{complete} ஆதலால், $\lnot !A \in \Gamma$. �
 $\Gamma$ முரணுடையது. இது $\Gamma$ முரணற்றது என்ற கருதுகோளுக்கு முரணாகும்.
 எனவே $!A \notin \Gamma$ என்பது இயலாது; ஆகவே $!A \in \Gamma$.
 
-% SEGMENT OLP-0129-S08
 \tagitem{defAnd}{}{%
 \iftag{probAnd}{பயிற்சி.}{%
 $!A \land !B \in \Gamma$ அப்போதும் அப்போது மட்டுமே $!A \in \Gamma$,
@@ -137,7 +129,6 @@ $\Gamma \Proves !A$, $\Gamma \Proves !B$. \olref{prop:ccs-prov-in} படி,
 $\Gamma \Proves !A \land !B$. \olref{prop:ccs-prov-in} படி,
 $!A \land !B \in \Gamma$.}}
 
-% SEGMENT OLP-0129-S09
 \tagitem{defOr}{}{%
 \iftag{probOr}{பயிற்சி.}{%
 முதலில், $!A \lor !B \in \Gamma$ எனில் $!A \in \Gamma$ அல்லது
@@ -171,7 +162,6 @@ $!B \in \Gamma$.
 $\Gamma \Proves !A \lor !B$. \olref{prop:ccs-prov-in} படி,
 தேவையானவாறு $!A \lor !B \in \Gamma$.}}
 
-% SEGMENT OLP-0129-S10
 \tagitem{defIf}{}{%
 \iftag{probIf}{பயிற்சி.}{%
 முன்னோக்கிய திசைக்கு $!A \lif !B \in \Gamma$ என்க. இதற்கு மாறாக
@@ -221,7 +211,6 @@ $!A \lif !B \in \Gamma$.}}
 \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0129-S11
 \tagprob{FOL}
 \begin{prob}
 \olref[fol][com][ccs]{prop:ccs} இன் நிறுவலை முடிக்கவும்.

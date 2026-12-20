@@ -1,4 +1,3 @@
-% SEGMENT OLP-0095-S01
 % Part: first-order-logic
 % Chapter: natural-deduction
 % Section: soundness
@@ -31,7 +30,6 @@
 மிகவும் முக்கியம்.
 \end{explain}
 
-% SEGMENT OLP-0095-S02
 \begin{thm}[சரித்தன்மை]
 \ollabel{thm:soundness}
 !!{undischarged} எடுகோள்கள்~$\Gamma$ இலிருந்து $!A$ !!{derivable} எனில்,
@@ -64,7 +62,6 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
 
 \begin{enumerate}
 
-% SEGMENT OLP-0095-S03
 \item கடைசி அனுமானம் \Intro{\lnot} என்க. !!{derivation} பின்வரும் வடிவில்
   இருக்கும்:
   \begin{prooftree}
@@ -86,7 +83,6 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   தொகுத்தறிதல் கருதுகோளுக்கு முரணானது. ஆகவே
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$.
 
-% SEGMENT OLP-0095-S04
 \item கடைசி அனுமானம் \Elim{\land}. இரண்டு வகைகள் உள்ளன: முன்கோள்~$!A \land
   !B$ இலிருந்து $!A$ அல்லது $!B$ ஐ அனுமானிக்கலாம். முதல் நேர்வைக் கருதுக.
   !!{derivation}~$\delta$ பின்வருமாறு அமையும்:
@@ -110,7 +106,6 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. ($!A \land !B$ இலிருந்து~$!B$
   அனுமானிக்கப்படும் நேர்வும் இதேபோல் கையாளப்படுகிறது.)
   
-% SEGMENT OLP-0095-S05
 \item கடைசி அனுமானம் \Intro{\lor}. இரண்டு வகைகள் உள்ளன: முன்கோள்~$!A$
   அல்லது முன்கோள்~$!B$ இலிருந்து $!A \lor !B$ ஐ அனுமானிக்கலாம். முதல்
   நேர்வைக் கருதுக. !!{derivation} பின்வரும் வடிவில் இருக்கும்:
@@ -132,7 +127,6 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   ($!B$ இலிருந்து $!A \lor !B$ அனுமானிக்கப்படும் நேர்வும் இதேபோல்
   கையாளப்படுகிறது.)
   
-% SEGMENT OLP-0095-S06
 \item கடைசி அனுமானம் \Intro{\lif}. $!A$ என்ற எடுகோளையும் $!B$ என்ற
   முடிவையும் கொண்ட துணைநிறுவலிலிருந்து $!A \lif !B$ அனுமானிக்கப்படுகிறது:
   \begin{prooftree}
@@ -157,7 +151,6 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. இது ஒரு முரண்பாடு. ஆகவே
   $\Gamma \Entails !A \lif !B$.
 
-% SEGMENT OLP-0095-S07
 \item கடைசி அனுமானம் \FalseInt. இங்கு $\delta$ பின்வருமாறு முடியும்:
   \begin{prooftree}
     \AxiomC{$\Gamma$}
@@ -176,7 +169,6 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
 
 \item கடைசி அனுமானம் \FalseCl: பயிற்சி.
 
-% SEGMENT OLP-0095-S08
 \iftag{FOL}{
 \item கடைசி அனுமானம் \Intro{\lforall}. அப்போது $\delta$ பின்வரும் வடிவில்
   இருக்கும்:
@@ -217,20 +209,17 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   என்ற முன்மொழிவு} படி $\Sat{M}{!A(x)}[s]$. ஆனால் $s$ தன்னிச்சையான மாறி
   ஒதுக்கீடு; ஆகவே $\Sat{M}{\lforall[x][!A(x)]}$.
   
-% SEGMENT OLP-0095-S09
 \item கடைசி அனுமானம் \Intro{\lexists}: பயிற்சி.
 
 \item கடைசி அனுமானம் \Elim{\forall}: பயிற்சி.
 }{}
 \end{enumerate}
 
-% SEGMENT OLP-0095-S10
 இப்போது பல முன்கோள்களைக் கொண்டிருக்கக்கூடிய அனுமானங்களைப் பார்ப்போம்:
 \Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, மற்றும்
   \Elim{\lexists}}{மற்றும் \Elim{\lif}}.
 \begin{enumerate}
 
-% SEGMENT OLP-0095-S11
 \item கடைசி அனுமானம் \Intro{\land}. முன்கோள்கள்~$!A$, $!B$ ஆகியவற்றிலிருந்து
   $!A \land !B$ அனுமானிக்கப்படுகிறது; $\delta$ பின்வரும் வடிவில் இருக்கும்:
   \begin{prooftree}
@@ -257,10 +246,8 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   !B$ என்பதாலும் $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. இரண்டையும் சேர்த்து,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
   
-% SEGMENT OLP-0095-S12
 \item கடைசி அனுமானம் \Elim{\lor}: பயிற்சி.
 
-% SEGMENT OLP-0095-S13
 \item கடைசி அனுமானம் \Elim{\lif}. முன்கோள்கள்~$!A \lif !B$, $!A$
   ஆகியவற்றிலிருந்து $!B$ அனுமானிக்கப்படுகிறது. !!{derivation}~$\delta$
   பின்வருமாறு அமையும்:
@@ -290,14 +277,12 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$ கிடைத்து,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$ என்பதுடன் முரண்படும்.)
 
-% SEGMENT OLP-0095-S14
 \item கடைசி அனுமானம் \Elim{\lnot}: பயிற்சி.
   
 \tagitem{FOL}{கடைசி அனுமானம் \Elim{\lexists}: பயிற்சி.}{}
 \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0095-S15
 \tagprob{FOL}
 \begin{prob}
 \olref[fol][ntd][sou]{thm:soundness} இன் நிறுவலை நிறைவுசெய்க.
@@ -315,7 +300,6 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
 $\Proves !A$ எனில், $!A$ ஒரு \iftag{FOL}{செல்லுபடியான வாக்கியம்}{மெய்மம்}.
 \end{cor}
 
-% SEGMENT OLP-0095-S16
 \begin{cor}
 \ollabel{cor:consistency-soundness}
 $\Gamma$ நிறைவுறத்தக்கது எனில், அது முரணற்றது.

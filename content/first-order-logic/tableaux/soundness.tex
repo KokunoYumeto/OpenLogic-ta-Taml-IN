@@ -1,4 +1,3 @@
-% SEGMENT OLP-0109-S01
 % Part: first-order-logic
 % Chapter: tableaux
 % Section: soundness.tex
@@ -39,7 +38,6 @@
 துணைவிளைவுகளாக (1)--(3) பின்தொடரும்.
 \end{explain}
 
-% SEGMENT OLP-0109-S02
 \begin{defn}
 \iftag{FOL}{!!^a{structure}}{!!^a{valuation}}~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
 ஆனது !!a{signed formula}~$\sFmla{\True}{!A}$ ஐ, அப்போதும் அப்போது மட்டுமே,
@@ -54,13 +52,11 @@ $\sFmla{S}{!A} \in \Gamma$ ஐயும் நிறைவுறுத்து�
 \emph{நிறைவுறத்தக்கதல்ல}.
 \end{defn}
 
-% SEGMENT OLP-0109-S03
 \begin{thm}[சரித்தன்மை]
   \ollabel{thm:tableau-soundness}
   $\Gamma$ விற்கு மூடிய !!a{tableau} இருந்தால், $\Gamma$ நிறைவுறத்தக்கதல்ல.
 \end{thm}
 
-% SEGMENT OLP-0109-S04
 \begin{proof}
 !!a{tableau}[gen] கிளையிலுள்ள !!{signed formula}s கணம் நிறைவுறத்தக்கது
 எனில், அந்தக் கிளையை நிறைவுறத்தக்கது என்று அழைப்போம்; மேலும் குறைந்தது ஒரு
@@ -77,7 +73,6 @@ $\sFmla{S}{!A} \in \Gamma$ ஐயும் நிறைவுறுத்து�
 $\sFmla{\False}{!A}$ ஆகிய இரண்டும் உள்ளன; எந்த !!{structure} ஆலும்
 $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறுத்தாமல் இருக்கவும் முடியாது.
 
-% SEGMENT OLP-0109-S05
 நிறைவுறத்தக்க ஓர் !!{tableau}, அதாவது குறைந்தது ஒரு நிறைவுறத்தக்க கிளையைக்
 கொண்ட !!a{tableau}, நம்மிடம் உள்ளது என்க. ஓர் அனுமான விதியைப் பயன்படுத்துவது
 ஒரு கிளையில் !!{signed formula}s ஐச் சேர்க்கும் அல்லது ஒரு கிளையை இரண்டாகப்
@@ -87,7 +82,6 @@ $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறு�
 நிறைவுறத்தக்கது. ஆகவே ஒரு விதி நிறைவுறத்தக்க கிளைக்குப் பயன்படுத்தப்படும்
 நேர்வை மட்டுமே நாம் ஆராய வேண்டும்.
 
-% SEGMENT OLP-0109-S06
 அந்தக் கிளையிலுள்ள !!{signed formula}s கணத்தை~$\Gamma$ எனவும், விதி
 பயன்படுத்தப்படும் !!{signed formula}வை $\sFmla{S}{!A} \in \Gamma$ எனவும்
 கொள்க. விதியின் விளைவாகக் கிளை பிரியவில்லை எனில், விரிவாக்கப்பட்ட கிளை,
@@ -95,7 +89,6 @@ $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறு�
 காட்ட வேண்டும். விதியின் விளைவாகக் கிளை பிரிந்தால், கிடைக்கும் இரு கிளைகளில்
 குறைந்தது ஒன்று நிறைவுறத்தக்கது என்று காட்ட வேண்டும்.
   
-% SEGMENT OLP-0109-S07
 முதலில் கிளையைப் பிரிக்காத சாத்தியமான அனுமானங்களைப் பார்ப்போம்.
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot !B} \in \Gamma$ க்கு
@@ -108,7 +101,6 @@ $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறு�
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ ஆனது
   $\sFmla{\False}{!B}$ ஐ நிறைவுறுத்துகிறது.
 
-% SEGMENT OLP-0109-S08
 \item $\sFmla{\False}{\lnot !B} \in \Gamma$ க்கு
   $\TRule{\False}{\lnot}$ ஐப் பயன்படுத்திக் கிளை விரிவாக்கப்படுகிறது:
   பயிற்சி.
@@ -138,7 +130,6 @@ $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறு�
   $\sFmla{\True}{!B}$, $\sFmla{\False}{!C}$ ஆகிய இரண்டையும்
   நிறைவுறுத்துகிறது.
 
-% SEGMENT OLP-0109-S09
 \iftag{FOL}{%
 \item $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$ க்கு
   $\TRule{\True}{\lforall}$ ஐப் பயன்படுத்திக் கிளை விரிவாக்கப்படுகிறது;
@@ -189,7 +180,6 @@ $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறு�
   பயிற்சி.}{}
 \end{enumerate}
 
-% SEGMENT OLP-0109-S10
 இப்போது கிளையைப் பிரிக்கும் சாத்தியமான அனுமானங்களைப் பார்ப்போம்.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C} \in \Gamma$ க்கு
@@ -226,7 +216,6 @@ $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறு�
 \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0109-S11
 \tagprob{FOL}
 \begin{prob}
 \olref[fol][tab][sou]{thm:tableau-soundness} இன் நிறுவலை நிறைவுசெய்க.
@@ -239,13 +228,11 @@ $!A$ ஐ நிறைவுறுத்தவும் நிறைவுறு�
 \end{prob}
 \tagendprob
 
-% SEGMENT OLP-0109-S12
 \begin{cor}
 \ollabel{cor:weak-soundness}
 $\Proves !A$ எனில், $!A$ \iftag{FOL}{செல்லுபடியானது}{ஒரு மெய்மம்}.
 \end{cor}
 
-% SEGMENT OLP-0109-S13
 \begin{cor}
 \ollabel{cor:entailment-soundness}
 $\Gamma \Proves !A$ எனில், $\Gamma \Entails !A$.
@@ -262,7 +249,6 @@ $\Gamma \Proves !A$ எனில், $\Gamma \Entails !A$.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ ஆகவும் இருக்கும்.
 \end{proof}
 
-% SEGMENT OLP-0109-S14
 \begin{cor}
 \ollabel{cor:consistency-soundness}
 $\Gamma$ நிறைவுறத்தக்கது எனில், அது முரணற்றது.

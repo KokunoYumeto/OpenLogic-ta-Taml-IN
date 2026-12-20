@@ -1,4 +1,3 @@
-% SEGMENT OLP-0081-S01
 % Part: first-order-logic
 % Chapter: sequent-calculus
 % Section: soundness.tex
@@ -39,7 +38,6 @@
 இந்த முடிவிலிருந்து (1)--(3) துணைவிளைவுகளாகப் பின்வரும்.
 \end{explain}
 
-% SEGMENT OLP-0081-S02
 \begin{defn}
 \iftag{FOL}{!!^a{structure}~$\Struct
   M$}{!!^a{valuation}~$\pAssign{v}$} ஆனது $\Gamma \Sequent \Delta$ என்ற
@@ -52,7 +50,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ என்பதாகும்.
 தொடரணி \emph{செல்லுபடியாகும்}.
 \end{defn}
 
-% SEGMENT OLP-0081-S03
 \begin{thm}[சரித்தன்மை]
 \ollabel{thm:sequent-soundness} $\Log{LK}$ ஆனது $\Theta \Sequent \Xi$ ஐ
 !!{derive}s எனில், $\Theta \Sequent \Xi$ செல்லுபடியாகும்.
@@ -75,7 +72,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 
 முதலில் ஒரே முன்கோளைக் கொண்டிருக்கக்கூடிய அனுமானங்களைப் பார்ப்போம்.
 \begin{enumerate}
-% SEGMENT OLP-0081-S04
 \item கடைசி அனுமானம் ஒரு தளர்த்தல். அப்போது $\Theta \Sequent \Xi$ என்பது,
   கடைசி அனுமானம் \LeftR{\Weakening} எனில் $!A, \Gamma \Sequent \Delta$;
   அது \RightR{\Weakening} எனில் $\Gamma \Sequent \Delta, !A$. மேலும்
@@ -106,7 +102,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   என்பதால் ஏதோவொரு $!C \in \Xi$ க்கு
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. எனவே $\Theta \Sequent \Xi$
   செல்லுபடியாகும்.
-% SEGMENT OLP-0081-S05
 \item கடைசி அனுமானம் \LeftR{\lnot}: அப்போது கடைசி அனுமானத்தின் முன்கோள்
   $\Gamma \Sequent \Delta, !A$; அதன் முடிவு $\lnot !A, \Gamma \Sequent
   \Delta$. அதாவது, !!{derivation} பின்வருமாறு முடியும்:
@@ -134,7 +129,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$. $\lnot !A \in \Theta$
   என்பதால், $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ எனுமாறு $!C \in
   \Theta$ உள்ளது. எனவே $\Theta \Sequent \Xi$ செல்லுபடியாகும்.
-% SEGMENT OLP-0081-S06
 \item கடைசி அனுமானம் \RightR{\lnot}: பயிற்சி.
 \item கடைசி அனுமானம் \LeftR{\land}: இதில் இரண்டு வடிவங்கள் உள்ளன. முன்கோளின்
   இடப்புறத்திலுள்ள $!A$ இலிருந்தோ $!B$ இலிருந்தோ இடப்புறத்தில் $!A \land !B$
@@ -164,7 +158,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \Sequent \Delta$, அதாவது $\Theta \Sequent \Xi$, ஐ நிறைவுறுத்துகிறது. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
   தன்னிச்சையாகத் தேர்ந்தெடுக்கப்பட்டதால், $\Theta \Sequent \Xi$ செல்லுபடியாகும். $!B$ இலிருந்து $!A \land !B$ அனுமானிக்கப்படும் நேர்வும்
   இதேபோல் கையாளப்படுகிறது; $!A$ க்குப் பதிலாக $!B$ வருகிறது.
-% SEGMENT OLP-0081-S07
 \item கடைசி அனுமானம் \RightR{\lor}: இதில் இரண்டு வடிவங்கள் உள்ளன. முன்கோளின்
   வலப்புறத்திலுள்ள $!A$ இலிருந்தோ $!B$ இலிருந்தோ வலப்புறத்தில் $!A \lor !B$
   ஐ அனுமானிக்கலாம். முதல் நேர்வில் $\pi$ பின்வருமாறு முடியும்:
@@ -191,7 +184,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   தேர்ந்தெடுக்கப்பட்டதால், $\Theta \Sequent \Xi$ செல்லுபடியாகும். $!B$
   இலிருந்து $!A \lor !B$ அனுமானிக்கப்படும் நேர்வும் இதேபோல் கையாளப்படுகிறது;
   $!A$ க்குப் பதிலாக $!B$ வருகிறது.
-% SEGMENT OLP-0081-S08
 \item கடைசி அனுமானம் \RightR{\lif}: அப்போது $\pi$ பின்வருமாறு முடியும்:
   \begin{prooftree}
     \AxiomC{}
@@ -215,7 +207,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ஆனது $\Gamma \Sequent \Delta,
   !A \lif !B$, அதாவது $\Theta \Sequent \Xi$, ஐ நிறைவுறுத்துகிறது. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
   தன்னிச்சையாகத் தேர்ந்தெடுக்கப்பட்டதால், $\Theta \Sequent \Xi$ செல்லுபடியாகும். \iftag{FOL}{%
-% SEGMENT OLP-0081-S09
 \item கடைசி அனுமானம் \LeftR{\lforall}: அப்போது !!a{formula}~$!A(x)$ உம்
   மூடிய சொல்~$t$ உம் இருந்து, $\pi$ பின்வருமாறு முடியும்:
   \begin{prooftree}
@@ -240,7 +231,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   தேர்ந்தெடுக்கப்பட்டதால், $\lforall[x][!A(x)], \Gamma \Sequent \Delta$,
   அதாவது $\Theta \Sequent \Xi$, செல்லுபடியாகும்.
 \item கடைசி அனுமானம் \RightR{\lexists}: பயிற்சி.
-% SEGMENT OLP-0081-S10
 \item கடைசி அனுமானம் \RightR{\lforall}: அப்போது !!a{formula}~$!A(x)$ உம்
   !!a{constant}~$a$ உம் இருந்து, $\pi$ பின்வருமாறு முடியும்:
   \begin{prooftree}
@@ -289,10 +279,8 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \item கடைசி அனுமானம் \LeftR{\lexists}: பயிற்சி.
 }{}
 \end{enumerate}
-% SEGMENT OLP-0081-S11
 இப்போது இரண்டு முன்கோள்களைக் கொண்டிருக்கக்கூடிய அனுமானங்களைப் பார்ப்போம்.
 \begin{enumerate}
-% SEGMENT OLP-0081-S12
 \item கடைசி அனுமானம் ஒரு வெட்டு: அப்போது $\pi$ பின்வருமாறு முடியும்:
   \begin{prooftree}
     \AxiomC{}
@@ -314,7 +302,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} நிறைவுறுத்த வேண்டுமெனில் அது
   $\Pi \Sequent \Lambda$ ஐ நிறைவுறுத்த வேண்டும். மீண்டும்,
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} முடிவை நிறைவுறுத்துகிறது.
-% SEGMENT OLP-0081-S13
 \item கடைசி அனுமானம் \RightR{\land}. அப்போது $\pi$ பின்வருமாறு முடியும்:
   \begin{prooftree}
     \AxiomC{}
@@ -332,7 +319,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. அதேபோல் $\Gamma \Sequent \Delta,
   !B$ செல்லுபடியாகும் என்பதால் $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. எனவே
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
-% SEGMENT OLP-0081-S14
 \item கடைசி அனுமானம் \LeftR{\lor}: பயிற்சி.
 \item கடைசி அனுமானம் \LeftR{\lif}. அப்போது $\pi$ பின்வருமாறு முடியும்:
   \begin{prooftree}
@@ -358,7 +344,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0081-S15
 \tagprob{FOL}
 \begin{prob}
 \olref[fol][seq][sou]{thm:sequent-soundness} இன் நிறுவலை நிறைவுசெய்க.
@@ -376,7 +361,6 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 $\Proves !A$ எனில், $!A$ ஒரு \iftag{FOL}{செல்லுபடியான வாக்கியம்}{மெய்மம்}.
 \end{cor}
 
-% SEGMENT OLP-0081-S16
 \begin{cor}
 \ollabel{cor:entailment-soundness}
 $\Gamma \Proves !A$ எனில், $\Gamma \Entails !A$.
@@ -392,7 +376,6 @@ $\Gamma \Proves !A$ எனில், ஏதோவொரு முடிவுற
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ உம் ஆகும்.
 \end{proof}
 
-% SEGMENT OLP-0081-S17
 \begin{cor}
 \ollabel{cor:consistency-soundness}
 $\Gamma$ நிறைவுறத்தக்கது எனில், அது முரணற்றது.

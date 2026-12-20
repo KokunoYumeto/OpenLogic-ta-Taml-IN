@@ -6,7 +6,6 @@
 
 \begin{document}
 
-% SEGMENT OLP-0340-S01
 
 \olfileid[ta]{sol}{set}{pow}
 
@@ -68,7 +67,6 @@ $Z \subseteq X$ ஐ~$R$-குறியீடாக்கியும் இர�
   \]
 ஆனது $s(x)$, $s(Z)$ ஐ~$s(R)$-குறியீடாக்குகிறது என்பதை
 வெளிப்படுத்துகிறது. !!{formula}
-% SOURCE CORRECTION TA-SOL-007: close the outer implication in the second clause.
 \begin{multline*}
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
@@ -91,7 +89,6 @@ $s(X)$ இன் உட்கணங்களைத் துல்லியம�
 
 \begin{prop}
 பின்வரும் வாக்கியம்
-% SOURCE CORRECTION TA-SOL-008: express injectivity only on the coded powerset domain Y.
 \begin{multline*}
   \lforall[X][\lforall[Y][\lforall[R][(\fn{Pow}(Y, R, X) \lif \\
       \lnot \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
@@ -138,12 +135,10 @@ $\cardle{\Real}{\Domain{M}}$ எனில், !!{formula}
   விலக்குகிறது. அது~$s(Y)$ இன் உறுப்புகளுக்கும் $s(Z)$ இன்
   உட்கணங்களுக்கும் இடையே~$s(R)$ வழியாக அமையும் தொடர்பு
   !!{injective} ஆக இருக்க வேண்டும் எனக் கோருகிறது.
-  % SOURCE CORRECTION TA-SOL-004: the coded subsets are subsets of X, not Z.
 \end{proof}
 
 \begin{prop}
 $\cardeq{\Domain{M}}{\Real}$ எனில், எனில் மட்டுமே,
-% SOURCE CORRECTION TA-SOL-009: require unique codes and a bijection from the domain onto Y.
 \begin{multline*}
   \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
           \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.

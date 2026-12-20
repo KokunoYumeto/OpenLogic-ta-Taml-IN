@@ -1,4 +1,3 @@
-% SEGMENT OLP-0124-S01
 % Part: first-order-logic
 % Chapter: axiomatic-deduction
 % Section: soundness
@@ -13,7 +12,6 @@
       
 \olsection{சரித்தன்மை}
 
-% SEGMENT OLP-0124-S02
 \begin{explain}
 அடிகோள் வருவித்தல் போன்ற !!^a{derivation} அமைப்பு, உண்மையில் நிலவாதவற்றை
 !!{derive} செய்ய இயலாது எனில் \emph{சரியானது}. ஆகவே சரித்தன்மை என்பது
@@ -33,7 +31,6 @@
 சரித்தன்மையை நிறுவுவது மிக உயர்ந்த முக்கியத்துவம் உடையது.
 \end{explain}
 
-% SEGMENT OLP-0124-S03
 \begin{prop}
   $!A$ ஓர் அடிகோள் எனில்,
   \iftag{FOL}
@@ -41,7 +38,6 @@
     {ஒவ்வொரு !!{valuation}~$\pAssign{v}$ க்கும் $\pSat{v}{!A}$.}
 \end{prop}
 
-% SEGMENT OLP-0124-S04
 \begin{proof}
 \iftag{FOL}{அடிகோள்கள் அனைத்தும் செல்லுபடியானவை என்பதைச் சரிபார்க்க வேண்டும்.
   எடுத்துக்காட்டாக, \olref[qua]{ax:q1} க்கான நிலை இதோ: $t$ ஆனது~$!A$ இல்
@@ -57,13 +53,11 @@
   மெய்மங்கள் என்பதைச் சரிபார்க்கவும்.}
 \end{proof}
 
-% SEGMENT OLP-0124-S05
 \begin{thm}[சரித்தன்மை]
 \ollabel{thm:soundness}
 $\Gamma \Proves !A$ எனில், $\Gamma \Entails !A$.
 \end{thm}
 
-% SEGMENT OLP-0124-S06
 \begin{proof}
 $\Gamma$ இலிருந்து~$!A$ இன் !!{derivation} நீளத்தின் மீது தொகுத்தறிதல்
 செய்கிறோம். அனுமானங்களால் நியாயப்படுத்தப்பட்ட படிகள் எவையும் இல்லையெனில்,
@@ -85,9 +79,7 @@ $!A$ இன் !!{derivation}[gen] கடைசிப் படி மோடஸ�
       {\oliflabeldef{pl:syn:sem:thm:sem-deduction}{\olref[pl][syn][sem]{thm:sem-deduction}}{பொருண்மைக் கழித்தல் தேற்றம்}}
 படி $\Gamma \Entails !A$.
 
-% SEGMENT OLP-0124-S07
 \iftag{FOL}{இப்போது கடைசிப் படி~\QR{} ஆல் நியாயப்படுத்தப்படுகிறது என்க.
-% SOURCE CORRECTION TA-AXD-007: use one formula schema B throughout the QR case.
 அப்போது அந்தப் படி $!C \lif \lforall[x][!B(x)]$ வடிவில் இருக்கும்; மேலும்
 $c$ ஆனது~$\Gamma$, $!C$, அல்லது $\lforall[x][!B(x)]$ இல் இடம்பெறாத நிலையில்,
 முந்தைய படியாக $!C \lif !B(c)$ இருக்கும். தொகுத்தறிதல் கருதுகோளின்படி,
@@ -131,25 +123,21 @@ $\Sat{M'}{!B(x)}[s]$. $c$ ஆனது~$!B(x)$ இல் இடம்பெற�
 கழித்தல் தேற்றம்} படி $\Gamma \Entails !C \lif
 \lforall[x][!B(x)]$.
 
-% SEGMENT OLP-0124-S08
 $!A$ ஆனது~\QR{} ஆல் நியாயப்படுத்தப்பட்டும், $\lexists[x][!B(x)] \lif
 !C$ வடிவில் இருக்கும் நிலையையும் பயிற்சியாக விடுகிறோம்.}{}
 \end{proof}
 
-% SEGMENT OLP-0124-S09
 \tagprob{FOL}
 \begin{prob}
   \olref[fol][axd][sou]{thm:soundness} இன் நிறுவலை நிறைவுசெய்க.
 \end{prob}
 \tagendprob
 
-% SEGMENT OLP-0124-S10
 \begin{cor}
 \ollabel{cor:weak-soundness}
 $\Proves !A$ எனில், $!A$ ஒரு \iftag{FOL}{செல்லுபடியான வாய்பாடு}{மெய்மம்}.
 \end{cor}
 
-% SEGMENT OLP-0124-S11
 \begin{cor}
 \ollabel{cor:consistency-soundness}
 $\Gamma$ நிறைவுறத்தக்கது எனில், அது முரணற்றது.

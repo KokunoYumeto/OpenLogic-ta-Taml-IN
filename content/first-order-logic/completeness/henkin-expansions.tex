@@ -1,4 +1,3 @@
-% SEGMENT OLP-0130-S01
 % Part: first-order-logic
 % Chapter: completeness
 % Section: henkin-expansion
@@ -30,7 +29,6 @@
 இது உறுதிசெய்யும்.
 \end{explain}
 
-% SEGMENT OLP-0130-S02
 \begin{prop}
 \ollabel{prop:lang-exp}
 $\Lang L$ இல் $\Gamma$ முரணற்றது என்றும், புதிய !!{constant}s
@@ -39,7 +37,6 @@ $\Obj d_0$, $\Obj d_1$, \dots{} கொண்ட !!a{denumerable} கணத்த
 இலும் $\Gamma$ முரணற்றது.
 \end{prop}
 
-% SEGMENT OLP-0130-S03
 \begin{defn}[செறிவுற்ற கணம்]
 $\Lang {L}$ என்ற மொழியின் !!{formula}s கொண்ட ஒரு கணம்~$\Gamma$, ஒரு
 கட்டற்ற !!{variable}~$x$ ஐக் கொண்ட ஒவ்வொரு
@@ -51,7 +48,6 @@ $\Lang {L}$ என்ற மொழியின் !!{formula}s கொண்ட �
       {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c) \in \Gamma$}.
 \end{defn}
 
-% SEGMENT OLP-0130-S04
 பின்வரும் வரையறையை அடுத்த தேற்றத்தின் நிறுவலில் பயன்படுத்துவோம்.
 
 \begin{defn}
@@ -74,7 +70,6 @@ $c_n$ என்க.
   !A_{n}(c_{n})$}.
 \end{defn}
 
-% SEGMENT OLP-0130-S05
 \begin{lem}
 \ollabel{lem:henkin}
 ஒவ்வொரு முரணற்ற கணம்~$\Gamma$ ஐயும் செறிவுற்ற முரணற்ற கணம்~$\Gamma'$ ஆக
@@ -95,7 +90,6 @@ $\Lang{L}$ என்ற மொழியில் முரணற்ற வாக
 $\Gamma' = \bigcup_{n} \Gamma_n$ என்க. $\Gamma'$ செறிவுற்றது என்பது
 தெளிவு.
 
-% SEGMENT OLP-0130-S06
 $\Gamma'$ முரணுடையது எனில், ஏதோ $n$ க்கு $\Gamma_n$ முரணுடையதாக இருக்கும்
 (பயிற்சி: ஏன் என்று விளக்குக). ஆகவே $\Gamma'$ முரணற்றது என்பதைக் காட்ட,
 ஒவ்வொரு கணம்~$\Gamma_n$ உம் முரணற்றது என்பதை~$n$ மீது தொகுத்தறிதலால்
@@ -105,7 +99,6 @@ $\Gamma'$ முரணுடையது எனில், ஏதோ $n$ க்�
 தேற்றத்தின் கருதுகோள். தொகுத்தறிதல் படிக்கு, $\Gamma_{n}$ முரணற்றது என்றும்,
 ஆனால் $\Gamma_{n+1} = \Gamma_n \cup \{!D_n\}$ முரணுடையது என்றும் கொள்வோம்.
 
-% SEGMENT OLP-0130-S07
 $!D_n$ என்பது
 \iftag{prvEx}
 {$\lexists[x_{n}][!A_{n}(x_n)] \lif !A_{n}(c_{n})$}
@@ -115,7 +108,6 @@ $!D_n$ என்பது
 முறையால் (காண்க \olref{defn:henkin-exp}), $c_n$ ஆனது~$!A_n(x_n)$ இலும்
 $\Gamma_n$ இலும் வராது.
 
-% SEGMENT OLP-0130-S08
 $\Gamma_n \cup \{!D_n\}$ முரணுடையது எனில், $\Gamma_n
 \Proves \lnot !D_n$; ஆகவே பின்வருவன இரண்டும் அமையும்:
 \iftag{prvEx}{
@@ -147,7 +139,6 @@ $\Gamma_n \Proves \lforall[x_n][\lnot !A_n(x_n)]$}
 $\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$};
 ஆகவே $\Gamma_n$ தானே முரணுடையது.
 
-% SEGMENT OLP-0130-S09
 \iftag{prvEx}
 {(பின்வருவதைக் கவனிக்கவும்:
 \iftag{prvAll}
@@ -161,7 +152,6 @@ $\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$};
 $\Gamma_n \cup \{ !D_n\}$ முரணற்றது.
 \end{proof}
 
-% SEGMENT OLP-0130-S10
 \begin{explain}
 செறிவுற்ற \emph{நிறைவான}, முரணற்ற கணங்கள் பின்வரும் பண்பைக் கொண்டுள்ளன
 என்பதை இப்போது காட்டுவோம்: \iftag{prvAll}{ஓர் அனைத்தளவையிட்ட !!{sentence}
@@ -173,7 +163,6 @@ $\Gamma_n \cup \{ !D_n\}$ முரணற்றது.
 வாக்கியங்களையும் மெய்யாக்குகிறது என்பதைக் காட்ட இதைப் பயன்படுத்துவோம்.
 \end{explain}
 
-% SEGMENT OLP-0130-S11
 \begin{prop}\ollabel{prop:saturated-instances}
 $\Gamma$ நிறைவானதாகவும், முரணற்றதாகவும், செறிவுற்றதாகவும் உள்ளது என்க.
 \begin{tagenumerate}{prvEx,prvAll}
@@ -184,7 +173,6 @@ $\Gamma$ நிறைவானதாகவும், முரணற்றதா
 \end{tagenumerate}
 \end{prop}
 
-% SEGMENT OLP-0130-S12
 \begin{proof}
   \begin{tagenumerate}{prvEx,prvAll}
   \tagitem{prvEx}{%
@@ -203,7 +191,6 @@ $\Gamma$ நிறைவானதாகவும், முரணற்றதா
     \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-prov-in} படி,
     $\lexists[x][!A(x)] \in \Gamma$.}}{}
 
-% SEGMENT OLP-0130-S13
   \tagitem{prvAll}{%
     \iftag{probAll}{பயிற்சி.}{எல்லா மூடிய சொற்கள்~$t$ க்கும்
       $!A(t) \in \Gamma$ என்க. இதற்கு மாறாக,

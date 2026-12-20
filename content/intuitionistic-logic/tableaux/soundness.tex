@@ -1,4 +1,3 @@
-% SEGMENT OLP-0515-S01
 % Part: intuitionistic-logic
 % Chapter: tableaux
 % Section: soundness
@@ -21,7 +20,6 @@
   நிறுவுவது எளிது: ஏதோவொரு $\mModel{M}$ மற்றும் உலகம்~$w$ க்கு,
   எல்லா $i=1$, \dots,~$n$ க்கும் $\mSat{M}{!B_i}[w]$, ஆனால்
   $\mSat/{M}{!A}[w]$ எனில் எந்த !!{tableau} உம் மூட முடியாது.
-  % SOURCE CORRECTION TA-IL-019: a countermodel makes A false, not true.
   அத்தகைய எதிர்மாதிரி, !!{tableau} இன் தொடக்க எடுகோள்கள்
   நிறைவுறத்தக்கவை என்று காட்டுகிறது.  !!a{tableau} கிளையிலுள்ள எல்லா
   முன்னொட்டுள்ள !!{formula}s உம் நிறைவுறத்தக்கவையாக இருக்கும்போதெல்லாம்,
@@ -82,7 +80,6 @@ $\sigma.{*}$ என்பது $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots{
   எப்போதும் $\mSat/{M}{\lfalse}[f(\sigma)]$ என்பதால்,
   $\sFmla{\True}{\lfalse}$ ஐக் கொண்ட~$\Gamma$
   நிறைவுறத்தக்கதல்ல.
-  % SOURCE CORRECTION TA-IL-020: retain the prefix on the true-falsity signed formula.
 
   அந்த இரண்டு எதிர்க் குறியிட்ட வாய்பாடுகளையும் நிறைவுசெய்யும்
   மாதிரி~$\mModel{M}$ மற்றும் $P(\Gamma)$ இன் பொருள்கோள்~$f$ ஆகியவையும்
@@ -92,7 +89,6 @@ $\sigma.{*}$ என்பது $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots{
   $\mSat{M}{!A}[f(\sigma)]$. எனவே
   $\mSat{M}{!A}[f(\sigma)]$ மற்றும்
   $\mSat/{M}{!A}[f(\sigma.{*})]$ ஆகிய இரண்டும் மெய்யாக முடியாது.
-  % SOURCE CORRECTION TA-IL-021: restore f on the accessible prefix and evaluate A there.
 \end{proof}
 
 \begin{thm}[சரித்தன்மை]
@@ -157,7 +153,6 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ எனவும் இருக்கட்�
 \item $\sFmla{\False}{!B \lor !C} \in \Gamma$ க்கு
   $\TRule{\False}{\lor}$ ஐப் பயன்படுத்துவதால் கிளை விரிவாக்கப்படுகிறது:
   பயிற்சி.
-  % SOURCE CORRECTION TA-IL-022: restore the prefix on the false-disjunction premise.
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$ க்கு
   $\TRule{\False}{\lif}$ ஐப் பயன்படுத்துவதால் கிளை விரிவாக்கப்படுகிறது.
   இதனால் $\sFmla{\True}{!B}[\sigma.n]$ மற்றும்
@@ -183,7 +178,6 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ எனவும் இருக்கட்�
   $f(\sigma') = f'(\sigma')$ என்பதால், $\mSat{M}{\Gamma}[f']$.
   எனவே $\mModel{M}, f'$ ஆனது $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ ஐ
   நிறைவுசெய்கிறது.
-  % SOURCE CORRECTION TA-IL-023: extend the branch by the two rule conclusions.
 \end{enumerate}
 இப்போது இரு முன்னுரைகளைக் கொண்டிருக்கக்கூடிய உய்த்தறிகளைப் பார்ப்போம்.
 \begin{enumerate}
@@ -229,7 +223,6 @@ $\Gamma \Proves !A$ எனில் $\Gamma \Entails !A$.
   ஆனால் \olref{thm:tableau-soundness} இன்படி, மூடிய !!{tableau} ஒன்றைக்
   கொண்டிருப்பதால் $\Delta$ நிறைவுறத்தக்கதல்ல; இது முரண். எனவே
   $\Gamma \Proves !A$.
-  % SOURCE CORRECTION TA-IL-024: conclude entailment, the goal of this corollary.
 \end{proof}
 
 \begin{cor}

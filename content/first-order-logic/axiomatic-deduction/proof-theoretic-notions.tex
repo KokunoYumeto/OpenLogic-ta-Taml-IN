@@ -1,4 +1,3 @@
-% SEGMENT OLP-0118-S01
 % Part: first-order-logic
 % Chapter: axiomatic-deduction
 % Section: proof-theoretic-notions
@@ -13,7 +12,6 @@
 
 \olsection{நிறுவல்-கோட்பாட்டுக் கருத்துகள்}
 
-% SEGMENT OLP-0118-S02
 \begin{explain}
 பல முக்கியமான பொருண்மைக் கருத்துகளை
 (\iftag{FOL}{செல்லுபடித்தன்மை}{மெய்மம்}, பின்விளைவு,
@@ -26,28 +24,24 @@
 தேற்றம்} மற்றும் \emph{நிறைவுத் தேற்றம்} ஆகியவற்றின் உள்ளடக்கம்.
 \end{explain}
 
-% SEGMENT OLP-0118-S03
 \begin{defn}[!!^{derivability}]
 !!^a{formula}~$!A$ இல் முடியும், $\Gamma$ இலிருந்து ஒரு
 !!{derivation} இருந்தால், $!A$ ஆனது~$\Gamma$ இலிருந்து
 \emph{!!{derivable}}; இதனை $\Gamma \Proves !A$ என்று எழுதுகிறோம்.
 \end{defn}
 
-% SEGMENT OLP-0118-S04
 \begin{defn}[தேற்றங்கள்]
 வெற்றுக் கணத்திலிருந்து !!^a{formula}~$!A$ இன் !!a{derivation} இருந்தால்,
 $!A$ ஒரு \emph{தேற்றம்}. $!A$ தேற்றமாக இருந்தால் $\Proves !A$ என்றும்,
 இல்லையெனில் $\Proves/ !A$ என்றும் எழுதுகிறோம்.
 \end{defn}
 
-% SEGMENT OLP-0118-S05
 \begin{defn}[முரணின்மை]
 !!{formula}s கொண்ட ஒரு கணம்~$\Gamma$, $\Gamma\Proves/ \lfalse$ எனில்,
 அப்போதும் அப்போது மட்டுமே \emph{முரணற்றது}; இல்லையெனில் அது
 \emph{முரணுடையது}.
 \end{defn}
 
-% SEGMENT OLP-0118-S06
 \begin{prop}[தற்சுட்டுப் பண்பு]
 \ollabel{prop:reflexivity}
 $!A \in \Gamma$ எனில், $\Gamma \Proves !A$.
@@ -58,7 +52,6 @@ $!A \in \Gamma$ எனில், $\Gamma \Proves !A$.
   !!a{derivation}.
 \end{proof}
 
-% SEGMENT OLP-0118-S07
 \begin{prop}[ஒருபோக்குத்தன்மை]
 \ollabel{prop:monotonicity}
 $\Gamma \subseteq \Delta$ மற்றும் $\Gamma \Proves !A$ எனில், $\Delta
@@ -70,7 +63,6 @@ $\Gamma$ இலிருந்து~$!A$ இன் எந்த !!{derivation} 
 $!A$ இன் !!a{derivation} உம் ஆகும்.
 \end{proof}
 
-% SEGMENT OLP-0118-S08
 \begin{prop}[கடப்புப் பண்பு]
 \ollabel{prop:transitivity}
 $\Gamma \Proves !A$ மற்றும் $\{!A\} \cup \Delta \Proves
@@ -94,13 +86,11 @@ $\Gamma \Proves !A$ மற்றும் $\{!A\} \cup \Delta \Proves
   அதே விதியால் நியாயப்படுத்தப்படுகிறது.
 \end{proof}
 
-% SEGMENT OLP-0118-S09
 $\Gamma \Proves !A$ மற்றும் $!A \Proves !B$ எனில், குறிப்பாக $\Gamma
 \Proves !B$ என்பதே இதன் பொருள் என்பதைக் கவனிக்கவும். மேலும் $!A_1,
 \dots, !A_n \Proves !B$ என்றும், ஒவ்வொரு~$i$ க்கும் $\Gamma \Proves !A_i$
 என்றும் இருந்தால், $\Gamma \Proves !B$ என்பதும் பின்வருகிறது.
 
-% SEGMENT OLP-0118-S10
 \begin{prop}
 \ollabel{prop:incons}
 ஒவ்வொரு~$!A$ க்கும் $\Gamma \Proves !A$ எனில், அப்போதும் அப்போது மட்டுமே
@@ -123,7 +113,6 @@ $\Gamma$ முரணுடையது.
 \end{prob}
 \tagendprob
 
-% SEGMENT OLP-0118-S11
 \begin{prop}[இறுக்கத்தன்மை]
 \ollabel{prop:proves-compact}
   \begin{enumerate}

@@ -1,4 +1,3 @@
-% SEGMENT OLP-0702-S01
 % Part: proof-theory
 % Chapter: sequent-calculus
 % Section: proof-examples
@@ -39,7 +38,6 @@ $!A \ident !C$, $!B \ident !D \lif !E$
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
 
-% SEGMENT OLP-0702-S02
 இந்த எண்ணத்தை மீண்டும் பயன்படுத்தி,
 $!D \lif !E$ ஐச் செயலுக்குரிய வாய்பாடாக
 எடுத்தால் கிடைப்பது:
@@ -68,7 +66,6 @@ $\LeftR{\lif}$ விதியைப் பயன்படுத்த வேண
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
 
-% SEGMENT OLP-0702-S03
 மேலுள்ள இடதுபுற உச்சித் தொடரணியில்
 உள்ள $!C \land !D$ என்ற !!{formula} வை
 முதன்மையாகக் கொண்டு $\RightR{\land}$
@@ -97,7 +94,6 @@ $\LeftR{\lif}$ விதியைப் பயன்படுத்த வேண
 உள்ளது. ஆனால் அவை இன்னும் முற்றிலும்
 அடிக்கோள்களாகவில்லை.
 
-% SEGMENT OLP-0702-S04
 \Log{G1c} இல் உச்சித் தொடரணிகளுக்கான
 !!{proof}s ஐ $!A \Sequent !A$ என்ற வடிவிலான
 அடிக்கோள்களிலிருந்து தர வேண்டும்.
@@ -151,7 +147,6 @@ $!D, !C \Sequent !E, !C$ ஐப் பின்வருமாறு
 இந்த \Log{G1c} நிறுவல்
 \emph{திட்டவடிவமானது}.
 
-% SEGMENT OLP-0702-S05
 \Log{G3c} இல் அடிக்கோள்கள்
 $!A, \Gamma \Sequent \Delta, !A$
 என்ற வடிவிலான தொடரணிகள்; இங்கு
@@ -179,7 +174,6 @@ $!A$ அணுவாக இல்லாவிட்டாலும்,
 $!A$ இன் ஆழம்~$\depth{!A}$ மீது
 தொகுத்தறிந்து இதைக் காட்டலாம்.
 
-% SEGMENT OLP-0702-S06
 \begin{defn}\ollabel{defn:depth}
  !!a{formula} வின்
 \emph{ஆழம்}~$\depth{!A}$
@@ -197,7 +191,6 @@ $!A$ இன் ஆழம்~$\depth{!A}$ மீது
 \end{enumerate}
 \end{defn}
 
-% SEGMENT OLP-0702-S07
 எந்தச் சொல்~$t$ க்கும்
 $\depth{A(x)} = \depth{A(t)}$
 என்பதை நிறுவுவது கடினமல்ல.
@@ -215,7 +208,6 @@ $\depth{A(x)} = \depth{A(t)}$
 தொகுத்தறிந்து பின்வரும் முடிவைப் போன்ற
 சில முடிவுகளை நிறுவலாம்.
 
-% SEGMENT OLP-0702-S08
 \begin{prop}\ollabel{prop:G1c-axioms}
 எந்த~$!A$ க்கும்,
 $!A \Sequent !A$ என்பதற்கான
@@ -238,7 +230,6 @@ $!D$ க்கும் அணு அடிக்கோள்களிலிர�
 $\Log{G1c} \Proves !D \Sequent !D$
 என்பதே தொகுத்தறிதல் கருதுகோள்.
 
-% SEGMENT OLP-0702-S09
 $!A \ident \lnot !B$ எனில்,
 $\depth{!B} < \depth{!A}$.
 தொகுத்தறிதல் கருதுகோளால் அணு
@@ -258,7 +249,6 @@ $\depth{!B} < \depth{!A}$.
 \DisplayProof
 \]
 
-% SEGMENT OLP-0702-S10
 $!A \ident (!B \land !C)$ எனில்,
 $\depth{!B} < \depth{!A}$ மற்றும்
 $\depth{!C} < \depth{!A}$.
@@ -297,7 +287,6 @@ $!B \land !C \Sequent !B \land !C$
 \DisplayProof
 \]
 
-% SEGMENT OLP-0702-S11
 இப்போது $!A \ident \lforall[x][B(x)]$
 என்க. $\lforall[x][B(x)]$ இல்
 வராத !!a{constant}~$c$ ஐ எடுக்கவும்.
@@ -323,7 +312,6 @@ $!B(c) \Sequent !B(c)$ என்பதற்கான
 எஞ்சிய நிலைகள் பயிற்சிகளாக விடப்படுகின்றன.
 \end{proof}
 
-% SEGMENT OLP-0702-S12
 \begin{prob}
   $!A \ident (!B \lor !C)$,
   $!A \ident (!B \lif !C)$ மற்றும்
@@ -355,7 +343,6 @@ $\Delta = \emptyset$ எனில், முதல் !!{proof} \Log{G1i} இல
 ஏனெனில் அதன் ஒரு தொடரணியின் வலப்புறத்தில்
 $!B$ மற்றும்~$\lnot !B$ இரண்டும் உள்ளன.
 
-% SEGMENT OLP-0702-S13
 $!A \ident \lforall[x][!B(x)]$
 என்ற நிலையிலோ, \Log{G1c} இலும்
 விதிகளை மாற்று வரிசையில் பயன்படுத்த
@@ -381,7 +368,6 @@ $!A$ அணுவாக \emph{இருக்க வேண்டியதில�
 என்றாலும், \Log{G3c} இல் நிறுவத்தக்கது.
 \end{prop}
 
-% SEGMENT OLP-0702-S14
 \begin{proof}
 இந்த நிறுவல் \olref{prop:G1c-axioms}
 இன் நிறுவலை மிகவும் ஒத்தது; ஆனால்
@@ -430,7 +416,6 @@ $!B, !C, \Gamma \Sequent \Delta, !C$
 \DisplayProof
 \]
 
-% SEGMENT OLP-0702-S15
 $!A \ident \lforall[x][!B(x)]$
 எனில், $\lforall[x][!B(x)]$,
 $\Gamma$, ~$\Delta$ ஆகியவற்றில்
@@ -458,7 +443,6 @@ $\RightR{\lforall}$ இன் தனிமாறி
 நிபந்தனை நிறைவேறுகிறது.
 \end{proof}
 
-% SEGMENT OLP-0702-S16
 \begin{prob}
   $!A \ident (!B \lif !C)$ மற்றும்
   $!A \ident \lexists[x][B(x)]$

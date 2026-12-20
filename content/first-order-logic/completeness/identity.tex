@@ -8,10 +8,8 @@
 
 \olfileid[ta]{fol}{com}{ide}
 
-% SEGMENT OLP-0133-S01
 \olsection{சமனியம்}
 
-% SEGMENT OLP-0133-S02
 \begin{explain}
 முந்தைய பிரிவில் தரப்பட்ட சொல் மாதிரியின் கட்டமைப்பு,~$\eq$ ஐக் கொண்டிராத
 கணங்கள்~$\Gamma$ க்கான முதல்தர தருக்கத்தின் நிறைவை நிறுவப் போதுமானது. அந்தச்
@@ -25,7 +23,6 @@ $\eq[t][t']$ பொய். இருப்பினும், ``பகுத்�
 கட்டமைப்பைப் பயன்படுத்தி இதைச் சரிசெய்யலாம்.
 \end{explain}
 
-% SEGMENT OLP-0133-S03
 \begin{defn}
   $\Gamma^*$ ஆனது~$\Lang L$ இலுள்ள வாக்கியங்களைக் கொண்ட முரணற்ற,
   !!{complete} கணம் என்க. $\Lang L$ இன் மூடிய சொற்களின் கணத்தின் மீது
@@ -35,7 +32,6 @@ $\eq[t][t']$ பொய். இருப்பினும், ``பகுத்�
   \]
 \end{defn}
 
-% SEGMENT OLP-0133-S04
 \begin{prop}
 \ollabel{prop:approx-equiv}
 $\approx$ என்ற உறவு பின்வரும் பண்புகளைக் கொண்டுள்ளது:
@@ -58,7 +54,6 @@ $\approx$ என்ற உறவு பின்வரும் பண்பு�
 \end{enumerate}
 \end{prop}
 
-% SEGMENT OLP-0133-S05
 \begin{proof}
 $\Gamma^*$ முரணற்றதாகவும் !!{complete} ஆகவும் இருப்பதால், $\eq[t][t'] \in
 \Gamma^*$ அப்போதும் அப்போது மட்டுமே $\Gamma^* \Proves \eq[t][t']$. ஆகவே
@@ -69,7 +64,6 @@ $\Gamma^*$ முரணற்றதாகவும் !!{complete} ஆகவு�
 \item $\Gamma^* \Proves \eq[t][t']$ மற்றும் $\Gamma^* \Proves
   \eq[t'][t'']$ எனில், $\Gamma^* \Proves \eq[t][t'']$.
 \item $\Gamma^* \Proves \eq[t][t']$ எனில்,
-% SOURCE CORRECTION TA-COM-003: remove the duplicated comma from the function term.
 \[
 \Gamma^* \Proves
 \eq[\Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n}][\Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}]
@@ -85,12 +79,10 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ க்கும் பொருந்து�
 \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0133-S06
 \begin{prob}
 \olref[fol][com][ide]{prop:approx-equiv} இன் நிறுவலை நிறைவுசெய்க.
 \end{prob}
 
-% SEGMENT OLP-0133-S07
 \begin{defn}
 $\Gamma^*$ ஆனது~$\Lang L$ என்ற மொழியிலுள்ள முரணற்ற, !!{complete} கணம்
 எனவும், $t$ ஒரு மூடிய சொல் எனவும், $\approx$ முந்தைய வரையறையில்
@@ -101,7 +93,6 @@ $\Gamma^*$ ஆனது~$\Lang L$ என்ற மொழியிலுள்ள
 மேலும் $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
 \end{defn}
 
-% SEGMENT OLP-0133-S08
 \begin{defn}
 \ollabel{defn:term-model-factor}
 $\Struct M = \Struct M(\Gamma^*)$ என்பது~\olref[mod]{defn:termmodel} இல்
@@ -119,7 +110,6 @@ $\Struct{\equivclass{M}{\approx}}$ என்பது பின்வரும�
 \end{enumerate}
 \end{defn}
 
-% SEGMENT OLP-0133-S09
 \begin{explain}
 $\equivclass{\Trm[L]}{\approx}$ இன் உறுப்புகளை
 $\equivrep{t}{\approx}$ என்று குறிப்பிட்டு, அதாவது
@@ -143,7 +133,6 @@ $\equivrep{t'}{\approx} \notin \Assign{R}{\equivclass{M}{\approx}}$ ஐக்
 இது நிகழாது என்பதை~\olref{prop:approx-equiv} உறுதிசெய்கிறது.
 \end{explain}
 
-% SEGMENT OLP-0133-S10
 \begin{prop}
 $\Struct{\equivclass{M}{\approx}}$ நன்கு வரையறுக்கப்பட்டுள்ளது. அதாவது,
 $t_1$, \dots, $t_n$, $t_1'$, \dots, $t_n'$ ஆகியவை மூடிய சொற்களாகவும்,
@@ -168,7 +157,6 @@ $t_i \approx t_i'$ ஆகவும் இருந்தால்,
 $n$ மீதான தொகுத்தறிதலாலும்~\olref{prop:approx-equiv} இலிருந்தும் கிடைக்கிறது.
 \end{proof}
 
-% SEGMENT OLP-0133-S11
 சொல் மாதிரியைப் போலவே, மெய்மை துணைத்தேற்றத்தை நிறுவுவதற்கு முன் பின்வரும்
 துணைத்தேற்றம் தேவை.
 
@@ -185,7 +173,6 @@ $n$ மீதான தொகுத்தறிதலாலும்~\olref{prop
 \olref[fol][com][ide]{lem:val-in-termmodel-factored} இன் நிறுவலை நிறைவுசெய்க.
 \end{prob}
 
-% SEGMENT OLP-0133-S12
 \begin{lem}
 \ollabel{lem:truth}
 எல்லா வாக்கியங்கள்~$!A$ க்கும், $\Sat{\equivclass{M}{\approx}}{!A}$ அப்போதும்
@@ -204,7 +191,6 @@ $n$ மீதான தொகுத்தறிதலாலும்~\olref{prop
 \end{align*}
 \end{proof}
 
-% SEGMENT OLP-0133-S13
 \begin{digress}
 $\Struct{M(\Gamma^*)}$ எப்போதும் !!{enumerable} ஆகவும் முடிவிலியாகவும்
 இருந்தாலும், $\Struct{\equivclass{M}{\approx}}$ இறுதிக்குட்பட்டதாக இருக்கலாம்

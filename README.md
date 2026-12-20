@@ -1,59 +1,40 @@
-# Open Logic — தமிழ்
+# Open Logic Text: தமிழ் மொழிபெயர்ப்பு
 
-## தொகுத்தலும் திருத்தமும்
+இது [Open Logic Text](https://openlogicproject.org/) நூலின் தமிழ் மொழிபெயர்ப்பு. மூலநூல், முறைசார்ந்த தருக்கத்தின் அறிமுகப் பாடத்தை முடித்த மாணவர்களுக்காக எழுதப்பட்ட, கட்டணமின்றிப் பயன்படுத்தக்கூடிய, பகுதிகளாக அமைந்த தருக்கவியல் பாடநூல். உள்ளடக்கம்: கணங்கள், தொடர்புகள், சார்புகள்; கூற்றுத் தருக்கவியல், முதல்தர தருக்கம்; மாதிரிக் கோட்பாடு; கணிப்புத்தன்மை; டியூரிங் பொறிகள்; முழுமையின்மை; இரண்டாம்தரத் தருக்கம்; லாம்டா கலனம்; பல்மதிப்பு, வாய்ப்புநிலை, உள்ளுணர்வுவாதத் தருக்கங்கள், உண்மைக்கு மாறான நிபந்தனைக் கூற்றுகள்; நிறுவல் கோட்பாடு; கணக் கோட்பாடு; நிறுவல் முறைகள்; தருக்கவியலின் வரலாறு.
 
-இந்தக் களஞ்சியத்தை OpenLogic இல் locale/ta எனக் குளோன் செய்யுங்கள். கீழுள்ள கட்டளைகள் முழு உரை, பிழைத்திருத்தப் பதிப்பு, ஓர் அத்தியாயம் ஆகியவற்றைத் தொகுக்கின்றன. content/ கோப்புகளின் திருத்தங்களுக்குப் புல் கோரிக்கை அனுப்புங்கள். கலைச்சொற்களுக்காக TERMS.tsv ஐப் பாருங்கள்; “X என்ற சொல்லை Y என மொழிபெயர்க்க வேண்டும்” என்றும் பரிந்துரைக்கலாம்.
+**[முழு உரையைப் பதிவிறக்குக (PDF)](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/latest/download/open-logic-complete-ta.pdf)**
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
-```
+## தொகுத்தல்
 
-
-# Open Logic — Tamil
-
-Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/ta`. Start the following commands in `locale/ta`. The root `latexmkrc` selects xelatex; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+இக்களஞ்சியம் OpenLogic மொழிப்பதிப்புகளின் அமைப்பைப் பின்பற்றுகிறது ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): இதை OpenLogic களஞ்சியத்திற்குள் `locale/ta` எனக் குளோன் செய்யுங்கள். XeLaTeX, latexmk ஆகியவை அடங்கிய அண்மைய TeX தொகுப்பு தேவை. `latexmkrc` கோப்பு XeLaTeX ஐத் தேர்ந்தெடுத்து, PDF பெயர்களில் `-ta` சேர்க்கிறது. தமிழ் எழுத்துருக்கள் `fonts/` இல் உள்ளன.
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN ta
+cd ta
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+கடைசி இரண்டு வரிகள் ஓர் அத்தியாயத்தைத் தொகுக்கின்றன. ஒரு பிரிவையோ பகுதியையோ இதே முறையில் தொகுக்கலாம்.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the historical `2e19d095` baseline hashes; the current `content/` tree follows accepted upstream English commit `a699128f` (with unaccepted proposals returned to `a699128f` in `v2.0.1-olp-a699128f`).
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/ta` of an OpenLogic checkout and run `latexmk` (XeLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
 
-The original credits and licenses remain in this repository. AI-translated by GPT-5.6 Sol and GPT-6 Sol (OpenAI Codex), at reasoning effort ultra (GPT-5.6 Sol: the first 570 units; GPT-6 Sol: the remaining 152 units, the later corrections and the compilation); earlier sync, EPUB build, and layout migration by GPT-6 Astra (ChatGPT Pro mode); Open Logic `a699128f` restoration, typography/shaping repairs, visual verification, and packaging by Gemini 4 Neon (Google) at extra high effort; coordination and review by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed.
+## திருத்தங்கள்
 
-## Provenance and earlier instructions
+உரைத் திருத்தங்களை `content/` கோப்புகளுக்கான *pull request* ஆக அனுப்புங்கள். ஒரு கலைச்சொல்லை வேறுவிதமாக மொழிபெயர்க்க வேண்டும் எனக் கருதினால், “X ஐ Y என மொழிபெயர்க்க வேண்டும்” என்று ஓர் *issue* திறவுங்கள். கலைச்சொற்கள் `open-logic-config.sty`, [TERMS.tsv](TERMS.tsv) ஆகிய கோப்புகளில் உள்ளன.
 
-The supplied release instructions and credits are preserved byte for byte:
+## நன்றியும் உரிமமும்
 
-- [README.en.md](edition/README.en.original.md)
-- [README.md](edition/README.original.md)
+மூலநூல் [Open Logic Project](https://openlogicproject.org/) மற்றும் அதன் பங்களிப்பாளர்களின் படைப்பு. ஒவ்வொரு பகுதியின் மூலமும் `content/` கோப்புகளில் குறிப்பிடப்பட்டுள்ளது.
 
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
+மொழிபெயர்ப்பு, மறுபார்வை, அச்சுக்கோப்பு ஆகியவை செயற்கை நுண்ணறிவால் செய்யப்பட்டவை (KokunoYumeto தொகுப்பு); எந்த மனிதரும் சரிபார்க்கவில்லை. மொழிபெயர்ப்பு: OpenAI Codex இல் GPT-5.6 Sol, GPT-6 Sol (Ultra). டிசம்பர் 2026 ஆங்கில உரைக்கு ஏற்ப: GPT-6 Astra (ChatGPT Pro முறை), Gemini 4 Neon (Google, effort extra high). தற்போதைய அமைப்பு: Claude Opus 5.5 (Anthropic, effort max). முந்தைய பதிப்புகளும் அவற்றின் குறிப்புகளும் பதிவுகளும் [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/tree/archive/edition-2026-12) கிளையிலும் [வெளியீடுகளிலும்](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases) உள்ளன.
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
+இந்த உரை [கிரியேட்டிவ் காமன்ஸ் பெயர்சுட்டுதல் 4.0 பன்னாட்டு உரிமத்தின்](https://creativecommons.org/licenses/by/4.0/deed.ta) கீழ் வழங்கப்படுகிறது. [நிழற்படங்களுக்குத்](https://github.com/OpenLogicProject/photos) தனி விதிமுறைகள் உள்ளன; அவை நூலின் இறுதியில் உள்ள படங்களுக்கான நன்றியுரையில் தரப்பட்டுள்ளன. எழுத்துருக்கள் SIL Open Font License இன் கீழ் உள்ளன (`fonts/NOTO-LICENSE.txt`).
 
-[Published editions](EDITIONS.tsv)
-
-[LICENSE.md](LICENSE.md)
-
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
-
-This documentation was finalized by GPT-6 Astra (ChatGPT Pro mode) and updated for `v2.0.1-olp-a699128f` by Gemini 4 Neon (Google) at extra high effort with Claude Opus 5.5 (Anthropic) at effort max. AI-translated / AI-produced; no independent human or native-speaker review is claimed. New documentation: CC BY 4.0.
-
-
-## வெளியீட்டுக் கோப்புகள் / Output filenames (26.12)
-
-- `open-logic-complete-ta.pdf`
-- `open-logic-debug-ta.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-ta.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
+[மற்ற மொழிபெயர்ப்புகள்](https://kokunoyumeto.github.io/OpenLogic-translations/)

@@ -1,4 +1,3 @@
-% SEGMENT OLP-0090-S01
 % Part: first-order-logic
 % Chapter: natural-deduction
 % Section: proving-things-quant
@@ -18,7 +17,6 @@
 விதிகளை முதலில் கவனிக்க முயல்வது உதவும் (நிறைவுற்ற நிறுவலில் அவை கீழ்ப்பகுதியில்
 இருக்கும்).
 
-% SEGMENT OLP-0090-S02
 !!{formula}~$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$ இன்
 !!a{derivation} ஐ எவ்வாறு கொடுப்போம் எனப் பார்ப்போம். வழக்கம்போல் தொடங்கி,
 பின்வருமாறு எழுதுகிறோம்:
@@ -50,7 +48,6 @@ $\lexists[x][!A(x)]$ இலோ அது சார்ந்திருக்க
 \UnaryInfC{$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S03
 $\lnot \lforall[x][!A(x)]$ ஐ வருவிக்க \Intro{\lnot} விதியைப் பயன்படுத்த
 முயல்வோம். கூடுதல் எடுகோளாக $\lforall[x][!A(x)]$ ஐப் பயன்படுத்தியும் இருக்கக்
 கூடிய ஒரு முரண்பாட்டை நாம் வருவிக்க வேண்டும். இந்த முரண்பாடு,
@@ -68,7 +65,6 @@ $\lnot \lforall[x][!A(x)]$ ஐ வருவிக்க \Intro{\lnot} வித�
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S04
 முரண்பாட்டைப் பெறுவதற்கு நெருங்கிவிட்டதாகத் தெரிகிறது. பயன்படுத்துவதற்கு
 மிக எளிய விதி தனிமாறி நிபந்தனை ஏதும் இல்லாத \Elim{\lforall}. அனைத்தளவிட்ட
 $x$ க்குப் பதிலாக நாம் விரும்பும் எந்தச் சொல்லையும் பயன்படுத்தலாம்; ஆகவே
@@ -89,14 +85,12 @@ $x$ க்குப் பதிலாக நாம் விரும்பு�
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S05
 குறிப்பாக அளவையடைகளைக் கையாளும்போது, தனிமாறி நிபந்தனை மீறப்படவில்லை என்பதை
 இந்த நிலையில் மீண்டும் சரிபார்ப்பது முக்கியம். தனிமாறி நிபந்தனைக்கு உட்பட்டு
 நாம் பயன்படுத்திய ஒரே விதி \Elim{\exists}; அதன் தனிமாறி~$a$ அது சார்ந்த எந்த
 எடுகோளிலும் இடம்பெறவில்லை. ஆகவே இது சரியான !!{derivation}.
 \end{ex}
 
-% SEGMENT OLP-0090-S06
 \begin{ex}
 சிலவேளைகளில் சில !!{formula}s இலிருந்து மற்றோர் !!{formula} ஐ வருவிக்கலாம்.
 இந்நிலைகளில் விடுவிக்கப்படாத எடுகோள்கள் இருக்கலாம். நமது இறுதி இலக்குடன்
@@ -111,7 +105,6 @@ $\lforall[x][(!B(x) \lif !C(x,b))]$ ஆகியவற்றிலிருந�
 \UnaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S07
 நாம் பயன்படுத்துவதற்கு இரண்டு முன்கோள்கள் உள்ளன. முதலாவதைப் பயன்படுத்த,
 அதாவது $\lexists[x][(!A(x) \land !B(x))]$ இலிருந்து
 $\lexists[x][!C(x, b)]$ இன் !!a{derivation} ஐக் கண்டறிய முயல, \Elim{\lexists}
@@ -125,7 +118,6 @@ $\lexists[x][!C(x, b)]$ இன் !!a{derivation} ஐக் கண்டறி�
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S08
 நாம் கையாளும் இரு எடுகோள்களிலும்~$!B$ பொதுவாக உள்ளது. இப்போது
 \Elim{\land} ஐப் பயன்படுத்தி~$!B(a)$ ஐத் தனியாகப் பிரித்தெடுப்பது பயனுள்ளதாக
 இருக்கலாம்.
@@ -140,7 +132,6 @@ $\lexists[x][!C(x, b)]$ இன் !!a{derivation} ஐக் கண்டறி�
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S09
 நாம் பயன்படுத்த வேண்டிய இரண்டாம் எடுகோள்
 $\lforall[x][(!B(x) \lif !C(x,b))]$. தனிமாறி நிபந்தனை இல்லாததால்,
 \Elim{\lforall} ஐப் பயன்படுத்தி $x$ க்கு !!{constant}~$a$ ஐ இட்டு
@@ -164,7 +155,6 @@ $!B(a)$ இரண்டும் நம்மிடம் உள்ளன. அ�
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S10
 இலக்கிற்கு மிக அருகில் வந்துவிட்டோம்!{} \Intro{\lexists} இன் ஒரே பயன்பாட்டில்
 இலக்கை அடைகிறோம்.
 \begin{prooftree}
@@ -188,7 +178,6 @@ $!B(a)$ இரண்டும் நம்மிடம் உள்ளன. அ�
 இது சரியான !!{derivation} என நம்பலாம்.
 \end{ex}
 
-% SEGMENT OLP-0090-S11
 \begin{ex}
 எடுகோள்கள்~$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$ மற்றும்
 $\lnot\lexists[y][!B(y)]$ ஆகியவற்றிலிருந்து
@@ -199,7 +188,6 @@ $\lnot\lexists[y][!B(y)]$ ஆகியவற்றிலிருந்து
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S12
 !!{derivation}[gen] கடைசி வரி ஒரு மறுப்பு; ஆகவே \Intro{\lnot} ஐப் பயன்படுத்த
 முயல்வோம். இதற்கு ஒரு முரண்பாட்டை எவ்வாறு !!{derive} செய்வது என்று கண்டறிய
 வேண்டும்.
@@ -210,7 +198,6 @@ $\lnot\lexists[y][!B(y)]$ ஆகியவற்றிலிருந்து
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S13
 இதுவரை சரியாக உள்ளது. \Elim{\lforall} ஐப் பயன்படுத்தலாம்; ஆனால் இலக்கை
 அடைய அது உதவுமா என்பது தெளிவில்லை. அதற்குப் பதிலாக நமது எடுகோள்களில் ஒன்றைப்
 பயன்படுத்துவோம். $\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$ உடன்
@@ -225,7 +212,6 @@ $\lforall[x][!A(x)]$ ஐச் சேர்த்தால் \Elim{\lif} வி
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
 
-% SEGMENT OLP-0090-S14
 இப்போது பயன்படுத்துவதற்கு ஓர் இறுதி எடுகோள் உள்ளது; \Elim{\lnot} ஐப்
 பயன்படுத்தி முரண்பாட்டை அடைய அது உதவும் எனத் தெரிகிறது.
 \begin{prooftree}
@@ -241,7 +227,6 @@ $\lforall[x][!A(x)]$ ஐச் சேர்த்தால் \Elim{\lif} வி
 \end{prooftree}
 \end{ex}
 
-% SEGMENT OLP-0090-S15
 \begin{prob}
 பின்வருவனவற்றைக் காட்டும் !!{derivation}s ஐக் கொடுக்கவும்:
 \begin{enumerate}
@@ -257,7 +242,6 @@ $\lforall[x][!A(x)]$ ஐச் சேர்த்தால் \Elim{\lif} வி
 \end{enumerate}
 \end{prob}
 
-% SEGMENT OLP-0090-S16
 \begin{prob}
 பின்வருவனவற்றைக் காட்டும் !!{derivation}s ஐக் கொடுக்கவும்:
 \begin{enumerate}

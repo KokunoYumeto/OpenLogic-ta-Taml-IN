@@ -1,4 +1,3 @@
-% SEGMENT OLP-0107-S01
 % Part: first-order-logic
 % Chapter: tableaux
 % Section: provability-propositional
@@ -41,7 +40,6 @@
     \begin{oltableau}{}
       [\sFmla{\False}{\formula{A}}, just=\TAss
         [\sFmla{\True}{\formula{A} \land \formula{B}}, just=\TAss
-          % SOURCE CORRECTION TA-TAB-004: restore the two arguments of sFmla.
           [\sFmla{\True}{\formula{A}},just={\TRule{\True}{\land}[2]}
             [\sFmla{\True}{\formula{B}},just={\TRule{\True}{\land}[2]}, close
             ]
@@ -75,7 +73,6 @@
   \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0107-S02
 \begin{prop}\ollabel{prop:provability-lor}
   \begin{enumerate}
   \item $\{!A \lor !B, \lnot !A, \lnot !B\}$ முரணுடையது.
@@ -128,7 +125,6 @@
   \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0107-S03
 \begin{prop}\ollabel{prop:provability-lif}
   \begin{enumerate}
   \item \ollabel{prop:provability-lif-left} $!A, !A \lif !B \Proves !B$.
@@ -137,7 +133,6 @@
   \end{enumerate}
 \end{prop}
 
-\Needspace{12\baselineskip}% F4-012 ta166: retain this numbered proof setup and whole tableau.
 \begin{proof}
   \begin{enumerate}
     \item $\{\sFmla{\False}{!B}, \sFmla{\True}{!A \lif !B},

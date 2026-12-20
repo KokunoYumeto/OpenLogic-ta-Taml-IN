@@ -1,4 +1,3 @@
-% SEGMENT OLP-0119-S01
 % Part: first-order-logic 
 % Chapter: axiomatic-deduction 
 % Section: deduction-theorem
@@ -16,7 +15,6 @@
 
 \olsection{கழித்தல் தேற்றம்}
 
-% SEGMENT OLP-0119-S02
 நாம் கண்டபடி, அடிகோள் அமைப்பில் !!{derivation}s கொடுப்பது கடினமானது;
 !!{derivation}s ஐக் கண்டுபிடிப்பதும் கடினமாக இருக்கலாம். நீண்ட !!{formula}s பட்டியல்களை
 உண்மையில் எழுதுவதற்குப் பதிலாக, சில எளிய முடிவுகளைப் பயன்படுத்தி அத்தகைய
@@ -30,7 +28,6 @@ $!A \Proves !B$ எனில் $\Gamma \Proves !B$ என்று
 \olref[ptn]{prop:transitivity} உட்கிடையாகத் தருகிறது. இதோ மற்றோர் எளிய
 முடிவு; மோடஸ் போனென்ஸின் ஓர் ``மேல்நிலை'' வடிவம்:
 
-% SEGMENT OLP-0119-S03
 \begin{prop}
   \ollabel{prop:mp} $\Gamma \Proves !A$ மற்றும் $\Gamma \Proves !A \lif
   !B$ எனில், $\Gamma \Proves !B$.
@@ -46,17 +43,14 @@ $!A \Proves !B$ எனில் $\Gamma \Proves !B$ என்று
   \olref[ptn]{prop:transitivity} படி, $\Gamma \Proves !B$.
 \end{proof}
 
-% SEGMENT OLP-0119-S04
 இந்தச் சூழலில் நாம் பயன்படுத்தவிருக்கும் மிக முக்கியமான முடிவு கழித்தல்
 தேற்றம்:
 
-% SEGMENT OLP-0119-S05
 \begin{thm}[கழித்தல் தேற்றம்]
 \ollabel{thm:deduction-thm} $\Gamma \cup \{!A\} \Proves !B$ எனில்,
 அப்போதும் அப்போது மட்டுமே $\Gamma \Proves !A \lif !B$.
 \end{thm}
 
-% SEGMENT OLP-0119-S06
 \begin{proof}
 போதுமான நிபந்தனையை நிறுவும் திசை உடனடியாகப் பின்தொடர்கிறது. $\Gamma \Proves !A \lif !B$ எனில்,
 \olref[ptn]{prop:monotonicity} படி $\Gamma \cup \{!A\} \Proves !A \lif
@@ -100,18 +94,14 @@ $\Gamma \cup \{!A\} \Proves !C$. அவற்றுக்குரிய !!{deri
 தேவையானபடி $\Gamma \Proves !A \lif !B$ கிடைக்கும்.
 \end{proof}
 
-% SEGMENT OLP-0119-S07
 கழித்தல் தேற்றம் செல்லுபடியாகுமாறு துல்லியமாகவே \olref[prp]{ax:lif1},
 \olref[prp]{ax:lif2} ஆகியவை தேர்ந்தெடுக்கப்பட்டன என்பதைக் கவனிக்கவும்.
 
-% SEGMENT OLP-0119-S08
 !!{derivability} பற்றிய பின்வரும் பயனுள்ள உண்மைகளைப் பயிற்சிகளாக விடுகிறோம்.
 
-% SEGMENT OLP-0119-S09
 \begin{prop}
   \ollabel{prop:derivfacts}
 \begin{enumerate}
-% SOURCE CORRECTION TA-AXD-002: close the outer conditional's parenthesis.
 \item $\Proves (!A \lif !B) \lif ((!B \lif !C)
   \lif (!A \lif !C))$; \ollabel{derivfacts:a}
 \item $\Gamma \cup \{ \lnot !A\}
@@ -126,7 +116,6 @@ $\Gamma \cup \{!A\} \Proves !C$. அவற்றுக்குரிய !!{deri
 \end{enumerate}
 \end{prop}
 
-% SEGMENT OLP-0119-S10
 \tagprob{FOL}
 \begin{prob}
   \olref[fol][axd][ded]{prop:derivfacts} ஐ நிறுவுக.

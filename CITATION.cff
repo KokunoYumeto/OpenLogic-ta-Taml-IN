@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "இம்மொழிபெயர்ப்பை மேற்கோள் காட்டும்போது, ஆசிரியராக Open Logic Project ஐயும் பயன்படுத்திய பதிப்பையும் குறிப்பிடுக."
+title: "Open Logic Text: தமிழ் மொழிபெயர்ப்பு"
+type: software
+authors:
+  - name: "Open Logic Project"
+repository-code: "https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN"
+license: CC-BY-4.0
+abstract: >-
+  Open Logic Text நூலின் தமிழ் மொழிபெயர்ப்பு, OpenLogic மொழிப்பதிப்புகளின் அமைப்பில். மொழிபெயர்ப்பு, மறுபார்வை, அச்சுக்கோப்பு ஆகியவை செயற்கை நுண்ணறிவால் செய்யப்பட்டவை; எந்த மனிதரும் சரிபார்க்கவில்லை.
+preferred-citation:
+  type: book
+  title: "Open Logic Text: தமிழ் மொழிபெயர்ப்பு"
+  authors:
+    - name: "Open Logic Project"
+  translators:
+    - name: "OpenAI Codex, GPT-5.6 Sol and GPT-6 Sol (Ultra)"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN"
+references:
+  - type: book
+    title: "Open Logic Text"
+    authors:
+      - name: "Open Logic Project"
+    url: "https://openlogicproject.org/"

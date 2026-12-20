@@ -1,4 +1,3 @@
-% SEGMENT OLP-0366-S01
 % Part: lambda-calculus
 % Chapter: syntax
 % Section: eta
@@ -24,7 +23,6 @@ $\lambd[x][(fx)]$ என்ற எடுத்துக்காட்டைப�
   \[
     \lambd[x][M x] \eredone M \text{ இங்கு } x \notin FV(M)
   \]
-  % SOURCE CORRECTION TA-LAM-025: restore the FV macro omitted from the three frozen freshness formulas.
 \end{defn}
 
 \begin{defn}[$\beta\eta$-குறைத்தல், $\bered$] \ollabel{defn:bered}
@@ -74,7 +72,6 @@ $\eta$-சமானம் முக்கியமானது; ஏனெனி�
   நிறுவுவோம். அதாவது, $ext$ விதி $\equal[\eta]$ க்கு எதையும் சேர்ப்பதில்லை.
   அப்போது $\equal[\eta]$ ஆனது $\equal[\ext]$ ஐக் கொண்டிருக்கும்; மேலும்
   $M \equal[\ext] N$ எனில், $M \equal[\eta] N$.
-  % SOURCE CORRECTION TA-LAM-026: use the defined \ext rule symbol at the two frozen bare “ext” occurrences and resolve the adjoining grammar errors.
 
   $\equal[\eta]$ ஆனது \ext{} இன் கீழ் மூடியது என்று நிறுவ, \ext{} விதியால்
   பெறப்பட்ட ஏதேனும் $M \equal N$ க்கு, முன்னிபந்தனையாக $Mx

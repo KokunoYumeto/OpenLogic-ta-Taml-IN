@@ -1,4 +1,3 @@
-% SEGMENT OLP-0643-S01
 % Part: first-order-logic
 % Chapter: axiomatic-deduction
 % Section: provability
@@ -24,7 +23,6 @@ $\Delta$ இன் முடிவுறு உட்கணமாகும். �
 !!a{derivation}, $\Delta \Proves !A$ என்பதையும் காட்டுகிறது.
 \end{proof}
 
-% SEGMENT OLP-0643-S02
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ என்பது,
 $\Gamma\cup \{\lnot!A \}$ முரணுடையதாக இருந்தால், அப்போதும் அப்போது
 மட்டுமே ஆகும். \end{prop}
@@ -64,7 +62,6 @@ $\Gamma \Proves !B$ ஆகிய இரண்டும் கிடைக்க�
 \lnot !A$ அல்லது $\Gamma \Proves !B$ எனில், $\Gamma \Proves
 !A \lif !B$.}{} \end{enumerate} \end{prop}
 
-% SEGMENT OLP-0643-S03
 \begin{proof}
 \begin{enumerate}
 \item $\Gamma_0 \cup \{!A\} \Proves \lfalse$ எனக் கொள்வோம்.
@@ -102,7 +99,6 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ எனக் கொள்வோம
 $\Gamma_0 \subseteq \Gamma$ மற்றும் $\Gamma_1 \subseteq \Gamma$ என்பதால்,
 $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. எனவே $\Gamma \Proves \lfalse$.
 
-% SEGMENT OLP-0643-S04
 % prop:provability-lor-left
 \tagitem{defOr}{}{\iftag{probOr}{பயிற்சி.}{பயிற்சி.}}
 
@@ -169,12 +165,10 @@ $\Gamma \Proves !B$ என்பதற்கான நிறுவலும் �
 \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0643-S05
 \begin{probtag}{probOr,probAnd,probIf} \olref[fol][axd][prv]{prop:provability-properties}
 இன் நிறுவலை நிறைவு செய்க.
 \end{probtag}
 
-% SEGMENT OLP-0643-S06
 \begin{thm}[பொதுமைப்படுத்தல்] \ollabel{thm:Generalization}
 $\Gamma \Proves !A$ என்றும், $\Gamma$ இல் உள்ள எந்த !!{formula} விலும்
 $x$ கட்டற்றதாக இல்லை என்றும் வைத்துக்கொண்டால், $\Gamma
@@ -196,7 +190,6 @@ $\Gamma \Proves !B \lif !A$ என்பவற்றிலிருந்து 
 $\Gamma \Proves \lforall[x][!A]$ கிடைக்கும்.
 \end{proof}
 
-% SEGMENT OLP-0643-S07
 \begin{thm}\ollabel{thm:WeakGen} (\emph{மாறிலிக் குறிகள் குறித்த பலவீனமான
 பொதுமைப்படுத்தல்})
 $\Gamma \Proves !A$ என்றும், $c$ என்பது $\Gamma$ இல் தோன்றாத
@@ -231,7 +224,6 @@ $\Subst{!A}{x}{c}$ இன் !!{derivation} இல் இடம்பெறு�
 தேவையானபடி $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 \end{proof}
 
-% SEGMENT OLP-0643-S08
 \begin{explain}
 \olref{thm:WeakGen} இல் $x$ ஆனது $!A$ இல் எங்குமே தோன்றக் கூடாது
 என்ற நிபந்தனை உள்ளது. அதற்குப் பதிலாக, $x$ ஆனது $!A$ இல் கட்டற்றதாக
@@ -241,7 +233,6 @@ $\Subst{!A}{x}{c}$ இன் !!{derivation} இல் இடம்பெறு�
 நிறுவுவோம்.
 \end{explain}
 
-% SEGMENT OLP-0643-S09
 \begin{lem}
 \ollabel{lem:free-for}
 $!A$ இல் $c$ க்காக $x$ இடைநிறுத்தத்தக்கதாகவும், $!A$ இல் $y$
@@ -259,7 +250,6 @@ $\Subst{}{y}{c}$ என்ற இடைநிறுத்தலிலிரு�
 க்காக $x$ !!{free for} ஆகாது.
 \end{proof}
 
-% SEGMENT OLP-0643-S10
 \begin{lem}[கட்டுண்ட மாறியை மாற்றுதல்]
 \ollabel{lem:ChangeBdVar}
 $!A$ இல் $x$, $y$ இரண்டும் கட்டற்றதாக இல்லாமல், இரண்டும் $!A$ இல் $c$
@@ -292,7 +282,6 @@ $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 ஆகவே தர்க்கமெய்மையால் முடிவு கிடைக்கிறது.
 \end{proof}
 
-% SEGMENT OLP-0643-S11
 \begin{thm}[மாறிலிக் குறிகளின் வலிமையான பொதுமைப்படுத்தல்]
 \ollabel{thm:StrongGen}
 $\Gamma \Proves !A$ என்றும், !!{constant}~$c$ ஆனது $\Gamma$ இல்
@@ -315,7 +304,6 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[x][\Subst{!A}{x}{c}]$ கிடைக்கும்.
 \end{proof}
 
-% SEGMENT OLP-0643-S12
 \begin{thm}
 \ollabel{thm:provability-quantifiers}
 \begin{tagenumerate}{prvEx,prvAll}

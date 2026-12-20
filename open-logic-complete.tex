@@ -16,22 +16,20 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{ta}
 \newcommand*{\ollanguage}{tamil}
+% cleveref has no names for Tamil. They are in open-logic-locale.sty.
+\newcommand*{\olreferencelanguage}{english}
 
 \usepackage{mathpazo}
-
-
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
 \linespread{1.05} % Palatino looks better with this
 
-\makeatletter
-\def\GI@githeadinfo@file{\olpath/locale/\ollangid/open-logic-revision.tex}
-\makeatother
+% Load open-logic-complete-config.sty also when latexmk adds the language to
+% the name of the PDF
+\newcommand*{\oljobname}{open-logic-complete}
+
 \usepackage{gitinfo2}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\def\oljobname{open-logic-complete}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 
 \input{\olpath/sty/open-logic-defer.sty}
 
@@ -43,10 +41,6 @@
 
 \pagestyle{plain}
 
-\input{open-logic-coverage.sty}
-
-\AtBeginDocument{\iftag{defIff}{\typeout{OLP-COMPLETE-TAG-defIff=TRUE}}{\typeout{OLP-COMPLETE-TAG-defIff=FALSE}}}
-
 \begin{document}
 
 \begin{titlingpage}
@@ -56,15 +50,16 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-தமிழ்
+முழு உரை
 \ifdefined\ollangid
-  \quad (\texttt{\ollangid})
+  \quad (தமிழ்~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-பதிப்பு~\gitDescribe{} (\gitBranch)\\
+செயற்கை நுண்ணறிவின் மொழிபெயர்ப்பு (KokunoYumeto தொகுப்பு)\\
+திருத்தம்\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 \gitAuthorDate
 
 \end{raggedleft}
@@ -75,15 +70,13 @@
 
 \end{titlingpage}
 
-\pagestyle{headings}
+\pagestyle{giheadings}
 
-\OLCoverageAbout{OLP-0001}
+\include{content/open-logic-about}
 
 \tableofcontents*
 
 \olimport[content]{content}
-
-\OLCoverageRemaining
 
 \photocredits
 

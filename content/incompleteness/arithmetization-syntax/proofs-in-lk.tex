@@ -6,7 +6,6 @@
 
 \begin{document}
 
-% SEGMENT OLP-0286-S01
 
 \olfileid[ta]{inc}{art}{plk}
 \olsection{$\Log{LK}$ இல் \usetoken{P}{derivation}}
@@ -87,7 +86,6 @@ $\pi$ என்பது $\Log{LK}$ இல் !!a{derivation} எனில், $
   $!A \land !B \Sequent !A$ இன் கோடல் எண்; மேலும் $\LeftR{\land}$ ஐக்
   குறியீடாக்கும் எண் $9$). அப்போது முழு !!{derivation} இன் கோடல் எண்
   $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A}, 14}$; அதாவது,
-  % SOURCE CORRECTION TA-INC-002: initial-sequent Gödel number has no stray parenthesis.
   \[
   \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A}}, \Gn{!A \land !B \Sequent !A}, 9},
     \Gn{\Sequent (!A \land !B) \lif !A}, 14}.
@@ -209,7 +207,6 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ பொருந்தும்:
   & \qquad (p)_0 = 1 \land \fn{LastRule}(p) = 18.
 \end{align*}
 அடுத்து, $\fn{Correct}(p)$ ஐப் பின்வருமாறு வரையறுக்கிறோம்:
-% SOURCE CORRECTION TA-INC-003: use the already defined InitSeq predicate.
 \begin{multline*}
   \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\ 
   [(\fn{LastRule}(p) = 1 \land 

@@ -1,4 +1,3 @@
-% SEGMENT OLP-0122-S01
 % Part: first-order-logic
 % Chapter: axiomatic-deduction
 % Section: provability-propositional
@@ -13,7 +12,6 @@
 
 \olsection{\usetoken{S}{derivability} மற்றும் கூற்று இணைப்புகள்}
 
-% SEGMENT OLP-0122-S02
 \begin{explain}
   அடிகோள் வருவித்தலின் !!{derivability} உறவு~$\Proves$, கூற்று இணைப்புகள்
   தொடர்பான சில அடிப்படை உண்மைகளை நிறுவும் அளவுக்கு வலிமையானது என்பதை
@@ -22,7 +20,6 @@
   நிறுவலுக்கு இந்த உண்மைகள் தேவை.
 \end{explain}
 
-% SEGMENT OLP-0122-S03
 \begin{prop}\ollabel{prop:provability-land}
   \begin{enumerate}
   \item \ollabel{prop:provability-land-left} $!A \land !B \Proves
@@ -33,7 +30,6 @@
 
 \begin{proof}
   \begin{enumerate}
-    % SOURCE CORRECTION TA-AXD-005: the second projection uses ax:land2.
     \item \olref[prp]{ax:land1}, \olref[prp]{ax:land2} ஆகியவற்றிலிருந்து
       மோடஸ் போனென்ஸால்.
   \item \olref[prp]{ax:land3} இலிருந்து மோடஸ் போனென்ஸை இருமுறை
@@ -42,7 +38,6 @@
 \end{proof}
 
 
-% SEGMENT OLP-0122-S04
 \begin{prop}\ollabel{prop:provability-lor}
   \begin{enumerate}
   \item $!A \lor !B, \lnot !A, \lnot !B$ முரணுடையது.
@@ -52,7 +47,6 @@
 
 \begin{proof}
   \begin{enumerate}
-  % SOURCE CORRECTION TA-AXD-006: this displayed instance is ax:lnot2.
   \item \olref[prp]{ax:lnot2} இலிருந்து $\Proves \lnot !A \lif (!A
     \lif \lfalse)$ மற்றும் $\Proves \lnot !B \lif (!B \lif \lfalse)$
     கிடைக்கின்றன. எனவே கழித்தல் தேற்றத்தால் $\{\lnot !A\} \Proves !A
@@ -65,7 +59,6 @@
   \end{enumerate}
 \end{proof}
 
-% SEGMENT OLP-0122-S05
 \begin{prop}\ollabel{prop:provability-lif}
   \begin{enumerate}
   \item \ollabel{prop:provability-lif-left}  $!A, !A \lif !B \Proves !B$.

@@ -1,4 +1,3 @@
-% SEGMENT OLP-0364-S01
 % Part: lambda-calculus
 % Chapter: syntax
 % Section: term-revisited
@@ -15,7 +14,6 @@
 $\lambd[a][\lambd[b][a c]]$ என்று எழுதுவது, அதற்கு $\alpha$-சமானமான
 $\lambd[a][\lambd[b][a c]]$, $\lambd[b][\lambd[a][b c]]$ முதலிய எல்லாச்
 சொற்களின் கணத்தையும் குறிக்கிறது.
-% SOURCE CORRECTION TA-LAM-021: Tamil resolves the frozen ordinary spelling and agreement errors without changing the class construction.
 
 மேலும், முந்தைய பகுதிகளில் $N, Q$ போன்ற எழுத்துகள் ஒரு சொல்லைக் குறிக்கப்
 பயன்பட்டன; இனி அவை ஒரு வகுப்பைக் குறிக்கப் பயன்படும். தொடர்வரும் ஆய்வில்
@@ -42,7 +40,6 @@ $\alpha$-மாற்றம் இசைவானது என்பதால்
 \begin{defn} \ollabel{def:fv}
   ஓர் $\alpha$-சமான வகுப்பு~$M$ இன் \emph{கட்டற்ற மாறிகள்}, அதாவது
   $FV(M)$, என்பவை $FV(\rep{M})$ என வரையறுக்கப்படுகின்றன.
-  % SOURCE CORRECTION TA-LAM-022: restore the FV macro omitted from the frozen formulas for class free variables.
 \end{defn}
 
 \olref[alp]{thm:fv} இல் காட்டியபடி,
@@ -67,7 +64,6 @@ FV(\rep{M}[1])$ என்பதால் இது நன்கு வரைய�
   &= \lambd[z][\Subst{z}{y}{x}] \\
   &= \lambd[z][z]
 \end{align}
-% SOURCE CORRECTION TA-LAM-023: remove the dangling equality sign after the expression labelled eq:1; the following row supplies its equality.
 
 இதை இன்னும் சொற்களின்மீதான இடைநிறுத்தலாகக் கருதினால் \olref{eq:1}
 வரையறுக்கப்படாது; ஆனால் முன்பு கூறியபடி, இப்போது அதை வகுப்புகளின்மீதான

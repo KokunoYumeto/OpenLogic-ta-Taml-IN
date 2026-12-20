@@ -1,4 +1,3 @@
-% SEGMENT OLP-0595-S01
 \documentclass[../../../include/open-logic-section]{subfiles}
 
 \begin{document}
@@ -35,14 +34,12 @@ $\alpha$ ஒரு வரிசையெண்; அது வரிசையெ�
 மாறுநிலைக் கணம். உண்மையில் $\gamma \in \beta \in \alpha$
 எனில், ஏதேனும் நன்கு வரிசைப்படுத்தலுக்கு
 $\beta = \ordtype{B, R}$.
-% SOURCE CORRECTION TA-STH-039: B என்பது A இன் துணைக்கணம்; R இன் துணைக்கணம் அல்ல.
 இங்கு $B \subseteq R$; அப்போது ஏதேனும் $b \in B$ க்கு
 \olref[ordinals][iso]{wellordinitialsegment} இன்படி
 $\gamma = \ordtype{B_b, R_b}$. எனவே $\gamma \in \alpha$.
 
 மறுதலிப்புக்கு, $f \colon \alpha \to A$ என்ற
 !!a{injection} உள்ளது என்க. அப்போது,
-% SOURCE CORRECTION TA-STH-040: f இன் வரையறைக்குட்பட்ட வேறுபட்ட ஆயக் குறிகளைப் பயன்படுத்துக.
 \begin{align*}
 	B &= \ran{f}\\
 	R &= \Setabs{\tuple{f(\alpha), f(\beta)} \in A \times A}{\alpha \in \beta}.
@@ -52,7 +49,6 @@ $\tuple{B, R} \in C$. எனவே $\alpha \in \alpha$;
 இது முரண்.
 \end{proof}
 
-% SEGMENT OLP-0595-S02
 இதிலிருந்து ஓர் ஆழமான முடிவு கிடைக்கிறது:
 
 \begin{thm}[\emph{$\ZF$ இல்}]
@@ -65,7 +61,6 @@ $\tuple{B, R} \in C$. எனவே $\alpha \in \alpha$;
 \end{thm}
 
 \begin{proof}
-% SEGMENT OLP-0595-S03
 \emph{\olref{equivwo} $\Rightarrow$ \olref{equivcompare}.}
 $A$, $B$ ஐ நிலைப்படுத்துக. \olref{equivwo} இன்படி
 $\tuple{A, R}$, $\tuple{B, S}$ என்ற நன்கு வரிசைப்படுத்தல்கள்
@@ -79,7 +74,6 @@ $\beta \subseteq \alpha$. $\alpha \subseteq \beta$
 !!a{injection}; எனவே $\cardle{A}{B}$. இதேபோல்
 $\beta \subseteq \alpha$ எனில் $\cardle{B}{A}$.
 
-% SEGMENT OLP-0595-S04
 \emph{\olref{equivcompare} $\Rightarrow$ \olref{equivwo}.}
 $A$ ஐ நிலைப்படுத்துக. \olref{HartogsLemma} இன்படி
 $\cardnless{\beta}{A}$ ஆகும் ஒரு வரிசையெண் $\beta$
@@ -92,7 +86,6 @@ $\Setabs{\tuple{a, b} \in A \times A}{f(a) \in f(b)}$
 \end{proof}
 \noindent
 
-% SEGMENT OLP-0595-S05
 உடனடி விளைவாக, நன்கு வரிசைப்படுத்தல் தவறினால்,
 சில கணங்களின் அளவுகளை உண்மையிலேயே ஒன்றோடொன்று
 \emph{ஒப்பிட முடியாது}. ஆகவே அது தவறினால் முடிவிலிக்கடந்த

@@ -1,4 +1,3 @@
-% SEGMENT OLP-0091-S01
 % Part: first-order-logic
 % Chapter: natural-deduction
 % Section: proof-theoretic-notions
@@ -30,7 +29,6 @@
 ஆகியவற்றின் உள்ளடக்கம்.
 \end{explain}
 
-% SEGMENT OLP-0091-S02
 \begin{defn}[தேற்றங்கள்]
 ஒவ்வோர் எடுகோளும் !!{discharged} ஆகும் வகையில், இயல்பான வருவித்தலில்
 !!{sentence}~$!A$ இன் !!a{derivation} இருந்தால், $!A$ ஒரு \emph{தேற்றம்}.
@@ -38,7 +36,6 @@ $!A$ தேற்றமாக இருந்தால் $
 \Proves !A$ என்றும், இல்லையெனில் $\Proves/ !A$ என்றும் எழுதுகிறோம்.
 \end{defn}
 
-% SEGMENT OLP-0091-S03
 \begin{defn}[!!^{derivability}]
 !!{sentence}s கொண்ட~$\Gamma$ கணத்திலிருந்து !!^a{sentence}~$!A$ ஆனது
 \emph{!!{derivable}} என்பதை $\Gamma \Proves !A$ என்று எழுதுகிறோம். இதன்
@@ -48,14 +45,12 @@ $!A$ ஆனது~$\Gamma$ இலிருந்து !!{derivable} அல்�
 என்று எழுதுகிறோம்.
 \end{defn}
 
-% SEGMENT OLP-0091-S04
 \begin{defn}[முரணின்மை]
 !!{sentence}s கொண்ட~$\Gamma$ கணம், $\Gamma \Proves \lfalse$ எனில், அப்போதும்
 அப்போது மட்டுமே \emph{முரணுடையது}. $\Gamma$ முரணுடையதல்ல எனில், அதாவது
 $\Gamma \Proves/ \lfalse$ எனில், அது \emph{முரணற்றது} என்கிறோம்.
 \end{defn}
 
-% SEGMENT OLP-0091-S05
 \begin{prop}[தற்சுட்டுப் பண்பு]
 \ollabel{prop:reflexivity}
 $!A \in \Gamma$ எனில், $\Gamma \Proves !A$.
@@ -66,7 +61,6 @@ $!A \in \Gamma$ எனில், $\Gamma \Proves !A$.
 !!{undischarged} எடுகோளும் (அதாவது $!A$)~$\Gamma$ வில் உள்ளது.
 \end{proof}
   
-% SEGMENT OLP-0091-S06
 \begin{prop}[ஒருபோக்குத்தன்மை]
 \ollabel{prop:monotonicity}
 $\Gamma \subseteq \Delta$ மற்றும் $\Gamma \Proves !A$ எனில், $\Delta
@@ -78,7 +72,6 @@ $\Gamma$ இலிருந்து $!A$ இன் எந்த !!{derivation} 
 $!A$ இன் !!a{derivation} உம் ஆகும்.
 \end{proof}
 
-% SEGMENT OLP-0091-S07
 \begin{prop}[கடப்புப் பண்பு]
 \ollabel{prop:transitivity}
 $\Gamma \Proves !A$ மற்றும் $\{!A\} \cup \Delta \Proves
@@ -107,7 +100,6 @@ $\{!A\} \cup \Delta$ வில் இருக்குமாறு $!B$ இன�
 உள்ளன; ஆகவே இது $\Gamma \cup \Delta \Proves !B$ என்பதைக் காட்டுகிறது.
 \end{proof}
 
-% SEGMENT OLP-0091-S08
 $\Gamma = \{!A_1, !A_2, \ldots, !A_k\}$ ஒரு முடிவுறு கணமாக இருக்கும்போது,
 $\Gamma \Proves !B$ என்பதற்கு எளிய குறியீடாக $!A_1,!A_2,\ldots,!A_k
 \Proves !B$ ஐப் பயன்படுத்தலாம். குறிப்பாக $!A \Proves !B$ என்பது
@@ -118,7 +110,6 @@ $\Gamma \Proves !A$ மற்றும் $!A \Proves !B$ எனில், $\Gam
 ஒவ்வொரு~$i$ க்கும் $\Gamma \Proves !A_i$ என்றும் இருந்தால், $\Gamma
 \Proves !B$ என்பதும் பின்வருகிறது.
 
-% SEGMENT OLP-0091-S09
 \begin{prop}
 \ollabel{prop:incons}
 பின்வருவன சமானமானவை.
@@ -146,7 +137,6 @@ $\Gamma \Proves !A$ மற்றும் $!A \Proves !B$ எனில், $\Gam
 \end{prob}
 \tagendprob
 
-% SEGMENT OLP-0091-S10
 \begin{prop}[இறுக்கத்தன்மை]
   \ollabel{prop:proves-compact}
   \begin{enumerate}
