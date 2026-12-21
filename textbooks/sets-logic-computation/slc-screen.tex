@@ -322,6 +322,13 @@
 % textbook p. 287, "Rules for \lfalse", 21 Dec 2026)
 % (only where the box is a tcolorbox, as in the textbooks; the complete text frames it with framed)
 \AddToHook{env/defish/begin}{\if@nobreak\ifdefined\tcbset\tcbset{defstyle/.append style={breakable=false}}\fi\fi}
+% no negative stretch on a page: memoir puts \vskip-\parskip after a heading, and LaTeX after a figure placed in the
+% text, to cancel the \parskip of the paragraph that follows; \parskip is 0pt plus 1pt, so this glue only takes away
+% stretch, and where no paragraph follows (two figures in a row) the page's stretch could become negative: a page
+% short of material then pulled its text up over its heading (Tamil complete text, section 53.9, 21 Dec 2026). Only
+% the natural size of \parskip is taken away now.
+\patchcmd{\@xsect}{\vskip-\parskip}{\vskip-\dimexpr\parskip\relax}{}{\PackageWarning{OLP}{\string\@xsect\space not patched}}
+\patchcmd{\@addtocurcol}{\vskip-\parskip}{\vskip-\dimexpr\parskip\relax}{}{\PackageWarning{OLP}{\string\@addtocurcol\space not patched}}
 % PDF bookmarks (Codex, 21 Dec 2026): a formula in a heading is written out instead of dropped ("β-reduction" and
 % "βη-reduction" both read "-reduction", and "Q" vanished from the titles on representability in Q), and the term
 % token in the title "Q has no complete, consistent, axiomatizable extensions" gives the translated term, not its key
