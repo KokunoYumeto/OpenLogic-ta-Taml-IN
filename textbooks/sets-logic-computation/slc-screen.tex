@@ -305,6 +305,18 @@
 % a heading directly after another one (a subsection after its section) asks for no room of its own, which would
 % break the page between the two; and the label a section writes after its heading allows no page break there
 \AddToHook{cmd/olsection/after}{\nobreak}
+% a theorem or an example directly after a heading: keytheorems writes its entry for the list of theorems in vertical
+% mode before the first line, and the page could break right after that write, leaving the heading alone at the foot
+% of the page; when the page is short of material either way, TeX takes the later break (Hindi textbook p. 5, Example
+% 1.12, 21 Dec 2026)
+\ExplSyntaxOn
+\cs_if_exist:NT \__keythms_thm_addcontentsdata:nnnn
+  {
+    \cs_new_eq:NN \__olp_keythms_addcontentsdata:nnnn \__keythms_thm_addcontentsdata:nnnn
+    \cs_gset_protected:Npn \__keythms_thm_addcontentsdata:nnnn #1#2#3#4
+      { \__olp_keythms_addcontentsdata:nnnn {#1} {#2} {#3} {#4} \mode_if_vertical:T { \nobreak } }
+  }
+\ExplSyntaxOff
 % a rule box directly after a heading is not broken across pages: a breakable box that finds no room below the heading
 % breaks the page itself, right after the heading; unbroken, it goes to the next page together with its heading (Tamil
 % textbook p. 287, "Rules for \lfalse", 21 Dec 2026)
