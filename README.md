@@ -4,6 +4,8 @@
 
 **[முழு உரையைப் பதிவிறக்குக (PDF)](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/latest/download/open-logic-complete-ta.pdf)**
 
+**பாடநூல்:** _[கணங்கள், தருக்கம், கணக்கீடு](textbooks/sets-logic-computation)_, ரிச்சர்ட் சாக் எழுதிய _Sets, Logic, Computation_ இன் மொழிபெயர்ப்பு: [திரைப் பதிப்பு (PDF)](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/latest/download/slc-screen-ta.pdf), [அச்சுப் பதிப்பு (PDF)](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/latest/download/slc-print-ta.pdf), [அட்டை (PDF)](https://github.com/KokunoYumeto/OpenLogic-ta-Taml-IN/releases/latest/download/slc-print-cover-ta.pdf).
+
 ## தொகுத்தல்
 
 இக்களஞ்சியம் OpenLogic மொழிப்பதிப்புகளின் அமைப்பைப் பின்பற்றுகிறது ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): இதை OpenLogic களஞ்சியத்திற்குள் `locale/ta` எனக் குளோன் செய்யுங்கள். XeLaTeX, latexmk ஆகியவை அடங்கிய அண்மைய TeX தொகுப்பு தேவை. `latexmkrc` கோப்பு XeLaTeX ஐத் தேர்ந்தெடுத்து, PDF பெயர்களில் `-ta` சேர்க்கிறது. தமிழ் எழுத்துருக்கள் `fonts/` இல் உள்ளன.

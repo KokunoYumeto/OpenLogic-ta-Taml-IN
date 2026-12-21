@@ -1,0 +1,532 @@
+\newglossaryentry{dtheorem}{
+  name = {நிறுவல் தேற்றம்},
+  description = {ஓர் எடுகோளிலிருந்து ஒரு வாக்கியத்தின் உட்கிடையையும்
+    நிறுவத்தக்கதன்மையையும், அதற்கு ஒத்த நிபந்தனைக் கூற்றின்
+    உட்கிடையுடனும் நிறுவத்தக்கதன்மையுடனும் தொடர்புபடுத்துகிறது. பொருண்மை
+    வடிவில் (\olref[fol][syn][sem]{thm:sem-deduction}), $\Gamma \cup
+    \{!A\} \Entails !B$ அப்போதும் அப்போது மட்டுமே $\Gamma \Entails !A
+    \lif !B$ என்று அது கூறுகிறது. நிறுவல்-கோட்பாட்டு வடிவில், $\Gamma
+    \cup \{!A\} \Proves !B$ அப்போதும் அப்போது மட்டுமே $\Gamma \Proves
+    !A \lif !B$ என்று அது கூறுகிறது}}
+
+\newglossaryentry{set-extensionality} {
+  name={உறுப்புசார் சமத்துவம் (கணங்களின்)},
+  description={$A$ இன் ஒவ்வோர் உறுப்பும் $B$ இன் உறுப்பாகவும் இருந்து,
+    மறுதிசையிலும் இது உண்மையாக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே,
+    கணங்கள் $A$,~$B$ ஒன்றே, $A = B$ (\olref[sfr][set][bas]{sec} ஐக்
+    காண்க)}}
+
+\newglossaryentry{sat-extensionality}{
+        name = {விரிவுநிலை (நிறைவுறுத்தலின்)},
+        description = {ஒரு வாய்பாடு~$!A$ நிறைவுறுத்தப்படுகிறதா இல்லையா
+        என்பது, $!A$ இல் உண்மையில் நிகழும் தருக்கமல்லாத குறிகளுக்கும்
+        கட்டற்ற மாறிகளுக்கும் உள்ள ஒதுக்கீடுகளை மட்டுமே சார்ந்தது}}
+
+\newglossaryentry{set} {
+  name=கணம்,
+  description={அது குறிப்பிடப்படும் விதம், அக்கணத்திலுள்ள பொருள்களின்
+    வரிசை, அவை எத்தனை முறை இடம்பெறுகின்றன என்பது ஆகியவற்றைச் சாராமல்
+    கருதப்படும் பொருள்களின் ஒரு தொகுப்பு (\olref[sfr][set][bas]{sec}
+    ஐக் காண்க)} }
+
+\newglossaryentry{symmetric} {
+  name=சமச்சீர்ப் பண்புடைய,
+  description={$Rxy$ ஆக இருக்கும்போதெல்லாம் $Ryx$ என்பதும் உண்மையாக
+    இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, $R$ சமச்சீர்ப் பண்புடையது
+    (\olref[sfr][rel][prp]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{cp} {
+  name=கார்டீசியன் பெருக்கம்,
+  symbol = {\ensuremath{A \times B}},
+  description={$A$, $B$ ஆகியவற்றின் உறுப்புகளாலான எல்லா ஜோடிகளின் கணம்;
+    $A \times B = \Setabs{\tuple{x, y}}{x \in A \text{ மற்றும் } y \in B}$
+    (\olref[sfr][set][pai]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{subset} {
+  name=உட்கணம்,
+  plural=உட்கணங்கள்,
+  symbol = {\ensuremath{A \subseteq B}},
+  description = {தன் ஒவ்வோர் உறுப்பும், கொடுக்கப்பட்ட ஒரு கணம்~$B$ இன்
+    உறுப்பாக உள்ள ஒரு கணம் (\olref[sfr][set][sub]{sec} ஐக் காண்க)}  }
+
+\newglossaryentry{finsequence} {
+  name = {தொடர்முறை (முடிவுறு)},
+  symbol = {\ensuremath{A^*}},
+  description = {$A$ இன் உறுப்புகளாலான ஒரு முடிவுறு சரம்; ஏதேனும் ஒரு $n$
+    க்கு $A^n$ இன் ஓர் உறுப்பு (\olref[sfr][set][imp]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{infsequence} {
+  name = {தொடர்முறை (முடிவுறாத)},
+  symbol = {\ensuremath{A^\omega}},
+  description = {$A$ இன் உறுப்புகளாலான, இடைவெளியற்ற, முடிவில்லாத ஒரு
+    தொடர்முறை; முறைப்படி, ஒரு சார்பு $s\colon \PosInt \to A$
+    (\olref[sfr][set][imp]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{ps} {
+  name=அடுக்குக் கணம்,
+  symbol = {\ensuremath{\Pow{A}}},
+  description={ஒரு கணம்~$A$ இன் \glspl{subset} அனைத்தையும் கொண்ட கணம்,
+    $\Pow{A} = \Setabs{x}{x \subseteq A}$ (\olref[sfr][set][sub]{sec}
+    ஐக் காண்க)} }
+
+\newglossaryentry{union} {
+  name=சேர்ப்பு,
+  symbol = {\ensuremath{A \cup B}},
+  description={$A$, $B$ ஆகியவற்றின் உறுப்புகள் அனைத்தும் ஒன்றாகச் சேர்ந்த
+    கணம்: $A \cup B = \Setabs{x}{x \in A \lor x\in B}$
+    (\olref[sfr][set][uni]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{intersection} {
+  name=வெட்டு,
+  symbol = {\ensuremath{A \cap B}},
+  description={$A$,~$B$ ஆகிய இரண்டின் உறுப்புகளாகவும் உள்ள
+    எல்லாவற்றின் கணம்: $A \cap B = \Setabs{x}{x \in A \land x\in B}$
+    (\olref[sfr][set][uni]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{difference} {
+  name=வேறுபாடு,
+  symbol = {\ensuremath{A \setminus B}},
+  description={$B$ இன் உறுப்புகளாகவும் இல்லாத, $A$ இன் எல்லா உறுப்புகளின்
+    கணம்: $A \setminus B = \Setabs{x}{x \in A \text{ மற்றும் }
+    x \notin B}$ (\olref[sfr][set][uni]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{disjoint}{
+  name=வெட்டாக் கணங்கள்,
+  description={பொது உறுப்புகள் எதுவும் இல்லாத இரண்டு கணங்கள்
+    (\olref[sfr][set][uni]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{composition} {
+  name=சார்புகளின் சேர்ப்பு,
+  symbol = {\ensuremath{g \circ f}},
+  description={$f$, $g$ ஆகியவற்றை ``சங்கிலியாக இணைப்பதால்'' விளையும்
+    சார்பு; $(g \circ f)(x) = g(f(x))$ (\olref[sfr][fun][cmp]{sec} ஐக்
+    காண்க)} }
+
+\newglossaryentry{function} {
+  name=சார்பு,
+  plural=சார்புகள்,
+  symbol = {\ensuremath{f \colon A \to B}},
+  description={ஒரு \gls{fdomain}~$A$ இன் ஒவ்வோர் உறுப்பையும்
+    துணைச்சார்பகம்~$B$ இன் ஓர் உறுப்புடன் இணைக்கும் ஓர் இணைப்பு
+    (\olref[sfr][fun][bas]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{fdomain} {
+  name = {சார்பகம் (ஒரு சார்பின்)},
+  symbol = {\ensuremath{\dom{f}}},
+  description = {ஒரு (பகுதிச்) சார்பு வரையறுக்கப்பட்டுள்ள பொருள்களின்
+    கணம் (\olref[sfr][fun][bas]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{range}{
+  name = வீச்சகம்,
+  symbol = {\ensuremath{\ran{f}}},
+  description = {$f$ உண்மையில் வெளியீடாகத் தரும், துணைச்சார்பகத்தின்
+    உட்கணம்; $\ran{f} = \Setabs{y \in B}{f(x) = y \text{ ஏதேனும் ஒரு $x
+    \in A$ க்கு}}$ (\olref[sfr][fun][bas]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{graph} {
+  name=கோட்டுரு (ஒரு சார்பின்),
+  description={$f\colon A \pto B$ எனில், $R_f = \Setabs{\tuple{x,y}}{f(x)
+    = y}$ என வரையறுக்கப்படும் தொடர்பு $R_f \subseteq A \times B$
+    (\olref[sfr][fun][rel]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{inverse} {
+  name=நேர்மாறுச் சார்பு,
+  description={$f\colon A \to B$ ஓர் \gls{bijection} எனில், $f^{-1} \colon
+    B \to A$ என்பது, $f(x) = y$ ஆக உள்ள தனித்த $x \in A$ எதுவோ அதுவே
+    $f^-1(y)$ ஆக உள்ள சார்பு (\olref[sfr][fun][inv]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{pf} {
+  name=பகுதிச் சார்பு,
+    symbol = {\ensuremath{f \colon A \pto B}},
+  description={பகுதிச் சார்பு என்பது $A$ இன் ஒவ்வோர் உறுப்புக்கும் $B$ இன்
+    அதிகபட்சம் ஓர் உறுப்பை ஒதுக்கும் ஓர் இணைப்பு. $f$ ஆனது $x \in A$
+    க்கு $B$ இன் ஓர் உறுப்பை ஒதுக்கினால், $f(x)$ வரையறுக்கப்பட்டுள்ளது;
+    இல்லையெனில் அது வரையறுக்கப்படவில்லை (\olref[sfr][fun][par]{sec} ஐக்
+    காண்க)} }
+
+\newglossaryentry{tc} {
+  name=கடப்பு அடைவு,
+  symbol = {\ensuremath{R^+}},
+  description={$R$ ஐக் கொண்ட மிகச் சிறிய \gls{transitive} தொடர்பு
+    (\olref[sfr][rel][ops]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{ir} {
+  name=தலைகீழ்த் தொடர்பு,
+  symbol = {\ensuremath{R^{-1}}},
+  description={``தலைகீழாகத் திருப்பப்பட்ட'' தொடர்பு $R$; $R^{-1} =
+    \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$ (\olref[sfr][rel][ops]{sec}
+    ஐக் காண்க)} }
+
+\newglossaryentry{preorder} {
+  name=முன்வரிசை,
+  description={ஒரு \gls{reflexive}, \gls{transitive} தொடர்பு
+    (\olref[sfr][rel][ord]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{po} {
+  name=பகுதி வரிசை,
+  description={ஒரு \gls{reflexive}, \gls{anti-symmetric},
+    \gls{transitive} தொடர்பு (\olref[sfr][rel][ord]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{to} {
+  name=முழு வரிசை,
+  description={\gls{lo} ஐக் காண்க}}
+
+\newglossaryentry{irreflexive} {
+  name=எங்கும் தற்சுட்டற்ற,
+  description={எந்த $x \in A$ க்கும் $Rxx$ இல்லையெனில், $R$ எங்கும்
+    தற்சுட்டற்றது (\olref[sfr][rel][ord]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{asymmetric} {
+  name=முழுச் சமச்சீரின்மை உடைய,
+  description={எந்த ஜோடி $x,y\in A$ க்கும் $Rxy$, $Ryx$ ஆகிய இரண்டும்
+    நமக்கு ஒருசேரக் கிடைப்பதில்லை எனில், $R$ முழுச் சமச்சீரின்மை உடையது
+    (\olref[sfr][rel][ord]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{so} {
+  name=கண்டிப்பான வரிசை,
+  description={ஓர் \gls{irreflexive}, \gls{asymmetric},
+    \gls{transitive} தொடர்பு (\olref[sfr][rel][ord]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{slo} {
+  name=கண்டிப்பான நேரியல் வரிசை,
+  description={ஒப்பிடத்தக்க பண்புடைய ஒரு \gls{so}
+    (\olref[sfr][rel][ord]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{lo} {
+  name=நேரியல் வரிசை,
+  description={ஒப்பிடத்தக்க பண்புடைய ஒரு \gls{po}
+    (\olref[sfr][rel][ord]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{br} {
+  name=இருமத் தொடர்பு,
+  description={$A^{2}$ இன் ஓர் உட்கணம்; $\tuple{x, y} \in R$ என்பதற்கு
+    $Rxy$ (அல்லது $xRy$) என எழுதுகிறோம் (\olref[sfr][rel][set]{sec} ஐக்
+    காண்க)} }
+
+\newglossaryentry{reflexive} {
+  name=தற்சுட்டுப் பண்புடைய,
+  description={ஒவ்வொரு $x \in A$ க்கும் $Rxx$ ஆக இருக்கும்போது, அப்போதும்
+    அப்போது மட்டுமே, $R$ தற்சுட்டுப் பண்புடையது
+    (\olref[sfr][rel][prp]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{transitive} {
+  name=கடப்புப் பண்புடைய,
+  description={$Rxy$, $Ryz$ ஆகியவை உண்மையாக இருக்கும்போதெல்லாம் $Rxz$
+    என்பதும் உண்மையாக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, $R$
+    கடப்புப் பண்புடையது
+    (\olref[sfr][rel][prp]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{anti-symmetric} {
+  name=எதிர்சமச்சீர்ப் பண்புடைய,
+  description={$Rxy$, $Ryx$ ஆகிய இரண்டும் உண்மையாக இருக்கும்போதெல்லாம்
+    $x=y$ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, $R$ எதிர்சமச்சீர்ப்
+    பண்புடையது; வேறுவிதமாகச் சொன்னால்: $x\neq y$ எனில், $Rxy$ இல்லை
+    அல்லது $Ryx$ இல்லை (\olref[sfr][rel][prp]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{connected} {
+  name=ஒப்பிடத்தக்க பண்புடைய,
+  description={$x \neq y$ ஆக உள்ள எல்லா $x, y\in A$ க்கும் $Rxy$
+    அல்லது~$Ryx$ எனில், $R$ ஒப்பிடத்தக்க பண்புடையது
+    (\olref[sfr][rel][prp]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{er} {
+  name={சமானத் தொடர்பு},
+  description={தற்சுட்டுப் பண்புடைய, சமச்சீர்ப் பண்புடைய, கடப்புப்
+    பண்புடைய ஒரு தொடர்பு (\olref[sfr][rel][prp]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{sf} {
+  name={மேற்கோர்த்தல் பண்புடைய},
+  description={$f$ இன் வீச்சகம் $B$ முழுவதுமாக இருக்கும்போது, அதாவது
+    ஒவ்வொரு $y \in B$ க்கும் $f(x) = y$ ஆக இருக்கும்படி குறைந்தது ஒரு
+    $x \in A$ இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, $f \colon A \to
+    B$ மேற்கோர்த்தல் பண்புடையது (\olref[sfr][fun][kin]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{if} {
+  name={ஒன்றுக்கொன்றான பண்புடைய},
+  description={ஒவ்வொரு $y \in B$ க்கும் $f(x) = y$ ஆக இருக்கும்படி
+    அதிகபட்சம் ஒரு $x \in A$ இருக்கும்போது, அப்போதும் அப்போது மட்டுமே,
+    $f \colon A \to B$ ஒன்றுக்கொன்றான பண்புடையது; சமானமாக, $x \neq x'$
+    ஆக இருக்கும்போதெல்லாம் $f(x) \neq f(x')$ எனில்
+    (\olref[sfr][fun][kin]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{bijection} {
+  name={இருபுறச் சார்பு},
+  description={மேற்கோர்த்தல் பண்பும் ஒன்றுக்கொன்றான பண்பும் ஒருசேர உடைய
+    ஒரு சார்பு (\olref[sfr][fun][kin]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{enumeration} {
+  name=பட்டியலாக்கம்,
+  description={ஒரு கணம்~$A$ இன் எல்லா உறுப்புகளின், முடிவுறாததாகவும்
+    இருக்கக்கூடிய, ஒரு பட்டியல்; முறைப்படி, ஒரு மேற்கோர்த்தல் சார்பு
+    $f\colon \Nat \to A$ (\olref[sfr][siz][enm]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{equinumerous} {
+  name=எண்ணொத்த,
+  description={$A$ இலிருந்து $B$ க்கு ஒரு முழு இருபுறச் சார்பு
+    இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, $A$, $B$ ஆகியவை
+    எண்ணொத்தவை (\olref[sfr][siz][equ]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{finitely satisfiable} {
+  name={இறுதிக்குட்பட்டவாறு நிறைவுசெய்யத்தக்க},
+  description={ஒவ்வொரு முடிவுறு $\Gamma_0 \subseteq \Gamma$ உம்
+    நிறைவுசெய்யத்தக்கதாக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே,
+    $\Gamma$ இறுதிக்குட்பட்டவாறு நிறைவுசெய்யத்தக்கது
+    (\olref[fol][com][com]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{mcs} {
+  name=நிறைவான முரணற்ற கணம்,
+  description={ஒரு வாக்கியக் கணம் முரணற்றதாக இருந்து, ஒவ்வொரு
+    வாக்கியம்~$!A$ க்கும் $!A$ அல்லது $\lnot !A$ அக்கணத்தில்
+    இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, அது நிறைவானதும்
+    முரணற்றதும் ஆகும் (\olref[fol][com][ccs]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{mos} {
+  name=மாதிரி,
+  description={$\Gamma$ இலுள்ள ஒவ்வொரு வாக்கியமும் மெய்யாகும் ஒரு
+    கட்டமைப்பு, $\Gamma$ இன் ஒரு மாதிரி (\olref[fol][mat][exs]{sec} ஐக்
+    காண்க)} }
+
+\newglossaryentry{closed} {
+  name=மூடிய,
+  description={$\Gamma \Entails !A$ ஆக இருக்கும்போதெல்லாம் $!A \in
+    \Gamma$ ஆக இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, ஒரு வாக்கியக்
+    கணம்~$\Gamma$ மூடியது. $\Setabs{!A}{\Gamma \Entails !A}$ என்ற கணம்
+    $\Gamma$ இன் மூடல் (\olref[fol][mat][int]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{derivability} {
+  name=வருவிக்கத்தக்கதன்மை,
+  symbol = {\ensuremath{\Gamma \Proves !A}},
+  description={தொடரணிக் கணியத்தில், $\Gamma_0 \subseteq \Gamma$ என்பது
+    $\Gamma$ இலுள்ள வாக்கியங்களின் ஒரு முடிவுறு தொடர்முறையாக
+    இருக்கும்படி, ஒரு \gls{sequent} $\Gamma_0 \Sequent !A$ இன் ஒரு
+    \gls{derivation} இருந்தால், $!A$ ஆனது~$\Gamma$ இலிருந்து
+    வருவிக்கத்தக்கது (\olref[fol][seq][ptn]{sec} ஐக் காண்க). இயல்பான
+    வருவித்தலில், முடிவு வாய்பாடு~$!A$ ஆகவும், ஒவ்வோர் எடுகோளும்
+    விடுவிக்கப்பட்டதாகவோ $\Gamma$ இல் இருப்பதாகவோ உள்ள ஒரு வருவித்தல்
+    இருந்தால், $!A$ ஆனது~$\Gamma$ இலிருந்து வருவிக்கத்தக்கது
+    (\olref[fol][ntd][ptn]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{theorem} {
+  name={தேற்றம்},
+  symbol = {\ensuremath{\Proves !A}},
+  description={தொடரணிக் கணியத்தில், $\Sequent !A$ என்ற தொடரணியின் ஒரு
+    வருவித்தல் இருந்தால், ஒரு வாய்பாடு~$!A$ (தருக்கத்தின்) ஒரு தேற்றம்
+    (\olref[fol][seq][ptn]{sec} ஐக் காண்க). இயல்பான வருவித்தலில்,
+    எல்லா எடுகோள்களும் \gls{discharged}வையாக உள்ள $!A$ இன் ஒரு
+    வருவித்தல் இருந்தால், ஒரு வாய்பாடு~$!A$ ஒரு தேற்றம்
+    (\olref[fol][ntd][ptn]{sec} ஐக் காண்க). $\Gamma \Proves !A$ எனில்,
+    $!A$ ஒரு கோட்பாடு~$\Gamma$ இன் தேற்றம் என்றும் கூறுகிறோம்} }
+
+\newglossaryentry{consistent} {
+  name=முரணற்ற,
+  description={தொடரணிக் கணியத்தில், $\Gamma_0 \subseteq \Gamma$ ஆக உள்ள
+    ஒரு \gls{sequent} $\Gamma_0 \Sequent \quad$ இன் \gls{derivation}
+    எதுவும் இல்லாதபோது, அப்போதும் அப்போது மட்டுமே, ஒரு வாக்கியக்
+    கணம்~$\Gamma$ முரணற்றது (\olref[fol][seq][ptn]{sec} ஐக் காண்க).
+    இயல்பான வருவித்தலில், $\Gamma \Proves/ \lfalse$ ஆக இருக்கும்போது,
+    அப்போதும் அப்போது மட்டுமே, $\Gamma$ முரணற்றது
+    (\olref[fol][ntd][ptn]{sec} ஐக் காண்க). $\Gamma$ முரணற்றதல்ல எனில்,
+    அது முரணுடையது.} }
+
+\newglossaryentry{inconsistent} {
+  name=முரணுடைய,
+  description = {\gls{consistent} ஐக் காண்க}}
+
+\newglossaryentry{derivation} {
+  name=வருவித்தல்,
+  plural=வருவித்தல்கள்,
+  description={தொடரணிக் கணியத்தில், ஒவ்வொரு தொடரணியும் ஒரு தொடக்கத்
+    தொடரணியாகவோ, தனக்கு நேர் மேலே உள்ள தொடரணிகளிலிருந்து ஓர் அனுமான
+    விதியால் பின்வருவதாகவோ உள்ள, தொடரணிகளாலான ஒரு மரவுரு
+    (\olref[fol][seq][rul]{sec} ஐக் காண்க). இயல்பான வருவித்தலில்,
+    ஒவ்வொரு வாய்பாடும் ஓர் எடுகோளாகவோ, தனக்கு நேர் மேலே உள்ள
+    வாய்பாடுகளிலிருந்து ஓர் அனுமான விதியால் பின்வருவதாகவோ உள்ள,
+    வாய்பாடுகளாலான ஒரு மரவுரு (\olref[fol][ntd][rul]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{eigenvariable}{
+  name = தனிமாறி,
+  description = {தொடரணிக் கணியத்தில், ஒரு $\LeftR{\lexists}$ அல்லது
+    $\RightR{\lforall}$ அனுமானத்தின் முன்கோளில் உள்ள, முடிவில்
+    இடம்பெறக்கூடாத, ஒரு சிறப்பு மாறிலிக் குறி (\olref[fol][seq][rul]{sec}
+    ஐக் காண்க). இயல்பான வருவித்தலில், ஒரு $\Elim{\lexists}$ அல்லது
+    $\Intro{\lforall}$ அனுமானத்தின் முன்கோளில் உள்ள, முடிவிலோ எந்த
+    \gls{undischarged} எடுகோளிலோ இடம்பெறக்கூடாத, ஒரு சிறப்பு மாறிலிக்
+    குறி (\olref[fol][ntd][rul]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{discharged}{
+  name = {விடுவிக்கப்பட்ட},
+  description = {!!a{derivation}[loc] உள்ள ஓர் \gls{assumption},
+    அதற்குக் கீழே உள்ள ஓர் அனுமான விதியால் விடுவிக்கப்படலாம் (அப்போது
+    அவ்விதிக்கும் அவ்வெடுகோளுக்கும் பொருந்தும் ஒரு பெயர்
+    இடப்படுகிறது, எடுத்துக்காட்டாக $[!A]^2$). அது விடுவிக்கப்படவில்லை
+    எனில், அது விடுவிக்கப்படாதது எனப்படும் (\olref[fol][ntd][rul]{sec}
+    ஐக் காண்க)}}
+
+\newglossaryentry{undischarged}{
+  name = {விடுவிக்கப்படாத},
+  description = {\gls{discharged} ஐக் காண்க}}
+
+\newglossaryentry{assumption}{
+  name = {எடுகோள்},
+  description = {!!a{derivation}[loc] மிக மேலே நிற்கும் ஒரு வாய்பாடு;
+    இது தொடக்க வாய்பாடு என்றும் அழைக்கப்படுகிறது. அது
+    \gls{discharged}தாகவோ விடுவிக்கப்படாததாகவோ இருக்கலாம்
+    (\olref[fol][ntd][rul]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{soundness} {
+  name=சரித்தன்மை,
+  description={!!a{derivation} முறைமையின் பண்பு: $\Gamma \Proves !A$ ஆக
+    இருக்கும்போதெல்லாம் $\Gamma \Entails !A$ எனில், அம்முறைமை
+    சரித்தன்மையுடையது (\olref[fol][seq][sou]{sec},
+    \olref[fol][ntd][sou]{sec} ஆகியவற்றைக் காண்க)} }
+
+\newglossaryentry{sequent}{
+  name=தொடரணி,
+  description = {$\Gamma$, $\Delta$ ஆகியவை வாக்கியங்களின் முடிவுறு
+    தொடர்முறைகளாக உள்ள $\Gamma \Sequent \Delta$ என்ற வடிவிலான ஒரு
+    வெளிப்பாடு (\olref[fol][seq][rul]{sec} ஐக் காண்க)} }
+
+
+\newglossaryentry{sentence} {
+  name=வாக்கியம்,
+  plural=வாக்கியங்கள்,
+  description={\gls{free} மாறி எதுவும் இல்லாத ஒரு வாய்பாடு.
+    (\olref[fol][syn][fvs]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{variable assignment} {
+  name=மாறி ஒதுக்கீடு,
+  plural=மாறி ஒதுக்கீடுகள்,
+  description={ஒவ்வொரு மாறியையும்~$\Domain M$ இன் ஓர் உறுப்புடன்
+    இணைக்கும் ஒரு \gls{function} (\olref[fol][syn][sat]{sec} ஐக்
+    காண்க)} }
+
+\newglossaryentry{$x$-variant} {
+  name=$x$-மாறுபாடு,
+  sort={x-மாறுபாடு},
+  description={இரண்டு \glspl{variable assignment}, $x$ க்கு அவை
+    ஒதுக்குவதில் மட்டுமே அதிகபட்சம் வேறுபட்டால், அவை
+    $x$-மாறுபாடுகள், $s \sim_x s'$ (\olref[fol][syn][sat]{sec} ஐக்
+    காண்க)} }
+
+\newglossaryentry{valid} {
+  name=செல்லுபடியான,
+  symbol = {\ensuremath{\Entails !A}},
+  description={ஒவ்வொரு \gls{structure}~$\Struct M$ க்கும் $\Sat{M}{!A}$ ஆக
+    இருக்கும்போது, அப்போதும் அப்போது மட்டுமே, ஒரு வாக்கியம் $!A$
+    \emph{செல்லுபடியாகும்} (\olref[fol][syn][sem]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{entailment} {
+  name=உட்கிடை,
+  symbol = {\ensuremath{\Gamma \Entails !A}},
+  description={$\Sat{M}{\Gamma}$ ஆக உள்ள ஒவ்வொரு
+    \gls{structure}~$\Struct M$ க்கும் $\Sat{M}{!A}$ ஆக இருக்கும்போது,
+    அப்போதும் அப்போது மட்டுமே, ஒரு வாக்கியக் கணம்~$\Gamma$ ஒரு
+    வாக்கியம்~$!A$ ஐ உட்கிடையச் செய்கிறது (\olref[fol][syn][sem]{sec}
+    ஐக் காண்க)} }
+
+\newglossaryentry{satisfiable} {
+  name=நிறைவுசெய்யத்தக்க,
+  description={ஏதேனும் ஒரு \gls{structure}~$\Struct M$ க்கு
+    $\Sat{M}{\Gamma}$ எனில், ஒரு வாக்கியக் கணம்~$\Gamma$
+    நிறைவுசெய்யத்தக்கது; இல்லையெனில் அது நிறைவுசெய்யத்தக்கதல்லாதது
+    (\olref[fol][syn][sem]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{cs} {
+    name=மூடப்பட்ட,
+    description={பொருட்களத்தின் ஒவ்வோர் உறுப்பும் ஏதேனும் ஒரு மூடிய
+      சொல்லின் மதிப்பாக உள்ள ஒரு \gls{structure}
+      (\olref[fol][syn][str]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{subformula} {
+  name={உட்வாய்பாடு},
+  description={தானே ஒரு வாய்பாடாக உள்ள, ஒரு வாய்பாட்டின் ஒரு பகுதி
+    (\olref[fol][syn][sbf]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{free for} {
+  name=இடைநிறுத்தத்தக்கது,
+  description={$!A$ இல் $x$ இன் \gls{free} நிகழ்வுகள் எதுவும், $t$
+    இலுள்ள ஒரு மாறியைக் கட்டும் ஓர் அளவையடையின் வீச்சில் நிகழவில்லை
+    எனில், ஒரு சொல்~$t$ ஆனது $!A$ இல் $x$ க்காக இடைநிறுத்தத்தக்கது
+    (\olref[fol][syn][sub]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{church-turing thesis} {
+  name=சர்ச்--டியூரிங் முன்வைப்பு,
+  description={ஒரு விளைவுறு செயல்முறையால் கணிக்கக்கூடிய எதுவும்
+    டியூரிங்-கணிக்கத்தக்கது என்று கூறுகிறது (\olref[tur][mac][ctt]{sec}
+    ஐக் காண்க)} }
+
+\newglossaryentry{completeness} {
+  name=நிறைவு,
+  description={!!a{derivation} முறைமையின் பண்பு; $\Gamma$ ஆனது $!A$ ஐ
+    உட்கிடையச் செய்யும்போதெல்லாம், $\Gamma \Proves !A$ ஐ நிறுவும் ஒரு
+    வருவித்தலும் இருந்தால், அம்முறைமை நிறைவானது; சமானமாக, ஒவ்வொரு
+    \gls{consistent} வாக்கியக் கணமும் \gls{satisfiable}தாக இருக்கும்போது,
+    அப்போதும் அப்போது மட்டுமே (\olref[fol][com][int]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{formula} {
+  name={வாய்பாடு},
+  description={தொடர்புகளையோ பண்புகளையோ வெளிப்படுத்தும், அல்லது
+    மெய்யாகவோ பொய்யாகவோ உள்ள, ஒரு முதல்தர மொழி~$\Lang L$ இன்
+    வெளிப்பாடுகள் (\olref[fol][syn][frm]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{structure} {
+  name={கட்டமைப்பு},
+  symbol = {\ensuremath{\Struct{M}}},
+  description={ஒரு முதல்தர மொழியின் ஒரு பொருள்படுத்தல்; அது ஒரு
+    \gls{sdomain}, அம்மொழியின் மாறிலிக் குறிகள், பயனிலைக் குறிகள்,
+    சார்புக் குறிகள் ஆகியவற்றுக்கான ஒதுக்கீடுகள் ஆகியவற்றைக் கொண்டது
+    (\olref[fol][syn][str]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{sdomain} {
+  name = {பொருட்களம் (கட்டமைப்பின்)},
+  symbol = {\ensuremath{\Domain{M}}},
+  description = {ஒரு \gls{structure} தனது ஒதுக்கீடுகளையும் மாறிகளின்
+    மதிப்புகளையும் எடுக்கும் வெறுமையற்ற கணம் (\olref[fol][syn][str]{sec}
+    ஐக் காண்க)} }
+
+\newglossaryentry{halting problem} {
+  name=நிற்றல் சிக்கல்,
+  description={(எந்த $e$, $n$ க்கும்) டியூரிங் பொறி~$M_e$, $n$ கோடுகள்
+    கொண்ட உள்ளீட்டுக்கு நிற்கிறதா என்பதைத் தீர்மானிக்கும் சிக்கல்
+    (\olref[tur][und][hal]{sec} ஐக் காண்க)} }
+
+\newglossaryentry{bound} {
+  name=கட்டுண்ட,
+  description={அதே மாறியைப் பயன்படுத்தும் ஓர் அளவையடையின் வீச்சினுள்
+    ஒரு மாறியின் நிகழ்வு (\olref[fol][syn][fvs]{sec} ஐக் காண்க)}
+}
+
+\newglossaryentry{free} {
+  name=கட்டற்ற,
+    description={\gls{bound}தல்லாத ஒரு மாறியின் நிகழ்வு
+    (\olref[fol][syn][fvs]{sec} ஐக் காண்க)}
+}
+
+\newglossaryentry{compactness theorem} {
+  name = {இறுதிக்குட்பட்ட தன்மைத் தேற்றம்},
+  description = {ஒவ்வொரு \gls{finitely satisfiable} வாக்கியக் கணமும்
+    நிறைவுசெய்யத்தக்கது என்று கூறுகிறது (\olref[fol][com][com]{sec} ஐக்
+    காண்க)}}
+
+\newglossaryentry{ls}{
+  name = {லோவென்ஹைம்--ஸ்கோலம் தேற்றம்},
+  description = {நிறைவுசெய்யத்தக்க ஒவ்வொரு வாக்கியக் கணத்துக்கும் ஓர்
+    எண்ணிடத்தக்க மாதிரி உண்டு என்று கூறுகிறது (\olref[fol][com][dls]{sec}
+    ஐக் காண்க)}}
+
+\newglossaryentry{Church-Turing Theorem}{
+  name = {சர்ச்--டியூரிங் தேற்றம்},
+  description = {முதல்தர தருக்கத்தின் கொடுக்கப்பட்ட ஒரு வாக்கியம்
+    \gls{valid}தா இல்லையா என்பதைத் தீர்மானிக்கும் டியூரிங் பொறி எதுவும்
+    இல்லை என்று கூறுகிறது (\olref[tur][und][uns]{sec} ஐக் காண்க)}}
+
+\newglossaryentry{decision problem}{
+  name = {தீர்மானச் சிக்கல்},
+  description = {முதல்தர தருக்கத்தின் கொடுக்கப்பட்ட ஒரு வாக்கியம்
+    \gls{valid}தா இல்லையா என்பதைத் தீர்மானிக்கும் சிக்கல் (\gls{Church-Turing
+    Theorem} ஐக் காண்க)}}
+
+\newglossaryentry{completeness-theorem}{
+  name = {நிறைவு தேற்றம்},
+  description = {முதல்தர தருக்கம் நிறைவானது என்று கூறுகிறது: ஒவ்வொரு
+    \gls{consistent} வாக்கியக் கணமும் \gls{satisfiable}து}}
