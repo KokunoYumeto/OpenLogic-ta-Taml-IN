@@ -635,3 +635,6 @@
 \ExplSyntaxOff
 \renewcommand*{\printparttitle}[1]{\parttitlefont\OLPtamilfitpart{#1}#1}
 \OLPtapartrestoreat
+
+% இயந்திர வரைபடங்களில் தொடக்க நிலையின் அம்பில் எழுதப்படும் சொல்
+\AtBeginDocument{\tikzset{initial text/.try=தொடக்கம்}}
