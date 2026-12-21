@@ -246,3 +246,12 @@
 
 % அச்சுக்கோப்பு: வரிகளில் சிறிது நெகிழ்வு
 \setlength{\emergencystretch}{3em}
+
+% \coloneq (:=), which Richard's math font newtxmath provides and set theory's \defis uses; this
+% localization typesets mathematics in Palatino (mathpazo), which has no \coloneq
+\providecommand*{\coloneq}{\mathrel{\mathop:}=}
+
+% அத்தியாய, பகுதித் தலைப்புகளின் முதல் சொல்லும் தமிழ் சொற்பிரிப்பு விதிகளின்படி பிரிக்கப்படலாம்; இல்லையெனில்
+% «முழுமையின்மைக்கான» (44pt) போன்ற நீண்ட சொற்கள் வலது ஓரத்தைத் தாண்டுகின்றன.
+\ifdefined\chaptitlefont\expandafter\def\expandafter\chaptitlefont\expandafter{\chaptitlefont\hskip 0pt\relax}\fi
+\ifdefined\parttitlefont\expandafter\def\expandafter\parttitlefont\expandafter{\parttitlefont\hskip 0pt\relax}\fi

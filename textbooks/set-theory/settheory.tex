@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{சுருக்கம்}\addcontentsline{toc}{section}{சுருக்கம்}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{முன்னோட்டம்}
+
+\olchapter{his}{set}{வரலாறும் தொன்மக் கதைகளும்}
+
+கணக் கோட்பாட்டின் மெய்யியல் முக்கியத்துவத்தைப் புரிந்துகொள்ள, கணக் கோட்பாடு
+ஏன் தோன்றியது என்பது பற்றி ஓரளவு புரிதல் இருப்பது உதவும். அதைப் புரிந்துகொள்ள,
+கணிதத்தின் வரலாறு, தொன்மக் கதைகள் பற்றிச் சற்றுச் சிந்திப்பது
+உதவும். ஆகவே, கணக் கோட்பாட்டைப் பற்றி விவாதிக்கத் தொடங்கும் முன்பே,
+மிகச் சுருக்கமான ஒரு ``வரலாற்றுடன்'' தொடங்குவோம். ஆனால் இதை
+ஐய மேற்கோள்குறிகளுக்குள் இடுகிறோம்; ஏனெனில் அது மிகச் சுருக்கமானது, மிகவும் தேர்ந்தெடுக்கப்பட்டது,
+ஓரளவு விவாதத்துக்குரியது.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{வழிகாட்டி வரைபடம்}
+
+முந்தைய பிரிவின் படிப்பினையின் ஒரு பகுதி, கணிதத்தின் வரலாறு பெரும்பாலும்
+வெற்றியாளர்களால் எழுதப்பட்டது என்பதாகும். அவர்களுக்குத் தீட்டிக்கொள்ள வேண்டிய கோடரிகள் இருந்தன;
+மெய்யியல் கோடரிகளும் கணிதக் கோடரிகளும். கணித வரலாற்றைத் தீவிரமாக
+ஆராய்வது தீவிரமாகக் கடினமானது (பயனளிப்பதும் கூட); மேலும்
+மினர்வாவின் ஆந்தை அந்தி சாயும்போதுதான் பறக்கத் தொடங்குகிறது.
+
+இவை அனைத்தும் இருந்தபோதிலும், ``வழக்கத்திற்கு மாறான'' முடிவுகள், கவர்ச்சிகரமான புதிய கணிதக்
+கருவிகளின் வளர்ச்சியையும், கணிதக் கண்டிப்பின் தரநிலைகளை
+மறுபரிசீலனை செய்வதையும் உள்ளடக்கியிருந்தன என்பது மறுக்கவியலாதது. எடுத்துக்காட்டாக, அவை
+தொடரகத்தை (``மெய்க் கோட்டை'') ஒரு குறிப்பிட்ட வழியில் சிந்திப்பதையும்,
+சார்புகளைப் புள்ளிக்குப் புள்ளியான கோப்புகளாகச் சிந்திப்பதையும் கோரின. மேலும்,
+இறுதியில், இக்கருவிகள் அனைத்தின் முழு வளர்ச்சிக்கும் கணக் கோட்பாட்டின்
+கண்டிப்பான வளர்ச்சி தேவைப்பட்டது. இந்நூலின் எஞ்சிய பகுதி அவ்வளர்ச்சியில் சிலவற்றை
+விளக்கும்.
+
+\Olref[sfr][][]{part}, \emph{முறைசாராத} கணக்
+கோட்பாட்டின் ஒரு வடிவத்தை முன்வைக்கும்; இப்போது விவரித்த கணிதம் முழுவதையும் வளர்க்க
+அது எளிதாகவே போதுமானது. இதற்குச் சிறிது காலம் ஆகும். ஆனால்,
+\olref[sfr][][]{part} இன் இறுதியில், மெய்யெண்களைக் குறிப்பிட்ட கணங்களாக எவ்வாறு
+கையாள்வது என்பதையும், அவற்றின் மீதான சார்புகளை---வெளிநிரப்பு வளைவுகள்
+உட்பட---\emph{மேலும்} பல கணங்களாக எவ்வாறு கையாள்வது என்பதையும் புரிந்துகொள்ளும் நிலையில் இருப்போம்.
+
+ஆனால் இக்கணக் கோட்பாட்டின் \emph{முறைசாராத் தன்மை},
+\olref[sth][][]{part} இல், கணக் கோட்பாட்டு முரண்பாடுகளையும்,
+விஷயங்களை இன்னும் மிகத் துல்லியமாக விவரிக்க வேண்டும் என்று உணரப்படும் தேவையையும் நாம் எதிர்கொள்ளும்போது வெளிப்படும். அந்நிலையில்,
+கணங்களுக்கு ஓர் அடிகோள்முறைக் கையாளலை நாம் உருவாக்க வேண்டியிருக்கும்; அதைப் பயன்படுத்தி,
+நம் முறைசாராத முடிவுகள் அனைத்தையும் மீட்டெடுக்கலாம்; அதே நேரத்தில் (நம்பிக்கையுடன் சொன்னால்)
+முரண்பாடுகளைத் தவிர்க்கலாம். (கணிதக் கண்டிப்பின் ஆந்தையும்
+அந்தி சாயும்போதுதான் பறக்கத் தொடங்குகிறது.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{முறைசாராத கணக் கோட்பாடு}
+
+\section*{\Olref[sfr][][]{part} க்கான அறிமுகம்}
+
+\olref[sfr][][]{part} இல், கணங்களை எளிய, முறைசாரா வழியில்
+கருதுவோம். \Olref[sfr][set][]{chap}, கணங்கள் என்பவை உறுப்புசார் முறையில் கருதப்படும்
+தொகுப்புகள் என்ற அடிப்படைக் கருத்தை அறிமுகப்படுத்தும்; மேலும் சில மிக
+அடிப்படையான செயல்களையும் அறிமுகப்படுத்தும். பின்னர் \zcref[range]{sfr:rel::chap,sfr:fun::chap},
+கணக் கோட்பாடு தொடர்புகளைப் பற்றியும் (ஆகவே) சார்புகளைப் பற்றியும்
+பேச நம்மை எவ்வாறு அனுமதிக்கிறது என்பதை விளக்கும்.
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} பின்னர், முறைசாராத கணக் கோட்பாட்டின்
+தொடக்ககாலச் சாதனைகளில் சிலவற்றைக் கருதும்.
+\olref[sfr][siz][]{chap} இல், கணங்களை அவற்றின் அளவைப் பொறுத்து
+எவ்வாறு ஒப்பிடுவது என்று ஆராய்கிறோம். \olref[sfr][arith][]{chap} இல், முழுக்கள், விகிதமுறு எண்கள்,
+மெய்யெண்கள் ஆகியவற்றைக் கணக் கோட்பாடும் அடிப்படை எண்கணிதமும் என்பதற்கு
+எவ்வாறு குறைக்கலாம் என்று ஆராய்கிறோம். \olref[sfr][infinite][]{chap} இல், கணக் கோட்பாட்டுக்குள்
+அடிப்படை எண்கணிதத்தை எவ்வாறு செயல்படுத்தலாம் என்று கருதுகிறோம்.
+
+மீண்டும் சொல்வதானால், இவை அனைத்தும் \emph{முறைசாராத வகையில்} செய்யப்படும். ஆனால்
+\olref[sfr][][]{part} இல் நாம் செய்யும் அனைத்தையும்,
+\olref[sth][][]{part} இல் நாம் அறிமுகப்படுத்தும் முறைசார் கணக் கோட்பாட்டில், முற்றிலும் கண்டிப்பாகச் செய்யலாம்.
+
+\olchapter{sfr}{set}{தொடங்குதல்}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{தொடர்புகள்}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{சார்புகள்}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{கணங்களின் அளவு}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{எண்முறைமைகளின் கணக்கோட்பாட்டுக் கட்டமைப்பு}
+
+\olref[his][set][]{chap} இல், சில வரலாற்றுப் பின்னணியைக் கருதினோம்,
+அதாவது நமக்குக் கணக் கோட்பாடு \emph{ஏன்} உள்ளது என்பது பற்றி.
+பின்னர் \zcref[range]{sfr:set::chap,sfr:siz::chap},
+முறைசாராத கணக் கோட்பாட்டின் சில நெறிமுறைகளை விரிவாகக் கையாண்டன. ஆகவே, தொடர்புகளையும் சார்புகளையும்
+எவ்வாறு அமைப்பது, கணங்களின் அளவுகளை எவ்வாறு ஒப்பிடுவது,
+\emph{அது போன்றவை} ஆகியவற்றை இப்போது முறைசாராத வகையில் புரிந்துகொள்கிறோம்.
+
+இதைக் கைவசம் கொண்டு, கணக் கோட்பாட்டின் தொடக்ககாலச் சாதனைகளில் சிலவற்றை
+அணுகலாம்: கணிதத்தின் பெரும் பகுதிகளைக் கணக் கோட்பாட்டுக்கும் எண்கணிதத்துக்கும்
+(ஏதோ ஒரு பொருளில்) குறைத்தல். அதுவே இவ்வத்தியாயத்தின்
+நோக்கம்.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{முடிவுறாத கணங்கள்}
+
+முந்தைய அத்தியாயத்தில், சில முறைசாராத கணக் கோட்பாட்டையும் இயல் எண்களையும்
+எடுகோளாகக் கொண்டு, பல பொருள்களை---முழுக்கள், விகிதமுறு எண்கள், மெய்யெண்கள்---
+எவ்வாறு அமைப்பது என்று காட்டினோம். இவ்வத்தியாயத்துக்கான கேள்வி:
+இயல் எண்களின் கணத்தை \emph{அதையே} கணக் கோட்பாட்டைப் பயன்படுத்தி
+அமைக்க முடியுமா?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{படிநிலைமுறைக் கருத்தாக்கம்}
+
+\section*{\Olref[sth][][]{part} க்கான அறிமுகம்}
+
+\Olref[sfr][][]{part}, கணங்களை எளிய, முறைசாரா வழியில் விவாதித்தது. இப்போது
+இதைக் கண்டிப்பாக்கி, கணங்களின் ஒரு முறைசார் கோட்பாட்டைத் தரும் நேரம் வந்துவிட்டது.
+அதுவே \olref[sth][][]{part} இன் நோக்கம்.
+
+நம் முறைசார் கோட்பாடு, ஒரே ஓர் இரு-இடப் பயனிலை
+$\in$ ஐ மட்டுமே கொண்ட ஒரு முதல்தரக் கோட்பாடு. உறுப்பினத் தொடர்பின்
+நடத்தையை ஆளும் பல அடிகோள்களை வகுப்போம். எனினும், இவ்வடிகோள்களை
+நமக்குத் தேவைப்படும்போது மட்டுமே அறிமுகப்படுத்துவோம்; அவற்றை எதிர்கொள்ளும்போது
+அவற்றை எவ்வாறு நியாயப்படுத்தலாம் என்று கருதுவோம். இதன் விளைவாக, நம் அடிகோள்களைத்
+தொடர்ந்து வரும் அத்தியாயங்கள் \emph{முழுவதும்} அறிமுகப்படுத்துவோம்.
+
+எனினும், எல்லா அடிகோள்களின் பட்டியலும் ஓரிடத்தில் இருப்பது
+வாசகருக்கு உதவியாக இருக்கலாம். ஆகவே, \olref[sth][][]{part} இல் நாம் கருதும்
+\emph{எல்லா} அடிகோள்களும் இதோ. \olref[sfr][][]{part} இல் போலவே,
+சிற்றெழுத்துகள், பேரெழுத்துகள் ஆகியவற்றின் தேர்வு
+வாசிப்பெளிமையால் மட்டுமே வழிநடத்தப்படுகிறது:
+
+\begin{defish}
+\emph{உறுப்புசார் சமத்துவம்.} 
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{சேர்ப்பு.} 
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+அதாவது, $\bigcup A$ உள்ளது, எந்தக் கணம்~$A$ ஆக இருந்தாலும்.
+\end{defish}
+
+\begin{defish}
+\emph{ஜோடிகள்.} 
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+அதாவது, $\{a, b\}$ உள்ளது, $a$,~$b$ எவையாக இருந்தாலும்.
+\end{defish}
+
+\begin{defish}
+\emph{அடுக்குக்கணங்கள்.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+அதாவது, $\Pow{A}$ உள்ளது, எந்தக் கணம்~$A$ ஆக இருந்தாலும்.
+\end{defish}
+
+\begin{defish}
+\emph{முடிவிலி.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+அதாவது, $\emptyset$ ஐ !!a{element} ஆகக் கொண்டதும்
+$x \mapsto x \cup \{x\}$ இன் கீழ் மூடியதுமான ஒரு கணம் உள்ளது.
+\end{defish}
+
+\begin{defish}
+\emph{அடித்தளம்.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+அதாவது, $A = \emptyset$ அல்லது $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{நன்கு வரிசைப்படுத்தல்.} 
+ஒவ்வொரு கணம் $A$ க்கும், $A$ ஐ நன்கு வரிசைப்படுத்தும் ஒரு தொடர்பு உள்ளது.
+(இதை முதல்தர தருக்கத்தில் முழுமையாக எழுதுவது, முயலத் தகாத அளவுக்குச் சிரமமானது.)
+\end{defish}
+
+\begin{defish}
+\emph{பிரிப்பு அடிகோள் திட்டம்.}
+எந்த வாய்பாடு $\phi(x)$ க்கும், அது~``$S$'' ஐக் கொண்டிராத வரை:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+அதாவது, $\Setabs{x \in A}{\phi(x)}$ உள்ளது, எந்தக் கணம்~$A$ ஆக இருந்தாலும்.
+\end{defish}
+
+\begin{defish}
+\emph{மாற்றீட்டு அடிகோள் திட்டம்.} எந்த வாய்பாடு $\phi(x, y)$ க்கும், அது~``$B$'' ஐக் கொண்டிராத வரை:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+அதாவது, $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ உள்ளது, எந்த $A$ ஆக இருந்தாலும், $\phi$ ``சார்புத்தன்மை கொண்டது'' எனில்.
+\end{defish}
+
+இரு திட்டங்களிலும், வாய்பாடுகள் அளபுருக்களைக் கொண்டிருக்கலாம். உண்மையில்,
+\olref[sth][][]{part} முழுவதும், எந்த வாய்பாடும் அளபுருக்களைக் கொண்டிருக்கலாம்
+என்ற மரபைப் பின்பற்றுகிறோம். (ஒரு வாய்பாடு அளபுருக்களைக் கொண்டிருக்கலாம் என்பதன் பொருளை
+நினைவுபடுத்திக்கொள்ள \olref[sfr][infinite][induction]{sec} ஐக்
+காண்க.)
+
+\begin{description}
+\item[$\Zminus$] என்பது உறுப்புசார் சமத்துவம், சேர்ப்பு, ஜோடிகள், அடுக்குக்கணங்கள், முடிவிலி, பிரிப்பு ஆகியவை.
+\item[$\Z$] என்பது $\Zminus$ உடன் அடித்தளம்.
+\item[$\ZFminus$] என்பது $\Z$ உடன் மாற்றீடு.
+\item[$\ZF$] என்பது $\ZFminus$ உடன் அடித்தளம்.
+\item[$\ZFC$] என்பது $\ZF$ உடன் நன்கு வரிசைப்படுத்தல்.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$-ஐ நோக்கிய படிகள்}
+
+முந்தைய அத்தியாயத்தில், கணம் பற்றிய படிநிலைமுறைக் கருத்தாக்கத்தைக்
+கருதினோம். இவ்வத்தியாயத்தில், செர்மெலோவின் கணக் கோட்பாட்டின்,
+அதாவது,~$\Z$ இன், அடிகோள்களில் பெரும்பாலானவற்றைப் பிரித்தெடுக்க முயல்வோம். இவ்வணுகுமுறை \emph{முற்றிலும்}
+\citet{Boolos1971}, \citet{Scott1974},
+\citet{Shoenfield:AST} ஆகியோரால் ஊக்கம் பெற்றது.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{கண அளவெண் எண்கணிதம்}
+
+\olref[sth][cardinals][]{chap} இல், கண அளவெண்களின் ஒரு கோட்பாட்டை வளர்த்தோம்.
+கண அளவெண் எண்கணிதத்தின் ஒரு கோட்பாட்டைச் சுருக்கமாக வரைவதே நம் அடுத்த படி. இவ்வத்தியாயம்
+அடிப்படை உண்மைகளில் சிலவற்றைச் சுருக்கமாகத் தொகுத்து, பின்னர்
+சில சிக்கல்களைச் சுட்டிக்காட்டுகிறது; அவை கவர்ச்சிகரமானவையாகவும்
+மெய்யியல் ரீதியில் வளமானவையாகவும் அமைகின்றன.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{இணைப்பு}\addcontentsline{toc}{part}{இணைப்பு}
+\def\figurename{படம்}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{வாழ்க்கை வரலாறுகள்}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

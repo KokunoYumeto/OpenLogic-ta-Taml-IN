@@ -22,7 +22,10 @@
 \usepackage[all]{nowidow}
 
 % the title of the translation is longer: smaller type on the cover
-\renewcommand*{\OLPtitlecoverfont}{\fontsize{40pt}{46pt}\sffamily\bfseries}\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{21pt}{25pt}\sffamily\bfseries}
+% the translated title needs a smaller title font on the cover than the English one (Richard sets
+% 40pt/45pt on his IC screen cover); size from tb7/ta/COVER_FONTS.tsv
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{34pt}{39pt}\sffamily\bfseries}
+\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{18pt}{21pt}\sffamily\bfseries}
 
 \definecolor{OLPcolor}{RGB}{248,154,14}
 \definecolor{OLPdkcolor}{RGB}{104,65,6}

@@ -1,0 +1,52 @@
+% ic-print-cover.tex
+
+% make a cover PDF for KDP Crown Quarto booksize.
+
+% Unicode fonts for the script of the translation, as in the SLC of this localization: math in
+% Palatino, text fonts from the locale's font file (loaded after \ollangid below)
+\newcommand*{\OLPloadCoverSansFont}{}
+\newcommand*{\OLPloadSansFont}{}
+\newcommand*{\OLPloadMainFont}{}
+\newcommand*{\OLPloadMathFont}{\usepackage{mathpazo}}
+
+\documentclass[cover]{../../../../sty/open-logic-book}
+
+\def\olpath{../../../..}
+
+\newcommand*{\ollangid}{ta}
+\newcommand*{\ollanguage}{tamil}
+\newcommand*{\olreferencelanguage}{english}
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
+
+\input{\olpath/sty/open-logic.sty}
+
+\input{il-metadata.tex}
+
+% the width of the spine: the number of pages of the print version
+\IfFileExists{il-print-ta.pdf}{\edef\olpages{\number\XeTeXpdfpagecount "il-print-ta.pdf" }}{\PackageError{OpenLogic}{Typeset il-print.tex first}{}}
+\expandafter\setOLPpagenumber\expandafter{\olpages}
+
+\definecolor{OLPcolor}{RGB}{237, 27, 47}
+%\definecolor{OLPdkcolor}{RGB}{179,0,33}
+\definecolor{coolgrey}{RGB}{93, 103, 113}
+\colorlet{OLPltcolor}{coolgrey!20}
+\colorlet{OLPdkcolor}{OLPcolor}
+
+% the translated title needs a smaller title font on the cover than the English one (Richard sets
+% 40pt/45pt on his IC screen cover); size from tb7/ta/COVER_FONTS.tsv
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{50pt}{54pt}\sffamily\bfseries}
+\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{18pt}{21pt}\sffamily\bfseries}
+
+\begin{document}
+
+\OLPprintcover{\centerline{\includegraphics[width=.3\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/noether-circle.pdf}}
+
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
+\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/tarski-circle.pdf}
+
+\centerline{\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/peter-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/kleene-circle.pdf}}
+}
+\end{document}

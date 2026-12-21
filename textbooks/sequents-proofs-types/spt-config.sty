@@ -1,0 +1,88 @@
+% Configuration file for Logic II textbook
+
+% Let's be unpretentious and use A, B, C, etc. for formulas ...
+
+\ollatinformulas
+
+% ... and use bold italic instead of Fraktur for structures
+
+\DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+
+% use the complex formula in induction cases rather
+
+\DeclareDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}
+     {$#3$ அணு வாய்பாடு: }{$#3 \ident #4$: }
+  \IfBooleanTF{#2}
+     {பயிற்சி.}
+     {#5}}
+
+% no Fraktur
+
+\DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \mModel { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \pAssign { m }{\applytofirst{\mathbi}{#1}}
+
+% Rule names
+
+\DeclareDocumentMacro \FalseInt {\ensuremath{\mathrm{X}}}
+\DeclareDocumentMacro \FalseCl {\ensuremath{\mathrm{IP}}}
+
+\DeclareDocumentCommand \Intro { m o } {\ensuremath{{#1}\mathrm{I}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentCommand \Elim { m o } {\ensuremath{{#1}\mathrm{E}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentMacro \TAss {AS}
+
+% I think I like ``countable'' and ``uncountable'' better?
+
+\settexttoken{enumerable}{எண்ணிடத்தக்க}{எண்ணிடத்தக்க}[எண்ணிடத்தக்க][எண்ணிடத்தக்க]\definetoken{a}{enumerable}{ஓர்}\definetoken{A}{enumerable}{ஓர்}
+
+\settexttoken{nonenumerable}{எண்ணிடத்தகாத}{எண்ணிடத்தகாத}[எண்ணிடத்தகாத][எண்ணிடத்தகாத]\definetoken{a}{nonenumerable}{ஓர்}\definetoken{A}{nonenumerable}{ஓர்}
+
+\settexttoken{denumerable}{எண்ணிடத்தக்க முடிவுறாத}{எண்ணிடத்தக்க முடிவுறாத}[எண்ணிடத்தக்க முடிவுறாத][எண்ணிடத்தக்க முடிவுறாத]\definetoken{a}{denumerable}{ஓர்}\definetoken{A}{denumerable}{ஓர்}
+
+% proof theory - so say "proof", "provable", etc.
+
+% - `derivation`: derivation in a calculus, proof
+
+\settexttoken{derivation}{நிறுவல்}{நிறுவல்கள்}[நிறுவல்][நிறுவல்கள்]\definetoken{s-acc}{derivation}{நிறுவலை}\definetoken{p-acc}{derivation}{நிறுவல்களை}\definetoken{s-gen}{derivation}{நிறுவலின்}\definetoken{p-gen}{derivation}{நிறுவல்களின்}\definetoken{s-loc}{derivation}{நிறுவலில்}\definetoken{p-loc}{derivation}{நிறுவல்களில்}\definetoken{s-um}{derivation}{நிறுவலும்}\definetoken{s-inul}{derivation}{நிறுவலினுள்}\definetoken{a}{derivation}{}\definetoken{A}{derivation}{}
+
+% - `derive`: derive in a calculus, prove
+
+\settexttoken{derive}{நிறுவல்}{நிறுவல்}[நிறுவல்][நிறுவல்]\definetoken{s-neg}{derive}{நிறுவாது}\definetoken{s-pres}{derive}{நிறுவுகிறது}\definetoken{s-fut}{derive}{நிறுவும்}\definetoken{s-futmaaru}{derive}{நிறுவுமாறு}\definetoken{a}{derive}{}\definetoken{A}{derive}{}
+
+% - `derivable`: derivable in a calculus, provable
+
+\settexttoken{derivable}{நிறுவத்தக்க}{நிறுவத்தக்க}[நிறுவத்தக்க][நிறுவத்தக்க]
+
+% - `derivability`: derivability in a calculus, provability
+
+\settexttoken{derivability}{நிறுவத்தக்கதன்மை}{நிறுவத்தக்கதன்மை}[நிறுவத்தக்கதன்மை][நிறுவத்தக்கதன்மை]\definetoken{a}{derivability}{ஒரு}\definetoken{A}{derivability}{ஒரு}
+
+% - `nonderivability`: derivability in a calculus, unprovability
+
+\settexttoken{nonderivability}{நிறுவவியலாமை}{நிறுவவியலாமை}[நிறுவவியலாமை][நிறுவவியலாமை]
+
+
+% Biconditional, verum are defined symbols
+
+\tagtrue{defIff,defTrue}
+\tagfalse{prvIff,prvTrue}
+
+% I'll leave cases for conditional, universal quantifier as exercises
+
+\tagtrue{probAnd,probIf,probAll}
+
+% Proof theory, so "proof" instead of "derivation"
+
+\settexttoken{proof}{நிறுவல்}{நிறுவல்கள்}[நிறுவல்][நிறுவல்கள்]\definetoken{a}{proof}{}\definetoken{A}{proof}{}
+\settexttoken{prove}{நிறுவல்}{நிறுவல்}[நிறுவல்][நிறுவல்]\definetoken{a}{prove}{}\definetoken{A}{prove}{}
+\settexttoken{proving}{நிறுவல்}{நிறுவல்}[நிறுவல்][நிறுவல்]\definetoken{a}{proving}{}\definetoken{A}{proving}{}
+\settexttoken{provable}{நிறுவத்தக்க}{நிறுவத்தக்க}[நிறுவத்தக்க][நிறுவத்தக்க]
+\settexttoken{provability}{நிறுவத்தக்கதன்மை}{நிறுவத்தக்கதன்மை}[நிறுவத்தக்கதன்மை][நிறுவத்தக்கதன்மை]
+\settexttoken{nonprovability}{நிறுவவியலாமை}{நிறுவவியலாமை}[நிறுவவியலாமை][நிறுவவியலாமை]
+

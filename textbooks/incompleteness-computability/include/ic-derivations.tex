@@ -1,0 +1,418 @@
+
+\chapter{எண்கணிதக் கோட்பாடுகளில் வருவித்தல்கள்}\label{deriv:chap}
+
+
+எல்லாப் பொதுவான மீள்வரையறைச் சார்புகளும்
+$\Th{Q}$ இல் பிரதிநிதித்துவப்படுத்தத்தக்கவை என்று காட்டியபோதும், முழுமையின்மைத் தேற்றங்களின் நிறுவல்களிலும்,
+பலவும் $\Th{Q}$ இலும்~$\Th{PA}$ இலும் நிறுவத்தக்கவை என்று கோரினோம். ஆனால்,
+அக்கோரிக்கைகளின் நிறுவல்கள் வாதங்களை முறைசாராவகையில் மட்டுமே தந்தன;
+இயல்பான வருவித்தலில் உண்மையான !!{derivation}s ஐக் காட்டவில்லை. இவ்வத்தியாயத்தில்
+அவற்றுள் சில !!{derivation}s ஐத் தருகிறோம்.
+
+எடுத்துக்காட்டாக, \olref[inc][req][bre]{lem:q-proves-add} இல்,
+எல்லா $n$, $m \in \Nat$ க்கும், $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$ என்று நிறுவினோம். இதை $m$ மீதான தொகுத்தறிதலால் செய்தோம்.
+
+\begin{proof}[{\olref[inc][req][bre]{lem:q-proves-add}} இன் நிறுவல்]
+அடிப்படை நிலை: $m = 0$. அப்போது நிறுவ வேண்டியது, எல்லா $n$ க்கும்,
+$\Th{Q} \Proves \num{n} + \num{0} = \num{n+0}$ என்பதே. $\num{0}$ என்பது
+வெறும் $\Obj 0$ என்பதாலும், $\num{n+0}$ என்பது $\num{n}$ என்பதாலும், இது
+$\Th{Q} \Proves (\num{n} + \Obj 0) = \num{n}$ என்று காட்டுவதற்குச் சமம். பின்வரும் !!{derivation}
+\begin{prooftree}
+  \AxiomC{$\lforall[x][(x + \Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n} + \Obj 0) = \num{n}$}
+\end{prooftree}
+$(\num{n} + \Obj 0) = \num{n}$ இன், ஒரே ஒரு
+விடுவிக்கப்படாத எடுகோளுடன் கூடிய இயல்பான வருவித்தலின் !!{derivation} ஆகும்; அந்த விடுவிக்கப்படாத எடுகோள்
+$\Th{Q}$ இன் ஓர் அடிகோள்.
+
+தொகுத்தறிதல் படி: எந்த $n$ க்கும், $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$ என்று (எடுத்துக்காட்டாக, !!a{derivation} $\delta_{n,m}$ மூலம்) கொள்க. அப்போது
+$\Th{Q} \Proves (\num{n} + \num{m+1}) =
+\num{n+m+1}$ உம் ஆகும் என்று காட்ட வேண்டும். $\num{m+1} \ident \num{m}'$ என்பதையும்,
+$\num{n+m+1} \ident \num{n+m}'$ என்பதையும் கவனிக்கவும். ஆகவே
+$(\num{n} + \num{m}') = \num{n+m}'$ இன் !!a{derivation} ஐ $\Th{Q}$ இன் அடிகோள்களிலிருந்து தேடுகிறோம். நமது
+!!{derivation}, தொகுத்தறிதல் கருதுகோளின்படி நிலவும் !!{derivation}~$\delta_{n,m}$ ஐப்
+பயன்படுத்தலாம்.
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\delta_{n,m}$}
+  \DeduceC{$(\num{n} + \num{m}) = \num{n+m}$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(\num{n}+y') = (\num{n}+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n}+\num{m}') = (\num{n}+\num{m})'$}
+    \RightLabel{\Elim=}
+    \BinaryInfC{$(\num{n}+\num{m}') = \num{n+m}'$}
+\end{prooftree}
+கடைசி $\Elim=$ அனுமானத்தில், துணைச்சொல் $\num{n} +
+\num{m}$ ஐ, வலது முன்கோளின் வலது பக்கமான $(\num{n} + \num{m})'$ இல் உள்ளதை,
+$\num{n+m}$ என்ற சொல்லால் மாற்றுகிறோம்.
+\end{proof}
+
+\olref[inc][req][min]{lem:less-zero} இல், $\Th{Q} \Proves
+\lforall[x][\lnot x < \Obj 0]$ என்று காட்டினோம். உண்மையான !!{derivation} எப்படி இருக்கும்?
+
+\begin{proof}[{\olref[inc][req][min]{lem:less-zero}} இன் நிறுவல்]
+இது போன்ற ஒரு பொதுமைக் கூற்றை நிறுவ, $\Intro\lforall$ ஐப் பயன்படுத்துகிறோம்; அதற்கு
+$\lnot a < \Obj 0$ இன் !!a{derivation} தேவை. அடிகோள் $!Q_8$ ஐப் பார்க்கும்போது,
+இதன் பொருள் $\lnot \exists z (z' + a) = \Obj 0$ ஐ நிறுவுவது. குறிப்பாக,
+பிந்தையதன் நிறுவல் நம்மிடம் இருந்தால், முந்தையதை நிறுவ $!Q_8$ நம்மை அனுமதிக்கும்
+($A \liff B$ என்பது $(A \lif B) \land (B \lif
+A)$ இன் சுருக்கம் என்பதை நினைவுகூர்க.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\lforall[x][\lforall[y][(x < y \liff \lexists[z][(z' + x) = y])]]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(a < y \liff \lexists[z][(z' + a) = y])]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$a < \Obj 0 \liff \lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\land}
+  \UnaryInfC{$a < \Obj 0 \lif \lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\Discharge{a < \Obj 0}{1}$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\lnot}
+  \insertBetweenHyps{\hskip -3em}
+  \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{1}
+  \UnaryInfC{$\lnot a<\Obj 0$}
+\end{prooftree}
+இது $\lnot a<\Obj 0$ இன் !!a{derivation}; $\lnot\lexists[z][(z' +
+a) = \Obj 0]$ இலிருந்து (மற்றும்~$!Q_8$ இலிருந்து) பெறப்படுவது; இதை~$\delta_1$ என்போம்.
+
+இப்போது $\lnot\lexists[z][(z' + a) = \Obj 0]$ ஐ
+$\Th{Q}$ இன் அடிகோள்களிலிருந்து எவ்வாறு நிறுவுவது? இது போன்ற மறுப்புக் கூற்றை நிறுவ,
+பின்வரும் வடிவிலான !!a{derivation} தேவைப்படும்
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+இருப்புக் கூற்றிலிருந்து முரண்பாட்டைப் பெற, ஒரு
+மாறிலி~$b$ ஐ, இருப்பு அளவையடைக்கு உட்பட்ட மாறி~$z$ க்காக அறிமுகப்படுத்தி,
+\Elim\lexists ஐப் பயன்படுத்துகிறோம்:
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\Discharge{(b'+a) = \Obj 0}{3}$}
+  \RightLabel{$\delta_2$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+இப்போது செய்ய வேண்டியது $\delta_2$ ஐ நிரப்புவது, அதாவது $\lfalse$ ஐ
+$(b'+a) = \Obj 0$ இலிருந்தும் $\Th{Q}$ இன் அடிகோள்களிலிருந்தும் நிறுவுவது. $Q_2$ கூறுவது: $\Obj 0$
+ஏதோ ஓர் எண்ணின் அடுத்துறுப்பாக இருக்க முடியாது; ஆகவே அதைச் செய்வதற்கான ஒரு வழி,
+$(b' + a)$ ஆனது ஏதோ ஓர் எண்ணின் அடுத்துறுப்புக்குச் சமம் என்று காட்டுவதாகும்.
+அந்தக் கோவையே ஒரு கூட்டல் என்பதால், கூட்டலுக்கான அடிகோள்கள்
+இதில் பங்கேற்க வேண்டும். $\eq[a][\Obj 0]$ எனில், $Q_5$ ஆனது $\eq[(b'
++ a)][b']$ என்று நமக்குக் கூறும், அதாவது $b' + a$ ஏதோ ஓர் எண்ணின் அடுத்துறுப்பு, அதாவது
+$b$ இன் அடுத்துறுப்பு. மறுபுறம், $\eq[a][c']$ என்பது ஏதோ ஒரு $c$ க்கு உண்மையெனில், அப்போது
+$\eq[(b'+a)][(b'+c')]$ (\Elim\eq இன்படி), மேலும் $\eq[(b'+c')][(b'+c)']$
+($Q_6$ இன்படி). ஆகவே மீண்டும், $b'+a$ ஓர் எண்ணின் அடுத்துறுப்பு---இந்த
+நிலையில், $b'+c$ இன். ஆகவே, பணியை இவ்விரண்டு
+நிலைகளாகப் பிரிப்பதே உத்தி. இந்நிலைகளில் ஒன்று உண்மை என்று $\Th{Q}$ நிறுவுகிறது என்பதையும்
+சரிபார்க்க வேண்டும், அதாவது $\Th{Q} \Proves a = 0 \lor \lexists[y][(a = y')]$;
+ஆனால் இது $Q_3$ இலிருந்து \Elim\lforall மூலம் நேரடியாகப் பின்தொடர்கிறது. இவையே
+அந்த இரண்டு நிலைகள்:
+
+நிலை 1: $\lfalse$ ஐ, $\eq[a][\Obj 0]$ இலிருந்தும் $\eq[(b'+a)][\Obj
+  0]$ இலிருந்தும் (மற்றும் அடிகோள்கள் $Q_2$, $Q_5$ இலிருந்தும்) நிறுவுக:
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = b'$}
+  \AxiomC{$\lforall[x][(x+\Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + \Obj 0) = b'$}
+  \AxiomC{$a = \Obj 0$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$(b' + \Obj 0) = \Obj 0$}
+  \doubleLine
+  \UnaryInfC{$\Obj 0 = (b' + \Obj 0)$}
+      \insertBetweenHyps{\hskip -.5em}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\Obj 0 = b'$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+இந்த !!{derivation} ஐ~$\delta_3$ என்போம். (
+$\Obj 0 = (b' + \Obj 0)$ இன், $(b' + \Obj 0) = \Obj 0$ இலிருந்தான !!{derivation} ஐ ஓர் இரட்டை
+அனுமானக் கோட்டால் சுருக்கியுள்ளோம்.)
+
+நிலை 2: $\lfalse$ ஐ, $\lexists[y][a = y']$ இலிருந்தும்
+$\eq[(b'+a)][\Obj 0]$ இலிருந்தும் (மற்றும் அடிகோள்கள் $Q_2$, $Q_6$ இலிருந்தும்) நிறுவுக. முதலில்,
+$\lfalse$ ஐ, $\eq[a][c']$ இலிருந்தும் $\eq[(b'+a)][\Obj 0]$ இலிருந்தும் எவ்வாறு வருவிப்பது என்று காட்டுகிறோம்.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = (b'+c)'$}
+  \AxiomC{$a = c'$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+          \insertBetweenHyps{\hskip -.3em}
+  \BinaryInfC{$\Obj (b'+c') = \Obj 0$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(b'+y') = (b'+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + c') = (b'+c)'$}
+  \RightLabel{\Elim=}
+        \insertBetweenHyps{\hskip .5em}
+  \BinaryInfC{$\Obj 0 = (b' + c)'$}
+  \RightLabel{\Elim\lnot}
+          \insertBetweenHyps{\hskip -.5em}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+இதை $\delta_4$ என்போம். தேவையான !!{derivation}~$\delta_5$ ஐ,
+$\Elim\lexists$ ஐப் பயன்படுத்தி, எடுகோள் $\eq[a][c']$ ஐ விடுவிப்பதன் மூலம் பெறுகிறோம்:
+\begin{prooftree}
+  \AxiomC{$\lexists[y][a=y']$}
+  \AxiomC{$\Discharge{a = c'}{6} \quad \eq[(b'+a)][\Obj 0]$}
+  \RightLabel{$\delta_4$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Elim\exists}{6}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+
+  
+எல்லாவற்றையும் ஒன்றுசேர்த்தால், முழு நிறுவல் இவ்வாறு அமைகிறது:
+\begin{prooftree}\footnotesize
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\begin{gathered}
+  \lforall[x][(x = 0 \lor {}]\\
+  \lexists[y][(a = y')])
+  \end{gathered}$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\begin{gathered}a = 0 \lor {}\\
+  \lexists[y][(a = y')]
+  \end{gathered}$}
+  \AxiomC{$\begin{gathered}[b]
+      \Discharge{a = \Obj 0}{7} \\
+      \Discharge{(b'+a) = \Obj 0}{3}
+      \end{gathered}$}
+    \RightLabel{$\delta_3$}
+    \DeduceC{$\lfalse$}
+    \AxiomC{$\begin{gathered}[b]
+        \Discharge{\lexists[y][a=y']}{7} \\
+        \Discharge{(b'+a) = \Obj 0}{3}
+        \end{gathered}$\quad}
+    \RightLabel{$\delta_5$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\lor}{7}
+    \insertBetweenHyps{\hskip -.5em}
+    \TrinaryInfC{$\lfalse$}
+    \RightSubproofLabel{$\delta_2$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\lnot a<\Obj 0$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[x][\lnot x < \Obj 0]$}
+\end{prooftree}
+\end{proof}
+
+\olref[inc][inp][ros]{thm:rosser} இன் நிறுவலில்,
+$\ORProv(y)$ ஐப் பின்வருமாறு வரையறுத்தோம்: \[\lexists[x][(\OPrf(x, y) \land \lforall[z][(z < x
+    \lif \lnot \ORefut(z, y))])].\] $\OPrf(x,y)$ என்பது,
+$\Th{T}$ இன் (ஒரு முரணற்ற,
+அடிகோளாக்கத்தக்க $\Th{Q}$ இன் விரிவாக்கம்) நிறுவல் உறவை $\Th{Q}$ இல் பிரதிநிதித்துவப்படுத்தும் வாய்பாடு; மேலும் $\ORefut(z, y)$
+என்பது மறுப்புரை உறவைப் பிரதிநிதித்துவப்படுத்தும் வாய்பாடு. இதன் பொருள்:
+$n$ ஆனது~$!A$ இன் ஒரு நிறுவலின் கோடல் எண் எனில், $\Th{Q} \Proves
+\OPrf(\num{n}, \gn{!A})$; இல்லையெனில் $\Th{Q} \Proves
+\lnot\OPrf(\num{n}, \gn{!A})$. அதேபோல், $n$ ஆனது
+$\lnot !A$ இன் ஒரு நிறுவலின் கோடல் எண் எனில், $\Th{Q} \Proves \ORefut(\num{n},
+\gn{!A})$; இல்லையெனில் $\Th{Q} \Proves \lnot\ORefut(\num{n},
+\gn{!A})$. மூலைவிட்டத் துணைத்தேற்றத்தைப் பயன்படுத்தி ஒரு வாக்கியம் $!R$ ஐக் காண்கிறோம்; அதற்கு
+$\Th{Q} \Proves !R \liff \lnot \ORProv(\gn{!R})$ ஆகும். ரோஸரின் தேற்றம்
+$\Th{T} \Proves/ !R$, $\Th{T} \Proves/ \lnot !R$ என்று கூறுகிறது. இரண்டு
+கோரிக்கைகளும் மறைமுகமாக நிறுவப்பட்டன: $\Th{T} \Proves !R$ எனில்,
+$\Th{T}$ முரணுடையது, அதாவது $\Th{T} \Proves \lfalse$, என்று காட்டுகிறோம்; அதேபோல்
+$\Th{T} \Proves \lnot !R$ எனிலும் அவ்வாறே.
+
+\begin{proof}[{\olref[inc][inp][ros]{thm:rosser}} இன் நிறுவல்]
+முதலில்~$<$ பற்றிச் சிலவற்றை நிறுவுகிறோம்.
+\olref[inc][req][min]{lem:less-nsucc} இன்படி, $\Th{Q} \Proves
+\lforall[x][(x < \num {n+1} \lif (\eq[x][\Obj 0] \lor \dots \lor
+  \eq[x][\num n]))]$ என்பது ஒவ்வொரு~$n$ க்கும் உண்மை என்று அறிவோம். ஆகவே நிச்சயமாக ($n>1$ எனில்),
+$\Th{Q} \Proves \lforall[x][(x < \num {n} \lif (\eq[x][\Obj 0] \lor
+  \dots \lor \eq[x][\num{n-1}]))]$ உம் ஆகும். இதைப் பயன்படுத்தி,
+$\eq[a][\Obj 0] \lor \dots \lor \eq[a][\num{n-1}]$ ஐ $a < \num{n}$ இலிருந்து வருவிக்கலாம்:
+\begin{prooftree}
+  \AxiomC{$a < \num{n}$}
+  \AxiomC{}
+  \DeduceC{$\lforall[x][(x < \num{n} \lif (x = \num{0} \lor 
+      \dots \lor x = \num{n-1}))]$}
+  \RightLabel{\Elim\forall}
+  \UnaryInfC{$a < \num{n} \lif (a = \num{0} \lor 
+      \dots \lor a = \num{n-1})$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$a = \num{0} \lor \dots \lor a = \num{n-1}$}
+\end{prooftree}
+இந்த !!{derivation} ஐ $\lambda_1$ என்போம்.
+
+இப்போது, $\Th{T} \Proves/ !R$ என்று காட்ட, $\Th{T}
+\Proves !R$ (!!a{derivation}~$\delta$ உடன்) என்று கொண்டு, அப்போது $\Th{T}$
+முரணுடையதாகும் என்று காட்டுகிறோம். $n$ என்பது
+$\delta$ இன் கோடல் எண் என்க. $\OPrf$ ஆனது நிறுவல் உறவை~$\Th{Q}$ இல் பிரதிநிதித்துவப்படுத்துவதால்,
+$\delta_1$ என்ற, $\OPrf(\num{n},
+\gn{!R})$ இன் !!a{derivation} ஒன்று உள்ளது. மேலும், $k < n$ ஆன எதுவும்
+$!R$ இன் ஒரு மறுப்புரையின் கோடல் எண் அல்ல, ஏனெனில் $\Th{T}$ முரணற்றது என்று கொள்ளப்பட்டுள்ளது; ஆகவே
+ஒவ்வொரு $k < n$ க்கும், $\Th{Q} \Proves \lnot \ORefut(\num{k}, \gn{!R})$ ஆகும்; அதற்குரிய !!{derivation}
+$\rho_k$ என்க. பின்வருமாறு
+$\ORProv(\gn{!R})$ இன் !!a{derivation} ஐப் பெறுகிறோம்:
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\OPrf(\num{n}, \gn{!R})$}
+
+  \AxiomC{$\Discharge{a < \num{n}}{1}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]
+      a= \num{0} \lor \dots {} \\
+      {} \lor a = \num{n-1}
+      \end{gathered}$}
+  \AxiomC{$\dots$}
+
+  \AxiomC{$\Discharge{a=\num{k}}{2}$}
+  \AxiomC{}
+  \RightLabel{$\rho_k$}
+  \DeduceC{$\lnot \ORefut(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \AxiomC{$\dots$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \doubleLine
+  \insertBetweenHyps{\hskip -1pt}
+  \QuaternaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$a < \num{n} \lif \lnot \ORefut(a, \gn{!R})$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
+
+    \insertBetweenHyps{\hskip -5pt}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(\num{z}, \gn{!R}))]$}
+  \RightLabel{\Intro\lexists}
+  \UnaryInfC{$\lexists[x][(\OPrf(x, \gn{!R}) \land \lforall[z][(z < x \lif \lnot \ORefut(z, \gn{!R}))])]$}
+\end{prooftree}
+($\Elim\lor$ இன் பல பயன்பாடுகளை $\Elim\lor^*$ ஆல்
+மேலே சுருக்குகிறோம்.)  $\Th{T} \Proves !R$ எனில்,
+$\ORProv(\gn{!R})$ இன் !!a{derivation} இருக்கும் என்று காட்டியுள்ளோம்.  அப்போது, $\Th{T} \Proves R \liff
+\lnot \ORProv(\gn{!R})$ என்பதால், $\Th{T} \Proves \ORProv(\gn{!R}) \lif
+\lnot R$ உம் ஆகும்; ஆகவே $\Th{T} \Proves \lnot !R$ என்று பெறுவோம், மேலும் $\Th{T}$
+முரணுடையதாகும்.
+
+இப்போது $\Th{T} \Proves/ \lnot !R$ என்று காட்டுவோம். மீண்டும், அது
+நிறுவுகிறது என்று கொள்க. அப்போது, $\rho$ என்ற, $\lnot !R$ இன் !!a{derivation} ஒன்று உள்ளது; அதன் கோடல்
+எண் $m$---$!R$ இன் ஒரு மறுப்புரை---ஆகவே $\Th{Q} \Proves
+\ORefut(\num{m}, \gn{!R})$, இது !!a{derivation}~$\rho_1$ மூலம். நாம்
+$\Th{T}$ முரணற்றது என்று கொள்வதால், $\Th{T} \Proves/ !R$. ஆகவே எல்லா $k$ க்கும், $k$ ஆனது
+$!R$ இன் !!a{derivation} இன் கோடல் எண் அல்ல; எனவே $\Th{Q} \Proves \lnot
+\OPrf(\num{k}, \gn{!R})$, இது !!a{derivation}~$\pi_k$ மூலம். ஆகவே பின்வருவது கிடைக்கிறது:
+  
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_2$}
+  \DeduceC{$\begin{gathered}[b] a = \num{0} \lor \dots \lor\\
+      a = \num{m} \lor \num{m} < a\end{gathered}$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\begin{gathered}\Discharge{\OPrf(a, \gn{!R})}{1}\\
+    \Discharge{a = \num{k}}{2}\end{gathered}$}
+  \RightLabel{$\pi_k'$}
+  \DeduceC{$\lfalse$}
+  \RightLabel{$\lfalse_I$}
+  \UnaryInfC{$\num{m}<a$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\Discharge{\num{m} < a}{2}$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \insertBetweenHyps{\hspace{-.1em}}
+  \doubleLine
+  \QuinaryInfC{$\num{m} < a$}
+  \AxiomC{}
+  \RightLabel{$\rho_1$}
+  \DeduceC{$\ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\land}
+    \insertBetweenHyps{\hspace{-.1em}}
+  \BinaryInfC{$\num{m}
+    < a \land \ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\exists}
+  \UnaryInfC{$\exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$\OPrf(a, \gn{!R}) \lif \exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \RightLabel{\Intro\forall}
+  \UnaryInfC{$\forall x(\OPrf(x, \gn{!R}) \lif \exists z(z
+    < x \land \ORefut(z, \gn{!R})))$}
+  \DeduceC{$\lnot\exists x(\OPrf(x, \gn{!R}) \land \forall z(z
+    < x \lif \lnot \ORefut(z, \gn{!R})))$}
+\end{prooftree}
+இங்கு $\pi_k'$ என்பது பின்வரும் !!{derivation}
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\pi_k$}
+  \DeduceC{$\lnot \OPrf(\num{k}, \gn{!R})$}
+  \AxiomC{$a = \num{k}$}
+  \AxiomC{$\OPrf(a, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\OPrf(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+மேலும் $\lambda_2$ என்பது
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_3$}
+  \DeduceC{$\begin{gathered}[b](a < \num{m} \lor {}\\a = \num{m}) \lor {}\\ \num{m} < a\end{gathered}$}
+
+  \AxiomC{$\Discharge{a < \num{m}}{3}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]a = \num{0} \lor \dots \lor {}\\
+  a = \num{m-1}\end{gathered}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  \AxiomC{$\Discharge{a = \num{m}}{3}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+  
+  \AxiomC{$\Discharge{\num{m} < a}{3}$}
+  \doubleLine
+  \RightLabel{$\Intro\lor^*$}
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  %\insertBetweenHyps{\hskip 5pt}
+  \doubleLine
+  \DischargeRule{$\Elim\lor^2$}{3}
+  \QuaternaryInfC{$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$}
+\end{prooftree}
+(!!{derivation}~$\lambda_3$,
+\olref[inc][req][min]{lem:trichotomy} இன்படி உள்ளது. தொடர்ந்து பலமுறை
+$\Intro\lor$ ஐப் பயன்படுத்துவதை $\Intro\lor^*$ ஆலும், $\Elim\lor$ ஐ இருமுறை பயன்படுத்தி
+$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$ ஐ
+$(a < \num{m} \lor a = \num{m}) \lor \num{m} < a$ இலிருந்து வருவிப்பதை $\Elim\lor^2$ ஆலும் சுருக்குகிறோம்.)
+\end{proof}
+
+\OLEndChapterHook
+
+

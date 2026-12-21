@@ -32,7 +32,10 @@
 \definecolor{OLPltcolor}{RGB}{248,203,137}
 
 % the title of the translation is longer: smaller type on the cover
-\renewcommand*{\OLPtitlecoverfont}{\fontsize{38pt}{44pt}\sffamily\bfseries}\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{21pt}{25pt}\sffamily\bfseries}
+% the translated title needs a smaller title font on the cover than the English one (Richard sets
+% 40pt/45pt on his IC screen cover); size from tb7/ta/COVER_FONTS.tsv
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{37pt}{42pt}\sffamily\bfseries}
+\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{18pt}{21pt}\sffamily\bfseries}
 
 \begin{document}
 
