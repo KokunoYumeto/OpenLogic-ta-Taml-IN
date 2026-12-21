@@ -84,7 +84,8 @@
 % a rule box directly after a heading is not broken across pages: a breakable box that finds no room below the heading
 % breaks the page itself, right after the heading; unbroken, it goes to the next page together with its heading (Tamil
 % textbook p. 287, "Rules for \lfalse", 21 Dec 2026)
-\AddToHook{env/defish/begin}{\if@nobreak\tcbset{defstyle/.append style={breakable=false}}\fi}
+% (only where the box is a tcolorbox, as in the textbooks; the complete text frames it with framed)
+\AddToHook{env/defish/begin}{\if@nobreak\ifdefined\tcbset\tcbset{defstyle/.append style={breakable=false}}\fi\fi}
 % PDF bookmarks (Codex, 21 Dec 2026): a formula in a heading is written out instead of dropped ("β-reduction" and
 % "βη-reduction" both read "-reduction", and "Q" vanished from the titles on representability in Q), and the term
 % token in the title "Q has no complete, consistent, axiomatizable extensions" gives the translated term, not its key
