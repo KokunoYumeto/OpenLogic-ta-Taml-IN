@@ -60,7 +60,9 @@
 \vfill
 
 \appendix
-\part*{இணைப்புகள்}\addcontentsline{toc}{part}{இணைப்புகள்}
+% the entry in the contents is written on the part page itself (memoir has set its link target there)
+\AddToHookNext{cmd/mempartstarinfo/after}{\addcontentsline{toc}{part}{இணைப்புகள்}}
+\part*{இணைப்புகள்}
 
 \olimport*[methods/proofs]{proofs}
 
