@@ -45,8 +45,7 @@
   $\Sat{M}{\lforall[x][!A]}[s]$ எனக் கொள்க. அப்போது நிறைவுறுத்தலின்
   வரையறைப்படி, ஒவ்வொரு $\varAssign{s'}{s}{x}$ க்கும்
   $\Sat{M}{!A}[s']$; குறிப்பாக $s'(x) = \Value{t}{M}[s]$ ஆகும்போதும் இது
-  செல்லுபடியாகும். \oliflabeldef{syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
-  இடைநிறுத்தலுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} படி,
+  செல்லுபடியாகும். \olref[syn][ext]{prop:ext-formulas} படி,
   $\Sat{M}{\Subst{!A}{t}{x}}[s]$. இது
   $\Sat{M}{(\lforall[x][!A] \lif \Subst{!A}{t}{x})}[s]$ என்பதைக்
   காட்டுகிறது.}{ஒவ்வோர் அடிகோளுக்கும் மெய்மை அட்டவணைகள் அமைத்து அவை
@@ -75,52 +74,41 @@ $!A$ இன் !!{derivation}[gen] கடைசிப் படி மோடஸ�
 கருதுகோளின்படி, $\Gamma \Entails !B$ மற்றும் $\Gamma \Entails !B \lif
 !A$. பின்னர்
 \iftag{FOL}
-      {\oliflabeldef{syn:sem:thm:sem-deduction}{\olref[syn][sem]{thm:sem-deduction}}{பொருண்மைக் கழித்தல் தேற்றம்}}
-      {\oliflabeldef{pl:syn:sem:thm:sem-deduction}{\olref[pl][syn][sem]{thm:sem-deduction}}{பொருண்மைக் கழித்தல் தேற்றம்}}
+      {\olref[syn][sem]{thm:sem-deduction}}
+      {\olref[pl][syn][sem]{thm:sem-deduction}}
 படி $\Gamma \Entails !A$.
 
 \iftag{FOL}{இப்போது கடைசிப் படி~\QR{} ஆல் நியாயப்படுத்தப்படுகிறது என்க.
 அப்போது அந்தப் படி $!C \lif \lforall[x][!B(x)]$ வடிவில் இருக்கும்; மேலும்
 $c$ ஆனது~$\Gamma$, $!C$, அல்லது $\lforall[x][!B(x)]$ இல் இடம்பெறாத நிலையில்,
 முந்தைய படியாக $!C \lif !B(c)$ இருக்கும். தொகுத்தறிதல் கருதுகோளின்படி,
-$\Gamma \Entails !C \lif !B(c)$. \oliflabeldef{syn:sem:thm:sem-deduction}{\olref[syn][sem]{thm:sem-deduction}}{பொருண்மைக்
-கழித்தல் தேற்றம்}
+$\Gamma \Entails !C \lif !B(c)$. \olref[syn][sem]{thm:sem-deduction}
 படி $\Gamma \cup \{!C\} \Entails !B(c)$.
 
 $\Sat{M}{\Gamma \cup \{!C\}}$ ஆகுமாறு ஏதோவொரு கட்டமைப்பு~$\Struct{M}$
 ஐக் கருதுக. $\Sat{M}{\lforall[x][!B(x)]}$ என்று காட்ட வேண்டும்.
 $\lforall[x][!B(x)]$ !!a{sentence} என்பதால், ஒவ்வொரு மாறி
 ஒதுக்கீடு~$s$ க்கும் $\Sat{M}{!B(x)}[s]$ என்று காட்ட வேண்டும்
-(\oliflabeldef{syn:ass:prop:sat-quant}{\olref[syn][ass]{prop:sat-quant}}{அளவையடைகளுக்கான
-நிறைவுறுத்தல் விதி}). $\Gamma \cup \{!C\}$ முழுவதும்
+(\olref[syn][ass]{prop:sat-quant}). $\Gamma \cup \{!C\}$ முழுவதும்
 வாக்கியங்களைக் கொண்டுள்ளதால், ஒவ்வொரு $!D \in \Gamma$ க்கும்
-\oliflabeldef{syn:ass:defn:sat}{\olref[syn][ass]{defn:sat}}{வாய்பாடுகளின்
-கணத்திற்கான நிறைவுறுத்தல் வரையறை} மற்றும்
-\oliflabeldef{syn:ass:defn:satisfaction}{\olref[syn][ass]{defn:satisfaction}}{வாக்கியத்திற்கான
-நிறைவுறுத்தல் வரையறை} படி $\Sat{M}{!D}[s]$. $\Assign{c}{M'}
+\olref[syn][ass]{defn:sat} மற்றும்
+\olref[syn][ass]{defn:satisfaction} படி $\Sat{M}{!D}[s]$. $\Assign{c}{M'}
 = s(x)$ என்பதைத்தவிர $\Struct{M}$ போலவே இருக்கும் கட்டமைப்பு~$\Struct{M'}$
 ஐக் கொள்க. $c$ ஆனது~$\Gamma$ அல்லது~$!C$ இல் இடம்பெறாததால்,
-\oliflabeldef{syn:ext:cor:extensionality-sent}{\olref[syn][ext]{cor:extensionality-sent}}{ஒரு
-வாக்கியத்தின் மெய்மை அதில் வரும் குறிகளின் விளக்கங்களை மட்டுமே சாரும் என்ற
-துணைவிளைவு} படி $\Sat{M'}{\Gamma \cup
+\olref[syn][ext]{cor:extensionality-sent} படி $\Sat{M'}{\Gamma \cup
 \{!C\}}$. $\Gamma \cup \{!C\} \Entails !B(c)$ என்பதால்
 $\Sat{M'}{!B(c)}$. $!B(c)$ !!a{sentence} என்பதால்,
-\oliflabeldef{syn:ass:prop:sentence-sat-true}{\olref[syn][ass]{prop:sentence-sat-true}}{ஒரு
-வாக்கியத்தின் நிறைவுறுத்தல் மாறி ஒதுக்கீட்டைச் சாராது என்ற முன்மொழிவு} படி
+\olref[syn][ass]{prop:sentence-sat-true} படி
 $\Sat{M'}{!B(c)}[s]$.
 $!B(c)$ என்பது $\Subst{!B(x)}{c}{x}$ மட்டுமே என்பதை நினைவுகூர்க;
-\oliflabeldef{syn:ext:prop:ext-formulas}{\olref[syn][ext]{prop:ext-formulas}}{சொல்
-இடைநிறுத்தலுக்கும் மாறி ஒதுக்கீட்டுக்கும் இடையிலான முன்மொழிவு} படி
+\olref[syn][ext]{prop:ext-formulas} படி
 $\Sat{M'}{!B(x)}[s]$ என்பது,
 அப்போதும் அப்போது மட்டுமே, $\Sat{M'}{!B(c)}[s]$. எனவே
 $\Sat{M'}{!B(x)}[s]$. $c$ ஆனது~$!B(x)$ இல் இடம்பெறாததால்,
-\oliflabeldef{syn:ext:prop:extensionality}{\olref[syn][ext]{prop:extensionality}}{ஒரு
-வாய்பாட்டின் மெய்மை அதில் வரும் மொழிக் குறிகளின் விளக்கங்களை மட்டுமே சாரும்
-என்ற முன்மொழிவு} படி $\Sat{M}{!B(x)}[s]$. ஆனால் $s$
+\olref[syn][ext]{prop:extensionality} படி $\Sat{M}{!B(x)}[s]$. ஆனால் $s$
 தன்னிச்சையான மாறி ஒதுக்கீடு; ஆகவே $\Sat{M}{\lforall[x][!B(x)]}$.
 எனவே $\Gamma \cup \{!C\} \Entails \lforall[x][!B(x)]$.
-\oliflabeldef{syn:sem:thm:sem-deduction}{\olref[syn][sem]{thm:sem-deduction}}{பொருண்மைக்
-கழித்தல் தேற்றம்} படி $\Gamma \Entails !C \lif
+\olref[syn][sem]{thm:sem-deduction} படி $\Gamma \Entails !C \lif
 \lforall[x][!B(x)]$.
 
 $!A$ ஆனது~\QR{} ஆல் நியாயப்படுத்தப்பட்டும், $\lexists[x][!B(x)] \lif

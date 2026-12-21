@@ -15,10 +15,9 @@
 $!A \Sequent !A$ என்ற வடிவிலுள்ள ஒவ்வொரு தொடரணியும் ஓர் அடிகோளாகக்
 கொள்ளப்படுகிறது.
 
-வாய்ப்புநிலைச் செயலி\iftag{prvBox}{\iftag{prvDiamond}{களான~$\Box$
-மற்றும்}{யான~$\Box$}}{}%
-\iftag{prvDiamond}{\iftag{prvBox}{}{யான}~$\Diamond$}{} க்கு, பின்வரும் கூடுதல்
-\iftag{notprvBox,notprvDiamond}{விதி}{விதிகள்} \iftag{notprvBox,notprvDiamond}{உள்ளது}{உள்ளன}:
+\iftag{prvBox}{\iftag{prvDiamond}{$\Box$ மற்றும் }{$\Box$}}{}%
+\iftag{prvDiamond}{$\Diamond$}{} என்ற வாய்ப்புநிலைச்
+\iftag{notprvBox,notprvDiamond}{செயலிக்கு, பின்வரும் கூடுதல் விதி உள்ளது}{செயலிகளுக்கு, பின்வரும் கூடுதல் விதிகள் உள்ளன}:
 \[
   \iftag{prvBox}{\iftag{prvDiamond}{% <> and [] primitive
     \Axiom$\Gamma \fCenter \Delta, !A$
@@ -93,10 +92,9 @@ $\Diamond$ ஐச் சேர்க்கவோ}{} அனுமதித்த�
       \UnaryInf$ \fCenter \Diamond!A \lif \lnot\Diamond\lnot !A$
       \DisplayProof}{}
   \]
-ஆனால் \iftag{prvBox}{$\Box!A \lor \Box \lnot !A$
+ஆனால் $\Log{K}$ இல் \iftag{prvBox}{$\Box!A \lor \Box \lnot !A$%
 \iftag{prvDiamond}{ மற்றும் $\Diamond!A \lif \lnot\Diamond\lnot !A$
-ஆகியவை}{ என்பது}}{$\Diamond!A \lif \lnot\Diamond\lnot !A$ என்பது}~%
-$\Log{K}$ இல் \iftag{notprvBox,notprvDiamond}{செல்லுபடியாகாதது}{செல்லுபடியாகாதவை}.
+ஆகியவை செல்லுபடியாகாதவை}{ என்பது செல்லுபடியாகாதது}}{$\Diamond!A \lif \lnot\Diamond\lnot !A$ என்பது செல்லுபடியாகாதது}.
 
 மேல்த் தொடரணியில் $!A$ உடன் பக்க வாய்பாடுகளையும் அனுமதித்து,
 \iftag{prvBox}{$\Box$ விதி வலப்பக்கத்திலுள்ள $!A$ க்கு மட்டும் $\Box$ ஐச்
@@ -130,10 +128,9 @@ $\Diamond$ ஐச் சேர்க்க அனுமதித்தாலோ}
     \UnaryInf$ \fCenter !A \lif \lnot\Diamond\lnot !A$
     \DisplayProof}{}
 \]
-ஆனால் \iftag{prvBox}{$\lnot!A \lor \Box !A$ ($!A \lif \Box!A$ க்கு
+ஆனால் $\Log{K}$ இல் \iftag{prvBox}{$\lnot!A \lor \Box !A$ ($!A \lif \Box!A$ க்கு
 நிகரானது)\iftag{prvDiamond}{ மற்றும்
-$!A \lif \lnot\Diamond\lnot !A$ ஆகியவை}{ என்பது}}%
-{$!A \lif \lnot\Diamond\lnot !A$ என்பது}~$\Log{K}$ இல்
-\iftag{notprvBox,notprvDiamond}{செல்லுபடியாகாதது}{செல்லுபடியாகாதவை}.
+$!A \lif \lnot\Diamond\lnot !A$ ஆகியவை செல்லுபடியாகாதவை}{ என்பது செல்லுபடியாகாதது}}%
+{$!A \lif \lnot\Diamond\lnot !A$ என்பது செல்லுபடியாகாதது}.
 
 \end{document}

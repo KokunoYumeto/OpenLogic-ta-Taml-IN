@@ -43,7 +43,7 @@ $\fn{IsZero}(x)$ ஆனது, முதன்மை மீள்வரையற
 \begin{enumerate}
 \item $\fn{IsZero}(\left|x - y\right|)$ ஆல் வரையறுக்கப்படும் சம
 உறவு, $x = y$
-\item $\fn{IsZero}(x \tsub y)$ ஆல் வரையறுக்கப்படும் குறைவு-அல்லது-சம
+\item $\fn{IsZero}(x \tsub y)$ ஆல் வரையறுக்கப்படும் குறைவு
 உறவு, $x \leq y$
 \end{enumerate}
 
@@ -154,11 +154,10 @@ $R_{m-1}(\vec x)$ ஆகியவை முதன்மை மீள்வரை
 \[
 f(\vec x) = \begin{cases}
     g_0(\vec x) & \text{$R_0(\vec{x})$ எனில்} \\
-    g_1(\vec x) & \text{$R_1(\vec{x})$ பொருந்தி}\\
-    & \text{$R_0(\vec{x})$ பொருந்தாவிடில்} \\
+    g_1(\vec x) & \text{$R_1(\vec{x})$ பொருந்தி $R_0(\vec{x})$ பொருந்தாவிடில்} \\
     \vdots & \\
-    g_{m-1}(\vec x) & \text{$R_{m-1}(\vec{x})$ பொருந்தி முந்தையவை}\\
-      & \text{எதுவும் பொருந்தாவிடில்}
+    g_{m-1}(\vec x) & \text{$R_{m-1}(\vec{x})$ பொருந்தி முந்தையவை
+      எதுவும் பொருந்தாவிடில்}
     \\
     g_m(\vec x) & \mbox{இல்லையெனில்}
 \end{cases}

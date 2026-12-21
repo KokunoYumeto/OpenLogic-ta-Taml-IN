@@ -59,10 +59,8 @@ $\ordtype{A, <}$ என்பது $\ordeq{\tuple{A, < }}{\alpha}$ ஆக அ�
 $\tuple{A, <}$ மற்றும் $\tuple{B, \lessdot}$ நன்கு வரிசைப்படுத்தல்கள்
 எனில்:
 \begin{align*}
-	\ordtype{A, <} = \ordtype{B, \lessdot}&\text{ எனில், எனில் மட்டுமே,}\\
-	&\qquad \ordeq{\tuple{A, <}}{\tuple{B, \lessdot}}\\
-	\ordtype{A, <} \in \ordtype{B, \lessdot}&\text{ எனில், எனில் மட்டுமே,}\\
-	&\qquad \ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஓர் }b \in B
+	\ordtype{A, <} = \ordtype{B, \lessdot}&\text{ எனில், எனில் மட்டுமே }\ordeq{\tuple{A, <}}{\tuple{B, \lessdot}}\\
+	\ordtype{A, <} \in \ordtype{B, \lessdot}&\text{ எனில், எனில் மட்டுமே }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஓர் }b \in B
 \end{align*}
 \end{cor}
 
@@ -72,12 +70,9 @@ $\tuple{A, <}$ மற்றும் $\tuple{B, \lessdot}$ நன்கு வ�
 என்க; மேலும் $f \colon \beta \to \tuple {B, \lessdot}$ நமது ஓரினச்சார்பாகட்டும்.
 அப்போது:
 \begin{align*}
-	\alpha \in \beta&\text{ எனில், எனில் மட்டுமே,}\\
-	&\qquad \funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ ஓர் ஓரினச்சார்பு}\\
-	&\text{ எனில், எனில் மட்டுமே,}\\
-	&\qquad \ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
-	&\text{ எனில், எனில் மட்டுமே,}\\
-	&\qquad \ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஒரு $b\in B$ க்கு}
+	\alpha \in \beta&\text{ எனில், எனில் மட்டுமே }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ ஓர் ஓரினச்சார்பு}\\
+	&\text{ எனில், எனில் மட்டுமே }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
+	&\text{ எனில், எனில் மட்டுமே }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ ஏதோ ஒரு $b\in B$ க்கு}
 \end{align*}
 இது \olref[iso]{ordisounique},
 \olref[iso]{wellordinitialsegment},
