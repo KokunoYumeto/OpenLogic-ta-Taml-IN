@@ -20,7 +20,7 @@
 \end{lem}
 
 \begin{proof}
-  $!A$ மீது தொகுமுறையில் நிறுவுகிறோம்.
+  $!A$ மீது தொகுத்தறிதலால் நிறுவுகிறோம்.
   \begin{enumerate}
     \item \indcase{!A}{\lfalse}{$\Delta(\sigma)$ பகாவானதால் அது
       முரணற்றது; ஆகவே $\Delta(\sigma) \Proves/ \indfrm$.
@@ -35,7 +35,7 @@
     \item \indcase{!A}{!B \land
       !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ எனில், எனில் மட்டுமே,
       $\mSat{M(\Delta)}{!B}[\sigma]$ மற்றும்
-      $\mSat{M(\Delta)}{!C}[\sigma]$. தொகுமுறை எடுகோளின்படி,
+      $\mSat{M(\Delta)}{!C}[\sigma]$. தொகுத்தறிதல் எடுகோளின்படி,
       $\mSat{M(\Delta)}{!B}[\sigma]$ எனில், எனில் மட்டுமே,
       $\Delta(\sigma) \Proves !B$; $!C$ க்கும் இதேபோல். ஆனால்
       $\Delta(\sigma) \Proves !B$ மற்றும் $\Delta(\sigma) \Proves !C$
@@ -43,7 +43,7 @@
     \item \indcase{!A}{!B \lor
       !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ எனில், எனில் மட்டுமே,
       $\mSat{M(\Delta)}{!B}[\sigma]$ அல்லது
-      $\mSat{M(\Delta)}{!C}[\sigma]$. தொகுமுறை எடுகோளின்படி, இது
+      $\mSat{M(\Delta)}{!C}[\sigma]$. தொகுத்தறிதல் எடுகோளின்படி, இது
       $\Delta(\sigma) \Proves !B$ அல்லது
       $\Delta(\sigma) \Proves !C$ எனில், எனில் மட்டுமே, மெய்யாகும்.
       இதுவும் $\Delta(\sigma) \Proves \indfrm$ எனில், எனில் மட்டுமே,
@@ -57,7 +57,7 @@
       $\tuple{!B_n, !C_n}$ என்பதால், $\Delta(\sigma.n) =
       (\Delta(\sigma) \cup \{!B\})^*$; மேலும்
       $\Delta(\sigma.n) \Proves !B$, ஆனால்
-      $\Delta(\sigma.n) \Proves/ !C$. தொகுமுறை எடுகோளின்படி,
+      $\Delta(\sigma.n) \Proves/ !C$. தொகுத்தறிதல் எடுகோளின்படி,
       $\mSat{M(\Delta)}{!B}[\sigma.n]$ மற்றும்
       $\mSat/{M(\Delta)}{!C}[\sigma.n]$. $R\sigma(\sigma.n)$ என்பதால்,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ என்பது இதன் பொருள்.
@@ -68,7 +68,7 @@
       $\Delta(\sigma') \Proves !C$. வேறு சொற்களில்,
       $R\sigma\sigma'$ ஆகும் ஒவ்வொரு~$\sigma'$ க்கும்
       $\Delta(\sigma') \Proves/ !B$ அல்லது
-      $\Delta(\sigma') \Proves !C$. தொகுமுறை எடுகோளின்படி,
+      $\Delta(\sigma') \Proves !C$. தொகுத்தறிதல் எடுகோளின்படி,
       $R\sigma\sigma'$ ஆகும்போதெல்லாம்
       $\mSat/{M(\Delta)}{!B}[\sigma']$ அல்லது
       $\mSat{M(\Delta)}{!C}[\sigma']$ என்பது இதன் பொருள்; அதாவது

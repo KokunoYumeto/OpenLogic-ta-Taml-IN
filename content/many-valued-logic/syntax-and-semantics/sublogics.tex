@@ -12,7 +12,7 @@
 தருக்கங்கள்}
 
 வழக்கமான பல்மதிப்புத் தருக்கங்கள் அனைத்தும், $\{\True, \False\}$ இலுள்ள
-உள்ளீடுகளுக்கான வாய்மைச் சார்பின் மதிப்பு செவ்வியல் வாய்மைச் சார்புகளுடன்
+உள்ளீட்டுறுப்புகளுக்கான வாய்மைச் சார்பின் மதிப்பு செவ்வியல் வாய்மைச் சார்புகளுடன்
 ஒத்திருக்குமாறு அமைந்த அணிகளைக் கொண்டு வரையறுக்கப்படுகின்றன. குறிப்பாக,
 இத்தருக்கங்களில் $x \in \{\True, \False\}$ எனில்,
 $\tf{\lnot}[\Log L](x) =
@@ -53,7 +53,7 @@ $\tf{\star}[\Log L](x,y) =
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{\olref[val]{defn:pValue} ஆல்}\\
     & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{தொகுத்தறிதல் கருதுகோளால்}\\
     & = \tf{\lnot}[\LogCL](\pValue v[\LogCL](!B))
-&&\text{\olref{prop:not} கருதுகோளால்,}\\
+&&\text{\olref{prop:not} எடுகோளால்,}\\
 &&&\text{ஏனெனில் $\pValue v[\LogCL](!B) \in \{\True, \False\}$,}\\
 & = \pValue v[\LogCL](!A) &&\text{\olref[val]{defn:pValue} ஆல்}.
 \end{align*}
@@ -62,7 +62,7 @@ $\tf{\star}[\Log L](x,y) =
   \pValue v[\Log L](!A) & = \tf{\land}[\Log L](\pValue v[\Log L](!B), \pValue v[\Log L](!C)) & &\text{\olref[val]{defn:pValue} ஆல்}\\
   & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{தொகுத்தறிதல் கருதுகோளால்}\\
   & = \tf{\land}[\LogCL](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C))
-&&\text{\olref{prop:land} கருதுகோளால்,}\\
+&&\text{\olref{prop:land} எடுகோளால்,}\\
 &&&\text{ஏனெனில் $\pValue v[\LogCL](!B),\pValue v[\LogCL](!C) \in \{\True, \False\}$,}\\
 & = \pValue v[\LogCL](!A) &&\text{\olref[val]{defn:pValue} ஆல்}.
 \end{align*}
@@ -81,7 +81,7 @@ $!A \ident (!B \lor !C)$ மற்றும் $!A \ident (!B \lif !C)$ ஆக�
 \end{cor}
 
 \begin{proof}
-  முரண்மாற்றை நிறுவுகிறோம். $\Gamma \Entails/[\LogCL] !B$ எனக் கொள்க.
+  எதிர்மறைநேர்மாற்றை நிறுவுகிறோம். $\Gamma \Entails/[\LogCL] !B$ எனக் கொள்க.
   அப்போது, எல்லா $!A \in \Gamma$ க்கும்
   $\pValue v[\LogCL](!A) = \True$ ஆகவும்
   $\pValue v[\LogCL](!B) = \False$ ஆகவும் அமையும் ஏதோ ஓர்

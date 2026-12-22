@@ -10,7 +10,7 @@
 
 \olsection{இயல்பான வருவித்தலின் சரித்தன்மை}
 
-தொடர்புமுறைப் பொருண்மையியலைப் பொறுத்து இயல்பான வருவித்தலின் சரித்தன்மையை
+தொடர்புசார் பொருண்மையியலைப் பொறுத்து இயல்பான வருவித்தலின் சரித்தன்மையை
 இப்போது நிறுவுவோம்; அதாவது, எடுகோள்களின் ஒரு கணத்திலிருந்து !!^a{formula}
 ஒன்று !!{derivable} எனில், அந்த எடுகோள்களின் கணம் அவ்!!{formula} ஐ
 உட்கிடையாக்குகிறது என்று காட்டுவோம்.
@@ -22,7 +22,7 @@
 
 \begin{proof}
   $\Gamma \Proves !A$ எனில் $\Gamma \Entails !A$ என்று நிறுவுகிறோம்.
-  $\Gamma$ இலிருந்து~$!A$ க்கான !!{derivation} மீது தொகுமுறையில்
+  $\Gamma$ இலிருந்து~$!A$ க்கான !!{derivation} மீது தொகுத்தறிதலால்
   நிறுவுகிறோம்.
 
   \begin{enumerate}
@@ -33,10 +33,10 @@
 
   \item !!{derivation} ஆனது $\Intro{\land}$ இல் முடிகிறது:
     \iftag{probAnd}{பயிற்சி.}{!!{undischarged} எடுகோள்கள்~$\Gamma$
-      இலிருந்து~$!B$ என்ற முன்னுரைக்கும், !!{undischarged}
-      எடுகோள்கள்~$\Delta$ இலிருந்து~$!C$ என்ற முன்னுரைக்கும் உள்ள
+      இலிருந்து~$!B$ என்ற முன்கோளுக்கும், !!{undischarged}
+      எடுகோள்கள்~$\Delta$ இலிருந்து~$!C$ என்ற முன்கோளுக்கும் உள்ள
       !!{derivation}s, $\Gamma \Proves !B$ மற்றும் $\Delta \Proves !C$
-      என்று காட்டுகின்றன. தொகுமுறை எடுகோளின்படி $\Gamma \Entails !B$
+      என்று காட்டுகின்றன. தொகுத்தறிதல் எடுகோளின்படி $\Gamma \Entails !B$
       மற்றும் $\Delta \Entails !C$. முழு !!{derivation} இன்
       !!{undischarged} எடுகோள்கள் $\Gamma$ உம் $\Delta$ உம் சேர்ந்தவை;
       எனவே $\Gamma \cup \Delta \Entails !A \land !B$ என்று காட்ட
@@ -47,8 +47,8 @@
 
   \item !!{derivation} ஆனது $\Elim{\land}$ இல் முடிகிறது:
     \iftag{probAnd}{பயிற்சி.}{!!{undischarged} எடுகோள்கள்~$\Gamma$
-      இலிருந்து $!B \land !C$ என்ற முன்னுரைக்கான !!{derivation},
-      $\Gamma \Proves !B \land !C$ என்று காட்டுகிறது. தொகுமுறை
+      இலிருந்து $!B \land !C$ என்ற முன்கோளுக்கான !!{derivation},
+      $\Gamma \Proves !B \land !C$ என்று காட்டுகிறது. தொகுத்தறிதல்
       எடுகோளின்படி $\Gamma \Entails !B \land !C$. நாம்
       $\Gamma \Entails !B$ என்று காட்ட வேண்டும். எனவே
       $\mSat{M}{\Gamma}[w]$ எனக் கொள்க. $\Gamma \Entails !B \land !C$
@@ -57,23 +57,23 @@
       முடிந்தால் இதேபோல் $\Gamma \Entails !C$.}
 
   \item !!{derivation} ஆனது $\Intro{\lor}$ இல் முடிகிறது:
-    \iftag{probOr}{பயிற்சி.}{முன்னுரை~$!B$ என்றும்,~$!B$ இல் முடியும்
+    \iftag{probOr}{பயிற்சி.}{முன்கோள்~$!B$ என்றும்,~$!B$ இல் முடியும்
       !!{derivation} இன் !!{undischarged} எடுகோள்கள்~$\Gamma$ என்றும்
-      கொள்க. அப்போது $\Gamma \Proves !B$; தொகுமுறை எடுகோளின்படி
+      கொள்க. அப்போது $\Gamma \Proves !B$; தொகுத்தறிதல் எடுகோளின்படி
       $\Gamma \Entails !B$. $\Gamma \Entails !B \lor !C$ என்று காட்ட
       வேண்டும். $\mSat{M}{\Gamma}[w]$ எனக் கொள்க. $\Gamma \Entails !B$
       என்பதால் $\mSat{M}{!B}[w]$. ஆகவே $\mSat{M}{!B \lor !C}[w]$ உம்
-      மெய். இதேபோல் முன்னுரை~$!C$ எனில்,
+      மெய். இதேபோல் முன்கோள்~$!C$ எனில்,
       $\Gamma \Entails !C$.}
 
   \item !!{derivation} ஆனது~$\Elim{\lor}$ இல் முடிகிறது:
-    \iftag{probOr}{பயிற்சி.}{முன்னுரைகளில் முடியும் !!{derivation}s,
+    \iftag{probOr}{பயிற்சி.}{முன்கோள்களில் முடியும் !!{derivation}s,
       !!{undischarged} எடுகோள்கள்~$\Gamma$ இலிருந்து $!B \lor !C$ ஐயும்,
       !!{undischarged} எடுகோள்கள் $\Delta_1 \cup \{!B\}$ இலிருந்து~$!D$
       ஐயும், !!{undischarged} எடுகோள்கள் $\Delta_2 \cup \{!C\}$
       இலிருந்து~$!D$ ஐயும் தருகின்றன. எனவே $\Gamma \Proves !B \lor !C$,
       $\Delta_1 \cup \{!B\} \Proves !D$, மற்றும்
-      $\Delta_2 \cup \{!C\} \Proves !D$. தொகுமுறை எடுகோளின்படி
+      $\Delta_2 \cup \{!C\} \Proves !D$. தொகுத்தறிதல் எடுகோளின்படி
       $\Gamma \Entails !B \lor !C$, $\Delta_1 \cup \{!B\} \Entails !D$,
       மற்றும் $\Delta_2 \cup \{!C\} \Entails !D$. நாம்
       $\Gamma \cup \Delta_1 \cup \Delta_2 \Entails !D$ என்று நிறுவ
@@ -91,9 +91,9 @@
     நேர்வுகளிலும், நாம் காட்ட விரும்பியபடி $\mSat{M}{!D}[w]$.}
 
   \item !!{derivation} ஆனது $\Intro{\lif}$ இல் முடிந்து~$!B\lif !C$ ஐ
-    முடிவாகக் கொண்டுள்ளது. அப்போது முன்னுரை~$!C$; அந்த முன்னுரையில் முடியும்
+    முடிவாகக் கொண்டுள்ளது. அப்போது முன்கோள்~$!C$; அந்த முன்கோளில் முடியும்
     !!{derivation} இன் !!{undischarged} எடுகோள்கள்~$\Gamma \cup \{!B\}$.
-    ஆகவே $\Gamma \cup \{!B\} \Proves !C$; தொகுமுறை எடுகோளின்படி
+    ஆகவே $\Gamma \cup \{!B\} \Proves !C$; தொகுத்தறிதல் எடுகோளின்படி
     $\Gamma \cup \{!B\} \Entails !C$. நாம் $\Gamma \Entails !B \lif !C$
     என்று காட்ட வேண்டும்.
 
@@ -105,10 +105,10 @@
     நாம் காட்ட விரும்பியபடி $\mSat{M}{!C}[w']$.
 
   \item !!{derivation} ஆனது $\Elim{\lif}$ இல் முடிந்து~$!C$ ஐ முடிவாகக்
-    கொண்டுள்ளது. முன்னுரைகள் $!B \lif !C$ மற்றும் $!B$; அவற்றுக்கான
+    கொண்டுள்ளது. முன்கோள்கள் $!B \lif !C$ மற்றும் $!B$; அவற்றுக்கான
     !!{derivation}s முறையே !!{undischarged} எடுகோள்கள்~$\Gamma$,
     $\Delta$ இலிருந்து வருகின்றன. ஆகவே $\Gamma \Proves !B \lif !C$ மற்றும்
-    $\Delta \Proves !B$. தொகுமுறை எடுகோளின்படி $\Gamma \Entails !B \lif !C$
+    $\Delta \Proves !B$. தொகுத்தறிதல் எடுகோளின்படி $\Gamma \Entails !B \lif !C$
     மற்றும் $\Delta \Entails !B$. நாம் $\Gamma \cup \Delta \Entails !C$
     என்று காட்ட வேண்டும்.
 
@@ -123,9 +123,9 @@
     $\mSat{M}{!C}[w]$.
 
   \item !!{derivation} ஆனது $\FalseInt$ இல் முடிந்து~$!A$ ஐ முடிவாகக்
-    கொண்டுள்ளது. முன்னுரை~$\lfalse$; அந்த முன்னுரைக்கான !!{derivation} இன்
+    கொண்டுள்ளது. முன்கோள்~$\lfalse$; அந்த முன்கோளுக்கான !!{derivation} இன்
     !!{undischarged} எடுகோள்கள்~$\Gamma$. அப்போது
-    $\Gamma \Proves \lfalse$. தொகுமுறை எடுகோளின்படி
+    $\Gamma \Proves \lfalse$. தொகுத்தறிதல் எடுகோளின்படி
     $\Gamma \Entails \lfalse$. நாம் $\Gamma \Entails !A$ என்று காட்ட
     வேண்டும்.
 

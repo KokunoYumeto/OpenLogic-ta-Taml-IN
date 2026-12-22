@@ -74,7 +74,7 @@
   $\Delta' \in W^\Sigma$ ஆகியவற்றுக்கு $R^\Sigma \Delta\Delta'$ என்க.
   $R^\Sigma \Delta'\Delta$ என்று காட்ட வேண்டும்; அதாவது,\iftag{prvBox}{
     $\Box^{-1}\Delta' \subseteq \Delta$. இதை
-    \olref[mod]{lem:box-iff-diamond} படி நிகரமாக எழுதினால்}{}
+    \olref[mod]{lem:box-iff-diamond} படி சமானமாக எழுதினால்}{}
   $\Diamond\Delta \subseteq \Delta'$. எனவே $!A \in \Delta$ என்க.
   \Ax{B} படி, $\Box\Diamond!A \in \Delta$ உம். $R^\Sigma
   \Delta\Delta'$ என்ற கருதுகோளாலும்\iftag{prvBox}{}{ மேலும்
@@ -98,11 +98,11 @@
   $R^\Sigma \Delta_2\Delta_3$ என்று காட்ட வேண்டும். முதல் கருதுகோள்
   $\Box^{-1}\Delta_1 \subseteq \Delta_2$ என்பதைத் தருகிறது\iftag{prvBox}{}{
     \olref[mod]{lem:box-iff-diamond} படி}; இரண்டாவது கருதுகோள்
-  $\Diamond\Delta_3 \subseteq \Delta_1$ என்பதற்கு நிகரானது\iftag{prvBox}{,
+  $\Diamond\Delta_3 \subseteq \Delta_1$ என்பதற்குச் சமானமானது\iftag{prvBox}{,
     \olref[mod]{lem:box-iff-diamond} படி}{}. $R^\Sigma
   \Delta_2\Delta_3$ என்று காட்ட,\iftag{prvBox}{
-    \olref[mod]{lem:box-iff-diamond} படி, போதுமானது}{ நாம்}
-  $\Diamond\Delta_3 \subseteq \Delta_2$ என்று காட்ட வேண்டும்.
+    \olref[mod]{lem:box-iff-diamond} படி,}{ நாம்}
+  $\Diamond\Delta_3 \subseteq \Delta_2$ என்று \iftag{prvBox}{காட்டினால் போதும்}{காட்ட வேண்டும்}.
   எனவே $\Diamond!A \in \Diamond\Delta_3$ என்க; அதாவது,
   $!A \in \Delta_3$. இரண்டாவது கருதுகோளின்படி $\Diamond!A \in \Delta_1$;
   \Ax{5} படி $\Box\Diamond!A \in \Delta_1$ உம். ஆனால் இப்போது முதல்
@@ -119,7 +119,7 @@
   $\mClass{C}_\Ax{B}$, $\mClass{C}_\Ax{4}$, $\mClass{C}_\Ax{5}$ ஆகியவை
   முறையே எல்லாத் தொடர், தற்சுட்டு, சமச்சீர், கடப்பு, யூக்ளிடிய மாதிரிகளின்
   வகுப்புகளாக இருக்கட்டும். அப்போது \Ax{D}, \Ax{T}, \Ax{B}, \Ax{4},
-  \Ax{5} ஆகியவற்றிலிருந்து பெறப்பட்ட ஏதேனும் திட்டவடிவங்கள் $!A_1$,
+  \Ax{5} ஆகியவற்றுள் உள்ள ஏதேனும் திட்டவடிவங்கள் $!A_1$,
   \dots, $!A_n$ க்கு, அமைப்பு $\Log{K}!A_1 \dots !A_n$ ஆனது
   $\mClass{C} = \mClass{C}_{!A_1} \cap \dots
   \cap \mClass{C}_{!A_n}$ என்ற மாதிரிவகுப்பால் தீர்மானிக்கப்படுகிறது.
@@ -195,7 +195,7 @@
       \Diamond!B_m \Proves[\Sigma] \lfalse \\
       !A_1, \dots,!A_n & \Proves[\Sigma] (\Diamond!B_1 \land
       \dots \land \Diamond!B_m) \lif \lfalse\\
-      & \qquad\text{வருவித்தல் தேற்றத்தின்படி}\\
+      & \qquad\text{கழித்தல் தேற்றத்தின்படி}\\
       & \qquad\text{\olref[prf][prp]{prop:derivabilityfacts} \olref[prf][prp]{prop:derivabilityfacts-deduction}, மற்றும் \Taut{} படி} \\
       !A_1, \dots,!A_n & \Proves[\Sigma]
       \Diamond(!B_1 \land

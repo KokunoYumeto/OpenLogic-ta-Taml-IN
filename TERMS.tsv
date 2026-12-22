@@ -12,7 +12,7 @@ predicate symbol	பயனிலைக் குறி
 function symbol	சார்புக் குறி
 logical operator	செயலி
 main operator	முதன்மைச் செயலி
-free for	இடைநிறுத்தத்தக்கது
+free for	கட்டற்றது
 identity predicate	ஒன்றாதல்
 conditional	நிபந்தனைக் கூற்று
 biconditional	இரு நிபந்தனைக் கூற்று
@@ -225,7 +225,7 @@ valid sequent / satisfaction of a sequent / induction hypothesis	செல்ல
 substitutability of identicals / Leibniz's Law / identity inference rule	ஒன்றானவற்றின் பிரதியிடத்தக்கதன்மை / லைப்னிட்சின் விதி / ஒன்றாதல் அனுமான விதி
 modus ponens	மோடஸ் போனென்ஸ்
 deduction theorem / generalized deduction theorem	கழித்தல் தேற்றம் / பொதுமைப்படுத்திய கழித்தல் தேற்றம்
-free for (capture-avoiding substitutability)	இடைநிறுத்தத்தக்கது
+free for (capture-avoiding substitutability)	கட்டற்றது
 complete set / complete consistent set	நிறைவான கணம் / நிறைவான முரணற்ற கணம்
 saturated set / Henkin expansion / witness constant	செறிவுற்ற கணம் / ஹென்கின் விரிவாக்கம் / சான்று மாறிலிக் குறி
 term model / truth lemma / quotient term model	சொல் மாதிரி / மெய்மை துணைத்தேற்றம் / பகுத்தொகுதிச் சொல் மாதிரி

@@ -28,7 +28,7 @@ $\lforall[x][\lforall[y][\eq[(x + y)][(y+x)]]]$ ஐப் பொய்யாக�
 
 \begin{ex}
 \ollabel{ex:model-K-of-Q}
-ஆட்களம் $\Domain{K} = \Nat
+பொருட்களம் $\Domain{K} = \Nat
 \cup \{a\}$ உடைய !!{structure}~$\Struct{K}$ ஐயும் பின்வரும்
 பொருள்கோள்களையும் கருதுக:
 \begin{align*}
@@ -55,7 +55,7 @@ $\lforall[x][\lforall[y][\eq[(x + y)][(y+x)]]]$ ஐப் பொய்யாக�
 \end{align*}
 $\Sat{K}{\Th{Q}}$ என்று காட்ட,~$\Th{Q}$ இன் எல்லா அடிகோள்களும்~%
 $\Struct{K}$ இல் மெய் என்று சரிபார்க்க வேண்டும். வசதிக்காக,~%
-$\Struct{K}$ இலுள்ள $x$ இன் ``அடுத்தெண்ணான''
+$\Struct{K}$ இலுள்ள $x$ இன் ``தொடரியான''
 $\Assign{\prime}{K}(x)$ க்கு $x^\nssucc$ என்றும்,~$\Struct{K}$
 இலுள்ள $x$ மற்றும் $y$ இன் ``கூட்டுத்தொகையான''
 $\Assign{+}{K}(x, y)$ க்கு $x \nsplus y$ என்றும்,~$\Struct{K}$
@@ -95,7 +95,7 @@ a$.
 
 $\nssucc$ !!{injective} என்பதால்,
 $\Sat{K}{\lforall[x][\lforall[y][(\eq[x'][y'] \lif \eq[x][y])]]}$.~%
-$\Struct{K}$ இல் $0$ ஓர் $\nssucc$-அடுத்தெண் அல்ல என்பதால்,
+$\Struct{K}$ இல் $0$ ஓர் $\nssucc$-தொடரி அல்ல என்பதால்,
 $\Sat{K}{\lforall[x][\eq/[\Obj
 0][x']]}$. ஒவ்வொரு $n>0$ க்கும் $n = (n-1)^\nssucc$ என்றும்
 $a = a^\nssucc$ என்றும் இருப்பதால்,
@@ -112,14 +112,14 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]}$ சற்றுச�
   ஆகியவை $+$ மற்றும் $\prime$ உடன் ஒத்துப்போகின்றன.
   இப்போது $x \in \Domain{K}$ என்க. அப்போது}
 (x \nsplus a^\nssucc) & = (x \nsplus a) = a = a^\nssucc = (x \nsplus a)^\nssucc
-\intertext{மீதமுள்ள நிலை, $y \in \Domain{K}$ ஆகவும் $x =
+\intertext{மீதமுள்ள நேர்வு, $y \in \Domain{K}$ ஆகவும் $x =
   a$ ஆகவும் இருப்பது. இங்கும் $y =
   n$ என்பது நிலையான எண்ணா அல்லது $y = b$ ஆகிறதா என்பதற்கேற்ப
-  நிலைகளைப் பிரிக்க வேண்டும்:}
+  நேர்வுகளைப் பிரிக்க வேண்டும்:}
 (a \nsplus n^\nssucc) & = (a \nsplus (n+1)) = a = a^\nssucc = (a \nsplus n)^\nssucc\\
 (a \nsplus a^\nssucc) & = (a \nsplus a) = a = a^\nssucc = (a \nsplus a)^\nssucc
 \end{align*}
-இது தேவையைவிடச் சற்று விரிவானதே. எடுத்துக்காட்டாக, $z$ எதுவாக
+இது நிச்சயமாகத் தேவையைவிடச் சற்று விரிவானதே. எடுத்துக்காட்டாக, $z$ எதுவாக
 இருந்தாலும் $a \nsplus z = a$ என்பதால், $a \nsplus
 a^\nssucc = a$ என்று உடனே முடிவுகொள்ளலாம். மீதமுள்ள அடிகோள்களையும்
 இதே வழியில் சரிபார்க்கலாம்.
@@ -136,7 +136,7 @@ $\Th{Q} \Proves/
 
 \begin{prob}
 \olref[mod][mar][mdq]{ex:model-K-of-Q} இலுள்ள $\Struct{K}$ ஆனது~%
-$\Th{Q}$ இன் மீதமுள்ள அடிகோள்களை நிறைவுறுத்துகிறது என்று நிரூபிக்க:
+$\Th{Q}$ இன் மீதமுள்ள அடிகோள்களை நிறைவுறுத்துகிறது என்று நிறுவுக:
 \begin{align*}
   & \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]] \tag{$!Q_6$}\\
   & \lforall[x][\lforall[y][\eq[(x \times y')][((x \times y) + x)]]] \tag{$!Q_7$}\\
@@ -147,7 +147,7 @@ $\prime$ ஐ மட்டும் கொண்ட !!a{sentence} ஒன்றை
 \end{prob}
 
 \begin{ex}
-\ollabel{ex:model-L-of-Q} ஆட்களம் $\Domain{L} = \Nat \cup \{a, b\}$
+\ollabel{ex:model-L-of-Q} பொருட்களம் $\Domain{L} = \Nat \cup \{a, b\}$
 உடைய !!{structure}~$\Struct{L}$ ஐக் கருதுக. பொருள்கோள்கள்
 $\Assign{\prime}{L} = \nssucc$, $\Assign{+}{L} = \nsplus$ பின்வருமாறு:
 \[
@@ -177,7 +177,7 @@ $\nssucc$ மற்றும் $\nsplus$ ஆனவை $\prime$ மற்று�
 உடன்படுவதால் அவை சமம். $x$ நிலையற்றதாகவும் $y$ நிலையானதாகவும்
 இருந்தால், $x \nsplus y^\nssucc = x =
 x^\nssucc = (x \nsplus y)^\nssucc$. $x$ மற்றும் $y$ இரண்டும்
-நிலையற்றவை எனில், நான்கு நிலைகள் உள்ளன:
+நிலையற்றவை எனில், நான்கு நேர்வுகள் உள்ளன:
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
