@@ -69,7 +69,6 @@ $\lif$ ஆகியவை மற்றோர் இணைப்பியின�
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-
 இதிலிருந்து தொடர இரண்டு வழிகள் உள்ளன. அடியிலிருந்து மேல்நோக்கித் தொடர்ந்து
 மற்றொரு \Intro{\lif} விதிப் பயன்பாட்டைத் தேடலாம்; அல்லது மேலிருந்து
 கீழ்நோக்கிச் சென்று \Elim{\lor} விதியைப் பயன்படுத்தலாம். இரண்டாவது வழியைப்
@@ -186,7 +185,6 @@ $\Intro{\lor}$ ஐப் பயன்படுத்தி $!A \lor \lnot !A$ �
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-
 இப்போது $\lnot(!A \lor \lnot !A)$ இலிருந்து $\lfalse$ இன் !!a{derivation} ஐத்
 தேடுகிறோம். $\lfalse$ ஆனது $\Elim{\lnot}$ இன் முடிவு என்பதால் அதனை முயலலாம்:
 \begin{prooftree}
@@ -199,7 +197,6 @@ $\Intro{\lor}$ ஐப் பயன்படுத்தி $!A \lor \lnot !A$ �
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-
 $\lnot !A$ இன் !!a{derivation} ஐக் கண்டறியும் உத்தி~$\Intro{\lnot}$ இன்
 பயன்பாட்டைக் கோருகிறது:
 \begin{prooftree}
@@ -214,7 +211,6 @@ $\lnot !A$ இன் !!a{derivation} ஐக் கண்டறியும் �
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-
 இங்கு எடுகோள்~$\lnot(!A \lor \lnot !A)$ க்கும், நமது புதிய எடுகோள்~$!A$
 இலிருந்து~$\Intro{\lor}$ ஆல் பின்தொடரும் $!A \lor \lnot !A$ க்கும்
 $\Elim{\lnot}$ ஐப் பயன்படுத்தி $\lfalse$ ஐ எளிதில் பெறலாம்:
@@ -234,7 +230,6 @@ $\Elim{\lnot}$ ஐப் பயன்படுத்தி $\lfalse$ ஐ எள�
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-
 வலப்புறத்திலும் இதே உத்தியைப் பயன்படுத்துகிறோம்; இங்கு மட்டும்~\FalseCl{} மூலம்
 $!A$ ஐப் பெறுகிறோம்:
 \begin{prooftree}

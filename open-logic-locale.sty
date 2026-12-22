@@ -314,14 +314,72 @@
   பதிவிறக்கம்:\\[.5ex]
   \url{\OLPsourcelink}}
 \renewcommand*{\olacknowledgements}
-  {திறந்த தர்க்கத் திட்டம், கால்கரி பல்கலைக்கழகத்தின்
-  \href{https://taylorinstitute.ucalgary.ca/}{டெய்லர் கற்பித்தல், கற்றல்
-  நிறுவனம்} மற்றும் ஆல்பர்ட்டா அரசின் முதலீட்டால் சாத்தியமான ஆல்பர்ட்டா
-  திறந்த கல்வி வளங்கள் (ABOER) முன்னெடுப்பு ஆகியவை வழங்கிய தாராளமான
-  ஆதரவுக்கு நன்றி தெரிவிக்க விரும்புகிறது.}
+  {திறந்த தர்க்கத் திட்டம், கால்கரி பல்கலைக்கழகத்தின் டெய்லர் கற்பித்தல்,
+  கற்றல் நிறுவனம் மற்றும் ஆல்பர்ட்டா அரசின் முதலீட்டால் சாத்தியமான
+  ஆல்பர்ட்டா திறந்த கல்வி வளங்கள் (ABOER) முன்னெடுப்பு ஆகியவை வழங்கிய
+  தாராளமான ஆதரவுக்கும், கனடாவின் இயற்கை அறிவியல் மற்றும் பொறியியல்
+  ஆராய்ச்சிக் குழுவின் (NSERC) ஆதரவுக்கும் நன்றி தெரிவிக்க விரும்புகிறது.}
 \renewcommand*{\olillustrations}
   {அட்டை ஓவியங்களை வரைந்தவர்
   \href{http://mattleadbeater.com}{மேத்யூ லீட்பீட்டர்}; அவை
   \href{https://creativecommons.org/licenses/by-nc/4.0/}{கிரியேட்டிவ் காமன்ஸ்
   பெயர்சுட்டுதல்-வணிகநோக்கற்ற 4.0 பன்னாட்டு உரிமம்} கீழ்ப்
   பயன்படுத்தப்படுகின்றன.}
+
+% The imprint of the textbooks is longer here than in English, because it names
+% the models that made the translation. All of it is set in the size of the
+% licence at its foot, so that it stays on one page.
+
+\makeatletter
+\newcommand{\olp@imprint}[1]{{\fontsize{8.5pt}{11pt}\selectfont#1\par}}
+\AtBeginDocument{%
+  \@for\olp@part:=olacknowledgements,olillustrations,olcolophon,olbookrevision\do{%
+    \expandafter\let\csname olp@full@\olp@part\expandafter\endcsname
+      \csname\olp@part\endcsname
+    \expandafter\edef\csname\olp@part\endcsname{\noexpand\olp@imprint{%
+      \expandafter\noexpand\csname olp@full@\olp@part\endcsname}}}}
+\makeatother
+
+% The words of the bibliography, for biblatex (it has no file for this
+% language: British English is the base)
+\DeclareLanguageMapping{tamil}{british}
+\DefineBibliographyStrings{tamil}{%
+  bibliography = {மேற்கோள் நூல்},
+  and = {மற்றும்},
+  andothers = {முதலியோர்},
+  andmore = {முதலியோர்},
+  editor = {பதி.},
+  editors = {பதி.},
+  byeditor = {பதி.},
+  edition = {பதிப்பு},
+  volume = {தொகுதி},
+  jourvol = {தொகுதி},
+  number = {எண்},
+  chapter = {\chaptername},
+  page = {பக்.},
+  pages = {பக்.},
+  phdthesis = {முனைவர் பட்ட ஆய்வேடு},
+  mathesis = {முதுகலை ஆய்வேடு},
+  techreport = {தொழில்நுட்ப அறிக்கை},
+  nodate = {தே.இ.},
+  correctedreprint = {திருத்திய மறுபதிப்பு},
+  audiorecording = {ஒலிப்பதிவு},
+  audiobooks = {பொதுக்கள ஒலிநூல்களின் தொகுப்பு},
+  interview = {நேர்காணல்},
+  motionpicture = {திரைப்படம்},
+  podcast = {வலையொலி},
+  videointerview = {காணொளி நேர்காணல்},
+  videolecture = {காணொளி விரிவுரை},
+  englishtranslationin = {ஆங்கில மொழிபெயர்ப்பு:},
+  translationin = {மொழிபெயர்ப்பு:},
+  reprintedtranslatedin = {மறுபதிப்பும் மொழிபெயர்ப்பும்:},
+  correctedreprintof = {திருத்திய மறுபதிப்பு:},}
+
+\DefineBibliographyExtras{tamil}{%
+  \let\finalandcomma=\empty
+  \protected\def\mkbibordinal#1{#1ஆம்}%
+}
+% accents as commands, so that they stand right in the fonts of this edition
+\ExecuteBibliographyOptions{texencoding=ascii}
+% no word for "In:"
+\renewbibmacro*{in:}{}

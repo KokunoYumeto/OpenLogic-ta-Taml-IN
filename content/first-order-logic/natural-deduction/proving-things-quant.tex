@@ -47,7 +47,6 @@ $\lexists[x][!A(x)]$ இலோ அது சார்ந்திருக்க
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
-
 $\lnot \lforall[x][!A(x)]$ ஐ வருவிக்க \Intro{\lnot} விதியைப் பயன்படுத்த
 முயல்வோம். கூடுதல் எடுகோளாக $\lforall[x][!A(x)]$ ஐப் பயன்படுத்தியும் இருக்கக்
 கூடிய ஒரு முரண்பாட்டை நாம் வருவிக்க வேண்டும். இந்த முரண்பாடு,
@@ -64,7 +63,6 @@ $\lnot \lforall[x][!A(x)]$ ஐ வருவிக்க \Intro{\lnot} வித�
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
-
 முரண்பாட்டைப் பெறுவதற்கு நெருங்கிவிட்டதாகத் தெரிகிறது. பயன்படுத்துவதற்கு
 மிக எளிய விதி தனிமாறி நிபந்தனை ஏதும் இல்லாத \Elim{\lforall}. அனைத்தளவிட்ட
 $x$ க்குப் பதிலாக நாம் விரும்பும் எந்தச் சொல்லையும் பயன்படுத்தலாம்; ஆகவே
@@ -117,7 +115,6 @@ $\lexists[x][!C(x, b)]$ இன் !!a{derivation} ஐக் கண்டறி�
 \DischargeRule{\Elim{\lexists}}{1}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-
 நாம் கையாளும் இரு எடுகோள்களிலும்~$!B$ பொதுவாக உள்ளது. இப்போது
 \Elim{\land} ஐப் பயன்படுத்தி~$!B(a)$ ஐத் தனியாகப் பிரித்தெடுப்பது பயனுள்ளதாக
 இருக்கலாம்.
@@ -154,7 +151,6 @@ $!B(a)$ இரண்டும் நம்மிடம் உள்ளன. அ�
 \insertBetweenHyps{\hspace{-5em}}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-
 இலக்கிற்கு மிக அருகில் வந்துவிட்டோம்!{} \Intro{\lexists} இன் ஒரே பயன்பாட்டில்
 இலக்கை அடைகிறோம்.
 \begin{prooftree}
@@ -187,7 +183,6 @@ $\lnot\lexists[y][!B(y)]$ ஆகியவற்றிலிருந்து
 \AxiomC{}
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
-
 !!{derivation}[gen] கடைசி வரி ஒரு மறுப்பு; ஆகவே \Intro{\lnot} ஐப் பயன்படுத்த
 முயல்வோம். இதற்கு ஒரு முரண்பாட்டை எவ்வாறு !!{derive} செய்வது என்று கண்டறிய
 வேண்டும்.
@@ -197,7 +192,6 @@ $\lnot\lexists[y][!B(y)]$ ஆகியவற்றிலிருந்து
 \DischargeRule{\Intro{\lnot}}{1}
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
-
 இதுவரை சரியாக உள்ளது. \Elim{\lforall} ஐப் பயன்படுத்தலாம்; ஆனால் இலக்கை
 அடைய அது உதவுமா என்பது தெளிவில்லை. அதற்குப் பதிலாக நமது எடுகோள்களில் ஒன்றைப்
 பயன்படுத்துவோம். $\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$ உடன்
@@ -211,7 +205,6 @@ $\lforall[x][!A(x)]$ ஐச் சேர்த்தால் \Elim{\lif} வி
 \DischargeRule{\Intro{\lnot}}{1}
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
-
 இப்போது பயன்படுத்துவதற்கு ஓர் இறுதி எடுகோள் உள்ளது; \Elim{\lnot} ஐப்
 பயன்படுத்தி முரண்பாட்டை அடைய அது உதவும் எனத் தெரிகிறது.
 \begin{prooftree}
