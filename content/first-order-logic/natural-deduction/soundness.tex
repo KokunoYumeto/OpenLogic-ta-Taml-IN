@@ -94,7 +94,7 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   \end{prooftree}
   தொகுத்தறிதல் கருதுகோளால், $!A \land !B$ ஆனது~$\delta_1$ இன்
   !!{undischarged} எடுகோள்கள்~$\Gamma$ இலிருந்து பின்தொடர்கிறது.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{structure}~$\pAssign{v}$} ஒன்றைக்
+  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$} ஒன்றைக்
   கருதுக. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ எனில்
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ என்று காட்ட வேண்டும்.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ என்க. தொகுத்தறிதல் கருதுகோளான
@@ -185,7 +185,8 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
   ஒவ்வொரு மாறி ஒதுக்கீடு~$s$ க்கும் $\Sat{M}{!A(x)}[s]$ என்று காட்ட வேண்டும்
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ முழுவதும் வாக்கியங்களைக் கொண்டுள்ளதால்,
   ஒவ்வொரு $!B \in \Gamma$ க்கும் $\Sat{M}{!B}[s]$ என்று
-  \olref[syn][sat]{defn:satisfaction} படி கிடைக்கிறது. $\Assign{a}{M'} = s(x)$
+  \olref[syn][ass]{defn:sat} மற்றும்
+  \olref[syn][ass]{defn:satisfaction} படி கிடைக்கிறது. $\Assign{a}{M'} = s(x)$
   என்பதைத்தவிர $\Struct{M}$ போலவே இருக்கும் கட்டமைப்பு~$\Struct{M'}$ ஐக்
   கொள்க. $a$ ஆனது~$\Gamma$ வில் இடம்பெறாததால்,
   \olref[syn][ext]{cor:extensionality-sent} படி $\Sat{M'}{\Gamma}$. $\Gamma \Entails !A(a)$ என்பதால்
@@ -207,7 +208,7 @@ $!A$ ஐயும் நிறைவுறுத்தும்.
 \end{enumerate}
 
 இப்போது பல முன்கோள்களைக் கொண்டிருக்கக்கூடிய அனுமானங்களைப் பார்ப்போம்:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, மற்றும்
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif}, மற்றும்
   \Elim{\lexists}}{மற்றும் \Elim{\lif}}.
 \begin{enumerate}
 

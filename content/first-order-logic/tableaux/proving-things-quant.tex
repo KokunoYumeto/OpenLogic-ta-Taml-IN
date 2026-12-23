@@ -35,9 +35,8 @@
 ]
 \end{oltableau}
 அடுத்து கையாள வேண்டியது வரி~$2$. $\TRule{\True}{\lexists}$ ஐப்
-பயன்படுத்துகிறோம். இதற்கு ஒரு புதிய !!{constant} தேவை; இதுவரை
-!!{constant}s எதுவும் இடம்பெறாததால், ஏதேனும் ஒன்றை, எடுத்துக்காட்டாக~$a$ ஐ,
-தேர்ந்தெடுக்கலாம்.
+பயன்படுத்துகிறோம். இதற்கு ஒரு புதிய !!{constant} தேவை; $!A(x)$ இல் இடம்பெறாத எந்த ஒன்றும், எடுத்துக்காட்டாக~$a$,
+பொருந்தும்.
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -212,7 +211,7 @@ $\TRule{\True}{\land}$ ஐப் பயன்படுத்துக:
 \begin{ex}
 பின்வரும் கணத்திற்கான !!a{tableau}[acc] அமைக்கிறோம்:
 \[
-\sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)] 
+\sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)]
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
 \]
 வழக்கம்போல எடுகோள்களை எழுதுகிறோம்:
@@ -277,7 +276,7 @@ $\TRule{\True}{\lif}$ ஐப் பயன்படுத்துகிறோம
     ]
   ]
 \end{oltableau}
-கிளைகளை மூட, வரி $1$, $3$ இலுள்ள \printtoken{p-acc}{signed formula}ப் பயன்படுத்த வேண்டும்.
+கிளைகளை மூட, வரி $1$, $4$ இலுள்ள \printtoken{p-acc}{signed formula}ப் பயன்படுத்த வேண்டும்.
 அவற்றிற்குரிய விதிகளுக்கு (\TRule{\True}{\lforall},
 \TRule{\False}{\lexists}) தனிமாறி நிபந்தனைகள் இல்லை; எனவே பொருத்தமான எந்தச்
 சொற்களையும் தேர்ந்தெடுக்கலாம். இங்கு அவை முறையே $b$, $c$.

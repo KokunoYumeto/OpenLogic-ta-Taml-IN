@@ -54,9 +54,8 @@ $\lexists[x][!A(x)]$ இலும், முடிவு~$!C$ இலும், �
 ($!A(a)$ என்ற எடுகோள்களைத் தவிர) இடம்பெறாத !!a{constant}. $a$ ஐ
 \Elim{\lexists} அனுமானத்தின் \emph{தனிமாறி} என்கிறோம்.
 
-\Intro{\lforall} அல்லது \Elim{\lexists} அனுமானத்தின் முன்கோள்களிலும்,
-அந்த முன்கோள்களுக்கு இட்டுச் செல்லும் !!{derivation}s[loc] \printtoken{s-pred}{undischarged} இருக்கும் எந்த எடுகோளிலும் தனிமாறி இடம்பெறக்கூடாது என்ற நிபந்தனை
-\emph{தனிமாறி நிபந்தனை} எனப்படுகிறது.
+\Intro{\lforall}, \Elim{\lexists} அனுமானங்களில் $a$ மீதான இந்தக்
+கட்டுப்பாடுகள் \emph{தனிமாறி நிபந்தனை} எனப்படுகின்றன.
 
 \begin{explain}
 $!A$ என்பது !!{variable}~$x$ ஐ கட்டற்றதாகக் கொண்ட !!a{formula} எனில், இதனை
@@ -95,7 +94,7 @@ $\Intro\lforall$ பயன்படுத்தி சரியாக அனு�
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 ஆனால் $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.
