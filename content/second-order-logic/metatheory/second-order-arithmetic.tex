@@ -118,9 +118,9 @@ $\le$ வரையறுக்கத்தக்கது என்று கா
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-தெளிவாக, $Y \subseteq \Nat$ என்ற கணம் $!B(\num n, Y)$ ஐ
-நிறைவுறுத்துவது, $\Setabs{m}{n \le m} \subseteq Y$ என்பதற்கு
-நிகரானது. எனவே
+$Y \subseteq \Nat$ என்ற கணம் $!B(\num n, Y)$ ஐ
+நிறைவுறுத்தினால், $\Setabs{m}{n \le m} \subseteq Y$. இந்த இறுதிப் பகுதியே
+$!B(\num n, Y)$ ஐ நிறைவுறுத்துகிறது. எனவே
 $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$ என்று
 எடுத்துக்கொள்ளலாம்.
 
@@ -130,9 +130,9 @@ $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$ என்று
 கவனிக்க. இந்த நிகர்மையைப் பயன்படுத்தி, பின்வரும் வாய்பாட்டால்
 $\Th{PA^{2\dagger}}$ இல் கூட்டலை வரையறுக்கலாம்:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
- (x)'] \land u(y)=z)]
-\] 
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
+ (w)'] \land u(y)=z)]
+\]
 $k+l=m$ எனில், எனில் மட்டுமே,
 $\Sat{N}{!A_+(\num k, \num l, \num m)}$ என்பது தெளிவாக இருக்க வேண்டும்.
 \end{proof}

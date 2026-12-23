@@ -22,9 +22,9 @@ $\Domain{M}$ இன் ஓர் உட்கணம் முடிவுறு�
 \begin{prop}
 வாய்பாடு $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 ஆனது மாறி ஒதுக்கீடு~$s$ ஐப் பொறுத்து நிறைவுறுத்தப்படுவது,
 $s(X)$ முடிவிலாதது எனில், எனில் மட்டுமே.
@@ -33,9 +33,10 @@ $s(X)$ முடிவிலாதது எனில், எனில் மட
 \begin{prop}
 வாய்பாடு $\fn{Count}(X) \ident $
 \begin{multline*}
-\lexists[z][\lexists[u][(X(z) \land 
+\lforall[x][\lnot X(x)] \lor {} \\
+\lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 ஆனது மாறி ஒதுக்கீடு~$s$ ஐப் பொறுத்து நிறைவுறுத்தப்படுவது,
 $s(X)$ !!{enumerable} எனில், எனில் மட்டுமே.
@@ -53,13 +54,13 @@ $s(X)$ !!{enumerable} எனில், எனில் மட்டுமே.
 ஒரு கணம் கொண்டிருக்கக்கூடிய மிகச்சிறிய அளவு இதுவே. “$X$ இன் அளவு
 $\aleph_0$” என்பதை
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$ என்று
-வரையறுக்கலாம். $X$ இன் எல்லா உட்கணங்களும் முடிவுறுவதாகவோ
-அளவு~$\aleph_0$ உடையதாகவோ இருந்து, அதுவே அளவு~$\aleph_0$
-உடையதாக இல்லாவிட்டால், எனில் மட்டுமே, அதன் அளவு~$\aleph_1$.
+வரையறுக்கலாம். $X$ முடிவிலாததாகவும் அளவு~$\aleph_0$ உடையதாக இல்லாமலும் இருந்து,
+அதனுடன் எண்ணொத்ததாக இல்லாத அதன் ஒவ்வொரு உட்கணமும் முடிவுறுவதாகவோ
+அளவு~$\aleph_0$ உடையதாகவோ இருந்தால், எனில் மட்டுமே, அதன் அளவு~$\aleph_1$.
 எனவே இதைப் பின்வரும் வாய்பாட்டால் வெளிப்படுத்தலாம்:
-$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
-  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$. அளவு $ \aleph_2$ ஆக இருப்பது இதேபோல்
+$\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$. அளவு $ \aleph_2$ ஆக இருப்பது இதேபோல்
 வரையறுக்கப்படுகிறது; இவ்வாறே தொடர்கிறது.
 
 தனிச்சிறப்பு வாய்ந்த ஓர் அளவு, தொடரகத்தின் எண்மை எனப்படும் அளவு.
