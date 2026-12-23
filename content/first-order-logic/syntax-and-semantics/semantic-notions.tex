@@ -38,11 +38,11 @@ $\Sat{M}{!A}$ அப்போதும் அப்போது மட்டு�
 \end{defn}
 
 
-\begin{defn}[நிறைவுசெய்யத்தக்க தன்மை]
+\begin{defn}[நிறைவுறத்தக்கதன்மை]
 ஏதேனும் ஒரு !!{structure}~$\Struct M$ க்கு $\Sat{M}{\Gamma}$ எனில்,
-வாக்கியங்களின் கணம்~$\Gamma$ \emph{நிறைவுசெய்யத்தக்கது}.
-$\Gamma$ நிறைவுசெய்யத்தக்கதல்ல எனில், அது
-\emph{நிறைவுசெய்யத்தக்கதல்லாதது} எனப்படுகிறது.
+வாக்கியங்களின் கணம்~$\Gamma$ \emph{நிறைவுறத்தக்கது}.
+$\Gamma$ நிறைவுறத்தக்கதல்ல எனில், அது
+\emph{நிறைவுறத்தக்கதல்லாதது} எனப்படுகிறது.
 \end{defn}
 
 \begin{prop}
@@ -66,7 +66,7 @@ $\Gamma = \{ \ltrue \}$ எனும்போது, $\ltrue$ செல்லு
 \begin{prop}
 \ollabel{prop:entails-unsat}
 $\Gamma \Entails !A$ அப்போதும் அப்போது மட்டுமே $\Gamma \cup \{\lnot !A\}$
-நிறைவுசெய்யத்தக்கதல்ல.
+நிறைவுறத்தக்கதல்ல.
 \end{prop}
 
 \begin{proof}
@@ -78,10 +78,10 @@ $\Sat{M}{!A}$. மேலும் $\Sat{M}{\Gamma\cup \{ \lnot !A \}}$ என்
 $\Sat{M}{\lnot !A}$; எனவே $\Sat{M}{!A}$ மற்றும் $\Sat/{M}{!A}$ இரண்டுமே
 கிடைக்கின்றன; இது ஒரு முரண்பாடு. ஆகவே, அத்தகைய !!{structure}~$\Struct M$
 இருக்க முடியாது; எனவே $\Gamma \cup \{ \lnot !A \}$
-நிறைவுசெய்யத்தக்கதல்ல.
+நிறைவுறத்தக்கதல்ல.
 
 பின்னோக்கு திசைக்கு, $\Gamma \cup \{ \lnot !A \}$
-நிறைவுசெய்யத்தக்கதல்ல என்க. எனவே ஒவ்வொரு
+நிறைவுறத்தக்கதல்ல என்க. எனவே ஒவ்வொரு
 !!{structure}~$\Struct M$ க்கும் $\Sat/{M}{\Gamma}$ அல்லது
 $\Sat{M}{!A}$. ஆகவே $\Sat{M}{\Gamma}$ ஆகும் ஒவ்வொரு !!{structure}
 $\Struct M$ க்கும் $\Sat{M}{!A}$; எனவே $\Gamma \Entails !A$.
@@ -89,7 +89,7 @@ $\Struct M$ க்கும் $\Sat{M}{!A}$; எனவே $\Gamma \Entails !A$.
 
 \begin{prob}
 \begin{enumerate}
-\item $\Gamma \Entails \bot$ அப்போதும் அப்போது மட்டுமே $\Gamma$ நிறைவுசெய்யத்தக்கதல்ல என்று
+\item $\Gamma \Entails \bot$ அப்போதும் அப்போது மட்டுமே $\Gamma$ நிறைவுறத்தக்கதல்ல என்று
   காட்டுக.
 \item $\Gamma \cup \{!A\} \Entails \bot$ அப்போதும் அப்போது மட்டுமே
   $\Gamma \Entails \lnot !A$ என்று காட்டுக.
@@ -113,7 +113,7 @@ $\Sat{M}{!A}$; எனவே $\Gamma' \Entails !A$.
 \end{proof}
 
 
-\begin{thm}[பொருண்மை நிறுவல் தேற்றம்]
+\begin{thm}[பொருண்மை உய்த்தறிதல் தேற்றம்]
 \ollabel{thm:sem-deduction}
 $\Gamma \cup \{!A\} \Entails !B$ அப்போதும் அப்போது மட்டுமே $\Gamma \Entails !A \lif !B$.
 \end{thm}

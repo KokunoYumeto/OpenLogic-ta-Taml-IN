@@ -79,7 +79,7 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. எனவே $\Gamma \Proves \lfalse$
 
 \begin{derivation}
 1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & கழித்தல் தேற்றம் \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & உய்த்தறிதல் தேற்றம் \\
 3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0 \\
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
@@ -89,7 +89,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ எனக் கொள்வோம
 
 \begin{derivation}
 1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & கழித்தல் தேற்றம் \\
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & உய்த்தறிதல் தேற்றம் \\
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & கருதுகோள் \\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
 5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4 \\
@@ -269,12 +269,12 @@ $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$. எனவே
 \[
 \Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c},
 \]
-கழித்தல் தேற்றத்தால் $\lforall[x][\Subst{!A}{x}{c}] \Proves
+உய்த்தறிதல் தேற்றத்தால் $\lforall[x][\Subst{!A}{x}{c}] \Proves
 \Subst{!A}{y}{c}$. மேலும் $!A$ இல் $y$ கட்டற்றதாக இல்லாததால்,
 $\lforall[x][\Subst{!A}{x}{c}]$ இலும் அது கட்டற்றதாக இல்லை. எனவே
 பொதுமைப்படுத்தலால்
 $\lforall[x][\Subst{!A}{x}{c}] \Proves
-\lforall[y][\Subst{!A}{y}{c}]$; கழித்தல் தேற்றத்தை மீண்டும்
+\lforall[y][\Subst{!A}{y}{c}]$; உய்த்தறிதல் தேற்றத்தை மீண்டும்
 பயன்படுத்தினால் $\Proves
 \lforall[x][\Subst{!A}{x}{c}] \lif \lforall[y][\Subst{!A}{y}{c}]$.
 $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
