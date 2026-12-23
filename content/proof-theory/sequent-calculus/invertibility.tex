@@ -91,16 +91,16 @@ $n = 0$ எனில், $\pi$ என்பது $!A \land !B, \Gamma
 $!C$ அணுவாக இருக்கும் $!C, \Gamma \Sequent \Delta, !C$ என்ற வடிவில்
 உள்ளன. வேறு சொற்களில், $!C$ என்பது $!A \land !B$ ஆக முடியாது.
 $!A \land !B, \Gamma \Sequent \Delta$ ஓர் அடிக்கோள் எனில்,
-ஏதோ அணுவான~$!C$, $\Gamma$, $\Delta$ இரண்டிலும் !!a{element} ஆக
+ஏதோ அணுவான~$!C$, $\Gamma$, $\Delta$ இரண்டிலும் \article{element}~\printtoken{s-pred}{element}
 இருக்க வேண்டும். ஆனால் அப்போது $!A, !B, \Gamma \Sequent \Delta$ உம்
 ஓர் அடிக்கோள்; ஆகவே வேண்டிய !!{proof}~$\pi'$ கிடைத்தது
-(அதன் !!{height} உம்~$0$ ஆகும்).
+(அதன் \printtoken{s-um}{height}~$0$ ஆகும்).
 
 $n>0$ எனில், அது ஓர் அனுமானத்தில்
 முடிகிறது. உயரம்~$n$ க்கான
 கூற்றை நிறுவ வேண்டும்; ஆனால்
 சூழல் வேறுபட்டாலும் உயரம்~$<n$
-உடைய எந்த !!{proof} க்கும்
+உடைய எந்த \printtoken{s-datum}{proof}
 அது மெய் என்று கருதலாம்.
 வேறு சொற்களில்,
 எந்த $k<n$, எந்த $\Pi$, $\Lambda$
@@ -139,8 +139,8 @@ $!A \land !B$ கடைசி
 !!a{proof}~$\pi_1'$
 அல்லது !!{proof}s~$\pi_1'$,
 $\pi_2'$ கிடைக்கும்; அவற்றின்
-!!{height} கள் $\pi$ இன்
-உடனடித் துணை-!!{proof}s இன்
+!!{height}s $\pi$ இன்
+உடனடித் துணை-\printtoken{p-gen}{proof}
 உயரங்களை மீறாது. $\pi_1'$,
 $\pi_2'$ ஆகியவற்றின்
 இறுதித் தொடரணிகளின்
@@ -259,7 +259,7 @@ $\lexists[x][!A(x)]$ ஆகியவற்றில்
   \olref[qua]{lem:subst-regular}
   படி $\Subst{\pi_1}{c}{a}$
   என்பது அதே
-  !!{height} உடைய
+  \printtoken{s-poss}{height}
   $\Gamma \Sequent \Delta,
   !A(c)$ என்பதற்கான
   !!a{proof}.
@@ -355,8 +355,8 @@ $n = \pheight{\pi}$ மீது தொகுத்தறிதல் செய�
 $n=0$ எனில் $\pi$ ஓர் அடிக்கோளே. ஆனால் $\Gamma \Sequent \Delta, !A,
 !A$ என்பது~\Log{G3c} இன் அடிக்கோள் எனில், $\Gamma \Sequent \Delta, !A$
 உம் அடிக்கோள்தான்: ஏதோ அணுவான~$!C$, $\Gamma$, $\Delta$ இரண்டிலும்
-!!a{element} ஆக இருக்கும்; அல்லது $!A$ அணுவாகவும் $\Gamma$ வின்
-!!a{element} ஆகவும் இருக்கும். இறுதித் தொடரணி $!A, !A, \Gamma \Sequent
+\article{element}~\printtoken{s-pred}{element} இருக்கும்; அல்லது $!A$ அணுவாகவும் $\Gamma$ வின்
+\article{element}~\printtoken{s-predum}{element} இருக்கும். இறுதித் தொடரணி $!A, !A, \Gamma \Sequent
 \Delta$ எனிலும் இதே வாதம் பொருந்தும்.
 
 $n>0$ எனில் $\pi$ ஏதோ விதி~$R$ இல் முடிகிறது.
@@ -367,13 +367,13 @@ $\pi$ இன் உடனடி உட்-!!{proof}s மீது
 கிடைத்த !!{proof}s மீது அதே விதி~$R$ ஐப்
 பயன்படுத்தி !!a{proof}~$\pi'$ பெறலாம்.
 இங்கு தொகுத்தறிதல் கருதுகோள் இதுதான்:
-$k<n$ !!{height} உடைய
+$k<n$ \printtoken{s-poss}{height}
 $\Pi \Sequent \Lambda, !D, !D$
 அல்லது $!D, !D, \Pi \Sequent \Lambda$
 என்பதற்கு !!a{proof} இருந்தால்,
 முறையே $\Pi \Sequent \Lambda, !D$
 அல்லது $!D, \Pi \Sequent \Lambda$
-என்பதற்கு $\le k$ !!{height} உடைய
+என்பதற்கு $\le k$ \printtoken{s-poss}{height}
 !!a{proof} உண்டு. (சூழல்கள் அல்லது
 சுருக்கப்படும் !!{formula} ஆகியவை
 $\Gamma$, $\Delta$, $!A$ விலிருந்து
@@ -441,7 +441,7 @@ $\pi_1$ மீது \olref{lem:G3c-invert} ஐப்
 பயன்படுத்தி, $\Gamma \Sequent \Delta, !B, !B$
 என்பதற்கான !!a{proof}~$\pi_1'$ ஐப் பெறுகிறோம்.
 (அதனால் $\Gamma \Sequent \Delta, !C, !B$
-என்பதற்கான !!a{proof} உம் கிடைக்கும்;
+என்பதற்கான \printtoken{s-um}{proof} கிடைக்கும்;
 ஆனால் அது இங்கு தேவையில்லை.)
 அதேபோல் $\pi_2$ மீது
 \olref{lem:G3c-invert} ஐப் பயன்படுத்தி,
@@ -496,13 +496,13 @@ $\Gamma \fCenter \Delta,
 வராத எந்த $c$ க்கும்,
 $\Gamma \fCenter \Delta, !B(c), !B(a)$
 என்பதற்கான $\le \pheight{\pi_1}$
-!!{height} உடைய !!a{proof}~$\pi_1'$ உள்ளது.
+\printtoken{s-poss}{height} !!a{proof}~$\pi_1'$ உள்ளது.
 $\pi_1'$ ஒழுங்கானது எனக் கொள்ளலாம்;
 எனவே \olref[qua]{lem:subst-regular} படி
 !!{proof} $\Subst{\pi_1'}{a}{c}$ என்பது
 $\Gamma \fCenter \Delta, !B(a), !B(a)$
 என்பதற்கான, $\le \pheight{\pi_1}$
-!!{height} உடைய !!a{proof}.
+\printtoken{s-poss}{height} !!a{proof}.
 இப்போது தொகுத்தறிதல் கருதுகோளால்
 $\Gamma \fCenter \Delta, !B(a)$
 என்பதற்கான !!a{proof}~$\pi_1''$ கிடைக்கிறது.

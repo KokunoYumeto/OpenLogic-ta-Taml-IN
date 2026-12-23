@@ -12,7 +12,7 @@
       {\olfileid[ta]{fol}{axd}{prv}}
       {\olfileid[ta]{pl}{axd}{prv}}
 
-\olsection{\usetoken{S}{derivability} இன் பண்புகள்}
+\olsection{\usetoken{s-gen}{derivability} பண்புகள்}
 
 \begin{prop}[ஒருபோக்குத்தன்மை] $\Gamma \subseteq \Delta$ மற்றும்
 $\Gamma \Proves !A$ எனில், $\Delta \Proves !A$ உம் ஆகும்.
@@ -215,7 +215,7 @@ $\Subst{(!A_j \lif !A_i)}{x}{c}
 மோடஸ் போனென்ஸால் $\Subst{!A_i}{x}{c}$ கிடைக்கும்.
 \end{itemize}
 புதிய வரிசையில் !!{constant}~$c$ இனி தோன்றாது என்பது தெளிவு. இப்போது
-$\Subst{!A}{x}{c}$ இன் !!{derivation} இல் இடம்பெறும் $\Gamma$ வின்
+$\Subst{!A}{x}{c}$ இன் \printtoken{s-loc}{derivation} இடம்பெறும் $\Gamma$ வின்
 !!{formula}s அனைத்தையும் கொண்டது $\Gamma'$ என்க. அப்போது $\Gamma'$ இன்
 எந்த !!{formula} விலும் $x$ கட்டற்றதாக இல்லை; மேலும் $\Gamma'
 \Proves \Subst{!A}{x}{c}$. பொதுமைப்படுத்தலின்படி
@@ -227,7 +227,7 @@ $\Subst{!A}{x}{c}$ இன் !!{derivation} இல் இடம்பெறு�
 \begin{explain}
 \olref{thm:WeakGen} இல் $x$ ஆனது $!A$ இல் எங்குமே தோன்றக் கூடாது
 என்ற நிபந்தனை உள்ளது. அதற்குப் பதிலாக, $x$ ஆனது $!A$ இல் கட்டற்றதாக
-இருக்கக் கூடாது என்றும், $!A$ இல் $c$ க்காக !!{free for} ஆக இருக்க
+இருக்கக் கூடாது என்றும், $!A$ இல் $c$ க்காக \printtoken{s-pred}{free for} இருக்க
 வேண்டும் என்றும் கூறும் மெலிந்த நிபந்தனைகளைப் பெறுவதே நமது நோக்கம்.
 கட்டுண்ட !!{variable} யை மாற்றுவதன் மூலம் இதைச் செய்யலாம் என்பது தெளிவு; அதை முதலில்
 நிறுவுவோம்.
@@ -253,7 +253,7 @@ $\Subst{}{y}{c}$ என்ற இடைநிறுத்தலிலிரு�
 \begin{lem}[கட்டுண்ட மாறியை மாற்றுதல்]
 \ollabel{lem:ChangeBdVar}
 $!A$ இல் $x$, $y$ இரண்டும் கட்டற்றதாக இல்லாமல், இரண்டும் $!A$ இல் $c$
-க்காக !!{free for} ஆக இருந்தால்,
+க்காக \printtoken{s-pred}{free for} இருந்தால்,
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$; இந்த நிறுவலில் $c$ இடம்பெறாது.
 \end{lem}
@@ -296,7 +296,7 @@ $\Gamma \Proves !A$ என்றும் $c$ ஆனது $\Gamma$ இல் �
 !!a{variable}~$y$ ஒன்று உண்டு; அதற்கு $\Gamma \Proves
 \lforall[y][\Subst{!A}{y}{c}]$. $!A$ இல் $y$ எங்குமே தோன்றாததால்,
 அது $!A$ இல் கட்டற்றதாகவும் இல்லை; $!A$ இல் $c$ க்காக
-!!{free for} ஆகவும் இருக்கிறது. மேலும், கருதுகோளின்படி $x$ உம்
+\printtoken{s-predum}{free for} இருக்கிறது. மேலும், கருதுகோளின்படி $x$ உம்
 $!A$ இல் கட்டற்றதாக இல்லாமல் $!A$ இல் $c$ க்காக !!{free for} ஆகிறது.
 எனவே கட்டுண்ட !!{variable} யை மாற்றுவதற்கான நிபந்தனைகள் நிறைவேறுகின்றன:
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv

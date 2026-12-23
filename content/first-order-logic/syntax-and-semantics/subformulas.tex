@@ -13,17 +13,16 @@
 \begin{explain}
 கொடுக்கப்பட்ட ஒரு !!{formula} வை ``உருவாக்கும்'' !!{formula}s பற்றி பேசுவது
 பல நேரங்களில் பயனுள்ளதாக இருக்கும். இவற்றை அதன்
-\emph{!!{subformula}s} என்கிறோம். எந்த !!{formula} வும் தன்னையே !!a{subformula}
-ஆகக் கொண்டுள்ளது; $!A$ இன் $!A$ அல்லாத துணைவாய்பாடு
+\emph{!!{subformula}s} என்கிறோம். எந்த !!{formula} வும் தன்னையே \article{subformula}~\printtoken{s-pred}{subformula}க் கொண்டுள்ளது; $!A$ இன் $!A$ அல்லாத துணைவாய்பாடு
 \emph{தகு !!{subformula}}.
 \end{explain}
 
 \begin{defn}[உடனடி !!^{subformula}]
-$!A$  !!a{formula} ஆக இருந்தால், $!A$ இன்
+$!A$  \article{formula}~\printtoken{s-pred}{formula} இருந்தால், $!A$ இன்
 \emph{உடனடி !!{subformula}s} பின்வருமாறு தொகுத்தறிதல் வழியில்
 வரையறுக்கப்படுகின்றன:
 \begin{enumerate}
-\item அணு !!{formula}s க்கு உடனடி !!{subformula}s எதுவும் இல்லை.
+\item அணு \printtoken{p-dat}{formula} உடனடி !!{subformula}s எதுவும் இல்லை.
 
 \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\indfrm$ இன் ஒரே உடனடி
     !!{subformula}~$!B$.}}{}
@@ -40,44 +39,44 @@ $!A$  !!a{formula} ஆக இருந்தால், $!A$ இன்
 \end{defn}
 
 \begin{defn}[தகு !!^{subformula}]
-$!A$  !!a{formula} ஆக இருந்தால், $!A$ இன்
+$!A$  \article{formula}~\printtoken{s-pred}{formula} இருந்தால், $!A$ இன்
 \emph{தகு !!{subformula}s} பின்வருமாறு மீள்வரையறை வழியில்
 வரையறுக்கப்படுகின்றன:
 \begin{enumerate}
-\item அணு !!{formula}s க்கு தகு !!{subformula}s எதுவும் இல்லை.
+\item அணு \printtoken{p-dat}{formula}த் தகு !!{subformula}s எதுவும் இல்லை.
 
 \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\indfrm$ இன் தகு !!{subformula}s
-    $!B$ மற்றும் $!B$ இன் அனைத்து தகு !!{subformula}s உம் ஆகும்.}}{}
+    $!B$ மற்றும் $!B$ இன் அனைத்து தகு \printtoken{p-um}{subformula} ஆகும்.}}{}
 
 \item \indcase{!A}{(!B \ast !C)}{$\indfrm$ இன் தகு !!{subformula}s
   $!B$, $!C$, மேலும் $!B$ மற்றும்~$!C$ இன் அனைத்து தகு
-  !!{subformula}s உம் ஆகும்.}
+  \printtoken{p-um}{subformula} ஆகும்.}
 
 \tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{$\indfrm$ இன் தகு
-    !!{subformula}s~$!B$ மற்றும்~$!B$ இன் அனைத்து தகு !!{subformula}s உம்
+    !!{subformula}s~$!B$ மற்றும்~$!B$ இன் அனைத்து தகு \printtoken{p-um}{subformula}
     ஆகும்.}}{}
 
 \tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{$\indfrm$ இன் தகு
-    !!{subformula}s~$!B$ மற்றும்~$!B$ இன் அனைத்து தகு !!{subformula}s உம்
+    !!{subformula}s~$!B$ மற்றும்~$!B$ இன் அனைத்து தகு \printtoken{p-um}{subformula}
     ஆகும்.}}{}
 \end{enumerate}
 \end{defn}
 
 \begin{defn}[!!^{subformula}]
 $!A$ இன் !!{subformula}s என்பது $!A$ தானும் அதன் அனைத்து தகு
-!!{subformula}s உம் சேர்ந்த தொகுப்பு.
+\printtoken{p-um}{subformula} சேர்ந்த தொகுப்பு.
 \end{defn}
 
 \begin{explain}
 உடனடி !!{subformula}s மற்றும் தகு !!{subformula}s ஆகியவற்றை நாம்
 வரையறுத்த விதத்தில் உள்ள நுண்ணிய வேறுபாட்டைக் கவனியுங்கள். முதல் நிலையில்,
-ஒரு வாய்பாடு~$!A$ இன் உடனடி !!{subformula}s ஐ நேரடியாக வரையறுத்தோம்;
+ஒரு வாய்பாடு~$!A$ இன் உடனடி \printtoken{p-acc}{subformula} நேரடியாக வரையறுத்தோம்;
 $!A$ இன் சாத்தியமான ஒவ்வொரு வடிவிற்கும் இது நேர்வுகளால் அளிக்கப்பட்ட வெளிப்படையான
 வரையறை; நேர்வுகள் !!{formula}s கணத்தின் தொகுத்தறிதல் வரையறையை
 பின்பற்றுகின்றன. இரண்டாவது நிலையில், எல்லா !!{formula}s கணம்
 வரையறுக்கப்படும் முறையையே பின்பற்றுகிறோம்; ஆனால் ஒவ்வொரு நேர்விலும்
-சிறிய !!{formula}s $!B$, $!C$ தாமாக இருப்பதுடன் இந்த !!{formula}s இன்
-தகு !!{subformula}s ஐயும் சேர்க்கிறோம். இதனால் வரையறை
+சிறிய !!{formula}s $!B$, $!C$ தாமாக இருப்பதுடன் இந்த \printtoken{p-gen}{formula}
+தகு \printtoken{p-accum}{subformula} சேர்க்கிறோம். இதனால் வரையறை
 \emph{மீள்வரையறை} ஆகிறது. பொதுவாக, தொகுத்தறிதல் வழியில் வரையறுக்கப்பட்ட
 ஒரு கணத்தில் (இங்கு !!{formula}s) ஒரு சார்பை வரையறுக்கும் போது, அந்த
 சார்பின் வரையறை நேர்வுகளே அதே சார்பைப் பயன்படுத்தினால் அது மீள்வரையறை.
@@ -85,7 +84,7 @@ $!A$ இன் சாத்தியமான ஒவ்வொரு வடிவ
 ``முன்'' வரும் உள்ளீட்டுறுப்புகளுக்கான சார்பு மதிப்புகளை மட்டுமே பயன்படுத்துகிறோம்
 என்பதை உறுதிசெய்ய வேண்டும். இங்கு $(!B \ast !C)$ க்கான ``தகு
 !!{subformula}'' ஐ வரையறுக்கும் போது ``முந்தைய'' !!{formula}s $!B$, $!C$
-இன் தகு !!{subformula}s ஐ மட்டுமே பயன்படுத்துகிறோம்.
+இன் தகு \printtoken{p-acc}{subformula} மட்டுமே பயன்படுத்துகிறோம்.
 \end{explain}
 
 \begin{prop}

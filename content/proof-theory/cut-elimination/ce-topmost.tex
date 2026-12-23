@@ -176,7 +176,7 @@ $\Gamma \Sequent \Delta$
 ஓர் அடிக்கோள்; அதையே~$\pi'$
 ஆகக் கொள்ளலாம்.
 $!C \ident !A$ வெட்டு
-!!{formula} ஆக இருந்தால்,
+\printtoken{s-pred}{formula} இருந்தால்,
 இடப்புற முன்கோள்
 அடிக்கோளான நேர்வில்
 $!A \in \Gamma$ மற்றும்
@@ -228,7 +228,7 @@ $\pi_1$ இன் ஒவ்வொரு
 $\lfalse$ இன் ஒரு
 நிகழ்வை நீக்கி,
 $\Gamma \Sequent \Delta$
-இன் !!a{proof} ஆக
+இன் \printtoken{s-pred}{proof}
 மாற்றலாம்.
 (பயிற்சி: ~$\pheight{\pi_1}$
 மீது தொகுத்தறிந்து
@@ -255,7 +255,7 @@ C, D நேர்வுகளுக்கெல்லாம்
 முதன்மையல்ல; வேறொரு
 !!{formula}~$!D$
 முதன்மையானது.
-அந்த !!{proof} இல்
+அந்த \printtoken{s-loc}{proof}
 விதி~$R$ க்குப் பிறகு
 \CutCS{} வருகிறது.
 அதன் மாதிரி வடிவம்:
@@ -293,13 +293,12 @@ $!D$ முன்தொடரில்
 $\Pi$,~$\Lambda$
 இலுள்ள !!{formula}s
 விதி~$R$ இன்
-செயல்படு !!{formula}s
-ஐக் குறிக்கின்றன.
+செயல்படு \printtoken{p-acc}{formula}க் குறிக்கின்றன.
 
 இப்போது வரிசையை
 மாற்றி,~\CutCS{} க்குப்
 பிறகு~$R$ வரும்
-!!a{proof} ஐக்
+\printtoken{s-acc}{proof}க்
 கருதுவோம்:
 \[
 \AxiomC{}
@@ -330,17 +329,16 @@ $\pi_1'$,~$\pi_3'$
 அழைக்கிறோம்.
 இதனால்~\CutCS{} இன்
 வலப்புற முன்கோளில்
-முடியும் !!{proof} இன்
+முடியும் \printtoken{s-gen}{proof}
 உயரம் குறைகிறது;
 ஆகவே வெட்டு
-!!{height} உம்
+\printtoken{s-um}{height}
 குறைகிறது.
 அதாவது புதிய~\CutCS{}
 இன் முன்கோள்களில்
-முடியும் உள்-!!{proof}s
-களின் உயரங்கள்~%
+முடியும் உள்-\printtoken{p-gen}{proof} உயரங்கள்~%
 $\pi_1$,~$\pi_3$
-இவற்றின் !!{height} களை
+இவற்றின் \printtoken{p-acc}{height}
 மீறாது எனக் கொள்ளலாம்;
 வலப்புறத்தில் ஓர்
 அனுமானத்தை நீக்கியதால்
@@ -446,7 +444,7 @@ $!B \lif !C$
 \BinaryInf$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$
 \DisplayProof
 \]
-இந்த !!{proof} இன் வெட்டு
+இந்த \printtoken{s-gen}{proof} வெட்டு
 !!{formula}~$!A$;~%
 $\pi$ வுடன்
 ஒப்பிடும்போது
@@ -574,7 +572,7 @@ $!A$ முதன்மையல்லாமல்,
 \]
 தொகுத்தறிதல்
 கருதுகோள் பின்வரும்
-!!{proof}s களுக்குப்
+\printtoken{p-dat}{proof}ப்
 பொருந்தும்:
 \[
 \AxiomC{}
@@ -673,8 +671,7 @@ $\pi_1$,~$\pi_2$
 முடிகின்றன.~%
 $!A$ இன்
 சாத்தியமான ஒவ்வொரு
-!!{main operator}
-க்கும் ஒன்று என
+\printtoken{s-datum}{main operator} ஒன்று என
 ஆறு நேர்வுகள்
 உள்ளன.
 
@@ -687,7 +684,7 @@ $!A$ இன்
 பல வெட்டுகளாக
 மாற்றுகிறோம்.
 அவை~$!A$ முதன்மை
-!!{formula} ஆக
+\printtoken{s-pred}{formula}
 உள்ள அனுமானங்களின்
 செயல்படு !!{formula}s
 ஆகும். எனவே இந்த
@@ -761,8 +758,7 @@ $!A \ident (!B \lor !C)$
 \DisplayProof
 \]
 \CutCS{} இல் முடியும்
-பின்வரும் !!{proof}
-ஐக் கருதுக:
+பின்வரும் \printtoken{s-acc}{proof}க் கருதுக:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -792,7 +788,7 @@ $\Gamma \fCenter \Delta, !B$
 ஐத் தருகிறது.
 \CutCS{} இல்
 முடியும் பின்வரும்
-!!{proof} ஐக்
+\printtoken{s-acc}{proof}க்
 கருதுக:
 \[
 \AxiomC{}
@@ -843,7 +839,7 @@ $\Gamma \fCenter \Delta$
 \]
 \CutCS{} இல்
 முடியும் பின்வரும்
-!!{proof} ஐக்
+\printtoken{s-acc}{proof}க்
 கருதுக:
 \[
 \AxiomC{}
@@ -869,7 +865,7 @@ $!B, \Gamma \fCenter \Delta$
 இப்போது~\CutCS{}
 இல் முடியும்
 பின்வரும்
-!!{proof} ஐக்
+\printtoken{s-acc}{proof}க்
 கருதுக:
 \[
 \AxiomC{}
@@ -937,8 +933,7 @@ $\Gamma \fCenter \Delta$
 அல்ல) !!{height}
 மாறாத தளர்த்தலால்
 பெறப்படுகிறது.
-(இந்த !!{proof}
-இன் வெட்டுத்
+(இந்த \printtoken{s-gen}{proof} வெட்டுத்
 தரம் மாறாது;
 ஆனால் வெட்டு
 !!{height}
@@ -990,7 +985,7 @@ $\Gamma \Sequent \Delta, !B(t)$
 இன் !!a{proof}.
 இப்போது
 பின்வரும்
-!!{proof} க்குத்
+\printtoken{s-dat}{proof}த்
 தொகுத்தறிதல்
 கருதுகோளைப்
 பயன்படுத்துகிறோம்:
@@ -1090,10 +1085,10 @@ E நேர்வில்
 பயன்படுத்தும்,
 \CutCS{} இல்
 முடியும்
-!!{proof} இன்
+\printtoken{s-gen}{proof}
 வெட்டு !!{height},
 மூல நிறுவலின்
-வெட்டு !!{height} ஐவிட
+வெட்டு \printtoken{s-acc}{height}விட
 அதிகமாகவும்
 இருக்கலாம்
 என்பதைக் கவனிக்க.
@@ -1102,7 +1097,7 @@ $!A \ident (!B \lif !C)$
 எனில்~$\pi$
 ஐ இரண்டு~\CutCS{}
 அனுமானங்கள் உள்ள
-!!a{proof} ஆக
+\printtoken{s-pred}{proof}
 மாற்றினோம்:
 \[
 \AxiomC{}
@@ -1127,13 +1122,13 @@ $\pi_1'$
 மேலிருக்கும்~\CutCS{}
 இன் வெட்டுத்
 தரமும் வெட்டு
-!!{height} உம்~%
+\printtoken{s-um}{height}~%
 $\pi$ இன்
 அவற்றைவிடக்
 குறைவு.
 ஆனால் தொகுத்தறிதல் கருதுகோளைப் பயன்படுத்திக் கிடைக்கும்
 !!{proof}~$\pi_1''$ இன் வெட்டு !!{height} இனி~$\pi$ இன் வெட்டு
-!!{height} ஐவிடக் குறைவாக இல்லை.
+\printtoken{s-acc}{height}விடக் குறைவாக இல்லை.
 கீழிருக்கும்~\CutCS{}
 இன் வெட்டு
 !!{formula}~$!B$
@@ -1146,19 +1141,17 @@ $\pi$ இன்
 
 \olref{lem:cut-adm-G3c}
 மூலம், ஓர்
-!!a{proof} இல்
+\printtoken{s-loc}{proof}
 உச்சியிலுள்ள
 ஒரே ஒரு
 \CutCS{} அனுமானத்தை
 நீக்கலாம்.~%
 \CutCS{} இல்
 முடியும் உச்சி
-உள்-!!{proof}s
-களுக்கு அதை
+உள்-\printtoken{p-dat}{proof} அதை
 ஒவ்வொன்றாகப்
 பயன்படுத்தி,
-ஓர் !!a{proof}
-இலுள்ள எத்தனை
+ஓர் \printtoken{s-loculla}{proof} எத்தனை
 \CutCS{} அனுமானங்களையும்
 நீக்கலாம்
 எனக் காட்டலாம்.
@@ -1169,7 +1162,7 @@ $\Log{G3c} + \CutCS$
 எந்த !!{proof}~$\pi$
 ஐயும்~\Log{G3c}
 இல் ஓர்
-!!a{proof} ஆக
+\printtoken{s-pred}{proof}
 மாற்றலாம்.
 \end{thm}
 

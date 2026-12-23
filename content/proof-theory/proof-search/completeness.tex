@@ -17,26 +17,26 @@
 வாய்ப்பாட்டிற்கும் $\Sat{M}{!A}$ ஆகவும், $!A \in \Delta$ எனும்
 ஒவ்வொரு வாய்ப்பாட்டிற்கும் $\Sat/{M}{!A}$ ஆகவும் உள்ள
 !!a{structure}~$\Struct M$ ஐ வரையறுக்கிறோம். வேறு சொற்களில்,
-$\Struct M$ இல்~$\Gamma$ விலுள்ள எல்லா !!{formula}s உம் மெய்;
-$\Delta$ விலுள்ள எல்லா !!{formula}s உம் பொய். ஆகவே
+$\Struct M$ இல்~$\Gamma$ விலுள்ள எல்லா \printtoken{p-um}{formula} மெய்;
+$\Delta$ விலுள்ள எல்லா \printtoken{p-um}{formula} பொய். ஆகவே
 $\Gamma \Sequent \Delta$ ஏற்புடையதல்ல. \Log{G3c} சரியானது
 என்பதால், $\Gamma \Sequent \Delta$ க்கு !!{proof} இல்லை.
 
-!!{formula}s இன் $\Theta, \Xi$ என்ற இணையும், !!{constant}s
+\printtoken{p-gen}{formula} $\Theta, \Xi$ என்ற இணையும், !!{constant}s
 கொண்ட~$C$ என்ற கணமும் கொண்டு $\Struct{M}$ ஐ வரையறுக்கிறோம்.
 இந்த $\Theta, \Xi$ மற்றும்~$C$ ஆகியவை நிறுவல் தேடலின்
 தோல்வியுற்ற இயக்கத்தில் உள்ள ஒரு
 \emph{தோல்விக் கிளை}யிலிருந்து கிடைக்கின்றன; இயக்கம் இடையில்
 நின்றிருக்கலாம் அல்லது முடிவின்றித் தொடரலாம். தோல்விக் கிளை என்பது
 $\Pi_n \Sequent \Lambda_n$ என்ற தொடரணிகளின் தொடரும், அவற்றோடு
-சேர்ந்த !!{constant}s இன் $C_n$ என்ற கணங்களின் தொடரும் ஆகும்.
+சேர்ந்த \printtoken{p-gen}{constant} $C_n$ என்ற கணங்களின் தொடரும் ஆகும்.
 இதில் $\Pi_0 \Sequent \Lambda_0$ என்பது இறுதித் தொடரணியான
 $\Gamma \Sequent \Delta$; $\Pi_{n+1} \Sequent \Lambda_{n+1}$
 என்பது $n+1$ ஆம் கட்டத்தில் $\Pi_n \Sequent \Lambda_n$
-இலிருந்து உருவாக்கப்பட்ட, படிமுறை !!a{proof} ஐக் கண்டுபிடிக்காத
+இலிருந்து உருவாக்கப்பட்ட, படிமுறை \printtoken{s-acc}{proof}க் கண்டுபிடிக்காத
 முன்கோள். ஒவ்வொரு~$n$ க்கும் அத்தகைய முன்கோள் இருக்க வேண்டும் என்பது
-வெளிப்படை; இல்லையெனில் படிமுறை !!a{proof} ஐக் கண்டுபிடித்திருக்கும்.
-$\Pi_n \Sequent \Delta_n$ உடன் இணைக்கப்பட்ட !!{constant}s இன்
+வெளிப்படை; இல்லையெனில் படிமுறை \printtoken{s-acc}{proof}க் கண்டுபிடித்திருக்கும்.
+$\Pi_n \Sequent \Delta_n$ உடன் இணைக்கப்பட்ட \printtoken{p-gen}{constant}
 கணத்தை $C_n$ எனக் கொள்கிறோம்.
 
 அணு !!{formula}s மட்டுமே உள்ள மிக மேலுள்ள தொடரணியில் படிமுறை
@@ -52,7 +52,7 @@ $\Pi_n \Sequent \Delta_n$ உடன் இணைக்கப்பட்ட !!{c
 நேர்வில் அத்தகைய கிளை தோல்விக் கிளையாகும்.
 
 $\Pi_n \Sequent \Lambda_n$ மற்றும் $C_n$ ஆகியவற்றின் தொடர்
-தோல்விக் கிளையானால், குறியீட்டு எண்களையும் !!{formula}s இன்
+தோல்விக் கிளையானால், குறியீட்டு எண்களையும் \printtoken{p-gen}{formula}
 மீள்நிகழ்வுகளையும் நீக்கி, $\Theta = \bigcup_n \Pi_n$ என்றும்
 $\Xi = \bigcup_n \Lambda_n$ என்றும், $C = \bigcup_n C_n$
 என்றும் கொள்கிறோம்.
@@ -65,7 +65,7 @@ $\Xi = \bigcup_n \Lambda_n$ என்றும், $C = \bigcup_n C_n$
 !!{variable}s ஏதும் இல்லாத சொற்களின் கணம்.
 \item $c \in \Domain{M}$ எனில், $\Assign{c}{M} = c$.
 \item $f$ என்பது $\Gamma \Sequent \Delta$ இல் வரும் $m$-இட
-!!{function} ஆகவும் $t_1$, \dots, $t_m \in \Domain{M}$ ஆகவும்
+\printtoken{s-predum}{function} $t_1$, \dots, $t_m \in \Domain{M}$ ஆகவும்
 இருந்தால், $\Assign{f}{M}(t_1, \dots, t_m) =
 f(t_1, \dots, t_n)$.
 \item $R$ என்பது $\Gamma \Sequent \Delta$ இல் வரும் $m$-இட
@@ -73,7 +73,7 @@ f(t_1, \dots, t_n)$.
 \Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$.
 \end{enumerate}
 $\Struct{M}$ ஒரு \emph{சொல் மாதிரி}: அதன் பொருட்களம் சொற்களின்
-கணம்; !!{constant}s உம் !!{function}s உம்
+கணம்; \printtoken{p-um}{constant} \printtoken{p-um}{function}
 $\Value{t}{M} = t$ என்பதை உறுதிசெய்யும் வகையில்
 பொருள்படுத்தப்படுகின்றன. $\Theta$ விலுள்ள அணு !!{formula}s,
 $\Sat{M}{R(t_1, \dots, t_n)}$ என்பது
@@ -118,7 +118,7 @@ $!A \in \Xi$ எனில் $!A \notin \Theta$.
 $\Sat/{M}{!A}$ என்பது பின்தொடர்கிறது.
 
 தொகுத்தறிதல் படியில், (1), (2) ஆகியவை~$!A$ ஐவிடக்
-குறைந்த !!{depth} கொண்ட எல்லா !!{formula}s க்கும்
+குறைந்த !!{depth} கொண்ட எல்லா \printtoken{p-datum}{formula}
 உண்மை என்று கருதுவோம். $!A$ க்கும் அவற்றை நேர்வுகள்
 வாரியாக நிறுவுவோம்.
 

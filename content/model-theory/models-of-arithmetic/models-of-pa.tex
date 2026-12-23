@@ -24,7 +24,7 @@ $\Th{PA}$ அல்லது $\Th{TA}$ இன் மாதிரிகளின�
 இக்கோட்பாடுகளில் எவ்வுண்மைகள் !!{derivable} என்று காண வேண்டும்.
 எடுத்துக்காட்டாக, $\lforall[x][\eq/[x][x']]$ மற்றும்
 $\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$ ஆகியவற்றை
-$\Th{PA}$ ஏற்கெனவே நிறுவுகிறது; எனவே இவை போன்ற !!{sentence}s ஐப்
+$\Th{PA}$ ஏற்கெனவே நிறுவுகிறது; எனவே இவை போன்ற \printtoken{p-acc}{sentence}ப்
 பொய்யாக்கும் எளிய கட்டமைப்புகள்~$\Th{PA}$ இன் மாதிரிகளாக முடியாது.
 
 ~$\Struct{M}$ ஆனது~$\Th{PA}$ இன் மாதிரி என்று கொள்க. அப்போது
@@ -38,7 +38,7 @@ $\nssucc$, $\nsplus$, $\nstimes$, $\nsless$ குறித்த ஒரு ந�
 கூறுகிறது; $\Sat{M}{!A}$ எனில் அந்நிபந்தனை நிறைவுற வேண்டும்.
 எடுத்துக்காட்டாக, $\Sat{M}{!Q_1}$, அதாவது
 $\Sat{M}{\lforall[x][\lforall[y][(\eq[x'][y'] \lif \eq[x][y])]]}$
-எனில், $\nssucc$ !!{injective} ஆக இருக்க வேண்டும்.
+எனில், $\nssucc$ \printtoken{s-pred}{injective} இருக்க வேண்டும்.
 \end{explain}
 
 \begin{prop}
@@ -78,14 +78,14 @@ $y$ உள்ளது. ($y$ ஐ~$\Struct{M}$ இல்~$x$ இன் ``மு�
 \olref[mod][mar][mpa]{prop:M-discrete} இலுள்ள $\nszero$, $\nssucc$,
 $\nsless$ ஆகியவற்றின் பண்புகளை உறுதிசெய்யும்,~$\Th{PA}$ இல்
 !!{derivable} (எனவே~$\Struct{N}$ இல் மெய்யான)~$\Lang{L_A}$ இன்
-!!{sentence}s ஐக் கண்டறிக.
+\printtoken{p-acc}{sentence}க் கண்டறிக.
 \end{prob}
 
-\begin{prop}~$\Struct{M}$ இன் எல்லா நிலையான !!{element}s உம்
-($\nsless$ படி) எல்லா நிலையற்ற !!{element}s ஐவிடக் குறைவானவை.
+\begin{prop}~$\Struct{M}$ இன் எல்லா நிலையான \printtoken{p-um}{element}
+($\nsless$ படி) எல்லா நிலையற்ற \printtoken{p-acc}{element}விடக் குறைவானவை.
 \end{prop}
 
-\begin{proof}~$\Struct{M}$ இன் நிலையான !!{element} ஆன
+\begin{proof}~$\Struct{M}$ இன் நிலையான \printtoken{s-adj}{element}
 $\Value{\num{n}}{M}$ என்பதற்குச் சுருக்கமாக $n$ ஐப் பயன்படுத்துவோம்.
 எந்த~$n
 \in \Nat$ க்கும், $\lforall[x][(x < \num{n}' \lif
@@ -108,7 +108,7 @@ $\Th{Q}$ ஏற்கெனவே நிறுவுகிறது. $\nsless \n
 \nsless x^{\nssucc\nssucc\nssucc} \nsless \dots
 \]
 இவ்வுட்கணத்தை \emph{~$x$ இன் தொகுதி} என்று அழைத்து, அதை $[x]$ என
-எழுதுகிறோம். அதற்கு மீச்சிறு உறுப்பும் மீப்பெரு !!{element} உம்
+எழுதுகிறோம். அதற்கு மீச்சிறு உறுப்பும் மீப்பெரு \printtoken{s-um}{element}
 இல்லை. ஏதேனும் நிலையான~$n$ க்கு $x \nsplus n = y$ அல்லது
 $y \nsplus n = x$ ஆகும் $y \in \Domain{M}$ அனைத்தின் கணமாக
 இதனைத் தன்மைப்படுத்தலாம்.
@@ -258,8 +258,7 @@ z)^\nssucc$ ஆகுமாறு $z \in \Domain{M}$ ஒன்று உண்�
 
 \begin{prob}
 \olref[mod][mar][mpa]{prop:blocks-dense} இன் விரிவான நிறுவலை
-எழுதுக. ~ $z$ இன் இருப்பை உறுதிசெய்ய $\Th{PA}$ எந்த !!{sentence}
-ஐ !!{derive} செய்ய வேண்டும்? ஏன் $x \nsless z$ மற்றும்
+எழுதுக. ~ $z$ இன் இருப்பை உறுதிசெய்ய $\Th{PA}$ எந்த \printtoken{s-acc}{sentence} !!{derive} செய்ய வேண்டும்? ஏன் $x \nsless z$ மற்றும்
 $z \nsless y$? ஏன் $[x] \neq [z]$ மற்றும் $[z]
 \neq [y]$?
 \end{prob}
@@ -282,7 +281,7 @@ $x$ இன் படிமத்தின் தொடரியாக எடு�
 \emph{உள்ளேயும்} ஓர் ஓரினச்சார்பாக நீட்டிக்கலாம்.
 $\mathfrak{M}_1$ மற்றும் $\mathfrak{M}_2$ ஆகியவை எண்கணிதத்தின் முழு
 மொழியில் ஓரினமானவை என்று இதிலிருந்து \emph{பின்வராது} என்பதைக்
-கவனிக்க (உண்மையில், ஓரினத்தன்மை எப்போதும் !!a{language} ஐச் சார்ந்தது);
+கவனிக்க (உண்மையில், ஓரினத்தன்மை எப்போதும் \article{language}~\printtoken{s-acc}{language}ச் சார்ந்தது);
 ஏனெனில் $\Domain{M_1}$ மற்றும் $\Domain{M_2}$ மீது கூட்டலையும்
 பெருக்கலையும் ஓரினமற்ற வழிகளில் வரையறுக்கலாம். (ஒரு நிறைவான
 கோட்பாட்டின் எண்ணத்தக்க மாதிரிகளின் எண்ணிக்கை~2 ஆக இருக்க முடியாது

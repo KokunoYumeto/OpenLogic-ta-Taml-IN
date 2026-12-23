@@ -15,7 +15,7 @@
 இங்கு ஒரு பண்பு $\phi$ ஐப் பயன்படுத்துகிறோம்; அந்தப் பண்பு நாம் ஏற்கெனவே
 வரையறுத்த கணங்களைக் குறிப்பிடலாம். எடுத்துக்காட்டாக, $A$, $B$ ஆகியவை
 கணங்கள் எனில், $\Setabs{x}{x \in A \lor x \in B}$ என்னும் கணத்தில்,
-$A$ அல்லது $B$ இன் !!{element}s ஆக உள்ள அனைத்துப் பொருள்களும் அடங்கும்.
+$A$ அல்லது $B$ இன் \printtoken{p-pred}{element} உள்ள அனைத்துப் பொருள்களும் அடங்கும்.
 அதாவது, இது $A$, $B$ ஆகியவற்றின் !!{element}s[acc] ஒன்றுசேர்க்கும் கணமாகும்.
 \olref{fig:union} இல் காட்டியுள்ளபடி இதனைக் காட்சிப்படுத்தலாம்;
 அங்கு சிறப்பித்துக் காட்டப்பட்டுள்ள பகுதி, $A$, $B$ என்னும் இரு கணங்களின்
@@ -24,7 +24,7 @@ $A$ அல்லது $B$ இன் !!{element}s ஆக உள்ள அனை�
 \begin{figure}
   \olasset{assets/diagrams/union.tikz}
   \caption{இரு கணங்களின் சேர்ப்பான $A \cup B$ என்பது, $A$ இன்
-  !!{element}s உடன் $B$ இன் உறுப்புகளையும் கொண்ட கணமாகும்.}
+  \printtoken{p-com}{element} $B$ இன் உறுப்புகளையும் கொண்ட கணமாகும்.}
   \ollabel{fig:union}
 \end{figure}
 
@@ -34,7 +34,7 @@ $A$ அல்லது $B$ இன் !!{element}s ஆக உள்ள அனை�
 
 \begin{defn}[சேர்ப்பு]
 $A$, $B$ என்னும் இரு கணங்களின் \emph{சேர்ப்பு} $A \cup B$ என எழுதப்படும்.
-இது $A$ இன் அல்லது $B$ இன் அல்லது இரண்டின் !!{element}s ஆக உள்ள
+இது $A$ இன் அல்லது $B$ இன் அல்லது இரண்டின் \printtoken{p-pred}{element} உள்ள
 அனைத்துப் பொருள்களின் கணமாகும்.
 \[
 A \cup B = \Setabs{x}{x \in A \lor x \in B}
@@ -61,7 +61,7 @@ $A \subseteq B$ எனில் $A \cup B = B$ என நிறுவுக.
 
 \begin{explain}
 சேர்ப்புக்கு ``இருமையான'' ஒரு செயலையும் கருதலாம்.
-$A$ இன் !!{element}s ஆகவும் $B$ இன் !!{element}s ஆகவும் உள்ள
+$A$ இன் \printtoken{p-predum}{element} $B$ இன் \printtoken{p-predum}{element} உள்ள
 அனைத்து !!{element}s[acc] கொண்டு கணம் அமைக்கும் செயலே அது.
 இந்தச் செயல் \emph{வெட்டு} எனப்படும்;
 இதனை \olref{fig:intersection} இல் காட்டியுள்ளபடி சித்தரிக்கலாம்.
@@ -75,7 +75,7 @@ $A$ இன் !!{element}s ஆகவும் $B$ இன் !!{element}s ஆக�
 
 \begin{defn}[வெட்டு]
 $A$, $B$ என்னும் இரு கணங்களின் \emph{வெட்டு} $A \cap B$ என எழுதப்படும்.
-இது $A$, $B$ ஆகிய இரண்டின் !!{element}s ஆக உள்ள அனைத்துப் பொருள்களின் கணமாகும்.
+இது $A$, $B$ ஆகிய இரண்டின் \printtoken{p-pred}{element} உள்ள அனைத்துப் பொருள்களின் கணமாகும்.
 \[
 A \cap B = \Setabs{x}{x \in A \land x \in B}
 \]
@@ -166,13 +166,13 @@ $A_i$ என்பதைக் கருதும்போது, பின்�
 \begin{figure}
   \olasset{assets/diagrams/difference.tikz}
   \caption{இரு கணங்களின் வேறுபாடான $A \setminus B$ என்பது,
-  $A$ இன் !!{element}s ஆக இருந்தும் $B$ இன் !!{element}s ஆக இல்லாதவற்றின் கணமாகும்.}
+  $A$ இன் \printtoken{p-pred}{element} இருந்தும் $B$ இன் \printtoken{p-pred}{element} இல்லாதவற்றின் கணமாகும்.}
   \ollabel{difference}
 \end{figure}
 
 \begin{defn}[வேறுபாடு]
 \emph{கண வேறுபாடான} $A \setminus B$ என்பது,
-$A$ இன் !!{element}s ஆக இருந்தும் $B$ இன் !!{element}s ஆக இல்லாத
+$A$ இன் \printtoken{p-pred}{element} இருந்தும் $B$ இன் \printtoken{p-pred}{element} இல்லாத
 அனைத்தையும் கொண்ட கணமாகும். அதாவது,
 \[
 A\setminus B = \Setabs{x}{x\in A \text{ மற்றும் } x \notin B}.

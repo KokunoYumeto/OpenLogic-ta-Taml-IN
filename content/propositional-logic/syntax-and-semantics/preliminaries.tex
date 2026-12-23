@@ -10,9 +10,9 @@
 
 \olsection{முன்தயாரிப்புகள்}
 
-\begin{thm}[\emph{!!{formula}s இன்மீதான தொகுத்தறிதல் நெறி}]
+\begin{thm}[\emph{\printtoken{p-gen}{formula}மீதான தொகுத்தறிதல் நெறி}]
   \ollabel{thm:induction}
-  ஏதோ ஒரு பண்பு~$P$ எல்லா அணு !!{formula}s க்கும் பொருந்துவதாகவும்,
+  ஏதோ ஒரு பண்பு~$P$ எல்லா அணு \printtoken{p-datum}{formula} பொருந்துவதாகவும்,
   பின்வருமாறு அமைவதாகவும் இருக்கட்டும்:
   \begin{enumerate}
     \tagitem{prvNot}{$!A$ க்கு அது பொருந்தும்போதெல்லாம் $\lnot !A$
@@ -26,14 +26,14 @@
     \tagitem{prvIff}{$!A$, $!B$ ஆகியவற்றுக்கு அது பொருந்தும்போதெல்லாம்
       $(!A \liff !B)$ க்கும் பொருந்துகிறது. }{}
   \end{enumerate}
-  அப்போது $P$ எல்லா !!{formula}s க்கும் பொருந்தும்.
+  அப்போது $P$ எல்லா \printtoken{p-datum}{formula} பொருந்தும்.
 \end{thm}
 
 \begin{proof}
-  பண்பு~$P$ ஐக் கொண்ட எல்லா !!{formula}s இன் தொகுப்பு $S$ என்க.
+  பண்பு~$P$ ஐக் கொண்ட எல்லா \printtoken{p-gen}{formula} தொகுப்பு $S$ என்க.
   தெளிவாக $S \subseteq \Frm[L_0]$. $S$ ஆனது
   \olref[fml]{defn:formulas} இன் எல்லா நிபந்தனைகளையும் நிறைவேற்றுகிறது:
-  அது எல்லா அணு !!{formula}s ஐயும் கொண்டுள்ளது; !!{operator}s இன்கீழ்
+  அது எல்லா அணு \printtoken{p-accum}{formula} கொண்டுள்ளது; \printtoken{p-gen}{operator}கீழ்
   மூடியுள்ளது. அத்தகைய வகுப்புகளில் $\Frm[L_0]$ மிகச் சிறியது; எனவே
   $\Frm[L_0] \subseteq S$. ஆகவே $\Frm[L_0] = S$; ஒவ்வொரு வாய்பாடும்
   பண்பு~$P$ ஐக் கொண்டுள்ளது.
@@ -96,8 +96,7 @@ $(!B \lif !C)$ என்றும் $(!B' \lif !C')$ என்றும் இ�
 
 
 \begin{defn}[ஒரேசீரான பதிலீடு]
-$!A$, $!B$ ஆகியவை !!{formula}s ஆகவும், $\Obj p_i$ ஒரு !!{propositional
-variable} ஆகவும் இருந்தால், $!A$ இல் வரும் $\Obj p_i$ இன் ஒவ்வொரு
+$!A$, $!B$ ஆகியவை \printtoken{p-predum}{formula}, $\Obj p_i$ ஒரு \printtoken{s-predum}{propositional variable} இருந்தால், $!A$ இல் வரும் $\Obj p_i$ இன் ஒவ்வொரு
 நிகழ்வையும் $!B$ இன் ஒரு நிகழ்வால் பதிலிடுவதன் விளைவை
 $\Subst{!A}{!B}{\Obj p_i}$ குறிக்கும். அதேபோல், $\Obj p_1$, \dots,~$\Obj p_n$
 ஆகியவற்றுக்குப் பதிலாக !!{formula}s $!B_1$, \dots,~$!B_n$ ஆகியவற்றை

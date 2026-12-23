@@ -12,7 +12,7 @@
 
 தொடர்புசார் பொருண்மையியலைப் பொறுத்து இயல்பான வருவித்தலின் சரித்தன்மையை
 இப்போது நிறுவுவோம்; அதாவது, எடுகோள்களின் ஒரு கணத்திலிருந்து !!^a{formula}
-ஒன்று !!{derivable} எனில், அந்த எடுகோள்களின் கணம் அவ்!!{formula} ஐ
+ஒன்று !!{derivable} எனில், அந்த எடுகோள்களின் கணம் அவ்\printtoken{s-acc}{formula}
 உட்கிடையாக்குகிறது என்று காட்டுவோம்.
 
 \begin{thm}[சரித்தன்மை]
@@ -37,7 +37,7 @@
       எடுகோள்கள்~$\Delta$ இலிருந்து~$!C$ என்ற முன்கோளுக்கும் உள்ள
       !!{derivation}s, $\Gamma \Proves !B$ மற்றும் $\Delta \Proves !C$
       என்று காட்டுகின்றன. தொகுத்தறிதல் எடுகோளின்படி $\Gamma \Entails !B$
-      மற்றும் $\Delta \Entails !C$. முழு !!{derivation} இன்
+      மற்றும் $\Delta \Entails !C$. முழு \printtoken{s-gen}{derivation}
       !!{undischarged} எடுகோள்கள் $\Gamma$ உம் $\Delta$ உம் சேர்ந்தவை;
       எனவே $\Gamma \cup \Delta \Entails !A \land !B$ என்று காட்ட
       வேண்டும். $\mSat{M}{\Gamma \cup \Delta}[w]$ எனக் கொள்க. அப்போது
@@ -58,7 +58,7 @@
 
   \item !!{derivation} ஆனது $\Intro{\lor}$ இல் முடிகிறது:
     \iftag{probOr}{பயிற்சி.}{முன்கோள்~$!B$ என்றும்,~$!B$ இல் முடியும்
-      !!{derivation} இன் !!{undischarged} எடுகோள்கள்~$\Gamma$ என்றும்
+      \printtoken{s-gen}{derivation} !!{undischarged} எடுகோள்கள்~$\Gamma$ என்றும்
       கொள்க. அப்போது $\Gamma \Proves !B$; தொகுத்தறிதல் எடுகோளின்படி
       $\Gamma \Entails !B$. $\Gamma \Entails !B \lor !C$ என்று காட்ட
       வேண்டும். $\mSat{M}{\Gamma}[w]$ எனக் கொள்க. $\Gamma \Entails !B$
@@ -92,7 +92,7 @@
 
   \item !!{derivation} ஆனது $\Intro{\lif}$ இல் முடிந்து~$!B\lif !C$ ஐ
     முடிவாகக் கொண்டுள்ளது. அப்போது முன்கோள்~$!C$; அந்த முன்கோளில் முடியும்
-    !!{derivation} இன் !!{undischarged} எடுகோள்கள்~$\Gamma \cup \{!B\}$.
+    \printtoken{s-gen}{derivation} !!{undischarged} எடுகோள்கள்~$\Gamma \cup \{!B\}$.
     ஆகவே $\Gamma \cup \{!B\} \Proves !C$; தொகுத்தறிதல் எடுகோளின்படி
     $\Gamma \cup \{!B\} \Entails !C$. நாம் $\Gamma \Entails !B \lif !C$
     என்று காட்ட வேண்டும்.
@@ -123,7 +123,7 @@
     $\mSat{M}{!C}[w]$.
 
   \item !!{derivation} ஆனது $\FalseInt$ இல் முடிந்து~$!A$ ஐ முடிவாகக்
-    கொண்டுள்ளது. முன்கோள்~$\lfalse$; அந்த முன்கோளுக்கான !!{derivation} இன்
+    கொண்டுள்ளது. முன்கோள்~$\lfalse$; அந்த முன்கோளுக்கான \printtoken{s-gen}{derivation}
     !!{undischarged} எடுகோள்கள்~$\Gamma$. அப்போது
     $\Gamma \Proves \lfalse$. தொகுத்தறிதல் எடுகோளின்படி
     $\Gamma \Entails \lfalse$. நாம் $\Gamma \Entails !A$ என்று காட்ட

@@ -5,8 +5,8 @@
 $\Th{Q}$ இல் பிரதிநிதித்துவப்படுத்தத்தக்கவை என்று காட்டியபோதும், முழுமையின்மைத் தேற்றங்களின் நிறுவல்களிலும்,
 பலவும் $\Th{Q}$ இலும்~$\Th{PA}$ இலும் நிறுவத்தக்கவை என்று கோரினோம். ஆனால்,
 அக்கோரிக்கைகளின் நிறுவல்கள் வாதங்களை முறைசாராவகையில் மட்டுமே தந்தன;
-இயல்பான வருவித்தலில் உண்மையான !!{derivation}s ஐக் காட்டவில்லை. இவ்வத்தியாயத்தில்
-அவற்றுள் சில !!{derivation}s ஐத் தருகிறோம்.
+இயல்பான வருவித்தலில் உண்மையான \printtoken{p-acc}{derivation}க் காட்டவில்லை. இவ்வத்தியாயத்தில்
+அவற்றுள் சில \printtoken{p-acc}{derivation}த் தருகிறோம்.
 
 எடுத்துக்காட்டாக, \olref[inc][req][bre]{lem:q-proves-add} இல்,
 எல்லா $n$, $m \in \Nat$ க்கும், $\Th{Q} \Proves (\num{n} +
@@ -31,7 +31,7 @@ $\Th{Q}$ இன் ஓர் அடிகோள்.
 $\Th{Q} \Proves (\num{n} + \num{m+1}) =
 \num{n+m+1}$ உம் ஆகும் என்று காட்ட வேண்டும். $\num{m+1} \ident \num{m}'$ என்பதையும்,
 $\num{n+m+1} \ident \num{n+m}'$ என்பதையும் கவனிக்கவும். ஆகவே
-$(\num{n} + \num{m}') = \num{n+m}'$ இன் !!a{derivation} ஐ $\Th{Q}$ இன் அடிகோள்களிலிருந்து தேடுகிறோம். நமது
+$(\num{n} + \num{m}') = \num{n+m}'$ இன் \article{derivation}~\printtoken{s-acc}{derivation} $\Th{Q}$ இன் அடிகோள்களிலிருந்து தேடுகிறோம். நமது
 !!{derivation}, தொகுத்தறிதல் கருதுகோளின்படி நிலவும் !!{derivation}~$\delta_{n,m}$ ஐப்
 பயன்படுத்தலாம்.
 \begin{prooftree}
@@ -141,8 +141,8 @@ $\eq[(b'+a)][(b'+c')]$ (\Elim\eq{} இன்படி), மேலும் $\eq[
   \RightLabel{\Elim\lnot}
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
-இந்த !!{derivation} ஐ~$\delta_3$ என்போம். (
-$\Obj 0 = (b' + \Obj 0)$ இன், $(b' + \Obj 0) = \Obj 0$ இலிருந்தான !!{derivation} ஐ ஓர் இரட்டை
+இந்த \printtoken{s-acc}{derivation}~$\delta_3$ என்போம். (
+$\Obj 0 = (b' + \Obj 0)$ இன், $(b' + \Obj 0) = \Obj 0$ இலிருந்தான \printtoken{s-acc}{derivation} ஓர் இரட்டை
 அனுமானக் கோட்டால் சுருக்கியுள்ளோம்.)
 
 நேர்வு 2: $\lfalse$ ஐ, $\lexists[y][a = y']$ இலிருந்தும்
@@ -256,7 +256,7 @@ $\eq[a][\Obj 0] \lor \dots \lor \eq[a][\num{n-1}]$ ஐ $a < \num{n}$ இலி�
   \RightLabel{\Elim\lif}
   \BinaryInfC{$a = \num{0} \lor \dots \lor a = \num{n-1}$}
 \end{prooftree}
-இந்த !!{derivation} ஐ $\lambda_1$ என்போம்.
+இந்த \printtoken{s-acc}{derivation} $\lambda_1$ என்போம்.
 
 இப்போது, $\Th{T} \Proves/ !R$ என்று காட்ட, $\Th{T}
 \Proves !R$ (!!a{derivation}~$\delta$ உடன்) என்று கொண்டு, அப்போது $\Th{T}$
@@ -267,7 +267,7 @@ $\delta_1$ என்ற, $\OPrf(\num{n},
 $!R$ இன் ஒரு மறுப்புரையின் கோடல் எண் அல்ல, ஏனெனில் $\Th{T}$ முரணற்றது என்று கொள்ளப்பட்டுள்ளது; ஆகவே
 ஒவ்வொரு $k < n$ க்கும், $\Th{Q} \Proves \lnot \ORefut(\num{k}, \gn{!R})$ ஆகும்; அதற்குரிய !!{derivation}
 $\rho_k$ என்க. பின்வருமாறு
-$\ORProv(\gn{!R})$ இன் !!a{derivation} ஐப் பெறுகிறோம்:
+$\ORProv(\gn{!R})$ இன் \article{derivation}~\printtoken{s-acc}{derivation}ப் பெறுகிறோம்:
 \begin{prooftree}\footnotesize
   \AxiomC{}
   \RightLabel{$\delta_1$}
@@ -315,7 +315,7 @@ $\ORProv(\gn{!R})$ இன் !!a{derivation} இருக்கும் என�
 எண் $m$---$!R$ இன் ஒரு மறுப்புரை---ஆகவே $\Th{Q} \Proves
 \ORefut(\num{m}, \gn{!R})$, இது !!a{derivation}~$\rho_1$ மூலம். நாம்
 $\Th{T}$ முரணற்றது என்று கொள்வதால், $\Th{T} \Proves/ !R$. ஆகவே எல்லா $k$ க்கும், $k$ ஆனது
-$!R$ இன் !!a{derivation} இன் கோடல் எண் அல்ல; எனவே $\Th{Q} \Proves \lnot
+$!R$ இன் \article{derivation}~\printtoken{s-gen}{derivation} கோடல் எண் அல்ல; எனவே $\Th{Q} \Proves \lnot
 \OPrf(\num{k}, \gn{!R})$, இது !!a{derivation}~$\pi_k$ மூலம். ஆகவே பின்வருவது கிடைக்கிறது:
   
 \begin{prooftree}\footnotesize

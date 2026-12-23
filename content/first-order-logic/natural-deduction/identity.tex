@@ -10,7 +10,7 @@
 
 \olsection{\usetoken{S}{identity} கொண்ட \usetoken{P}{derivation}}
 
-!!{identity} கொண்ட !!^{derivation}s க்குக் கூடுதல் அனுமான விதிகள் தேவை.
+!!{identity} கொண்ட \printtoken{p-dat}{derivation}க் கூடுதல் அனுமான விதிகள் தேவை.
 
 \begin{defish}
 \AxiomC{}
@@ -53,7 +53,7 @@ $s$, $t$ ஆகியவை மூடிய சொற்கள் எனில�
 $=$ ஆனது சமச்சீரும் கடப்புடையதும் என்பதை நிறுவுக; அதாவது,
 $\lforall[x][\lforall[y][(\eq[x][y] \lif
     \eq[y][x])]]$ மற்றும் $\lforall[x][\lforall[y][\lforall[z]((\eq[x][y]
-    \land \eq[y][z]) \lif \eq[x][z])]]$ ஆகியவற்றின் !!{derivation}s ஐக்
+    \land \eq[y][z]) \lif \eq[x][z])]]$ ஆகியவற்றின் \printtoken{p-acc}{derivation}க்
 கொடுக்கவும்.
 \end{prob}
 
@@ -61,7 +61,7 @@ $\lforall[x][\lforall[y][(\eq[x][y] \lif
 பின்வரும் !!{sentence}[acc] நாம் !!{derive} செய்கிறோம்:
 \begin{align*}
 & \lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]
-\intertext{பின்வரும் !!{sentence} இலிருந்து:}
+\intertext{பின்வரும் \printtoken{s-abl}{sentence}:}
 & \lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
 \end{align*}
 !!{derivation}[acc] பின்னோக்கி உருவாக்குகிறோம்:
@@ -94,7 +94,7 @@ $\lforall[x][\lforall[y][(\eq[x][y] \lif
 \RightLabel{\Intro{\lforall}}
 \UnaryInfC{$\lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]$}
 \end{prooftree}
-மேல் வலப்புறத் துணை-!!{derivation} ஐ நிறைவுசெய்ய, அதன் எடுகோள்களைப்
+மேல் வலப்புறத் துணை-\printtoken{s-acc}{derivation} நிறைவுசெய்ய, அதன் எடுகோள்களைப்
 பயன்படுத்தி $\eq[a][c]$, $\eq[b][c]$ ஆகியவற்றைக் காட்டுகிறோம். இதற்கு இரு
 தனித்த !!{derivation}s தேவை. $\eq[a][c]$ க்கான !!{derivation} பின்வருமாறு:
 \begin{prooftree}
@@ -112,7 +112,7 @@ $\eq[a][c]$, $\eq[b][c]$ ஆகியவற்றிலிருந்து \El
 \end{ex}
 
 \begin{prob}
-பின்வரும் !!{formula}s[gen] !!{derivation}s ஐக் கொடுக்கவும்:
+பின்வரும் !!{formula}s[gen] \printtoken{p-acc}{derivation}க் கொடுக்கவும்:
 \begin{enumerate}
 \item $\lforall[x][\lforall[y][((\eq[x][y] \land !A(x)) \lif !A(y))]]$
 \item $\lexists[x][!A(x)] \land \lforall[y][\lforall[z][((!A(y) \land

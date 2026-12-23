@@ -22,8 +22,8 @@
 \end{prop}
 
 \begin{proof}
-$\Gamma$ இலிருந்து~$!A$ இன் !!{derivation} ஐ~$\delta_1$ என்றும்,
-$\Gamma \cup \{!A\}$ இலிருந்து~$\lfalse$ இன் !!{derivation} ஐ~$\delta_2$
+$\Gamma$ இலிருந்து~$!A$ இன் \printtoken{s-acc}{derivation}~$\delta_1$ என்றும்,
+$\Gamma \cup \{!A\}$ இலிருந்து~$\lfalse$ இன் \printtoken{s-acc}{derivation}~$\delta_2$
 என்றும் கொள்க. அப்போது பின்வருமாறு !!{derive} இயலும்:
 \begin{prooftree}
 \AxiomC{$\Gamma, \Discharge{!A}{1}$}
@@ -63,7 +63,7 @@ $\Gamma \cup \{\lnot !A\}$ இலிருந்து~$\lfalse$ இன் !!a{d
 
 இப்போது $\Gamma \cup \{\lnot !A\}$ முரணுடையது என்க; அதற்குரிய
 $\Gamma \cup \{\lnot !A\}$ விலுள்ள !!{undischarged} எடுகோள்களிலிருந்து
-$\lfalse$ இன் !!{derivation} ஐ~$\delta_1$ என்க. $\FalseCl$ ஐப் பயன்படுத்தி
+$\lfalse$ இன் \printtoken{s-acc}{derivation}~$\delta_1$ என்க. $\FalseCl$ ஐப் பயன்படுத்தி
 $\Gamma$ விலிருந்து மட்டும்~$!A$ இன் !!a{derivation} ஒன்றைப் பெறுகிறோம்:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}

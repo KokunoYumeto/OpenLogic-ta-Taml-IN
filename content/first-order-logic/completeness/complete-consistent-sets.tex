@@ -27,7 +27,7 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 !!^{complete} வாக்கியக் கணங்கள் எந்தக் கேள்வியையும் விடையளிக்காமல் விடுவதில்லை.
 ஒவ்வொரு !!{sentence}~$!A$ க்கும், $!A$ மெய்யா பொய்யா என்பதை~$\Gamma$
 ``கூறுகிறது.'' நிறைவு தேற்றத்தின் நிறுவலுக்கு அப்பாலும் !!{complete} கணங்கள்
-முக்கியமானவை. எடுத்துக்காட்டாக, !!{complete} ஆகவும் அடிகோளாக்கத்தக்கதாகவும்
+முக்கியமானவை. எடுத்துக்காட்டாக, \printtoken{s-predum}{complete} அடிகோளாக்கத்தக்கதாகவும்
 உள்ள ஒரு கோட்பாடு எப்போதும் தீர்மானிக்கத்தக்கது.
 \end{explain}
 
@@ -38,14 +38,14 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 !!^a{complete} முரணற்ற கணம் ஒவ்வொரு !!{sentence}~$!A$ க்கும் $!A$ அல்லது
 அதன் மறுப்பு~$\lnot !A$ ஐக் கொண்டிருக்கும்; இரண்டையும் கொண்டிருக்காது.
 குறிப்பாக, \iftag{FOL}{அணு !!{sentence}s}{கூற்று மாறிகள்} ஒவ்வொன்றுக்கும்
-இது பொருந்தும். ஆகவே, \iftag{FOL}{!!{constant}s ஐ ஏற்றவாறு சேர்த்து
+இது பொருந்தும். ஆகவே, \iftag{FOL}{\printtoken{p-acc}{constant} ஏற்றவாறு சேர்த்து
 விரிவாக்கிய மொழியிலுள்ள}{} !!a{complete} முரணற்ற கணத்திலிருந்து,
-\iftag{FOL}{!!{predicate}s இன் பொருள்விளக்கம்}{கூற்று மாறிகளுக்கு ஒதுக்கப்படும்
+\iftag{FOL}{\printtoken{p-gen}{predicate} பொருள்விளக்கம்}{கூற்று மாறிகளுக்கு ஒதுக்கப்படும்
 மெய்மதிப்பு} $\Gamma^*$ விலுள்ள \iftag{FOL}{அணு !!{sentence}s}{!!{propositional variable}s}
 எவை என்பதன்படி வரையறுக்கப்படும்
 \iftag{FOL}{!!a{structure}}{!!a{valuation}} ஐக் கட்டமைக்கலாம். இந்த
 \iftag{FOL}{!!{structure}}{!!{valuation}} ஆனது~$\Gamma^*$ விலுள்ள எல்லா
-!!{sentence}s ஐயும் (ஆகவே~$\Gamma$ விலுள்ள அனைத்தையும்) மெய்யாக்கும் என்று
+\printtoken{p-accum}{sentence} (ஆகவே~$\Gamma$ விலுள்ள அனைத்தையும்) மெய்யாக்கும் என்று
 பின்னர் காட்டலாம். இதை நிறுவ, $\lnot !A \in \Gamma^*$ அப்போதும் அப்போது
 மட்டுமே $!A \notin \Gamma^*$, $(!A \lor !B) \in \Gamma^*$ அப்போதும்
 அப்போது மட்டுமே $!A \in \Gamma^*$ அல்லது $!B \in \Gamma^*$, இதுபோன்ற
@@ -60,7 +60,7 @@ $\lnot !A \in \Gamma$ எனில், அப்போதும் அப்ப�
 
 \begin{prop}
 \ollabel{prop:ccs}
-$\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றதாகவும் உள்ளது என்க. அப்போது:
+$\Gamma$ ஆனது \printtoken{s-predum}{complete} முரணற்றதாகவும் உள்ளது என்க. அப்போது:
 \begin{enumerate}
 \item \ollabel{prop:ccs-prov-in} $\Gamma \Proves !A$ எனில்,
   $!A \in \Gamma$.
@@ -77,7 +77,7 @@ $\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றத�
 \end{prop}
 
 \begin{proof}
-பின்வரும் அனைத்திலும் $\Gamma$ ஆனது !!{complete} ஆகவும் முரணற்றதாகவும் உள்ளது
+பின்வரும் அனைத்திலும் $\Gamma$ ஆனது \printtoken{s-predum}{complete} முரணற்றதாகவும் உள்ளது
 எனக் கொள்வோம்.
 \begin{enumerate}
 \item $\Gamma \Proves !A$ எனில், $!A \in \Gamma$.

@@ -15,7 +15,7 @@
 சிலவேளைகளில் பொருத்தம் எனவும் அழைக்கப்படும் விரிவுநிலையை
 முறைசாராமல் பின்வருமாறு கூறலாம்: !!a{variable} ஒதுக்கீடு~$s$ ஐச்
 சார்ந்து !!a{structure}~$\Struct M$ இல் !!{formula}~$!A$ இன்
-நிறைவுறுத்தலைப் பாதிக்கும் காரணிகள், !!{domain} இன் அளவும் $!A$ இல்
+நிறைவுறுத்தலைப் பாதிக்கும் காரணிகள், \printtoken{s-gen}{domain} அளவும் $!A$ இல்
 உண்மையில் தோன்றும் மொழிக்கூறுகளுக்கு~$\Struct M$ மற்றும்~$s$ செய்யும்
 ஒதுக்கீடுகளும் மட்டுமே.
 
@@ -28,8 +28,8 @@ $!A$ மெய்யா என்பதிலும்~$\Struct M$ மற்ற�
 
 \begin{prop}[விரிவுநிலை]
   \ollabel{prop:extensionality}
-  $!A$  !!a{formula} ஆகவும், $\Domain{M_1} = \Domain{M_2}$ கொண்ட
-  $\Struct M_1$ மற்றும் $\Struct M_2$ ஆகியவை !!{structure}s ஆகவும்,
+  $!A$  \article{formula}~\printtoken{s-predum}{formula}, $\Domain{M_1} = \Domain{M_2}$ கொண்ட
+  $\Struct M_1$ மற்றும் $\Struct M_2$ ஆகியவை \printtoken{p-predum}{structure},
   $s$ ஆனது $\Domain{M_1} = \Domain{M_2}$ மீதான மாறி ஒதுக்கீடாகவும்
   இருக்கட்டும். $!A$ இல் தோன்றும் ஒவ்வொரு !!{constant}~$c$, தொடர்புக்
   குறி~$R$, மற்றும் !!{function}~$f$ க்கும்
@@ -51,9 +51,9 @@ $!A$ மெய்யா என்பதிலும்~$\Struct M$ மற்ற�
 எழுதுக.
 \end{prob}
 
-\begin{cor}[!!^{sentence}s க்கான விரிவுநிலை]
+\begin{cor}[\printtoken{p-datadj}{sentence} விரிவுநிலை]
   \ollabel{cor:extensionality-sent}
-  $!A$  !!a{sentence} ஆகவும், $\Struct{M_1}$, $\Struct{M_2}$ ஆகியவை
+  $!A$  \article{sentence}~\printtoken{s-predum}{sentence}, $\Struct{M_1}$, $\Struct{M_2}$ ஆகியவை
   \olref{prop:extensionality} இல் உள்ளவையாகவும் இருக்கட்டும். அப்போது
   $\Sat{M_1}{!A}$ அப்போதும் அப்போது மட்டுமே $\Sat{M_2}{!A}$.
 \end{cor}
@@ -63,12 +63,12 @@ $!A$ மெய்யா என்பதிலும்~$\Struct M$ மற்ற�
 \olref[ass]{cor:sat-sentence} ஐப் பயன்படுத்திக் கிடைக்கிறது.
 \end{proof}
 
-மேலும், ஒரு சொல்லின் மதிப்பும், !!a{structure}  !!a{formula} ஐ
+மேலும், ஒரு சொல்லின் மதிப்பும், !!a{structure}  \article{formula}~\printtoken{s-acc}{formula}
 நிறைவுறுத்துகிறதா என்பதும் அதன் துணைச்சொற்களின் மதிப்புகளை மட்டுமே
 சார்ந்துள்ளன.
 
 \begin{prop}\ollabel{prop:ext-terms}
-$\Struct M$  !!a{structure} ஆகவும், $t$ மற்றும் $t'$ சொற்களாகவும்,
+$\Struct M$  \article{structure}~\printtoken{s-predum}{structure}, $t$ மற்றும் $t'$ சொற்களாகவும்,
 $s$ ஒரு மாறி ஒதுக்கீடாகவும் இருக்கட்டும். அப்போது
 $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
@@ -111,7 +111,7 @@ $t$ மீதான தொகுத்தறிதலால்.
 \end{proof}
 
 \begin{prop}\ollabel{prop:ext-formulas} $\Struct M$ 
-!!a{structure} ஆகவும், $!A$  !!a{formula} ஆகவும், $t'$ ஒரு
+\article{structure}~\printtoken{s-predum}{structure}, $!A$  \article{formula}~\printtoken{s-predum}{formula}, $t'$ ஒரு
 சொல்லாகவும், $s$ ஒரு மாறி ஒதுக்கீடாகவும் இருக்கட்டும். அப்போது
 $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ அப்போதும் அப்போது மட்டுமே
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.

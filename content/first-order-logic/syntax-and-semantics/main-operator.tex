@@ -47,7 +47,7 @@
 \end{enumerate}
 \end{defn}
 
-ஒவ்வொரு நிலையிலும், வாய்பாட்டில் சுட்டிக்காட்டப்பட்ட !!{main operator} இன்
+ஒவ்வொரு நிலையிலும், வாய்பாட்டில் சுட்டிக்காட்டப்பட்ட \printtoken{s-gen}{main operator}
 குறிப்பிட்ட \emph{நிகழ்வையே} குறிக்கிறோம். உதாரணமாக,
 $((!D \lif !E) \lif (!E \lif !D))$ என்பது $(!B \lif !C)$ வடிவில் உள்ளது;
 இங்கு $!B$ என்பது $(!D \lif !E)$, $!C$ என்பது $(!E \lif !D)$. ஆகவே
@@ -67,9 +67,9 @@ $\lif$ இன் இரண்டாவது நிகழ்வே !!{main opera
 இதனால் ஒரு சார்பை வரையறுத்துள்ளோம்.
 \end{explain}
 
-!!{formula}s இன் !!{main operator} எந்தக் குறி என்பதைப் பொறுத்து,
+\printtoken{p-gen}{formula} !!{main operator} எந்தக் குறி என்பதைப் பொறுத்து,
 \olref{tab:main-op} இல் உள்ள பெயர்களால் அழைக்கிறோம்.\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
-{ ஆனால் வரையறுக்கப்பட்ட செயலிகள் அதிகாரப்பூர்வமாக !!{formula}s இல்
+{ ஆனால் வரையறுக்கப்பட்ட செயலிகள் அதிகாரப்பூர்வமாக \printtoken{p-loc}{formula}
 தோன்றுவதில்லை என்பதை நினைவில் கொள்ளுங்கள். அவை சுருக்கங்கள் மட்டுமே; எனவே
 அதிகாரப்பூர்வமாக ஒரு வாய்பாட்டின் முதன்மைச் செயலியாக இருக்க முடியாது.
 அனைத்து !!{formula}s பற்றிய நிறுவல்களில் அவற்றைத் தனித்தனியாகக் கருதத்
@@ -78,7 +78,7 @@ $\lif$ இன் இரண்டாவது நிகழ்வே !!{main opera
 \begin{table}[!h]
 \centering
 \begin{tabular}{c | c | c}
-!!^{main operator} & !!{formula} இன் வகை & எடுத்துக்காட்டு\\
+!!^{main operator} & \printtoken{s-gen}{formula} வகை & எடுத்துக்காட்டு\\
 \hline
 இல்லை & அணு (!!{formula}) &
 \iftag{prvFalse}{$\lfalse$,}{}
@@ -93,7 +93,7 @@ $\liff$ & !!{biconditional} & $(!A \liff !B)$ \\
 $\lforall[][]$ & அனைத்தளவை (!!{formula})& $\lforall[x][!A]$ \\
 $\lexists[][]$ & இருத்தலளவை (!!{formula})& $\lexists[x][!A]$
 \end{tabular}
-\caption{முதன்மைச் செயலியும் !!{formula}s இன் பெயர்களும்}
+\caption{முதன்மைச் செயலியும் \printtoken{p-gen}{formula} பெயர்களும்}
 \ollabel{tab:main-op}
 \end{table}
 

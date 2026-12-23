@@ -16,8 +16,7 @@
 
 \begin{defn}
 ஒவ்வொரு முடிவுறு $\Gamma_0 \subseteq \Gamma$ உம்
-நிறைவுறத்தக்கதாக இருக்கும்போதெல்லாம், $L(\Lang{L})$-!!{sentence}s
-இன் ஒவ்வொரு கணம் $\Gamma$ உம் நிறைவுறத்தக்கதாக இருந்தால்,
+நிறைவுறத்தக்கதாக இருக்கும்போதெல்லாம், $L(\Lang{L})$-\printtoken{p-gen}{sentence} ஒவ்வொரு கணம் $\Gamma$ உம் நிறைவுறத்தக்கதாக இருந்தால்,
 அருவத் தருக்கம் $\tuple{L, \models_L}$ ஆனது
 \emph{இறுக்கத்தன்மைப் பண்பைக்} கொண்டுள்ளது.
 \end{defn}
@@ -31,7 +30,7 @@
 
 \olref[bas][pis]{defn:partialisom} இலுள்ள பகுதி ஓரினச்சார்புக் கருத்துரு
 முற்றிலும் ``இயற்கணிதவியல்'' சார்ந்தது (அதாவது, மொழியின்
-!!{sentence}s ஐச் சுட்டாமல், !!{structure}s இன்
+\printtoken{p-acc}{sentence}ச் சுட்டாமல், \printtoken{p-gen}{structure}
 !!{language}~$\Lang{L}$ வழங்கும் மாறிலிகளை மட்டுமே கொண்டு
 தரப்பட்டுள்ளது); எனவே அது அருவத் தருக்கங்களுக்கும் பொருந்துகிறது.
 முதல்தர தருக்கத்தில், இரு !!{structure}s பகுதியாக ஓரினமானவை
@@ -45,7 +44,7 @@ $!E \in L(\Lang{L})$ க்கு !!{formula}s மீதான தொகுத�
 \ollabel{thm:abstract-p-isom}
 $\tuple{L, \models_L}$ ஆனது L\"owenheim--Skolem பண்புடைய இயல்பான
 தருக்கம் என்று கொள்க. அப்போது பகுதியாக ஓரினமான எந்த இரு
-!!{structure}s உம் $\tuple{L,
+\printtoken{p-um}{structure} $\tuple{L,
   \models_L}$ இல் அடிப்படையாகச் சமானமானவை.
 \end{thm}
 
@@ -61,7 +60,7 @@ $\mathcal{I}$ ஆகட்டும்; பொதுமை இழப்பின
 \in \mathcal{I}$ மற்றும் $q \subseteq p$ எனில்
 $q \in \mathcal{I}$ உம் பொருந்துகிறது என்று கொள்க.
 
-$\Domain{M}^{<\omega}$ என்பது~$\Domain{M}$ இன் !!{element}s இன்
+$\Domain{M}^{<\omega}$ என்பது~$\Domain{M}$ இன் \printtoken{p-gen}{element}
 முடிவுறு தொடர்களின் கணம். $S$ என்பது
 $\Domain{M}^{<\omega}$ மீதான தொடரிணைப்பைக் குறிக்கும் மும்மைத் தொடர்பாகட்டும்;
 அதாவது $\mathbf{a}, \mathbf{b},
@@ -89,12 +88,12 @@ $\mathbf{a}$ மற்றும் $\mathbf{b}$ ஓரினமானவைய�
 \olref[bas][pis]{defn:partialisom} இன் முன்னும் பின்னும் நிபந்தனையை
 நிறைவுறுத்தினால், எனில் மட்டுமே, $I(\mathbf{a}, \mathbf{b})$ பொருந்தும்.
 இப்போது $\Struct{M}^*$ மற்றும் $\Struct{N}^*$ இன்
-!!{domain}s இன் சேர்ப்பை !!{domain} ஆகக் கொண்டு,
-$\Struct{M}^*$ மற்றும் $\Struct{N}^*$ ஐ உட்!!{structure}s ஆகக் கொண்ட
+\printtoken{p-gen}{domain} சேர்ப்பை \printtoken{s-pred}{domain}க் கொண்டு,
+$\Struct{M}^*$ மற்றும் $\Struct{N}^*$ ஐ உட்\printtoken{p-pred}{structure}க் கொண்ட
 !!{structure} $\Struct{M}$ ஐக் கொள்க. அதன் !!{language} கூடுதல்
 இரும !!{predicate}~$R$ ஒன்றைக் கொண்டு, அதை தொடர்பு~$I$ ஆகப்
 பொருள்கொள்கிறது; மேலும் !!{domain}s $\Domain{M}^*$
-மற்றும்~$\Domain{N}*$ ஐக் குறிக்கும் !!{predicate}s ஐயும் கொண்டுள்ளது.
+மற்றும்~$\Domain{N}*$ ஐக் குறிக்கும் \printtoken{p-accum}{predicate} கொண்டுள்ளது.
 
 \begin{figure}[h]
   \centering
@@ -117,7 +116,7 @@ $\Struct{M}^*$ மற்றும் $\Struct{N}^*$ ஐ உட்!!{structure}s 
     !!{structure}~$\Struct{M}$.}
 \end{figure}
 
-!!{structure}~$\Struct{M}$ இன் !!{language} இல், $\Struct{M}$ இல்
+!!{structure}~$\Struct{M}$ இன் \printtoken{s-loc}{language}, $\Struct{M}$ இல்
 மெய்யாகி, $\Struct{M} \models_L !E$ மற்றும்
 $\Struct{N} \not\models_L !E$ என்று கூறும் \emph{முதல்தர}
 !!{sentence} $!D_1$ ஒன்று உள்ளது (இதற்குச் சார்பாக்கப் பண்பு தேவை)

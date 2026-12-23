@@ -85,7 +85,7 @@
 \definetoken{a}{undischarged}{ஒரு}
 \definetoken{A}{undischarged}{ஒரு}
 \settexttoken{variable}{மாறி}{மாறிகள்}[மாறி][மாறிகள்]
-\definetoken{p-dat}{variable}{மாறிகளுக்குப்}
+\definetoken{p-dat}{variable}{மாறிகளுக்கு}
 \settexttoken{constant}{மாறிலிக் குறி}{மாறிலிக் குறிகள்}[மாறிலிக் குறி][மாறிலிக் குறிகள்]
 \settexttoken{predicate}{பயனிலைக் குறி}{பயனிலைக் குறிகள்}[பயனிலைக் குறி][பயனிலைக் குறிகள்]
 \settexttoken{function}{சார்புக் குறி}{சார்புக் குறிகள்}[சார்புக் குறி][சார்புக் குறிகள்]
@@ -104,7 +104,7 @@
 \settexttoken{falsity}{பொய்மை}{பொய்மைகள்}[பொய்மை][பொய்மைகள்]
 \settexttoken{truth}{மெய்மை}{மெய்மைகள்}[மெய்மை][மெய்மைகள்]
 \settexttoken{operator}{செயலி}{செயலிகள்}[செயலி][செயலிகள்]
-\definetoken{p-dat}{operator}{செயலிகளுக்குச்}
+\definetoken{p-dat}{operator}{செயலிகளுக்கு}
 \settexttoken{structure}{கட்டமைப்பு}{கட்டமைப்புகள்}[கட்டமைப்பு][கட்டமைப்புகள்]
 \definetoken{p-loc}{structure}{கட்டமைப்புகளில்}
 \settexttoken{identity}{ஒன்றாதல்}{ஒன்றாதல்கள்}[ஒன்றாதல்][ஒன்றாதல்கள்]
@@ -640,3 +640,293 @@
 
 % இயந்திர வரைபடங்களில் தொடக்க நிலையின் அம்பில் எழுதப்படும் சொல்
 \AtBeginDocument{\tikzset{initial text/.try=தொடக்கம்}}
+
+% Case forms for the endings joined to their terms on 23 December 2026 (fork 3's list TAMIL_ENDINGS_20261223.tsv and the
+% endings written with a doubled consonant; tb7/ta_endings/join_endings.py and make_defs.py). The text uses them as
+% \printtoken{s-gen}{formula} and so on; the forms that were here before are kept.
+\definetoken{s-com}{axiomatizability}{அடிகோளாக்கத்தன்மையுடன்}
+\definetoken{s-adj}{axiomatizable}{அடிகோளாக்கத்தக்கதான}
+\definetoken{s-pred}{axiomatizable}{அடிகோளாக்கத்தக்கதாக}
+\definetoken{s-predum}{axiomatizable}{அடிகோளாக்கத்தக்கதாகவும்}
+\definetoken{s-gen}{biconditional}{இரு நிபந்தனைக் கூற்றின்}
+\definetoken{p-acc}{bijection}{இருபுறச் சார்புகளை}
+\definetoken{s-acc}{bijection}{இருபுறச் சார்பை}
+\definetoken{s-dat}{bijection}{இருபுறச் சார்புக்கு}
+\definetoken{s-datum}{bijection}{இருபுறச் சார்புக்கும்}
+\definetoken{s-pred}{complete}{நிறைவானதாக}
+\definetoken{s-predum}{complete}{நிறைவானதாகவும்}
+\definetoken{p-abl}{constant}{மாறிலிக் குறிகளிலிருந்து}
+\definetoken{p-acc}{constant}{மாறிலிக் குறிகளை}
+\definetoken{p-accum}{constant}{மாறிலிக் குறிகளையும்}
+\definetoken{p-adj}{constant}{மாறிலிக் குறிகளான}
+\definetoken{p-com}{constant}{மாறிலிக் குறிகளுடன்}
+\definetoken{p-gen}{constant}{மாறிலிக் குறிகளின்}
+\definetoken{p-loc}{constant}{மாறிலிக் குறிகளில்}
+\definetoken{p-um}{constant}{மாறிலிக் குறிகளும்}
+\definetoken{s-acc}{constant}{மாறிலிக் குறியை}
+\definetoken{s-accum}{constant}{மாறிலிக் குறியையும்}
+\definetoken{s-dat}{constant}{மாறிலிக் குறிக்கு}
+\definetoken{s-datum}{constant}{மாறிலிக் குறிக்கும்}
+\definetoken{s-pred}{constant}{மாறிலிக் குறியாக}
+\definetoken{s-predum}{constant}{மாறிலிக் குறியாகவும்}
+\definetoken{s-um}{constant}{மாறிலிக் குறியும்}
+\definetoken{s-pred}{decidable}{தீர்மானிக்கத்தக்கதாக}
+\definetoken{s-predum}{decidable}{தீர்மானிக்கத்தக்கதாகவும்}
+\definetoken{s-pred}{denumerable}{எண்ணிடத்தக்கதாக}
+\definetoken{s-acc}{derivability}{வருவிக்கத்தக்கதன்மையை}
+\definetoken{s-datadj}{derivability}{வருவிக்கத்தக்கதன்மைக்கான}
+\definetoken{s-gen}{derivability}{வருவிக்கத்தக்கதன்மையின்}
+\definetoken{s-adj}{derivable}{வருவிக்கத்தக்கதான}
+\definetoken{s-pred}{derivable}{வருவிக்கத்தக்கதாக}
+\definetoken{s-predum}{derivable}{வருவிக்கத்தக்கதாகவும்}
+\definetoken{p-abl}{derivation}{வருவித்தல்களிலிருந்து}
+\definetoken{p-accum}{derivation}{வருவித்தல்களையும்}
+\definetoken{p-com}{derivation}{வருவித்தல்களுடன்}
+\definetoken{p-dat}{derivation}{வருவித்தல்களுக்கு}
+\definetoken{p-datadj}{derivation}{வருவித்தல்களுக்கான}
+\definetoken{p-datum}{derivation}{வருவித்தல்களுக்கும்}
+\definetoken{p-pred}{derivation}{வருவித்தல்களாக}
+\definetoken{p-predum}{derivation}{வருவித்தல்களாகவும்}
+\definetoken{s-abl}{derivation}{வருவித்தலிலிருந்து}
+\definetoken{s-acceph}{derivation}{வருவித்தலையே}
+\definetoken{s-accum}{derivation}{வருவித்தலையும்}
+\definetoken{s-com}{derivation}{வருவித்தலுடன்}
+\definetoken{s-dat}{derivation}{வருவித்தலுக்கு}
+\definetoken{s-datum}{derivation}{வருவித்தலுக்கும்}
+\definetoken{s-loculla}{derivation}{வருவித்தலிலுள்ள}
+\definetoken{s-locum}{derivation}{வருவித்தலிலும்}
+\definetoken{s-pred}{derivation}{வருவித்தலாக}
+\definetoken{s-predum}{derivation}{வருவித்தலாகவும்}
+\definetoken{s-pred}{discharged}{விடுவிக்கப்பட்டதாக}
+\definetoken{s-predum}{discharged}{விடுவிக்கப்பட்டதாகவும்}
+\definetoken{p-acc}{domain}{பொருட்களங்களை}
+\definetoken{p-com}{domain}{பொருட்களங்களுடன்}
+\definetoken{p-gen}{domain}{பொருட்களங்களின்}
+\definetoken{s-abl}{domain}{பொருட்களத்திலிருந்து}
+\definetoken{s-datadj}{domain}{பொருட்களத்திற்கான}
+\definetoken{s-gen}{domain}{பொருட்களத்தின்}
+\definetoken{s-loc}{domain}{பொருட்களத்தில்}
+\definetoken{s-loculla}{domain}{பொருட்களத்திலுள்ள}
+\definetoken{s-poss}{domain}{பொருட்களமுடைய}
+\definetoken{s-pred}{domain}{பொருட்களமாக}
+\definetoken{p-abl}{element}{உறுப்புகளிலிருந்து}
+\definetoken{p-accum}{element}{உறுப்புகளையும்}
+\definetoken{p-adj}{element}{உறுப்புகளான}
+\definetoken{p-com}{element}{உறுப்புகளுடன்}
+\definetoken{p-dat}{element}{உறுப்புகளுக்கு}
+\definetoken{p-datum}{element}{உறுப்புகளுக்கும்}
+\definetoken{p-ins}{element}{உறுப்புகளால்}
+\definetoken{p-predum}{element}{உறுப்புகளாகவும்}
+\definetoken{s-abl}{element}{உறுப்பிலிருந்து}
+\definetoken{s-accum}{element}{உறுப்பையும்}
+\definetoken{s-adj}{element}{உறுப்பான}
+\definetoken{s-com}{element}{உறுப்புடன்}
+\definetoken{s-comum}{element}{உறுப்புடனும்}
+\definetoken{s-dat}{element}{உறுப்புக்கு}
+\definetoken{s-datum}{element}{உறுப்புக்கும்}
+\definetoken{s-predum}{element}{உறுப்பாகவும்}
+\definetoken{s-adj}{enumerable}{எண்ணிடத்தக்கதான}
+\definetoken{s-pred}{enumerable}{எண்ணிடத்தக்கதாக}
+\definetoken{s-predum}{enumerable}{எண்ணிடத்தக்கதாகவும்}
+\definetoken{s-datadj}{falsity}{பொய்மைக்கான}
+\definetoken{p-abl}{formula}{வாய்பாடுகளிலிருந்து}
+\definetoken{p-acc}{formula}{வாய்பாடுகளை}
+\definetoken{p-acceph}{formula}{வாய்பாடுகளையே}
+\definetoken{p-accum}{formula}{வாய்பாடுகளையும்}
+\definetoken{p-adj}{formula}{வாய்பாடுகளான}
+\definetoken{p-com}{formula}{வாய்பாடுகளுடன்}
+\definetoken{p-comum}{formula}{வாய்பாடுகளுடனும்}
+\definetoken{p-dat}{formula}{வாய்பாடுகளுக்கு}
+\definetoken{p-datadj}{formula}{வாய்பாடுகளுக்கான}
+\definetoken{p-datum}{formula}{வாய்பாடுகளுக்கும்}
+\definetoken{p-ins}{formula}{வாய்பாடுகளால்}
+\definetoken{p-insum}{formula}{வாய்பாடுகளாலும்}
+\definetoken{p-loc}{formula}{வாய்பாடுகளில்}
+\definetoken{p-locum}{formula}{வாய்பாடுகளிலும்}
+\definetoken{p-pred}{formula}{வாய்பாடுகளாக}
+\definetoken{p-predum}{formula}{வாய்பாடுகளாகவும்}
+\definetoken{p-um}{formula}{வாய்பாடுகளும்}
+\definetoken{s-abl}{formula}{வாய்பாட்டிலிருந்து}
+\definetoken{s-acc}{formula}{வாய்பாட்டை}
+\definetoken{s-accum}{formula}{வாய்பாட்டையும்}
+\definetoken{s-adj}{formula}{வாய்பாடான}
+\definetoken{s-dat}{formula}{வாய்பாட்டுக்கு}
+\definetoken{s-datadj}{formula}{வாய்பாட்டுக்கான}
+\definetoken{s-datin}{formula}{வாய்பாட்டுக்குள்}
+\definetoken{s-datum}{formula}{வாய்பாட்டுக்கும்}
+\definetoken{s-gen}{formula}{வாய்பாட்டின்}
+\definetoken{s-ins}{formula}{வாய்பாட்டால்}
+\definetoken{s-loc}{formula}{வாய்பாட்டில்}
+\definetoken{s-pred}{formula}{வாய்பாடாக}
+\definetoken{s-predum}{formula}{வாய்பாடாகவும்}
+\definetoken{s-um}{formula}{வாய்பாடும்}
+\definetoken{s-pred}{free for}{கட்டற்றதாக}
+\definetoken{s-predum}{free for}{கட்டற்றதாகவும்}
+\definetoken{p-abl}{function}{சார்புக் குறிகளிலிருந்து}
+\definetoken{p-acc}{function}{சார்புக் குறிகளை}
+\definetoken{p-accum}{function}{சார்புக் குறிகளையும்}
+\definetoken{p-dat}{function}{சார்புக் குறிகளுக்கு}
+\definetoken{p-gen}{function}{சார்புக் குறிகளின்}
+\definetoken{p-predum}{function}{சார்புக் குறிகளாகவும்}
+\definetoken{p-um}{function}{சார்புக் குறிகளும்}
+\definetoken{s-gen}{function}{சார்புக் குறியின்}
+\definetoken{s-predum}{function}{சார்புக் குறியாகவும்}
+\definetoken{p-acc}{height}{உயரங்களை}
+\definetoken{s-acc}{height}{உயரத்தை}
+\definetoken{s-accum}{height}{உயரத்தையும்}
+\definetoken{s-poss}{height}{உயரமுடைய}
+\definetoken{s-um}{height}{உயரமும்}
+\definetoken{s-com}{identity}{ஒன்றாதலுடன்}
+\definetoken{s-poss}{identity}{ஒன்றாதலுடைய}
+\definetoken{s-um}{identity}{ஒன்றாதலும்}
+\definetoken{p-pred}{injection}{ஒன்றுக்கொன்றான சார்புகளாக}
+\definetoken{s-acc}{injection}{ஒன்றுக்கொன்றான சார்பை}
+\definetoken{s-um}{injection}{ஒன்றுக்கொன்றான சார்பும்}
+\definetoken{s-pred}{injective}{ஒன்றுக்கொன்றானதாக}
+\definetoken{s-predum}{injective}{ஒன்றுக்கொன்றானதாகவும்}
+\definetoken{s-um}{injective}{ஒன்றுக்கொன்றானதும்}
+\definetoken{s-predum}{lambda definable}{லாம்டா-வரையறுக்கத்தக்கதாகவும்}
+\definetoken{s-acc}{language}{மொழியை}
+\definetoken{s-dat}{language}{மொழிக்கு}
+\definetoken{s-datadj}{language}{மொழிக்கான}
+\definetoken{s-datfor}{language}{மொழிக்காக}
+\definetoken{s-gen}{language}{மொழியின்}
+\definetoken{s-loc}{language}{மொழியில்}
+\definetoken{s-loculla}{language}{மொழியிலுள்ள}
+\definetoken{s-acc}{main operator}{முதன்மைச் செயலியை}
+\definetoken{s-datum}{main operator}{முதன்மைச் செயலிக்கும்}
+\definetoken{s-gen}{main operator}{முதன்மைச் செயலியின்}
+\definetoken{s-acc}{nonderivability}{வருவிக்கவியலாமையை}
+\definetoken{s-predum}{nonenumerable}{எண்ணிடத்தகாததாகவும்}
+\definetoken{p-acc}{operator}{செயலிகளை}
+\definetoken{p-gen}{operator}{செயலிகளின்}
+\definetoken{s-acc}{operator}{செயலியை}
+\definetoken{s-datum}{operator}{செயலிக்கும்}
+\definetoken{p-acc}{predicate}{பயனிலைக் குறிகளை}
+\definetoken{p-accum}{predicate}{பயனிலைக் குறிகளையும்}
+\definetoken{p-com}{predicate}{பயனிலைக் குறிகளுடன்}
+\definetoken{p-comum}{predicate}{பயனிலைக் குறிகளுடனும்}
+\definetoken{p-datadj}{predicate}{பயனிலைக் குறிகளுக்கான}
+\definetoken{p-gen}{predicate}{பயனிலைக் குறிகளின்}
+\definetoken{p-poss}{predicate}{பயனிலைக் குறிகளுடைய}
+\definetoken{s-acc}{predicate}{பயனிலைக் குறியை}
+\definetoken{s-accum}{predicate}{பயனிலைக் குறியையும்}
+\definetoken{s-gen}{predicate}{பயனிலைக் குறியின்}
+\definetoken{s-pred}{predicate}{பயனிலைக் குறியாக}
+\definetoken{s-predum}{predicate}{பயனிலைக் குறியாகவும்}
+\definetoken{s-um}{predicate}{பயனிலைக் குறியும்}
+\definetoken{p-abl}{proof}{நிறுவல்களிலிருந்து}
+\definetoken{p-acc}{proof}{நிறுவல்களை}
+\definetoken{p-accum}{proof}{நிறுவல்களையும்}
+\definetoken{p-adj}{proof}{நிறுவல்களான}
+\definetoken{p-dat}{proof}{நிறுவல்களுக்கு}
+\definetoken{p-datum}{proof}{நிறுவல்களுக்கும்}
+\definetoken{p-gen}{proof}{நிறுவல்களின்}
+\definetoken{p-loc}{proof}{நிறுவல்களில்}
+\definetoken{p-locum}{proof}{நிறுவல்களிலும்}
+\definetoken{p-pred}{proof}{நிறுவல்களாக}
+\definetoken{p-predum}{proof}{நிறுவல்களாகவும்}
+\definetoken{p-um}{proof}{நிறுவல்களும்}
+\definetoken{s-abl}{proof}{நிறுவலிலிருந்து}
+\definetoken{s-acc}{proof}{நிறுவலை}
+\definetoken{s-accum}{proof}{நிறுவலையும்}
+\definetoken{s-com}{proof}{நிறுவலுடன்}
+\definetoken{s-dat}{proof}{நிறுவலுக்கு}
+\definetoken{s-datum}{proof}{நிறுவலுக்கும்}
+\definetoken{s-gen}{proof}{நிறுவலின்}
+\definetoken{s-ins}{proof}{நிறுவலால்}
+\definetoken{s-loc}{proof}{நிறுவலில்}
+\definetoken{s-loculla}{proof}{நிறுவலிலுள்ள}
+\definetoken{s-locum}{proof}{நிறுவலிலும்}
+\definetoken{s-pred}{proof}{நிறுவலாக}
+\definetoken{s-predum}{proof}{நிறுவலாகவும்}
+\definetoken{s-um}{proof}{நிறுவலும்}
+\definetoken{p-abl}{propositional variable}{கூற்று மாறிகளிலிருந்து}
+\definetoken{p-acc}{propositional variable}{கூற்று மாறிகளை}
+\definetoken{p-dat}{propositional variable}{கூற்று மாறிகளுக்கு}
+\definetoken{p-datum}{propositional variable}{கூற்று மாறிகளுக்கும்}
+\definetoken{p-gen}{propositional variable}{கூற்று மாறிகளின்}
+\definetoken{p-locum}{propositional variable}{கூற்று மாறிகளிலும்}
+\definetoken{p-pred}{propositional variable}{கூற்று மாறிகளாக}
+\definetoken{s-gen}{propositional variable}{கூற்று மாறியின்}
+\definetoken{s-predum}{propositional variable}{கூற்று மாறியாகவும்}
+\definetoken{s-adj}{provable}{நிறுவத்தக்கதான}
+\definetoken{s-pred}{provable}{நிறுவத்தக்கதாக}
+\definetoken{p-acc}{relational model}{தொடர்புசார் மாதிரிகளை}
+\definetoken{p-datadj}{sentence}{வாக்கியங்களுக்கான}
+\definetoken{p-datum}{sentence}{வாக்கியங்களுக்கும்}
+\definetoken{p-insum}{sentence}{வாக்கியங்களாலும்}
+\definetoken{p-pred}{sentence}{வாக்கியங்களாக}
+\definetoken{p-predum}{sentence}{வாக்கியங்களாகவும்}
+\definetoken{p-um}{sentence}{வாக்கியங்களும்}
+\definetoken{s-datadj}{sentence}{வாக்கியத்திற்கான}
+\definetoken{s-insum}{sentence}{வாக்கியத்தாலும்}
+\definetoken{s-pred}{sentence}{வாக்கியமாக}
+\definetoken{s-predum}{sentence}{வாக்கியமாகவும்}
+\definetoken{p-acc}{signed formula}{குறியிட்ட வாய்பாடுகளை}
+\definetoken{p-accum}{signed formula}{குறியிட்ட வாய்பாடுகளையும்}
+\definetoken{p-com}{signed formula}{குறியிட்ட வாய்பாடுகளுடன்}
+\definetoken{p-dat}{signed formula}{குறியிட்ட வாய்பாடுகளுக்கு}
+\definetoken{p-gen}{signed formula}{குறியிட்ட வாய்பாடுகளின்}
+\definetoken{p-um}{signed formula}{குறியிட்ட வாய்பாடுகளும்}
+\definetoken{s-dat}{signed formula}{குறியிட்ட வாய்பாட்டுக்கு}
+\definetoken{s-gen}{signed formula}{குறியிட்ட வாய்பாட்டின்}
+\definetoken{s-um}{signed formula}{குறியிட்ட வாய்பாடும்}
+\definetoken{p-acc}{structure}{கட்டமைப்புகளை}
+\definetoken{p-datum}{structure}{கட்டமைப்புகளுக்கும்}
+\definetoken{p-gen}{structure}{கட்டமைப்புகளின்}
+\definetoken{p-loculla}{structure}{கட்டமைப்புகளிலுள்ள}
+\definetoken{p-locum}{structure}{கட்டமைப்புகளிலும்}
+\definetoken{p-pred}{structure}{கட்டமைப்புகளாக}
+\definetoken{p-predum}{structure}{கட்டமைப்புகளாகவும்}
+\definetoken{p-um}{structure}{கட்டமைப்புகளும்}
+\definetoken{s-acc}{structure}{கட்டமைப்பை}
+\definetoken{s-accum}{structure}{கட்டமைப்பையும்}
+\definetoken{s-datum}{structure}{கட்டமைப்புக்கும்}
+\definetoken{s-gen}{structure}{கட்டமைப்பின்}
+\definetoken{s-insum}{structure}{கட்டமைப்பாலும்}
+\definetoken{s-loc}{structure}{கட்டமைப்பில்}
+\definetoken{s-locum}{structure}{கட்டமைப்பிலும்}
+\definetoken{s-pred}{structure}{கட்டமைப்பாக}
+\definetoken{s-predum}{structure}{கட்டமைப்பாகவும்}
+\definetoken{s-um}{structure}{கட்டமைப்பும்}
+\definetoken{p-acc}{subformula}{துணைவாய்பாடுகளை}
+\definetoken{p-accum}{subformula}{துணைவாய்பாடுகளையும்}
+\definetoken{p-um}{subformula}{துணைவாய்பாடுகளும்}
+\definetoken{s-loc}{subformula}{துணைவாய்பாட்டில்}
+\definetoken{s-pred}{subformula}{துணைவாய்பாடாக}
+\definetoken{p-gen}{surjection}{மேற்கோர்த்தல் சார்புகளின்}
+\definetoken{s-acc}{surjection}{மேற்கோர்த்தல் சார்பை}
+\definetoken{s-pred}{surjective}{மேற்கோர்த்தலாக}
+\definetoken{s-predum}{surjective}{மேற்கோர்த்தலாகவும்}
+\definetoken{p-acc}{tableau}{அட்டவணை மரங்களை}
+\definetoken{p-datadj}{tableau}{அட்டவணை மரங்களுக்கான}
+\definetoken{p-gen}{tableau}{அட்டவணை மரங்களின்}
+\definetoken{p-loc}{tableau}{அட்டவணை மரங்களில்}
+\definetoken{p-loculla}{tableau}{அட்டவணை மரங்களிலுள்ள}
+\definetoken{s-poss}{tableau}{அட்டவணை மரமுடைய}
+\definetoken{s-datadj}{truth}{மெய்மைக்கான}
+\definetoken{s-pred}{undischarged}{விடுவிக்கப்படாததாக}
+\definetoken{p-acc}{valuation}{மெய்மதிப்பு ஒதுக்கீடுகளை}
+\definetoken{p-accum}{valuation}{மெய்மதிப்பு ஒதுக்கீடுகளையும்}
+\definetoken{p-loc}{valuation}{மெய்மதிப்பு ஒதுக்கீடுகளில்}
+\definetoken{s-acc}{valuation}{மெய்மதிப்பு ஒதுக்கீட்டை}
+\definetoken{s-locum}{valuation}{மெய்மதிப்பு ஒதுக்கீட்டிலும்}
+\definetoken{s-um}{valuation}{மெய்மதிப்பு ஒதுக்கீடும்}
+\definetoken{p-acc}{value}{மதிப்புகளை}
+\definetoken{s-acc}{value}{மதிப்பை}
+\definetoken{s-pred}{value}{மதிப்பாக}
+\definetoken{p-abl}{variable}{மாறிகளிலிருந்து}
+\definetoken{p-acc}{variable}{மாறிகளை}
+\definetoken{p-com}{variable}{மாறிகளுடன்}
+\definetoken{p-datum}{variable}{மாறிகளுக்கும்}
+\definetoken{p-gen}{variable}{மாறிகளின்}
+\definetoken{p-pred}{variable}{மாறிகளாக}
+\definetoken{p-predum}{variable}{மாறிகளாகவும்}
+\definetoken{p-um}{variable}{மாறிகளும்}
+\definetoken{s-accum}{variable}{மாறியையும்}
+\definetoken{s-datum}{variable}{மாறிக்கும்}
+\definetoken{s-gen}{variable}{மாறியின்}
+\definetoken{s-pred}{variable}{மாறியாக}
+\definetoken{s-predum}{variable}{மாறியாகவும்}
+\definetoken{s-um}{variable}{மாறியும்}

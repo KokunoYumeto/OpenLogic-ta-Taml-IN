@@ -33,26 +33,26 @@ $!A$ அல்லது $!B$ ஐயே எளிதாக இடையீட்�
 மாதிரிக் கோட்பாட்டு முறைகளாலும் நிறுவல்-கோட்பாட்டு முறைகளாலும்
 நிறுவலாம். நிறுவல்-கோட்பாட்டு முறையின் சிறப்பு, இடையீட்டி இருக்கிறது
 எனக் காட்டுவதோடு நிற்காமல், $!A \Entails !B$ என்பதற்கான
-!!a{proof} இலிருந்து அதை கணக்கிடும் படிமுறையையும் தருவதாகும்;
+\printtoken{s-abl}{proof} அதை கணக்கிடும் படிமுறையையும் தருவதாகும்;
 எடுத்துக்காட்டாக, $!A \Sequent !B$ என்பதற்கான~\Log{G3c}
-!!a{proof} இலிருந்து கணக்கிடலாம்.
+\printtoken{s-abl}{proof} கணக்கிடலாம்.
 
 $\Lang L(!A)$ என்பது $!A$ இல் வரும் !!{constant}s மற்றும்
-!!{predicate}s இன் கணம் என்க; மேலும்
+\printtoken{p-gen}{predicate} கணம் என்க; மேலும்
 $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
 \Gamma}$ என்க. இப்பிரிவு முழுவதும் !!{function}s இல்லாத
-!!{formula}s ஐயே கருதுகிறோம்.
+\printtoken{p-acceph}{formula} கருதுகிறோம்.
 
 \begin{thm}[கிரெய்கின் இடையீட்டுத் தேற்றம்]\ollabel{thm:interpolation}
 $!A$ இன் !!{language}~$\Lang L(!A)$ என்றும் $!B$ இன்
 மொழி~$\Lang L(!B)$ என்றும் கொள்க. $\Log{G3c} \Proves
 !A \Sequent !B$ எனில், $\Lang L(!C) \subseteq \Lang L(!A)
-\cap \Lang L(!B)$ ஆகும் !!{language} இல் !!a{formula}~$!C$
+\cap \Lang L(!B)$ ஆகும் \printtoken{s-loc}{language} !!a{formula}~$!C$
 ஒன்று உள்ளது; மேலும் $\Log{G3c} \Proves !A \Sequent !C$
 மற்றும் $\Log{G3c} \Proves !C \Sequent !B$.
 \end{thm}
 
-~\Log{G3c} இன் !!{proof}s இன் அமைப்பைப் பயன்படுத்துவதற்காக,
+~\Log{G3c} இன் \printtoken{p-gen}{proof} அமைப்பைப் பயன்படுத்துவதற்காக,
 இடையீட்டுத் தேற்றத்தைப் பொதுமைப்படுத்தி நிறுவுகிறோம். ஒரு தொடரணியின்
 முன்தொடரையும் பின்தொடரையும் தலா இரு பகுதிகளாகப் பிரித்துக்
 கொள்க. $\maeh{\Gamma_1}{\Gamma_2} \Sequent
@@ -66,7 +66,7 @@ $\Log{G3c} \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
 \maeh{\Delta_1}{\Delta_2}$ எனில்,
 $\Lang L(!C) \subseteq \Lang L(\Gamma_1,
 \Delta_1) \cap \Lang L(\Gamma_2, \Delta_2)$ ஆகும்
-!!{language} இல் !!a{formula}~$!C$ ஒன்று உள்ளது; மேலும்
+\printtoken{s-loc}{language} !!a{formula}~$!C$ ஒன்று உள்ளது; மேலும்
 $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
 மற்றும் $\Log{G3c} \Proves !C, \Gamma_2 \Sequent \Delta_2$.
 \end{lem}
@@ -175,7 +175,7 @@ $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
     நிறைவேறுகிறது.
 
     இரண்டாம் நேர்வில் நிலைமை சற்று வேறுபடுகிறது: $\lnot !A$ இரண்டாம் பகுதியில் உள்ளது.
-    முன்கோளின் செயல்படு !!{formula} ஐயும் இரண்டாம் பகுதியில் வைத்து,
+    முன்கோளின் செயல்படு \printtoken{s-accum}{formula} இரண்டாம் பகுதியில் வைத்து,
     தொகுத்தறிதல் கருதுகோளைப் பயன்படுத்தினால்,
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{மற்றும்} &
@@ -186,7 +186,7 @@ $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{மற்றும்} &
     !C_1, \Gamma_2 & \Sequent \Delta_2, \lnot !A
     \end{align*}
-    $!C_1$ இடையீட்டி ஆக வேண்டியபோது !!{provable} ஆக வேண்டிய
+    $!C_1$ இடையீட்டி ஆக வேண்டியபோது \printtoken{s-pred}{provable} வேண்டிய
     தொடரணிகள் இவையே; மீண்டும் $!C \ident !C_1$ என்கிறோம்.
     முன்போலவே $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1,
     \Delta_1) \cap \Lang L(\Gamma_2, \Delta_2, \lnot !A)$.
@@ -216,7 +216,7 @@ $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
     \DisplayProof
     \]
     இங்கும் முடிவின் முதன்மை !!{formula} எந்தப் பகுதியில் உள்ளதோ,
-    முன்கோளின் செயல்படு !!{formula}s ஐயும் அதே பகுதியில் வைத்துள்ளோம்.
+    முன்கோளின் செயல்படு \printtoken{p-accum}{formula} அதே பகுதியில் வைத்துள்ளோம்.
     முதல் நேர்வில் தொகுத்தறிதல் கருதுகோள்,
     \begin{align*}
     !A, \Gamma_1 & \Sequent \Delta_1, !B, !C_1 &&\text{மற்றும்} & !C_1, \Gamma_2 & \Sequent \Delta_2
@@ -312,7 +312,7 @@ $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
     \Gamma_1 & \Sequent \Delta_1, !C_2 &&\text{(3)} &
     !C_2, !B, \Gamma_2 & \Sequent \Delta_2 && \text{(4)}
     \end{align*}
-    (2), (4) இல் தேவையான !!{formula}s ஐ தளர்த்தல் மூலம் சேர்த்தால்,
+    (2), (4) இல் தேவையான \printtoken{p-acc}{formula}த் தளர்த்தல் மூலம் சேர்த்தால்,
     அவை~\LeftR{\lif} விதியின் முன்கோள்களாக அமைகின்றன:
     \[
     \AxiomC{}
@@ -418,7 +418,7 @@ $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
     \lexists[x][!A(x)], !A(t)) \cap \Lang L(\Gamma_2,
     \Delta_2)$ ஐத் தருகிறது.
     !!{function}s இல்லை என்ற கருதுகோளை நினைவுகொள்க. இதனால்
-    சொல்~$t$ !!a{constant} ஆக மட்டுமே இருக்க முடியும்;
+    சொல்~$t$ \article{constant}~\printtoken{s-pred}{constant} மட்டுமே இருக்க முடியும்;
     அதாவது $t \ident b$. $b \notin \Lang L(!C_1)$ என்றாலோ,
     $b \in \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)]) \cap \Lang L(\Gamma_2, \Delta_2)$
@@ -459,8 +459,7 @@ $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
     மேலுள்ள தொடரணிகளின் !!{proof}s தொகுத்தறிதல் கருதுகோளால்
     கிடைக்கின்றன; இரண்டாவதில் முன்தொடரில்
     $\lforall[y][!C_1'(y)]$ ஐச் சேர்க்கும் தளர்த்தலின்
-    அனுமதிக்கத்தக்கதன்மையையும் பயன்படுத்துகிறோம். முதல் !!{proof}
-    இன் \RightR{\lforall} இல் தனிமாறி நிபந்தனை நிறைவேறுகிறது:
+    அனுமதிக்கத்தக்கதன்மையையும் பயன்படுத்துகிறோம். முதல் \printtoken{s-gen}{proof} \RightR{\lforall} இல் தனிமாறி நிபந்தனை நிறைவேறுகிறது:
     $b \notin \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)])$; மேலும் $!C_1'$ இல் $b$ வராதபடி
     வரையறுத்துள்ளோம்.
@@ -488,7 +487,7 @@ $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$
     \UnaryInf$\lexists[y][!C_1'(y)], \Gamma_2 \fCenter \Delta_2$
     \DisplayProof
     \]
-    இரண்டாம் !!{proof} இன் \LeftR{\lexists} இல்
+    இரண்டாம் \printtoken{s-gen}{proof} \LeftR{\lexists} இல்
     தனிமாறி நிபந்தனை நிறைவேறுகிறது: $b \notin \Lang
     L(\Gamma_2, \Delta_2)$; மேலும் $!C_1'$ இல் $b$ வராது.
   \end{enumerate}
@@ -528,7 +527,7 @@ $\pi$ இவ்விதிகளில் ஒன்றில் முடிய
 \end{proof}
 
 $n$-இடப் பயனிலை~$R$ ஐக் கொண்ட !!a{language}~$\Lang L$
-இல் $\Gamma$ ஒரு கோட்பாடு, அதாவது !!{sentence}s இன் கணம் என்க.
+இல் $\Gamma$ ஒரு கோட்பாடு, அதாவது \printtoken{p-gen}{sentence} கணம் என்க.
 பின்வரும் நிபந்தனை இருந்தால், இருந்தால்தான், $\Gamma$ ஆனது
 $R$ ஐ \emph{மறைமுகமாக வரையறுக்கிறது} என்போம்:
 \begin{align*}
@@ -580,7 +579,7 @@ $\Gamma$ ஆனது $R$ ஐ வெளிப்படையாக வரைய�
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
   \end{align*}
   \RightR{\lif} மற்றும் \RightR{\lforall} ஐப் பயன்படுத்தி,
-  பின்வருவதற்கான !!a{proof} ஐப் பெறுக:
+  பின்வருவதற்கான \printtoken{s-acc}{proof}ப் பெறுக:
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
   \]

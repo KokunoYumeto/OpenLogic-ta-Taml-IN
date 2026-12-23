@@ -8,32 +8,31 @@
 
 \olfileid[ta]{pt}{nor}{tr}
 
-\olsection{இயல்பு வடிவ \Log{N2i}-\usetoken{P}{proof} க்கும் \Log{G2i} க்கும் இடையிலான மாற்றம்}
+\olsection{இயல்பு வடிவ \Log{N2i}-\usetoken{p-datum}{proof} \Log{G2i} க்கும் இடையிலான மாற்றம்}
 
-\Log{N2i} இல் உள்ள !!^{proof}s ஐ \Log{G2i} இல் உள்ள
-!!{proof}s ஆகவும் மறுதிசையிலும் மாற்றலாம். முதலில்,
-வெட்டில்லாத \Log{2i} !!{proof}s ஐ மாற்றும்போது
+\Log{N2i} இல் உள்ள \printtoken{p-acc}{proof} \Log{G2i} இல் உள்ள
+\printtoken{p-predum}{proof} மறுதிசையிலும் மாற்றலாம். முதலில்,
+வெட்டில்லாத \Log{2i} \printtoken{p-acc}{proof} மாற்றும்போது
 இயல்பு வடிவ \Log{N2i}-!!{proof}s கிடைக்கும்.
 
 இந்த முடிவைச் சொல்ல, \Log{N2i}, \Log{G2i}
 ஆகியவற்றின் தொடரணி முன்தொடர்களை எளிதாக ஒப்பிட ஒரு சொல்
 தேவை. அடையாளமிட்ட வாய்ப்பாடுகளின் கணம்~$\Gamma'$,
-அடையாளமற்ற !!{formula}s இன் பன்மைக் கணம்~$\Gamma$
+அடையாளமற்ற \printtoken{p-gen}{formula} பன்மைக் கணம்~$\Gamma$
 க்கு \emph{ஒத்திருக்கிறது} என்பதன் பொருள்:
 ஒவ்வொரு !!{formula}~$!A$ க்கும்,
-$\Gamma'$ இல் $x : !A$ வடிவில் உள்ள !!{element}s
-இன் எண்ணிக்கை, $\Gamma$ இல் $!A$ இன்
+$\Gamma'$ இல் $x : !A$ வடிவில் உள்ள \printtoken{p-gen}{element} எண்ணிக்கை, $\Gamma$ இல் $!A$ இன்
 நிகழ்வெண்ணை மீறக்கூடாது.
 
 \begin{cor}
 $\Log{G2i} \Proves \Gamma \Sequent \Delta$ எனில்,
 $\Gamma' \Sequent !C$ க்கு இயல்பு வடிவ
 \Log{N2c}-!!{proof}~$\delta$ உண்டு. இங்கே
-அடையாளமிட்ட !!{formula}s இன் கணம்~$\Gamma'$,
-அடையாளமற்ற !!{formula}s இன் பன்மைக் கணம்~$\Gamma$
+அடையாளமிட்ட \printtoken{p-gen}{formula} கணம்~$\Gamma'$,
+அடையாளமற்ற \printtoken{p-gen}{formula} பன்மைக் கணம்~$\Gamma$
 க்கு ஒத்திருக்கிறது; அதாவது ஒவ்வொரு
 !!{formula}~$!A$ க்கும், $\Gamma'$ இல்
-$x : !A$ வடிவில் உள்ள !!{element}s இன் எண்ணிக்கை,
+$x : !A$ வடிவில் உள்ள \printtoken{p-gen}{element} எண்ணிக்கை,
 $\Gamma$ இல் $!A$ இன் நிகழ்வெண்ணை (அதாவது, $!A$ இன் பிரதிகளின் எண்ணிக்கையை)
 மீறாது.
 \end{cor}
@@ -41,9 +40,9 @@ $\Gamma$ இல் $!A$ இன் நிகழ்வெண்ணை (அதா�
 \begin{proof}
 \olref[nat][tgi]{prop:G2i-to-N2i} இன்
 நிறுவலைப் பரிசீலித்தால் இது தெரிகிறது:
-!!{introduction} விதிகளை !!{proof}s இன்
+!!{introduction} விதிகளை \printtoken{p-gen}{proof}
 இறுதியில் சேர்க்கிறோம்; !!{elimination} விதிகளை
-இத்தகைய !!{proof}s இன் மேற்பகுதியில் மட்டுமே சேர்க்கிறோம்.
+இத்தகைய \printtoken{p-gen}{proof} மேற்பகுதியில் மட்டுமே சேர்க்கிறோம்.
 ஆகவே !!a{elimination} விதிக்கு மேலாக
 !!{introduction} விதியை உருவாக்குவதில்லை.
 \end{proof}
@@ -66,10 +65,10 @@ $\delta_1$ இன் கடைசி விதி, முதன்மை
 !!a{elimination} விதியின் முதன்முன்கோளாகவும்
 இருந்தால், விளைவான~$\delta$ இல் வெட்டு உருவாகும்.
 
-\Log{N2i} இன் !!{proof}s ஐ~\Log{G2i} இன் !!{proof}s ஆகவும் மாற்றலாம்.
+\Log{N2i} இன் \printtoken{p-acc}{proof}~\Log{G2i} இன் \printtoken{p-predum}{proof} மாற்றலாம்.
 \olref[nat][tni]{prop:N2-to-G2} இன் நிறுவலில் \Elim{\land}, \Elim{\lif},
 \Elim{\lnot}, \Elim{\lforall} ஆகியவற்றின் மாற்றம், கிடைக்கும் \Log{G2i}
-!!{proof} இல் \Cut{} அனுமானங்களைத் தருகிறது. ஆனால் நாம் தொடங்கும்
+\printtoken{s-loc}{proof} \Cut{} அனுமானங்களைத் தருகிறது. ஆனால் நாம் தொடங்கும்
 \Log{N2i}-!!{proof} எனில், இதைத் தவிர்க்கலாம்.
 
 \Log{N2i}-!!{proof}~$\delta$ இல் தொடரணி நிகழ்வுகளின் $S_1$, \dots,~$S_n$
@@ -93,7 +92,7 @@ $\delta$ என்பது~$\Gamma \Sequent !A$ இன் இயல்பு �
 $\Log{N2c}$ அல்லது $\Log{N2i}$-!!{proof} எனில்,
 $\Gamma' \Sequent \Delta$ இன் (வெட்டில்லாத) $\Log{G2c}$-!!{proof}
 ($\Log{G2i}$-!!{proof})~$\pi$ ஒன்று உள்ளது. இங்கு $\Gamma$ இலிருந்து
-அடையாளங்களை நீக்குவதால் கிடைக்கும் !!{formula}s இன் பன்மைக் கணம்~$\Gamma'$;
+அடையாளங்களை நீக்குவதால் கிடைக்கும் \printtoken{p-gen}{formula} பன்மைக் கணம்~$\Gamma'$;
 $!A$ என்பது~$\lfalse$ அல்ல எனில் $\Delta = \{!A\}$,
 அதுவே அபத்தம் எனில் $\Delta = \emptyset$.
 \end{prop}
@@ -186,14 +185,14 @@ $\delta$ ஓர் அனுமான விதியில்
   \Intro{\lnot} அறிமுகங்களோ
   \Elim{\lor}, \Elim{\lexists}
   சிறுமுன்கோள்களோ இல்லாததால்,
-  அதன் சூழலில் உள்ள !!{formula}s இல்
+  அதன் சூழலில் உள்ள \printtoken{p-loc}{formula}
   $x:!D \land !E$ எடுகோள்
   விடுவிக்கப்படாமல் இறுதிச் சூழலிலும்
   இருக்கும். அதனால்தான் இறுதித்
   தொடரணியின் சூழலில்~$x:!D \land !E$
   இடம்பெறுகிறது. மேலும்,
   \Elim{\land} இல் முடியும்
-  துணை-!!{proof} க்குப் பதிலாக
+  துணை-\printtoken{s-dat}{proof}ப் பதிலாக
   $x:!D \Sequent !D$ ஐ வைத்து,
   முதன்மைக் கிளையின் ஒவ்வொரு
   தொடரணிச் சூழலிலும்
@@ -321,8 +320,7 @@ $\delta$ ஓர் அனுமான விதியில்
   ஆகவே அந்தச் சூழல் இறுதித் தொடரணியின்
   இடப்புறத்திலும் வருகிறது:
   $x:!D \lif !E,\Gamma_1$.
-  $\delta_2$ என்ற துணை-!!{proof}
-  இன் தொடக்கத்தில் \Elim{\lif}
+  $\delta_2$ என்ற துணை-\printtoken{s-gen}{proof} தொடக்கத்தில் \Elim{\lif}
   இல் முடியும் பகுதியை
   $x:!E \Sequent !E$ ஆல்
   மாற்றி, அதனுடைய முதன்மைக்
@@ -345,7 +343,7 @@ $\delta$ ஓர் அனுமான விதியில்
   \Deduce$x:!E, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-  !!{proof}s ஆன $\delta_1$, $\delta_2'$
+  \printtoken{p-adj}{proof} $\delta_1$, $\delta_2'$
   இரண்டுக்கும் தொகுத்தறிதல்
   கருதுகோள் பொருந்தும்.
   $\delta$ வின் அனுமான எண்ணிக்கை,
@@ -397,16 +395,16 @@ $\delta$ ஓர் அனுமான விதியில்
 \end{proof}
 
 \begin{cor}
-இயல்பு வடிவ \Log{N1i} அல்லது \Log{N2i}-!!{proof} இல் இடம்பெறும்
-ஒவ்வொரு !!{formula} உம் இறுதி !!{formula} வின் அல்லது இறுதித் தொடரணியின்
+இயல்பு வடிவ \Log{N1i} அல்லது \Log{N2i}-\printtoken{s-loc}{proof} இடம்பெறும்
+ஒவ்வொரு \printtoken{s-um}{formula} இறுதி !!{formula} வின் அல்லது இறுதித் தொடரணியின்
 துணை-!!{formula} ஆகும்.
 \end{cor}
 
 \begin{proof}
   \olref{prop:normal-N2i-to-G2i} இன்படி, ஒவ்வொரு இயல்பு வடிவ
-  \Log{N2i}-!!{proof} ஐயும் \Log{G2i}-!!{proof} ஆக மாற்றலாம்.
-  நிறுவலைப் பரிசீலித்தால், \Log{N2i}-!!{proof} இல் இடம்பெறும் ஒவ்வொரு
-  !!{formula} உம் \Log{G2i}-!!{proof} இலும் இடம்பெறுவது தெரிகிறது.
+  \Log{N2i}-\printtoken{s-accum}{proof} \Log{G2i}-\printtoken{s-pred}{proof} மாற்றலாம்.
+  நிறுவலைப் பரிசீலித்தால், \Log{N2i}-\printtoken{s-loc}{proof} இடம்பெறும் ஒவ்வொரு
+  \printtoken{s-um}{formula} \Log{G2i}-\printtoken{s-locum}{proof} இடம்பெறுவது தெரிகிறது.
   \Cut{} விதி இல்லாத \Log{G2i} க்குத் துணை-!!{formula} பண்பு உண்டு.
 \end{proof}
 

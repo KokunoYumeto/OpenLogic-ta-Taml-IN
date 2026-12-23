@@ -13,7 +13,7 @@
 \olsection{\usetoken{P}{derivation} எடுத்துக்காட்டுகள்}
 
 \begin{ex}
-!!{sentence}~$(!A \land !B) \lif !A$ இன் !!a{derivation} ஐக் கொடுப்போம்.
+!!{sentence}~$(!A \land !B) \lif !A$ இன் \article{derivation}~\printtoken{s-acc}{derivation}க் கொடுப்போம்.
 
 !!{derivation}[gen] அடியில் வேண்டிய முடிவை முதலில் எழுதுகிறோம்.
 \begin{prooftree}
@@ -21,7 +21,7 @@
 \UnaryInfC{$(!A\land !B) \lif !A$}
 \end{prooftree}
 
-இவ்வடிவிலான !!a{sentence} ஐ எந்தவகை அனுமானம் விளைவிக்கக்கூடும் என்பதை
+இவ்வடிவிலான \article{sentence}~\printtoken{s-acc}{sentence} எந்தவகை அனுமானம் விளைவிக்கக்கூடும் என்பதை
 அடுத்து கண்டறிய வேண்டும். முடிவின் !!{main operator} ஆனது~$\lif$; எனவே
 \Intro{\lif} விதியைப் பயன்படுத்தி முடிவை அடைய முயல்வோம். நிறுவலின் இறுதியில்
 எல்லா எடுகோள்களும் !!{discharged} ஆகியுள்ளனவா என்பதை எளிதில் காணும் பொருட்டு,
@@ -48,7 +48,7 @@
 \end{ex}
 
 \begin{ex}
-இப்போது $(\lnot !A \lor !B) \lif (!A \lif !B)$ இன் !!a{derivation} ஐக்
+இப்போது $(\lnot !A \lor !B) \lif (!A \lif !B)$ இன் \article{derivation}~\printtoken{s-acc}{derivation}க்
 கொடுப்போம்.
 
 !!{derivation}[gen] அடியில் வேண்டிய முடிவை முதலில் எழுதுகிறோம்.
@@ -170,7 +170,7 @@ $!A$, $!B$ ஆகிய எடுகோள்களில் ஒன்றைப�
 
 \begin{ex}
 இதுவரை \FalseCl{} விதி நமக்குத் தேவைப்படவில்லை. விதியின் முடிவின்
-உள்-!!{formula} ஆக இல்லாத எடுகோளை விடுவிக்க இது அனுமதிப்பது அதன் சிறப்பு.
+உள்-\printtoken{s-pred}{formula} இல்லாத எடுகோளை விடுவிக்க இது அனுமதிப்பது அதன் சிறப்பு.
 இது \FalseInt{} விதியுடன் நெருங்கிய தொடர்புடையது. உண்மையில் \FalseInt{} விதி,
 \FalseCl{} விதியின் ஒரு சிறப்புநிலை—\FalseInt{} மட்டுமே அனுமதிக்கப்படும் ஒரு
 தருக்கம் ``உள்ளுணர்வுவாதத் தருக்கம்'' எனப்படுகிறது. வேறு எதுவும் பலிக்காதபோது
@@ -185,7 +185,7 @@ $\Intro{\lor}$ ஐப் பயன்படுத்தி $!A \lor \lnot !A$ �
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-இப்போது $\lnot(!A \lor \lnot !A)$ இலிருந்து $\lfalse$ இன் !!a{derivation} ஐத்
+இப்போது $\lnot(!A \lor \lnot !A)$ இலிருந்து $\lfalse$ இன் \article{derivation}~\printtoken{s-acc}{derivation}த்
 தேடுகிறோம். $\lfalse$ ஆனது $\Elim{\lnot}$ இன் முடிவு என்பதால் அதனை முயலலாம்:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
@@ -197,7 +197,7 @@ $\Intro{\lor}$ ஐப் பயன்படுத்தி $!A \lor \lnot !A$ �
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-$\lnot !A$ இன் !!a{derivation} ஐக் கண்டறியும் உத்தி~$\Intro{\lnot}$ இன்
+$\lnot !A$ இன் \article{derivation}~\printtoken{s-acc}{derivation}க் கண்டறியும் உத்தி~$\Intro{\lnot}$ இன்
 பயன்பாட்டைக் கோருகிறது:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}, \Discharge{!A}{2}$}
@@ -257,7 +257,7 @@ $!A$ ஐப் பெறுகிறோம்:
 \end{ex}
 
 \begin{prob}
-பின்வருவனவற்றைக் காட்டும் !!{derivation}s ஐக் கொடுக்கவும்:
+பின்வருவனவற்றைக் காட்டும் \printtoken{p-acc}{derivation}க் கொடுக்கவும்:
 \begin{enumerate}
 \item $!A \land (!B \land !C) \Proves (!A \land !B) \land !C$.
 \item $!A \lor (!B \lor !C) \Proves (!A \lor !B) \lor !C$.
@@ -267,7 +267,7 @@ $!A$ ஐப் பெறுகிறோம்:
 \end{prob}
 
 \begin{prob}
-பின்வருவனவற்றைக் காட்டும் !!{derivation}s ஐக் கொடுக்கவும்:
+பின்வருவனவற்றைக் காட்டும் \printtoken{p-acc}{derivation}க் கொடுக்கவும்:
 \begin{enumerate}
 \item $(!A \lor !B) \lif !C \Proves !A \lif !C$.
 \item $(!A \lif !C) \land (!B \lif !C) \Proves (!A \lor !B) \lif !C$.
@@ -285,7 +285,7 @@ $!A$ ஐப் பெறுகிறோம்:
 \end{prob}
 
 \begin{prob}
-பின்வருவனவற்றைக் காட்டும் !!{derivation}s ஐக் கொடுக்கவும்:
+பின்வருவனவற்றைக் காட்டும் \printtoken{p-acc}{derivation}க் கொடுக்கவும்:
 \begin{enumerate}
 \item $\lnot(!A \lif !B) \Proves !A$.
 \item $\lnot(!A \land !B) \Proves \lnot !A \lor \lnot !B$.

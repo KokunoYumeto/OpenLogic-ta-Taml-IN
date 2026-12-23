@@ -20,7 +20,7 @@ $!A \Entails !C$ மற்றும் $!C \Entails !B$ ஆகுமாறு !!
 எனவே $!A$ மற்றும் $!B$ க்கான இடையீட்டியைக் கண்டறிவது, $!A$ மற்றும்
 $\lnot !B$ ஐப் பிரிக்கும் !!a{sentence} ஒன்றைக் கண்டறிவதற்குச் சமம்.
 அடிக்கடி செய்வதுபோல, ஒரு பொதுமைப்படுத்தலைக் கருதுவது பயனுடையது:
-!!{sentence}s இன் இரு \emph{கணங்களைப்} பிரிக்கும் ஒரு வாக்கியம்.
+\printtoken{p-gen}{sentence} இரு \emph{கணங்களைப்} பிரிக்கும் ஒரு வாக்கியம்.
 
 \begin{defn}
 $\Gamma \Entails !C$ மற்றும் $\Delta \Entails
@@ -51,7 +51,7 @@ $\Gamma$, $\Delta$, $!C$ ஆகியவற்றின் மாதிரி �
 
 \begin{lem}\ollabel{lem:sep1}
 $\Gamma$ மற்றும் $\Delta$ ஆகிய \emph{இரண்டிலும்} இடம்பெறும் ஒவ்வொரு
-!!{constant}, !!{function}, !!{predicate} ஐயும் ($\doteq$ தவிர)
+!!{constant}, !!{function}, \printtoken{s-accum}{predicate} ($\doteq$ தவிர)
 கொண்ட மொழி $\Lang{L}_0$ என்று கொள்க; மேலும் $n
 \ge 0$ க்கான எண்ணிலடங்கா புதிய !!{constant}s $\Obj c_n$ ஐச்
 சேர்ப்பதன் மூலம் $\Lang{L}'_0$ பெறப்படுகிறது என்று கொள்க. அப்போது
@@ -66,14 +66,14 @@ $\Gamma$ மற்றும் $\Delta$ ஆகியவை $\Lang{L}_0$ இல�
 \Lang{L}_0$ க்கு $\Gamma \Entails
 \Subst{!C}{c}{x}$ மற்றும் $\Delta \Entails \lnot
 \Subst{!C}{c}{x}$ (இங்கே $c$ ஒரு புதிய !!{constant}---$!C$ ஒன்றுக்கு
-மேற்பட்ட அத்தகைய புதிய !!{constant} ஐக் கொண்ட நேர்வும் இதே போன்றது).
+மேற்பட்ட அத்தகைய புதிய \printtoken{s-acc}{constant}க் கொண்ட நேர்வும் இதே போன்றது).
 இறுக்கத்தன்மையின்படி,
 $\Gamma_0 \Entails \Subst{!C}{c}{x}$ மற்றும்
 $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$ ஆகுமாறு $\Gamma$ இன்
 \emph{முடிவுறு} உட்கணம் $\Gamma_0$ உம் $\Delta$ இன்
 உட்கணம் $\Delta_0$ உம் உள்ளன. $\Gamma_0$ இலுள்ள எல்லா
-!!{formula}s இன் இணையலை $!G$ என்றும், $\Delta_0$ இலுள்ள எல்லா
-!!{formula}s இன் இணையலை $!H$ என்றும் கொள்க. அப்போது
+\printtoken{p-gen}{formula} இணையலை $!G$ என்றும், $\Delta_0$ இலுள்ள எல்லா
+\printtoken{p-gen}{formula} இணையலை $!H$ என்றும் கொள்க. அப்போது
 \begin{align*}
   !G & \Entails \Subst{!C}{c}{x}, & !H  \Entails \lnot \Subst{!C}{c}{x}.
 \end{align*}

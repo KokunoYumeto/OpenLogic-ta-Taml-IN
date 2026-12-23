@@ -10,7 +10,7 @@
 
 \olsection{பெறப்பட்ட விதிகள்}
 
-!!{derivation}s ஐக் கண்டறிவதும் எழுதுவதும் கடினமாகவும், சிக்கலாகவும்,
+\printtoken{p-acc}{derivation}க் கண்டறிவதும் எழுதுவதும் கடினமாகவும், சிக்கலாகவும்,
 மீண்டும் மீண்டும் செய்ய வேண்டியதாகவும் இருப்பது தெளிவு. எடுத்துக்காட்டாக,
 மிகப் பல நேரங்களில் $!A \lif !B$ இலிருந்து $\Box !A \lif \Box !B$ க்கு
 செல்ல, அதாவது விதி~\RK{} ஐப் பயன்படுத்த, விரும்புகிறோம். இதற்கு முதலில்
@@ -22,11 +22,11 @@ $!B \lif !C$ ஆகியவற்றிலிருந்து $!A \lif !C$ �
 (!A \lif !B) \lif ((!B \lif !C) \lif (!A \lif !C))
 \]
 பின்னர்~\MP{} ஐ இருமுறை பயன்படுத்த வேண்டும். சமானமானது என்று நாம் அறிந்த
-ஒரு வாய்பாட்டால் ஒரு துணை-!!{formula} ஐப் பதிலிடவும் அடிக்கடி
+ஒரு வாய்பாட்டால் ஒரு துணை-\printtoken{s-acc}{formula}ப் பதிலிடவும் அடிக்கடி
 விரும்புகிறோம்; எடுத்துக்காட்டாக,
 \iftag{prvDiamond}{$\Diamond !A$ ஐ $\lnot\Box\lnot !A$ ஆல்}{$\Box !A$ ஐ
 $\lnot\Diamond\lnot !A$ ஆல்} அல்லது $\lnot\lnot !A$ ஐ~$!A$ ஆல் பதிலிடலாம்.
-ஆகவே உண்மையான !!a{derivation} ஐ முழுமையாக எழுதுவதற்குப் பதிலாக,
+ஆகவே உண்மையான \article{derivation}~\printtoken{s-acc}{derivation} முழுமையாக எழுதுவதற்குப் பதிலாக,
 இடைநிலைப் படிகள் ஏன் !!{derivable} என்பதை மட்டும் பதிவு செய்வது வசதியானது.
 இதற்காக, !!{derivability} பற்றிய சில உண்மைகளைத் தொகுப்போம்.
 
@@ -90,7 +90,7 @@ $\lnot\Diamond\lnot !A$ ஆல்} அல்லது $\lnot\lnot !A$ ஐ~$!A$ �
   \olref[nml][prf][der]{prop:rewriting} ஐ நிறுவுக.
 \end{prob}
 
- !!a{formula} க்குள்~$\Diamond$ ஐ~$\Box$ ஆக (அல்லது மறுதலையாக)
+ \article{formula}~\printtoken{s-datin}{formula}~$\Diamond$ ஐ~$\Box$ ஆக (அல்லது மறுதலையாக)
 மாற்றவோ, இரட்டை மறுப்புகளை நீக்கவோ விரும்பும்போது இம்முன்மொழிவு குறிப்பாகப்
 பயன்படும். இனிவரும் இடங்களில்,~$!C(!A)$ என்பதற்குப் பதிலாக~$!C(!B)$ ஐ
 மீளெழுதும்போதெல்லாம், \olref{prop:rewriting} இன் பயன்பாட்டை
@@ -127,7 +127,7 @@ $\lnot\Diamond\lnot !A$ ஆல்} அல்லது $\lnot\lnot !A$ ஐ~$!A$ �
   $\lnot\Box\lnot$ என வரையறுக்கப்பட்டுள்ளது.}
 \end{proof}
 
-மேலுள்ள !!{derivation} இன் கடைசிப் படியான “$p$ for $\lnot\lnot p$”
+மேலுள்ள \printtoken{s-gen}{derivation} கடைசிப் படியான “$p$ for $\lnot\lnot p$”
 என்பது பின்வருவதன் சுருக்கம்:
   \begin{derivation}
     & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot
@@ -157,15 +157,15 @@ $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ என்பதை மட்
 \end{prop}
 
 \begin{proof}
-  $!B$ இன் !!{derivation} இன் நீளம் மீதான தொகுத்தறிதலால், ஒரு
-  பதிலீட்டை முழு !!a{derivation} க்கும் பயன்படுத்துவதால் மீண்டும் ஒரு
+  $!B$ இன் \printtoken{s-gen}{derivation} நீளம் மீதான தொகுத்தறிதலால், ஒரு
+  பதிலீட்டை முழு \article{derivation}~\printtoken{s-datum}{derivation} பயன்படுத்துவதால் மீண்டும் ஒரு
   சரியான !!{derivation} கிடைக்கும் என்பதைச் சரிபார்ப்பது சலிப்பூட்டினாலும்
   வழக்கமானது. குறிப்பாக, மெய்ம நிகழ்வுகளின் பதிலீட்டு நிகழ்வுகள் தாமும்
   மெய்ம நிகழ்வுகள்; \iftag{prvDiamond}{\Dual{} மற்றும்~}{}\Ax{K} இன்
   நிகழ்வுகளின் பதிலீட்டு நிகழ்வுகள் தாமும்
   \iftag{prvDiamond}{\Dual{} மற்றும்~}{}\Ax{K} இன் நிகழ்வுகள்; மேலும்
-  முன்கோள்(கள்), முடிவு இரண்டிலும் !!{propositional variable}s க்குப்
-  பதிலாக !!{formula}s ஐப் பதிலிடும்போது~\MP{}, \Nec{} இன் பயன்பாடுகள்
+  முன்கோள்(கள்), முடிவு இரண்டிலும் \printtoken{p-dat}{propositional variable}ப்
+  பதிலாக \printtoken{p-acc}{formula}ப் பதிலிடும்போது~\MP{}, \Nec{} இன் பயன்பாடுகள்
   சரியாகவே இருக்கின்றன.
 \end{proof}
 

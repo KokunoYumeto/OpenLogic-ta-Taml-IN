@@ -43,11 +43,11 @@ $!A \Sequent !A$ என்ற வடிவிலுள்ள ஒவ்வொர�
 \]
 இங்கே, \iftag{prvBox}{$\Box\Gamma$ என்பது $\Gamma$ விலுள்ள ஒவ்வொரு
 !!{formula}க்கும் முன் $\Box$ ஐ இடுவதால் $\Gamma$ விலிருந்து கிடைக்கும்
-!!{formula}s இன் தொடர்முறை\iftag{prvDiamond}{; மேலும்
+\printtoken{p-gen}{formula} தொடர்முறை\iftag{prvDiamond}{; மேலும்
 }{}}{}%
 \iftag{prvDiamond}{$\Diamond\Delta$ என்பது $\Delta$ விலுள்ள ஒவ்வொரு
 !!{formula}க்கும் முன் $\Diamond$ ஐ இடுவதால் $\Delta$ விலிருந்து கிடைக்கும்
-!!{formula}s இன் தொடர்முறை}{}.
+\printtoken{p-gen}{formula} தொடர்முறை}{}.
 \iftag{notprvDiamond}{$\Box$ விதியின் மேல்த் தொடரணியின் வலப்பக்கத்தில்
 அதிகபட்சமாக ஒரே ஓர் !!{formula}~$!A$ மட்டுமே இருக்க வேண்டும். }{}%
 \iftag{notprvBox}{$\Diamond$ விதியின் மேல்த் தொடரணியின் இடப்பக்கத்தில்
@@ -63,9 +63,9 @@ $!A \Sequent !A$ என்ற வடிவிலுள்ள ஒவ்வொர�
 }{}}{}%
 \iftag{prvDiamond}{இடப்பக்கத்தில் $\Diamond$ ஐயும்}{} சேர்க்க வேண்டும்
 என்ற கட்டுப்பாடு அவசியமானது.
-\iftag{prvBox}{வலப்பக்கத்தில் எத்தனை !!{formula}s க்கு வேண்டுமானாலும்
+\iftag{prvBox}{வலப்பக்கத்தில் எத்தனை \printtoken{p-dat}{formula} வேண்டுமானாலும்
 $\Box$ ஐச் சேர்க்க\iftag{prvDiamond}{வோ, }{}}{}%
-\iftag{prvDiamond}{இடப்பக்கத்தில் எத்தனை !!{formula}s க்கு வேண்டுமானாலும்
+\iftag{prvDiamond}{இடப்பக்கத்தில் எத்தனை \printtoken{p-dat}{formula} வேண்டுமானாலும்
 $\Diamond$ ஐச் சேர்க்கவோ}{} அனுமதித்தால், பின்வருவதை
 !!{derive} முடியும்:
   \[

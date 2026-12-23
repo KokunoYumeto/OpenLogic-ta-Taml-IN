@@ -18,7 +18,7 @@
 இருக்கும்).
 
 !!{formula}~$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$ இன்
-!!a{derivation} ஐ எவ்வாறு கொடுப்போம் எனப் பார்ப்போம். வழக்கம்போல் தொடங்கி,
+\article{derivation}~\printtoken{s-acc}{derivation} எவ்வாறு கொடுப்போம் எனப் பார்ப்போம். வழக்கம்போல் தொடங்கி,
 பின்வருமாறு எழுதுகிறோம்:
 \begin{prooftree}
 \AxiomC{}
@@ -33,7 +33,7 @@
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
 $\lnot \lforall[x][!A(x)]$ க்கு நேரடியாகப் பயன்படுத்தத்தக்க விதி தெளிவாகத்
-தெரியாததால், \Elim{\lexists} விதியைப் பயன்படுத்தும் வகையில் !!{derivation} ஐ
+தெரியாததால், \Elim{\lexists} விதியைப் பயன்படுத்தும் வகையில் \printtoken{s-acc}{derivation}
 அமைப்போம். இங்கு தனிமாறி நிபந்தனையைக் கவனித்து,
 $\lexists[x][!A(x)]$ இலோ அது சார்ந்திருக்கும் எந்த எடுகோளிலோ இடம்பெறாத ஒரு
 மாறிலிக் குறியைத் தேர்ந்தெடுக்க வேண்டும். (ஆனால் !!{constant}s எவையும்
@@ -90,13 +90,13 @@ $x$ க்குப் பதிலாக நாம் விரும்பு�
 \end{ex}
 
 \begin{ex}
-சிலவேளைகளில் சில !!{formula}s இலிருந்து மற்றோர் !!{formula} ஐ வருவிக்கலாம்.
+சிலவேளைகளில் சில \printtoken{p-abl}{formula} மற்றோர் \printtoken{s-acc}{formula} வருவிக்கலாம்.
 இந்நிலைகளில் விடுவிக்கப்படாத எடுகோள்கள் இருக்கலாம். நமது இறுதி இலக்குடன்
 சேர்த்து எடுகோள்களையும் கண்காணிப்பது முக்கியம்.
 
 எடுகோள்கள்~$\lexists[x][(!A(x) \land !B(x))]$ மற்றும்
 $\lforall[x][(!B(x) \lif !C(x,b))]$ ஆகியவற்றிலிருந்து
-!!{formula}~$\lexists[x][!C(x,b)]$ இன் !!a{derivation} ஐ எவ்வாறு கொடுப்போம்
+!!{formula}~$\lexists[x][!C(x,b)]$ இன் \article{derivation}~\printtoken{s-acc}{derivation} எவ்வாறு கொடுப்போம்
 எனப் பார்ப்போம். வழக்கம்போல் முடிவை அடியில் எழுதுகிறோம்.
 \begin{prooftree}
 \AxiomC{}
@@ -105,7 +105,7 @@ $\lforall[x][(!B(x) \lif !C(x,b))]$ ஆகியவற்றிலிருந�
 
 நாம் பயன்படுத்துவதற்கு இரண்டு முன்கோள்கள் உள்ளன. முதலாவதைப் பயன்படுத்த,
 அதாவது $\lexists[x][(!A(x) \land !B(x))]$ இலிருந்து
-$\lexists[x][!C(x, b)]$ இன் !!a{derivation} ஐக் கண்டறிய முயல, \Elim{\lexists}
+$\lexists[x][!C(x, b)]$ இன் \article{derivation}~\printtoken{s-acc}{derivation}க் கண்டறிய முயல, \Elim{\lexists}
 விதியைப் பயன்படுத்துவோம். அதற்குத் தனிமாறி நிபந்தனை இருப்பதால் அவ்விதியை
 முதலில் பயன்படுத்துகிறோம். பின்வருவது கிடைக்கிறது:
 \begin{prooftree}
@@ -177,7 +177,7 @@ $!B(a)$ இரண்டும் நம்மிடம் உள்ளன. அ�
 \begin{ex}
 எடுகோள்கள்~$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$ மற்றும்
 $\lnot\lexists[y][!B(y)]$ ஆகியவற்றிலிருந்து
-!!{formula}~$\lnot\lforall[x][!A(x)]$ இன் !!a{derivation} ஐக் கொடுக்கவும்.
+!!{formula}~$\lnot\lforall[x][!A(x)]$ இன் \article{derivation}~\printtoken{s-acc}{derivation}க் கொடுக்கவும்.
 வழக்கம்போல் இலக்கு !!{formula} வை அடியில் எழுதுகிறோம்.
 \begin{prooftree}
 \AxiomC{}
@@ -221,7 +221,7 @@ $\lforall[x][!A(x)]$ ஐச் சேர்த்தால் \Elim{\lif} வி
 \end{ex}
 
 \begin{prob}
-பின்வருவனவற்றைக் காட்டும் !!{derivation}s ஐக் கொடுக்கவும்:
+பின்வருவனவற்றைக் காட்டும் \printtoken{p-acc}{derivation}க் கொடுக்கவும்:
 \begin{enumerate}
 \item $\Proves (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
 \lforall[z][(!A(z) \land !B(z))]$.
@@ -236,7 +236,7 @@ $\lforall[x][!A(x)]$ ஐச் சேர்த்தால் \Elim{\lif} வி
 \end{prob}
 
 \begin{prob}
-பின்வருவனவற்றைக் காட்டும் !!{derivation}s ஐக் கொடுக்கவும்:
+பின்வருவனவற்றைக் காட்டும் \printtoken{p-acc}{derivation}க் கொடுக்கவும்:
 \begin{enumerate}
 \item $\Proves \lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]$.
 \item $(\lforall[x][!A(x)] \lif !B) \Proves \lexists[y][(!A(y) \lif !B)]$.
