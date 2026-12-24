@@ -1,0 +1,129 @@
+file	line	before	after
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex	61	இல் !!a{formula}வின் மெய்மையைச்	இல் !!a{formula}[gen] மெய்மையைச்
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex	99	\end{figure} !!a{formula}வின் பொது	\end{figure} !!a{formula}[gen] பொது
+content/applied-modal-logic/temporal-logic/extra-temporal-operators.tex	17	கால !!{formula}வின் வரையறையில்	கால வாய்பாட்டின் வரையறையில்
+content/applied-modal-logic/temporal-logic/possible-histories.tex	43	இல் !!a{formula}வின் மெய்மையை	இல் !!a{formula}[gen] மெய்மையை
+content/first-order-logic/axiomatic-deduction/provability.tex	173	எந்த !!{formula} விலும் $x$	எந்த வாய்பாட்டிலும் $x$
+content/first-order-logic/axiomatic-deduction/provability.tex	220	எந்த !!{formula} விலும் $x$	எந்த வாய்பாட்டிலும் $x$
+content/first-order-logic/axiomatic-deduction/provability.tex	232	கட்டுண்ட !!{variable} யை மாற்றுவதன்	கட்டுண்ட !!{variable}[acc] மாற்றுவதன்
+content/first-order-logic/axiomatic-deduction/provability.tex	301	கட்டுண்ட !!{variable} யை மாற்றுவதற்கான	கட்டுண்ட !!{variable}[acc] மாற்றுவதற்கான
+content/first-order-logic/axiomatic-deduction/proving-things.tex	13	{\olfileid[ta]{pl}{axd}{pro}} \olsection{\usetoken{P}{derivation} எடுத்துக்காட்டுகள்}	{\olfileid[ta]{pl}{axd}{pro}} \olsection{\usetoken{p-gen}{derivation} எடுத்துக்காட்டுகள்}
+content/first-order-logic/axiomatic-deduction/proving-things.tex	64	நோக்கும் !!{formula}வான $!A	நோக்கும் வாய்பாடான $!A
+content/first-order-logic/axiomatic-deduction/proving-things.tex	85	குறிப்பிட்ட !!{formula}வின் !!a{derivation}	குறிப்பிட்ட வாய்பாட்டின் !!a{derivation}
+content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	19	ஒவ்வொரு !!{formula}வும் ஓர்	ஒவ்வொரு வாய்பாடும் ஓர்
+content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	22	கடைசி !!{formula}வை !!{derive}	கடைசி வாய்பாட்டை !!{derive}
+content/first-order-logic/beyond/intuitionistic-logic.tex	186	கூற்று !!{formula} வோ உள்ளுணர்வுவாதத்தில்	கூற்று வாய்பாடோ உள்ளுணர்வுவாதத்தில்
+content/first-order-logic/natural-deduction/proving-things-quant.tex	182	இலக்கு !!{formula} வை அடியில்	இலக்கு !!{formula}[acc] அடியில்
+content/first-order-logic/natural-deduction/proving-things.tex	13	{\olfileid[ta]{pl}{ntd}{pro}} \olsection{\usetoken{P}{derivation} எடுத்துக்காட்டுகள்}	{\olfileid[ta]{pl}{ntd}{pro}} \olsection{\usetoken{p-gen}{derivation} எடுத்துக்காட்டுகள்}
+content/first-order-logic/proof-systems/introduction.tex	29	ஒவ்வொரு !!{formula}வும் நிலையான	ஒவ்வொரு வாய்பாடும் நிலையான
+content/first-order-logic/proof-systems/sequent-calculus.tex	29	கூட்டு !!{formula}வை அறிமுகப்படுத்தும்.	கூட்டு வாய்பாட்டை அறிமுகப்படுத்தும்.
+content/first-order-logic/proof-systems/tableaux.tex	31	கூட்டு !!{signed formula}வுக்குப் பயன்படுத்தப்படும்	கூட்டு குறியிட்ட வாய்பாட்டுக்குப் பயன்படுத்தப்படும்
+content/first-order-logic/sequent-calculus/proving-things.tex	13	{\olfileid[ta]{pl}{seq}{pro}} \olsection{\usetoken{P}{derivation} எடுத்துக்காட்டுகள்}	{\olfileid[ta]{pl}{seq}{pro}} \olsection{\usetoken{p-gen}{derivation} எடுத்துக்காட்டுகள்}
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	146	ஒவ்வொரு !!{formula} வுக்கும் ஓர்	ஒவ்வொரு !!{formula}[datum] ஓர்
+content/first-order-logic/syntax-and-semantics/main-operator.tex	63	ஒவ்வொரு !!{formula} வும் இந்நிபந்தனைகளில்	ஒவ்வொரு !!{formula}[um] இந்நிபந்தனைகளில்
+content/first-order-logic/syntax-and-semantics/subformulas.tex	14	ஒரு !!{formula} வை ``உருவாக்கும்''	ஒரு !!{formula}[acc] ``உருவாக்கும்''
+content/first-order-logic/syntax-and-semantics/subformulas.tex	16	எந்த !!{formula} வும் தன்னையே	எந்த !!{formula}[um] தன்னையே
+content/first-order-logic/syntax-and-semantics/substitution.tex	47	\end{ex} \begin{defn}[!!a{formula} வில் மாற்றீடு]	\end{ex} \begin{defn}[ஒரு வாய்பாட்டில் மாற்றீடு]
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	42	ஒரு !!{formula} வின் \printtoken{s-acc}{main	ஒரு !!{formula}[gen] \printtoken{s-acc}{main
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	48	ஒவ்வொரு !!{formula} வும் சரியாக	ஒவ்வொரு !!{formula}[um] சரியாக
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	153	ஒவ்வொரு !!{formula} வும் பின்வரும்	ஒவ்வொரு !!{formula}[um] பின்வரும்
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	184	ஒவ்வொரு !!{formula} வும் அணுவாக	ஒவ்வொரு !!{formula}[um] அணுவாக
+content/first-order-logic/tableaux/derivations.tex	83	இலுள்ள !!{signed formula}விற்கு $\TRule{\True}{\land}$	இலுள்ள குறியிட்ட வாய்பாட்டிற்கு $\TRule{\True}{\land}$
+content/first-order-logic/tableaux/propositional-rules.tex	87	!!a{signed formula}விற்கு ``பயன்படுத்தப்படுவது''	!!a{signed formula}[dat] ``பயன்படுத்தப்படுவது''
+content/first-order-logic/tableaux/proving-things.tex	13	{\olfileid[ta]{pl}{tab}{pro}} \olsection{\usetoken{P}{tableau} எடுத்துக்காட்டுகள்}	{\olfileid[ta]{pl}{tab}{pro}} \olsection{\usetoken{p-gen}{tableau} எடுத்துக்காட்டுகள்}
+content/first-order-logic/tableaux/proving-things.tex	26	(ஒவ்வொரு !!{signed formula}விற்கும் அதிகபட்சம்	(ஒவ்வொரு குறியிட்ட வாய்பாட்டிற்கும் அதிகபட்சம்
+content/first-order-logic/tableaux/proving-things.tex	43	!!a{signed formula}விற்குரிய விதி	!!a{signed formula}[dat]ரிய விதி
+content/first-order-logic/tableaux/proving-things.tex	80	ஒரே !!{signed formula}வின் !!{main	ஒரே குறியிட்ட வாய்பாட்டின் !!{main
+content/first-order-logic/tableaux/proving-things.tex	96	ஒவ்வொரு !!{signed formula}விற்குரிய விதியும்	ஒவ்வொரு குறியிட்ட வாய்பாட்டிற்குரிய விதியும்
+content/first-order-logic/tableaux/proving-things.tex	118	!!a{signed formula}விற்கு அருகில்	!!a{signed formula}[dat] அருகில்
+content/first-order-logic/tableaux/proving-things.tex	119	பொருந்தும் !!{signed formula}வைக் கொண்ட	பொருந்தும் குறியிட்ட வாய்பாட்டைக் கொண்ட
+content/first-order-logic/tableaux/proving-things.tex	121	அந்த !!{signed formula}விற்குத் திரும்ப	அந்த குறியிட்ட வாய்பாட்டிற்குத் திரும்ப
+content/first-order-logic/tableaux/rules-and-proofs.tex	36	!!a{signed formula}விலிருந்து பல	!!a{signed formula}[abl] பல
+content/first-order-logic/tableaux/rules-and-proofs.tex	37	முந்தைய !!{formula}வின் ஒவ்வொரு	முந்தைய வாய்பாட்டின் ஒவ்வொரு
+content/first-order-logic/tableaux/rules-and-proofs.tex	41	முந்திய !!{signed formula}விற்கே பயன்படுத்த	முந்திய குறியிட்ட வாய்பாட்டிற்கே பயன்படுத்த
+content/first-order-logic/tableaux/rules-and-proofs.tex	42	எந்த !!{signed formula}விற்கும் அது	எந்த குறியிட்ட வாய்பாட்டிற்கும் அது
+content/first-order-logic/tableaux/soundness.tex	90	பயன்படுத்தப்படும் !!{signed formula}வை $\sFmla{S}{!A}	பயன்படுத்தப்படும் குறியிட்ட வாய்பாட்டை $\sFmla{S}{!A}
+content/history/set-theory/cantor-plane.tex	13	\olref[his][set][pathology]{sec} பகுதியில் நாம்	\olref[his][set][pathology]{sec} இல் நாம்
+content/history/set-theory/hilbert-curve.tex	13	\olref[pathology]{sec} அத்தியாயத்தில், ஒரு	\olref[pathology]{sec} இல், ஒரு
+content/history/set-theory/hilbert-curve.tex	159	\olref[limits]{sec} பகுதியில் $\epsilon$/$\delta$	\olref[limits]{sec} இல் $\epsilon$/$\delta$
+content/history/set-theory/mythology.tex	48	\olref[his][set][pathology]{sec} பகுதியில் இருப்பவற்றைப்	\olref[his][set][pathology]{sec} இல் இருப்பவற்றைப்
+content/history/set-theory/pathologies.tex	58	\olref[his][set][mythology]{sec} பகுதியில் மீண்டும்	\olref[his][set][mythology]{sec} இல் மீண்டும்
+content/history/set-theory/pathologies.tex	60	\olref[his][set][cantorplane]{sec} பகுதியில் தரப்படுகிறது.)	\olref[his][set][cantorplane]{sec} இல் தரப்படுகிறது.)
+content/history/set-theory/pathologies.tex	108	\olref[his][set][hilbertcurve]{sec} பகுதியில் மேலும்	\olref[his][set][hilbertcurve]{sec} இல் மேலும்
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	18	அணு !!{formula} வின் கோடல்	அணு !!{formula}[gen] கோடல்
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	25	அணு !!{formula} வின் கோடல்	அணு !!{formula}[gen] கோடல்
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	44	ஆனது !!a{formula} வின் கோடல்	ஆனது !!a{formula}[gen] கோடல்
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	75	நிறுவுக. !!a{formula} வின் எந்த	நிறுவுக. !!a{formula}[gen] எந்த
+content/incompleteness/arithmetization-syntax/introduction.tex	53	எனில், !!a{formula} வின் நீளத்தையும்,	எனில், !!a{formula}[gen] நீளத்தையும்,
+content/incompleteness/arithmetization-syntax/introduction.tex	54	அந்த !!{formula} விலுள்ள $i$-ஆம்	அந்த வாய்பாட்டிலுள்ள $i$-ஆம்
+content/incompleteness/arithmetization-syntax/proofs-in-ax.tex	47	\begin{explain} !!{derivation}s கான ஒரு	\begin{explain} !!{derivation}s[datadj] ஒரு
+content/incompleteness/arithmetization-syntax/proofs-in-ax.tex	52	அதன் இறுதி-!!{formula} வின் கோடல்	அதன் இறுதி-!!{formula}[gen] கோடல்
+content/incompleteness/arithmetization-syntax/proofs-in-lk.tex	96	\begin{explain} !!{derivation}s கான ஒரு	\begin{explain} !!{derivation}s[datadj] ஒரு
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	89	\begin{explain} !!{derivation}s கான ஒரு	\begin{explain} !!{derivation}s[datadj] ஒரு
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	94	அதன் இறுதி-!!{formula} வின் கோடல்	அதன் இறுதி-!!{formula}[gen] கோடல்
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	137	கொண்ட !!{formula} வாக இருந்தால்	கொண்ட !!{formula}[pred] இருந்தால்
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	253	இன் இறுதி-!!{formula} விலோ $d$	இன் இறுதி-வாய்பாட்டிலோ $d$
+content/incompleteness/incompleteness-provability/provability-conditions.tex	60	என்ற !!{formula} வைத் துல்லியமாக	என்ற !!{formula}[acc]த் துல்லியமாக
+content/incompleteness/representability-in-q/basic-representable.tex	23	என்ற !!{formula} வாலும், கூட்டல்	என்ற வாய்பாட்டாலும், கூட்டல்
+content/incompleteness/representability-in-q/basic-representable.tex	24	என்ற !!{formula} வாலும் பிரதிநிதித்துவப்படுத்தப்படுகின்றன.	என்ற வாய்பாட்டாலும் பிரதிநிதித்துவப்படுத்தப்படுகின்றன.
+content/incompleteness/representability-in-q/minimization-representable.tex	14	என்ற !!{formula} வால் $\Th{Q}$	என்ற !!{formula}[ins] $\Th{Q}$
+content/intuitionistic-logic/introduction/natural-deduction.tex	164	\end{defish} \subsection{\usetoken{P}{derivation} எடுத்துக்காட்டுகள்}	\end{defish} \subsection{\usetoken{p-gen}{derivation} எடுத்துக்காட்டுகள்}
+content/intuitionistic-logic/tableaux/soundness.tex	119	நீட்டித்த !!{tableau} விலும் அது	நீட்டித்த அட்டவணை மரத்திலும் அது
+content/methods/proofs/introduction.tex	18	நினைவிருக்கலாம்: !!a{formula}வை நிறுவுவது	நினைவிருக்கலாம்: !!a{formula}[acc] நிறுவுவது
+content/methods/proofs/introduction.tex	70	வடிவிலுள்ள !!a{formula}வாக $!A$	வடிவிலுள்ள !!a{formula}[pred] $!A$
+content/methods/proofs/introduction.tex	76	வடிவிலுள்ள !!a{formula}வாக $!A$	வடிவிலுள்ள !!a{formula}[pred] $!A$
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	45	ஒவ்வொரு !!{formula}க்கும் முன்	ஒவ்வொரு வாய்பாட்டிற்கும் முன்
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	49	ஒவ்வொரு !!{formula}க்கும் முன்	ஒவ்வொரு வாய்பாட்டிற்கும் முன்
+content/normal-modal-logic/syntax-and-semantics/schemas.tex	183	அந்த !!{formula} வின் ஒவ்வொரு	அந்த !!{formula}[gen] ஒவ்வொரு
+content/normal-modal-logic/tableaux/introduction.tex	24	பயன்படுத்தப்படும் !!{signed formula}வில் உள்ள	பயன்படுத்தப்படும் குறியிட்ட வாய்பாட்டில் உள்ள
+content/normal-modal-logic/tableaux/introduction.tex	24	உள்ள !!{formula}வைவிடச் சிக்கல்	உள்ள வாய்பாட்டைவிடச் சிக்கல்
+content/normal-modal-logic/tableaux/rules-for-K.tex	111	கொண்ட !!a{formula}விற்குப் பயன்படுத்தப்படும்	கொண்ட !!a{formula}[dat]ப் பயன்படுத்தப்படும்
+content/normal-modal-logic/tableaux/soundness.tex	69	முன்னொட்டுள்ள !!{formula}வையும்~$f$ ஐ	முன்னொட்டுள்ள வாய்பாட்டையும்~$f$ ஐ
+content/normal-modal-logic/tableaux/soundness.tex	120	பயன்படுத்தப்படும் !!{signed formula}வை $\sFmla{S}{!A}[\sigma]	பயன்படுத்தப்படும் குறியிட்ட வாய்பாட்டை $\sFmla{S}{!A}[\sigma]
+content/proof-theory/cut-elimination/ce-largest.tex	21	வெட்டு !!{formula} வின் ஆழம்.	வெட்டு !!{formula}[gen] ஆழம்.
+content/proof-theory/cut-elimination/midsequent.tex	159	தொடரணியிலுள்ள !!a{formula} வின் உள்-\printtoken{s-pred}{formula}	தொடரணியிலுள்ள !!a{formula}[gen] உள்-\printtoken{s-pred}{formula}
+content/proof-theory/natural-deduction/rules-proofs.tex	101	ஒரே !!{formula}வாக இருப்பது	ஒரே வாய்பாடாக இருப்பது
+content/proof-theory/natural-deduction/rules-proofs.tex	143	ஒவ்வொரு !!{formula}வும் அதற்கு	ஒவ்வொரு வாய்பாடும் அதற்கு
+content/proof-theory/natural-deduction/rules-proofs.tex	146	வரும் !!{formula}வின் நிகழ்வு,	வரும் வாய்பாட்டின் நிகழ்வு,
+content/proof-theory/natural-deduction/rules-proofs.tex	157	ஒவ்வொரு !!{formula}வும் !!a{proof}.	ஒவ்வொரு வாய்பாடும் !!a{proof}.
+content/proof-theory/natural-deduction/rules-proofs.tex	158	ஒரே !!{formula}வை மட்டும்	ஒரே வாய்பாட்டை மட்டும்
+content/proof-theory/natural-deduction/rules-proofs.tex	245	எந்த !!{formula}வும் தன்னையே	எந்த வாய்பாடும் தன்னையே
+content/proof-theory/normalization/translations.tex	399	இறுதி !!{formula} வின் அல்லது	இறுதி !!{formula}[gen] அல்லது
+content/proof-theory/proof-search/introduction.tex	24	குறிப்பிட்ட !!{formula} வுக்கோ \printtoken{s-acc}{proof}	குறிப்பிட்ட வாய்பாட்டுக்கோ \printtoken{s-acc}{proof}
+content/proof-theory/proof-search/introduction.tex	43	கொடுக்கப்பட்ட !!{formula} வுக்கான நிறுவலைத்	கொடுக்கப்பட்ட !!{formula}[datadj] நிறுவலைத்
+content/proof-theory/propositions-as-types/proofs-to-terms.tex	17	வலப்புற !!{formula} வுக்கும் இடப்புறம்	வலப்புற !!{formula}[datum] இடப்புறம்
+content/proof-theory/sequent-calculus/proof-examples.tex	16	அதிலுள்ள !!a{formula} வைச் செயலுக்குரிய	அதிலுள்ள !!a{formula}[acc]ச் செயலுக்குரிய
+content/proof-theory/sequent-calculus/proof-examples.tex	16	செயலுக்குரிய !!{formula} வாகத் தேர்ந்து,	செயலுக்குரிய !!{formula}[pred]த் தேர்ந்து,
+content/proof-theory/sequent-calculus/proof-examples.tex	69	என்ற !!{formula} வை முதன்மையாகக்	என்ற !!{formula}[acc] முதன்மையாகக்
+content/proof-theory/sequent-calculus/proof-examples.tex	177	\begin{defn}\ollabel{defn:depth} !!a{formula} வின் \emph{ஆழம்}~$\depth{!A}$	\begin{defn}\ollabel{defn:depth} !!a{formula}[gen] \emph{ஆழம்}~$\depth{!A}$
+content/proof-theory/sequent-calculus/proof-examples.tex	197	முதன்மை !!{formula} வின் ஆழம்,	முதன்மை !!{formula}[gen] ஆழம்,
+content/propositional-logic/syntax-and-semantics/formation-sequences.tex	94	ஒவ்வொரு !!{formula}வும் ஓர்	ஒவ்வொரு வாய்பாடும் ஓர்
+content/propositional-logic/syntax-and-semantics/formation-sequences.tex	147	ஆகவே !!a{formula}வின் வரையறையின்படி	ஆகவே !!a{formula}[gen] வரையறையின்படி
+content/propositional-logic/syntax-and-semantics/formulas.tex	121	உள்ள !!{formula}வைக் குறிக்கும்.	உள்ள வாய்பாட்டைக் குறிக்கும்.
+content/propositional-logic/syntax-and-semantics/introduction.tex	17	குறிக்கிறது. !!a{formula}வில் வரும்	குறிக்கிறது. !!a{formula}[loc] வரும்
+content/propositional-logic/syntax-and-semantics/introduction.tex	20	ஒவ்வொரு !!{formula}வின் மெய்மதிப்பும்	ஒவ்வொரு வாய்பாட்டின் மெய்மதிப்பும்
+content/propositional-logic/syntax-and-semantics/introduction.tex	29	மேலும், !!a{formula}வின் மெய்மதிப்பு	மேலும், !!a{formula}[gen] மெய்மதிப்பு
+content/propositional-logic/syntax-and-semantics/introduction.tex	52	கருத்து, !!a{valuation}வில் நிறைவுறுத்துதல்.	கருத்து, !!a{valuation}[loc] நிறைவுறுத்துதல்.
+content/propositional-logic/syntax-and-semantics/introduction.tex	55	எந்த !!a{valuation}வும் ஒவ்வொரு	எந்த !!a{valuation}[um] ஒவ்வொரு
+content/propositional-logic/syntax-and-semantics/introduction.tex	66	ஒவ்வொரு !!{valuation}வும் !!a{formula}வை நிறைவுறுத்தினால்,	ஒவ்வொரு மெய்மதிப்பு ஒதுக்கீடும் !!a{formula}[acc] நிறைவுறுத்தினால்,
+content/propositional-logic/syntax-and-semantics/introduction.tex	69	ஒவ்வொரு !!{valuation}வும் $!A$	ஒவ்வொரு மெய்மதிப்பு ஒதுக்கீடும் $!A$
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	43	எந்த !!{formula}வும் \emph{சமநிலையுடையது};	எந்த வாய்பாடும் \emph{சமநிலையுடையது};
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	53	\ollabel{prop:noinit} !!a{formula}வின் எந்த	\ollabel{prop:noinit} !!a{formula}[gen] எந்த
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	108	அந்த !!{formula}வை \(	அந்த வாய்பாட்டை \(
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	101	க்கான நிறைவுறுத்தலின் வரையறை \olref[fol][syn][sat]{defn:satisfaction}	க்கான நிறைவுறுத்தல் \olref[fol][syn][sat]{defn:satisfaction}
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	102	\olref[fol][syn][sat]{defn:satisfaction} ஐப் போன்றதே; பின்வருவனவும்	\olref[fol][syn][sat]{defn:satisfaction} இல் உள்ளதுபோலவே வரையறுக்கப்படுகிறது; பின்வருவனவும்
+content/sets-functions-relations/sets/russells-paradox.tex	93	\olref[sth][][]{part} என்னும் பகுதிக்கு ஒதுக்குவோம்.	\olref[sth][][]{part} க்கு ஒதுக்குவோம்.
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	14	\begin{editorial} இந்தப் பிரிவு \olref[enm-alt]{sec}	\begin{editorial} \olref[enm-alt]{sec}
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	14	பயன்படுத்தி $\Bin^\omega$,	பயன்படுத்தி இந்தப் பிரிவு $\Bin^\omega$,
+content/sets-functions-relations/size-of-sets/non-enumerability.tex	14	\begin{editorial} இந்தப் பிரிவு \olref[enm]{sec}	\begin{editorial} \olref[enm]{sec}
+content/sets-functions-relations/size-of-sets/non-enumerability.tex	14	வரையறையைப் பயன்படுத்தி, $\Bin^\omega$,	வரையறையைப் பயன்படுத்தி இந்தப் பிரிவு $\Bin^\omega$,
+content/sets-functions-relations/size-of-sets/reduction-alt.tex	14	\begin{editorial} இந்தப் பிரிவு \olref[nen-alt]{sec}	\begin{editorial} \olref[nen-alt]{sec}
+content/sets-functions-relations/size-of-sets/reduction-alt.tex	14	முடிவுகளுக்கு ஏற்ப, குறைத்தல்	முடிவுகளுக்கு ஏற்ப இந்தப் பிரிவு குறைத்தல்
+content/turing-machines/machines-computations/combining-machines.tex	115	தவிர்க்கிறோம். இறுதி வரைபடம் \olref{fig:combined}	தவிர்க்கிறோம். \olref{fig:combined}
+content/turing-machines/machines-computations/combining-machines.tex	115	உள்ளதுபோல் அமைய	உள்ளதுபோல் இறுதி வரைபடம் அமைய
+content/turing-machines/machines-computations/disciplined-machines.tex	14	\olref[hal]{sec} என்ற பிரிவில், ஒதுக்கப்பட்ட	\olref[hal]{sec} இல், ஒதுக்கப்பட்ட
+content/turing-machines/machines-computations/representing-tms.tex	232	மீதமிருக்கும். இதனால்	மீதமிருக்கும். \olref{fig:doubler} இல் இதனால்
+content/turing-machines/machines-computations/representing-tms.tex	233	வரைபடம் \olref{fig:doubler} இல் காட்டப்பட்டுள்ளது.	வரைபடம் காட்டப்பட்டுள்ளது.
+open-logic-config.sty	873	வாய்பாட்டுக்கு} \definetoken{s-gen}{signed	வாய்பாட்டுக்கு} \definetoken{s-abl}{signed formula}{குறியிட்ட வாய்பாட்டிலிருந்து} \definetoken{s-gen}{signed
+open-logic-config.sty	915	ஒதுக்கீட்டை} \definetoken{s-locum}{valuation}{மெய்மதிப்பு	ஒதுக்கீட்டை} \definetoken{s-loc}{valuation}{மெய்மதிப்பு ஒதுக்கீட்டில்} \definetoken{s-locum}{valuation}{மெய்மதிப்பு
+open-logic-config.sty	931	\definetoken{s-datum}{variable}{மாறிக்கும்} \definetoken{s-gen}{variable}{மாறியின்}	\definetoken{s-datum}{variable}{மாறிக்கும்} \definetoken{s-acc}{variable}{மாறியை} \definetoken{s-gen}{variable}{மாறியின்}
