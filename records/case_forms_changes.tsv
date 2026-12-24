@@ -127,3 +127,312 @@ content/turing-machines/machines-computations/representing-tms.tex	233	வரை
 open-logic-config.sty	873	வாய்பாட்டுக்கு} \definetoken{s-gen}{signed	வாய்பாட்டுக்கு} \definetoken{s-abl}{signed formula}{குறியிட்ட வாய்பாட்டிலிருந்து} \definetoken{s-gen}{signed
 open-logic-config.sty	915	ஒதுக்கீட்டை} \definetoken{s-locum}{valuation}{மெய்மதிப்பு	ஒதுக்கீட்டை} \definetoken{s-loc}{valuation}{மெய்மதிப்பு ஒதுக்கீட்டில்} \definetoken{s-locum}{valuation}{மெய்மதிப்பு
 open-logic-config.sty	931	\definetoken{s-datum}{variable}{மாறிக்கும்} \definetoken{s-gen}{variable}{மாறியின்}	\definetoken{s-datum}{variable}{மாறிக்கும்} \definetoken{s-acc}{variable}{மாறியை} \definetoken{s-gen}{variable}{மாறியின்}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	45	\tagitem{prvNot}{$!A$ ஓர் !!{formula}	\tagitem{prvNot}{$!A$ ஒரு !!{formula}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	45	உம் ஓர் !!{formula}.}{}	உம் ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	49	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	52	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	55	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	58	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	60	$!A$ ஓர் \printtoken{s-predum}{formula}	$!A$ ஒரு \printtoken{s-predum}{formula}
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	61	!A$ ஓர் !!{formula}.	!A$ ஒரு !!{formula}.
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	63	எதுவும் ஓர் !!{formula}	எதுவும் ஒரு !!{formula}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	57	\tagitem{prvNot}{$!A$ ஓர் !!{formula}	\tagitem{prvNot}{$!A$ ஒரு !!{formula}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	57	உம் ஓர் !!{formula}.}{}	உம் ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	61	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	64	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	67	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	70	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	72	$!A$ ஓர் \printtoken{s-predum}{formula}	$!A$ ஒரு \printtoken{s-predum}{formula}
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	73	!A$ ஓர் !!{formula}.	!A$ ஒரு !!{formula}.
+content/applied-modal-logic/epistemic-logic/relational-models.tex	15	உலகங்களில் எந்த !!{propositional	உலகங்களில் எந்தக் !!{propositional
+content/applied-modal-logic/epistemic-logic/relational-models.tex	24	உலகங்களில் எந்த !!{propositional	உலகங்களில் எந்தக் !!{propositional
+content/applied-modal-logic/temporal-logic/possible-histories.tex	28	என்பது ஒரு அமைப்பின்	என்பது ஓர் அமைப்பின்
+content/applied-modal-logic/temporal-logic/possible-histories.tex	71	மெய்யாகும் ஓர் மாற்று	மெய்யாகும் ஒரு மாற்று
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	44	\tagitem{prvNot}{$!A$ ஓர் !!{formula}	\tagitem{prvNot}{$!A$ ஒரு !!{formula}
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	44	உம் ஓர் !!{formula}.}{}	உம் ஒரு !!{formula}.}{}
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	48	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	51	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	54	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	57	!B)$ ஓர் !!{formula}.}{}	!B)$ ஒரு !!{formula}.}{}
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	59	$!A$ ஓர் !!{formula}	$!A$ ஒரு !!{formula}
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	62	எதுவும் ஓர் !!{formula}	எதுவும் ஒரு !!{formula}
+content/computability/computability-theory/def-functions-self-reference.tex	56	படிமுறைக்கான ஓர் \emph{சுட்டெண்ணைக்}	படிமுறைக்கான ஒரு \emph{சுட்டெண்ணைக்}
+content/computability/computability-theory/equiv-ce-defs.tex	45	அழைக்கப்படுகின்றன: ஒரு எண்	அழைக்கப்படுகின்றன: ஓர் எண்
+content/computability/computability-theory/no-universal-function.tex	22	பண்புடைய எந்த சார்பு	பண்புடைய எந்தச் சார்பு
+content/computability/computability-theory/normal-form.tex	16	இலுள்ள எந்த கணிக்கத்தக்க	இலுள்ள எந்தக் கணிக்கத்தக்க
+content/computability/computability-theory/normal-form.tex	80	இப்பொருளில், எந்த பகுதி	இப்பொருளில், எந்தப் பகுதி
+content/computability/recursive-functions/normal-form.tex	27	சார்புக்கும் ஓர் \emph{சுட்டெண்}~$e$	சார்புக்கும் ஒரு \emph{சுட்டெண்}~$e$
+content/computability/recursive-functions/normal-form.tex	40	பெறலாம். எந்த பகுதி	பெறலாம். எந்தப் பகுதி
+content/computability/recursive-functions/normal-form.tex	46	எழுதலாம். எந்த பகுதி	எழுதலாம். எந்தப் பகுதி
+content/computability/recursive-functions/pr-relations.tex	111	அளவையடை ஓர் முடிவுறு	அளவையடை ஒரு முடிவுறு
+content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex	26	இன் !!{derivation} ஆனது ஓர்	இன் !!{derivation}[subj] ஓர்
+content/first-order-logic/axiomatic-deduction/deduction-theorem.tex	65	கொண்ட !!^a{derivation} ஆனது~$!B$ ஐ	கொண்ட !!^a{derivation}[subj]~$!B$ ஐ
+content/first-order-logic/axiomatic-deduction/deduction-theorem.tex	75	இன் !!a{derivation} ஆனது மோடஸ்	இன் !!a{derivation}[subj] மோடஸ்
+content/first-order-logic/axiomatic-deduction/identity.tex	39	\begin{prop}\ollabel{prop:iden1} எந்த சொல்~$t$	\begin{prop}\ollabel{prop:iden1} எந்தச் சொல்~$t$
+content/first-order-logic/axiomatic-deduction/proof-theoretic-notions.tex	133	அந்த !!{derivation} ஆனது~$\Gamma_0$ இலிருந்தும்	அந்த !!{derivation}[subj]~$\Gamma_0$ இலிருந்தும்
+content/first-order-logic/axiomatic-deduction/provability.tex	230	$c$ க்காக \printtoken{s-pred}{free	$c$ க்காகக் \printtoken{s-pred}{free
+content/first-order-logic/axiomatic-deduction/provability.tex	256	$c$ க்காக \printtoken{s-pred}{free	$c$ க்காகக் \printtoken{s-pred}{free
+content/first-order-logic/axiomatic-deduction/provability.tex	289	$c$ க்காக !!{free	$c$ க்காகக் !!{free
+content/first-order-logic/axiomatic-deduction/provability.tex	298	$c$ க்காக \printtoken{s-predum}{free	$c$ க்காகக் \printtoken{s-predum}{free
+content/first-order-logic/axiomatic-deduction/provability.tex	300	$c$ க்காக !!{free	$c$ க்காகக் !!{free
+content/first-order-logic/axiomatic-deduction/proving-things.tex	23	பயன்படுத்துவது ஒரு உத்தியாகும்;	பயன்படுத்துவது ஓர் உத்தியாகும்;
+content/first-order-logic/axiomatic-deduction/proving-things.tex	99	வரியிலுள்ள !!{formula} ஆனது~$\Gamma$ வின்	வரியிலுள்ள !!{formula}[subj]~$\Gamma$ வின்
+content/first-order-logic/axiomatic-deduction/soundness.tex	44	$x$ க்காக !!{free	$x$ க்காகக் !!{free
+content/first-order-logic/beyond/higher-order-logic.tex	51	$\Nat$ ஓர் முடிவுறு	$\Nat$ ஒரு முடிவுறு
+content/first-order-logic/beyond/introduction.tex	17	அல்ல) ஓர் நிறுவல்	அல்ல) ஒரு நிறுவல்
+content/first-order-logic/beyond/many-sorted-logic.tex	47	கூறுகிறது. பலவகை \printtoken{p-gen}{domain}	கூறுகிறது. பலவகைப் \printtoken{p-gen}{domain}
+content/first-order-logic/beyond/many-sorted-logic.tex	65	மேலும், பல-வகை !!{structure}s	மேலும், பல-வகைக் !!{structure}s
+content/first-order-logic/beyond/second-order-logic.tex	15	மட்டுமல்லாமல், அந்த !!{domain}	மட்டுமல்லாமல், அந்தப் !!{domain}
+content/first-order-logic/beyond/second-order-logic.tex	102	அந்நிலையில், ஓர் \printtoken{s-acc}{structure}க்	அந்நிலையில், ஒரு \printtoken{s-acc}{structure}க்
+content/first-order-logic/beyond/second-order-logic.tex	140	ஓரிடத் தொடர்புகளை \printtoken{s-gen}{domain}	ஓரிடத் தொடர்புகளைப் \printtoken{s-gen}{domain}
+content/first-order-logic/completeness/compactness.tex	26	அதன் ஓர் முடிவுறு	அதன் ஒரு முடிவுறு
+content/first-order-logic/completeness/compactness.tex	111	இன் ஓர் முடிவுறு	இன் ஒரு முடிவுறு
+content/first-order-logic/completeness/complete-consistent-sets.tex	23	மட்டுமே \emph{!!{complete}} ஆனது. \end{defn}	மட்டுமே \emph{!!{complete}து}. \end{defn}
+content/first-order-logic/completeness/complete-consistent-sets.tex	46	வரையறுக்கப்படும் \iftag{FOL}{!!a{structure}}{!!a{valuation}} ஐக் கட்டமைக்கலாம்.	வரையறுக்கப்படும் \iftag{FOL}{!!a{structure}[acc]}{!!a{valuation}[acc]}க் கட்டமைக்கலாம்.
+content/first-order-logic/completeness/complete-consistent-sets.tex	47	இந்த \iftag{FOL}{!!{structure}}{!!{valuation}} ஆனது~$\Gamma^*$ விலுள்ள	இந்த \iftag{FOL}{!!{structure}[subj]}{!!{valuation}[subj]}~$\Gamma^*$ விலுள்ள
+content/first-order-logic/completeness/construction-of-model.tex	24	அணு !!{sentence} ஆனது $\Struct{M(\Gamma^*)}$	அணு !!{sentence}[subj] $\Struct{M(\Gamma^*)}$
+content/first-order-logic/completeness/henkin-expansions.tex	159	உருவாக்கும் !!{structure} ஆனது அதன்	உருவாக்கும் !!{structure}[subj] அதன்
+content/first-order-logic/completeness/identity.tex	198	இருக்கும் எந்த \printtoken{s-um}{structure}	இருக்கும் எந்தக் \printtoken{s-um}{structure}
+content/first-order-logic/completeness/introduction.tex	53	வின் ஓர் முடிவுறு	வின் ஒரு முடிவுறு
+content/first-order-logic/completeness/lindenbaums-lemma.tex	77	\Gamma^*$ ஓர் முடிவுறு	\Gamma^*$ ஒரு முடிவுறு
+content/first-order-logic/completeness/maximally-consistent-sets.tex	48	கட்டமைக்கலாம். இந்த !!{structure} ஆனது~$\Gamma^*$ இல்	கட்டமைக்கலாம். இந்தக் !!{structure}[subj]~$\Gamma^*$ இல்
+content/first-order-logic/completeness/outline.tex	27	ஒவ்வொரு \iftag{FOL}{!!{sentence}}{!!{formula}} ஐயும் நிறைவுறுத்தும்	ஒவ்வொரு \iftag{FOL}{!!{sentence}[accum]}{!!{formula}[accum]} நிறைவுறுத்தும்
+content/first-order-logic/completeness/outline.tex	28	நிறைவுறுத்தும் \iftag{FOL}{!!a{structure}}{!!a{valuation}} ஐ நாம்	நிறைவுறுத்தும் \iftag{FOL}{!!a{structure}[acc]}{!!a{valuation}[acc]} நாம்
+content/first-order-logic/completeness/outline.tex	97	செயல்படுமாறு அந்த \printtoken{p-dat}{function}	செயல்படுமாறு அந்தச் \printtoken{p-dat}{function}
+content/first-order-logic/completeness/outline.tex	104	கொண்ட சார்புகளை \printtoken{p-dat}{function}	கொண்ட சார்புகளைச் \printtoken{p-dat}{function}
+content/first-order-logic/completeness/outline.tex	107	தரும் சார்பை !!{function}~$\Obj	தரும் சார்பைச் !!{function}~$\Obj
+content/first-order-logic/completeness/outline.tex	115	வாக்கியத்தையும் இந்த !!{structure}	வாக்கியத்தையும் இந்தக் !!{structure}
+content/first-order-logic/completeness/outline.tex	127	திருத்திய இந்த \printtoken{s-loc}{structure}	திருத்திய இந்தக் \printtoken{s-loc}{structure}
+content/first-order-logic/introduction/satisfaction.tex	57	வேண்டும் என்பதை !!{structure}~$\Struct{M}$	வேண்டும் என்பதைக் !!{structure}~$\Struct{M}$
+content/first-order-logic/introduction/sentences.tex	21	நினைவிருக்கலாம். ஒரு அளவையடையைத்	நினைவிருக்கலாம். ஓர் அளவையடையைத்
+content/first-order-logic/introduction/substitution.tex	18	இதை ஒரு அனுமான	இதை ஓர் அனுமான
+content/first-order-logic/models-theories/expressing-props-of-structures.tex	21	நிச்சயமாக, எந்த \printtoken{p-acc}{structure}	நிச்சயமாக, எந்தக் \printtoken{p-acc}{structure}
+content/first-order-logic/models-theories/expressing-relations.tex	79	மொழியின் அடிப்படை \printtoken{p-acc}{predicate}ப்	மொழியின் அடிப்படைப் \printtoken{p-acc}{predicate}ப்
+content/first-order-logic/models-theories/introduction.tex	40	\begin{explain} ஒரு அடிகோள்	\begin{explain} ஓர் அடிகோள்
+content/first-order-logic/models-theories/introduction.tex	58	களே அந்த !!{structure}s	களே அந்தக் !!{structure}s
+content/first-order-logic/models-theories/set-theory.tex	133	(இந்த !!{formula} ஆனது ``$f(x)	(இந்த !!{formula}[subj] ``$f(x)
+content/first-order-logic/models-theories/size-of-structures.tex	69	அல்ல). ஓர் முடிவுறு	அல்ல). ஒரு முடிவுறு
+content/first-order-logic/models-theories/theories.tex	102	!!{sentence} எந்த \printtoken{s-locum}{structure}	!!{sentence} எந்தக் \printtoken{s-locum}{structure}
+content/first-order-logic/natural-deduction/derivations.tex	30	கீழுள்ள !!{sentence} ஆனது~$!A$. \item	கீழுள்ள !!{sentence}[subj]~$!A$. \item
+content/first-order-logic/natural-deduction/identity.tex	70	\end{align*} !!{derivation}[acc] பின்னோக்கி	\end{align*} !!{derivation}[acc]ப் பின்னோக்கி
+content/first-order-logic/natural-deduction/provability-propositional.tex	65	பின்வரும் !!{derivation}[acc] கருதுக:	பின்வரும் !!{derivation}[acc]க் கருதுக:
+content/first-order-logic/natural-deduction/proving-things.tex	25	!!{main operator} ஆனது~$\lif$; எனவே	!!{main operator}[subj]~$\lif$; எனவே
+content/first-order-logic/natural-deduction/quantifier-rules.tex	86	முடிவிலோ ஓர் !!{undischarged}	முடிவிலோ ஒரு !!{undischarged}
+content/first-order-logic/natural-deduction/quantifier-rules.tex	102	விதிகள், !!{variable}s[dat] பதிலாக	விதிகள், !!{variable}s[dat]ப் பதிலாக
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	37	முடிவில் ஓர் \printtoken{s-acc}{operator}	முடிவில் ஒரு \printtoken{s-acc}{operator}
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	38	இருந்து ஓர் \printtoken{s-acc}{operator}	இருந்து ஒரு \printtoken{s-acc}{operator}
+content/first-order-logic/sequent-calculus/derivations.tex	41	புதிய !!{derivation}[acc] பெறலாம்:	புதிய !!{derivation}[acc]ப் பெறலாம்:
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	50	அதே !!{sentence}s[acc] கொண்ட	அதே !!{sentence}s[acc]க் கொண்ட
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	101	இன் !!{derivation} ஆனது $\Delta	இன் !!{derivation}[subj] $\Delta
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	116	பின்வரும் !!{derivation}[acc] கருதுக:	பின்வரும் !!{derivation}[acc]க் கருதுக:
+content/first-order-logic/sequent-calculus/proving-things.tex	189	\end{prooftree} !!{derivation}[acc] தொடர்ந்து	\end{prooftree} !!{derivation}[acc]த் தொடர்ந்து
+content/first-order-logic/sequent-calculus/rules-and-proofs.tex	25	இன் !!{sentence}s[acc] கொண்ட	இன் !!{sentence}s[acc]க் கொண்ட
+content/first-order-logic/sequent-calculus/soundness.tex	243	அதாவது எந்த !!{structure}~$\Struct	அதாவது எந்தக் !!{structure}~$\Struct
+content/first-order-logic/sequent-calculus/structural-rules.tex	18	என்பதால், !!{sentence}s[acc] தேவையான	என்பதால், !!{sentence}s[acc]த் தேவையான
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	18	\emph{சொற்களும்} \emph{!!{formula}s} உம் உருவாகின்றன.	\emph{சொற்களும்} \emph{!!{formula}s[um]} உருவாகின்றன.
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	67	ஒரே ஒரு இரு-இட	ஒரே ஓர் இரு-இட
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	68	0$, ஒரு ஓரிட	0$, ஓர் ஓரிட
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	73	ஒரே ஒரு இரு-இட	ஒரே ஓர் இரு-இட
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	78	ஒரே ஒரு இரு-இட	ஒரே ஓர் இரு-இட
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	143	ஏதேனும் ஒரு அளவையடையுடன்	ஏதேனும் ஓர் அளவையடையுடன்
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	66	$!A_i$ ஒரு அணு	$!A_i$ ஓர் அணு
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	68	க்கான ஒரு \emph{அமைப்புத்	க்கான ஓர் \emph{அமைப்புத்
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	21	அந்த மாறிலிக்கு !!{structure}	அந்த மாறிலிக்குக் !!{structure}
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	29	நிறைவுறுத்தப்படுகின்றன என்பதை \printtoken{s-gen}{structure}	நிறைவுறுத்தப்படுகின்றன என்பதைக் \printtoken{s-gen}{structure}
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	86	\begin{explain} ஒரு ஒதுக்கீடு~$s$	\begin{explain} ஓர் ஒதுக்கீடு~$s$
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	154	குறைந்தது ஒரு !!{element}~$m	குறைந்தது ஓர் !!{element}~$m
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	218	\end{align*} ஒரு அணு	\end{align*} ஓர் அணு
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	21	அழைக்கப்படுகின்றன---அவை எந்த \printtoken{s-locum}{structure}	அழைக்கப்படுகின்றன---அவை எந்தக் \printtoken{s-locum}{structure}
+content/first-order-logic/syntax-and-semantics/structures.tex	17	\article{structure} \emph{!!{structure}} ஐக் குறிப்பிடுவதன்	\article{structure} \emph{!!{structure}[acc]}க் குறிப்பிடுவதன்
+content/first-order-logic/syntax-and-semantics/structures.tex	79	ஒரே ஒரு இரு-இடத்	ஒரே ஓர் இரு-இடத்
+content/first-order-logic/syntax-and-semantics/subformulas.tex	31	ஏதேனும் ஒரு இரு-இட	ஏதேனும் ஓர் இரு-இட
+content/first-order-logic/syntax-and-semantics/subformulas.tex	81	போது, அந்த சார்பின்	போது, அந்தச் சார்பின்
+content/first-order-logic/syntax-and-semantics/substitution.tex	33	இல்~$x$ க்காக \emph{!!{free	இல்~$x$ க்காகக் \emph{!!{free
+content/first-order-logic/syntax-and-semantics/substitution.tex	49	$x$ க்காக \printtoken{s-pred}{free	$x$ க்காகக் \printtoken{s-pred}{free
+content/first-order-logic/syntax-and-semantics/substitution.tex	103	$x$ க்காக \printtoken{s-pred}{free	$x$ க்காகக் \printtoken{s-pred}{free
+content/first-order-logic/syntax-and-semantics/substitution.tex	115	இல் ஒரு அளவையடையால்	இல் ஓர் அளவையடையால்
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	15	\emph{சொற்களும்} \emph{!!{formula}s} உம் அடங்கும்.	\emph{சொற்களும்} \emph{!!{formula}s[um]} அடங்கும்.
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	44	\tagitem{prvFalse}{$\lfalse$ ஒரு அணு	\tagitem{prvFalse}{$\lfalse$ ஓர் அணு
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	46	\tagitem{prvTrue}{$\ltrue$ ஒரு அணு	\tagitem{prvTrue}{$\ltrue$ ஓர் அணு
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	50	t_n}$ ஒரு அணு	t_n}$ ஓர் அணு
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	53	t_2}$ ஒரு அணு	t_2}$ ஓர் அணு
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	129	$!A$ ஒரு அணு	$!A$ ஓர் அணு
+content/first-order-logic/tableaux/propositional-rules.tex	91	\article{tableau}~\printtoken{s-poss}{tableau} எந்த !!{signed	\article{tableau}~\printtoken{s-poss}{tableau} எந்தக் !!{signed
+content/first-order-logic/tableaux/proving-things.tex	39	\end{oltableau} எந்த \printtoken{p-dat}{signed	\end{oltableau} எந்தக் \printtoken{p-dat}{signed
+content/first-order-logic/tableaux/proving-things.tex	121	கீழ்ப்பகுதியில் அந்த குறியிட்ட	கீழ்ப்பகுதியில் அந்தக் குறியிட்ட
+content/first-order-logic/tableaux/rules-and-proofs.tex	42	கிளையின் எந்த குறியிட்ட	கிளையின் எந்தக் குறியிட்ட
+content/incompleteness/arithmetization-syntax/introduction.tex	56	காண்கிறோம். ஒரு எண்	காண்கிறோம். ஓர் எண்
+content/incompleteness/arithmetization-syntax/proofs-in-ax.tex	208	வடிவிலான ஒரு உள்ளமை	வடிவிலான ஓர் உள்ளமை
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	31	அது ஓர் !!{undischarged}	அது ஒரு !!{undischarged}
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	123	கொண்ட !!{derivation} ஆனது~$d$ இன்	கொண்ட !!{derivation}[subj]~$d$ இன்
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	156	வின் இறுதி-!!{formula} ஆனது அதன்	வின் இறுதி-!!{formula}[subj] அதன்
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	302	அதன் ஒரு உட்தொடராகும்.	அதன் ஓர் உட்தொடராகும்.
+content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex	72	ஏதோ ஒரு எண்~$m$	ஏதோ ஓர் எண்~$m$
+content/incompleteness/incompleteness-provability/lob-thm.tex	41	திட்டவடிவத்தின் ஓர் நிகழ்வாகும்;	திட்டவடிவத்தின் ஒரு நிகழ்வாகும்;
+content/incompleteness/incompleteness-provability/rosser-thm.tex	30	தீர்மானிக்கத்தக்க ஓர் தொடர்பைப்	தீர்மானிக்கத்தக்க ஒரு தொடர்பைப்
+content/incompleteness/introduction/definitions.tex	40	எடுத்துக்காட்டாக, !!{domain} ஆனது~$\Nat$ ஆகவும்,	எடுத்துக்காட்டாக, !!{domain}[subj]~$\Nat$ ஆகவும்,
+content/incompleteness/introduction/definitions.tex	90	அதாவது !!a{sentence} ஆனது $\Gamma_0$	அதாவது !!a{sentence}[subj] $\Gamma_0$
+content/incompleteness/introduction/definitions.tex	186	வழிவகுக்கிறது: !!a{sentence} ஆனது~$\Th{TA}$ இலோ,	வழிவகுக்கிறது: !!a{sentence}[subj]~$\Th{TA}$ இலோ,
+content/incompleteness/introduction/definitions.tex	281	என்ற சார்பை \emph{!!{represents}}:	என்ற சார்பைப் \emph{!!{represents}}:
+content/incompleteness/introduction/definitions.tex	292	என்ற தொடர்பை \emph{!!{represents}}:	என்ற தொடர்பைப் \emph{!!{represents}}:
+content/incompleteness/introduction/overview.tex	43	அத்தகைய !!a{sentence} ஆனது ($\Gamma)$	அத்தகைய !!a{sentence}[subj] ($\Gamma)$
+content/incompleteness/introduction/undecidability.tex	93	ஒரு !!{sentence} ஆனது $\Gamma$	ஒரு !!{sentence}[subj] $\Gamma$
+content/incompleteness/representability-in-q/basic-representable.tex	26	மேலுள்ள !!{formula} ஆனது கூட்டலைப்	மேலுள்ள !!{formula}[subj] கூட்டலைப்
+content/incompleteness/representability-in-q/minimization-representable.tex	71	இந்த !!{sentence} ஆனது~$\Struct{N}$ இல்	இந்த !!{sentence}[subj]~$\Struct{N}$ இல்
+content/incompleteness/representability-in-q/representing-relations.tex	14	பிரதிநிதித்துவப்படுத்தல்} ஓர் \emph{தொடர்பு}	பிரதிநிதித்துவப்படுத்தல்} ஒரு \emph{தொடர்பு}
+content/incompleteness/representability-in-q/representing-relations.tex	38	இன் ஓர் நிறுவலையும்	இன் ஒரு நிறுவலையும்
+content/incompleteness/representability-in-q/representing-relations.tex	39	இன் ஓர் நிறுவலையும்	இன் ஒரு நிறுவலையும்
+content/incompleteness/representability-in-q/sigma1-completeness.tex	266	இந்த !!{sentence} ஆனது $\bexists{x<t}{\lnot	இந்த !!{sentence}[subj] $\bexists{x<t}{\lnot
+content/incompleteness/representability-in-q/sigma1-completeness.tex	273	இந்த !!{sentence} ஆனது~$\Th{Q}$ இல்	இந்த !!{sentence}[subj]~$\Th{Q}$ இல்
+content/intuitionistic-logic/introduction/syntax.tex	42	தருக்கத்தின் \emph{!!{formula}s} இன் கணம்~$\Frm[L_0]$	தருக்கத்தின் \emph{!!{formula}s[gen]} கணம்~$\Frm[L_0]$
+content/intuitionistic-logic/semantics/relational-models.tex	17	ஒரு பொருண்மையியலை !!{relational	ஒரு பொருண்மையியலைத் !!{relational
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	29	\item !!{derivation} ஆனது எடுகோள்~$!A$	\item !!{derivation}[subj] எடுகோள்~$!A$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	34	\item !!{derivation} ஆனது $\Intro{\land}$	\item !!{derivation}[subj] $\Intro{\land}$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	48	\item !!{derivation} ஆனது $\Elim{\land}$	\item !!{derivation}[subj] $\Elim{\land}$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	59	\item !!{derivation} ஆனது $\Intro{\lor}$	\item !!{derivation}[subj] $\Intro{\lor}$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	69	\item !!{derivation} ஆனது~$\Elim{\lor}$ இல்	\item !!{derivation}[subj]~$\Elim{\lor}$ இல்
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	93	\item !!{derivation} ஆனது $\Intro{\lif}$	\item !!{derivation}[subj] $\Intro{\lif}$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	107	\item !!{derivation} ஆனது $\Elim{\lif}$	\item !!{derivation}[subj] $\Elim{\lif}$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	125	\item !!{derivation} ஆனது $\FalseInt$	\item !!{derivation}[subj] $\FalseInt$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	138	\item !!{derivation} ஆனது $\Intro\lnot$	\item !!{derivation}[subj] $\Intro\lnot$
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	139	\item !!{derivation} ஆனது $\Elim\lnot$	\item !!{derivation}[subj] $\Elim\lnot$
+content/intuitionistic-logic/tableaux/soundness.tex	124	!!{signed formula} ஆனது $\sFmla{S}{!A}[\sigma]	!!{signed formula}[subj] $\sFmla{S}{!A}[\sigma]
+content/lambda-calculus/syntax/unique-readability.tex	51	சொற்களில், ஒரு உருவாக்கம்	சொற்களில், ஓர் உருவாக்கம்
+content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	43	அதே !!{sentence}s[acc] கொண்ட	அதே !!{sentence}s[acc]க் கொண்ட
+content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	94	இன் !!{derivation} ஆனது $\Delta	இன் !!{derivation}[subj] $\Delta
+content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	109	பின்வரும் !!{derivation}[acc] கருதுக:	பின்வரும் !!{derivation}[acc]க் கருதுக:
+content/many-valued-logic/syntax-and-semantics/introduction.tex	18	அது அந்த \printtoken{p-dat}{propositional	அது அந்தக் \printtoken{p-dat}{propositional
+content/many-valued-logic/syntax-and-semantics/sublogics.tex	87	ஏதோ ஓர் !!{valuation}~$\pAssign	ஏதோ ஒரு !!{valuation}~$\pAssign
+content/many-valued-logic/syntax-and-semantics/valuations-sat.tex	15	செல்லும் ஓர் \emph{!!{valuation}}	செல்லும் ஒரு \emph{!!{valuation}}
+content/many-valued-logic/three-valued-logics/lukasiewicz.tex	197	சரியன்று. ஒரு எதிரெடுத்துக்காட்டு:	சரியன்று. ஓர் எதிரெடுத்துக்காட்டு:
+content/methods/proofs/cant-do-it.tex	50	திரும்புங்கள். ஒரு இரவு	திரும்புங்கள். ஓர் இரவு
+content/model-theory/basics/overspill.tex	39	மட்டுமே, அந்த \printtoken{s-loc}{structure}	மட்டுமே, அந்தக் \printtoken{s-loc}{structure}
+content/model-theory/basics/partial-iso.tex	140	$\Lang{L}$ ஓர் முடிவுறு	$\Lang{L}$ ஒரு முடிவுறு
+content/model-theory/basics/partial-iso.tex	250	ஆகியவை ஓர் முடிவுறு	ஆகியவை ஒரு முடிவுறு
+content/model-theory/basics/substructures.tex	43	மாறிலிகளோ !!{function}s ஓ இல்லையெனில்,	மாறிலிகளோ சார்புக் குறிகளோ இல்லையெனில்,
+content/model-theory/lindstrom/lindstrom-proof.tex	29	நினைவுகூர்க: ஓர் முடிவுறு	நினைவுகூர்க: ஒரு முடிவுறு
+content/model-theory/lindstrom/lindstrom-proof.tex	82	களின் ஒரு உட்தொடரை	களின் ஓர் உட்தொடரை
+content/model-theory/lindstrom/lindstrom-proof.tex	96	அதன் !!{language} ஆனது $\Domain{M}$,	அதன் !!{language}[subj] $\Domain{M}$,
+content/model-theory/lindstrom/ls-property.tex	91	\printtoken{p-gen}{domain} சேர்ப்பை \printtoken{s-pred}{domain}க்	\printtoken{p-gen}{domain} சேர்ப்பைப் \printtoken{s-pred}{domain}க்
+content/model-theory/models-of-arithmetic/introduction.tex	38	சார்புகளால் அந்த \printtoken{p-gen}{domain}	சார்புகளால் அந்தப் \printtoken{p-gen}{domain}
+content/model-theory/models-of-arithmetic/standard-models.tex	18	ஓரினமான எந்த \printtoken{s-accum}{structure}	ஓரினமான எந்தக் \printtoken{s-accum}{structure}
+content/model-theory/models-of-arithmetic/standard-models.tex	22	க்கான ஓர் !!{structure},~$\Struct{N}$	க்கான ஒரு !!{structure},~$\Struct{N}$
+content/model-theory/models-of-arithmetic/standard-models.tex	88	மதிப்பு, அந்த !!{structure}	மதிப்பு, அந்தக் !!{structure}
+content/normal-modal-logic/axioms-systems/systems-distinct.tex	43	க்கு !!{derivable} ஆனது ஆனால்	க்கு !!{derivable}து ஆனால்
+content/normal-modal-logic/completeness/canonical-models.tex	16	உருவாக்கும் !!{formula}s ஆகவே இருக்குமாறு,	உருவாக்கும் வாய்பாடுகளாகவே இருக்குமாறு,
+content/normal-modal-logic/completeness/introduction.tex	36	உலகுகள் எந்த \printtoken{p-acc}{propositional	உலகுகள் எந்தக் \printtoken{p-acc}{propositional
+content/normal-modal-logic/completeness/introduction.tex	64	மாதிரியில், ஒரு உலகில்---அதுவும்	மாதிரியில், ஓர் உலகில்---அதுவும்
+content/normal-modal-logic/filtrations/introduction.tex	75	உதவும் ஒரு உத்தி,	உதவும் ஓர் உத்தி,
+content/normal-modal-logic/frame-definability/definability.tex	120	வலப்பக்கத்திலுள்ள !!a{formula} ஆனது~$\mModel{F}$ இல்	வலப்பக்கத்திலுள்ள !!a{formula}[subj]~$\mModel{F}$ இல்
+content/normal-modal-logic/frame-definability/definability.tex	122	வலப்பக்கத்திலுள்ள !!a{formula} ஆனது~$\mModel{F}$ இல்	வலப்பக்கத்திலுள்ள !!a{formula}[subj]~$\mModel{F}$ இல்
+content/normal-modal-logic/frame-definability/first-order-definability.tex	16	ஒற்றை ஈரிடை \printtoken{s-acc}{predicate}க்	ஒற்றை ஈரிடைப் \printtoken{s-acc}{predicate}க்
+content/normal-modal-logic/frame-definability/first-order-definability.tex	26	ஒற்றை ஈரிடை !!{predicate}~$Q$	ஒற்றை ஈரிடைப் !!{predicate}~$Q$
+content/normal-modal-logic/frame-definability/properties-accessibility.tex	61	W$ ஒரு ஏதேனும்	W$ ஓர் ஏதேனும்
+content/normal-modal-logic/frame-definability/properties-accessibility.tex	100	இன் ஓர் நிகழ்வு	இன் ஒரு நிகழ்வு
+content/normal-modal-logic/frame-definability/second-order-definability.tex	20	அணுகுறவுக்கான ஈரிடை !!{predicate}~$Q$	அணுகுறவுக்கான ஈரிடைப் !!{predicate}~$Q$
+content/normal-modal-logic/frame-definability/second-order-definability.tex	100	ஒற்றை ஈரிடை !!{predicate}~$P$	ஒற்றை ஈரிடைப் !!{predicate}~$P$
+content/normal-modal-logic/frame-definability/second-order-definability.tex	145	ஏதேனும் ஒரு ஒதுக்கீடு~$s$	ஏதேனும் ஓர் ஒதுக்கீடு~$s$
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	52	ஒரே ஓர் !!{formula}~$!A$	ஒரே ஒரு !!{formula}~$!A$
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	54	ஒரே ஓர் !!{formula}~$!A$	ஒரே ஒரு !!{formula}~$!A$
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	61	ஒரே ஓர் !!{formula}~$!A$	ஒரே ஒரு !!{formula}~$!A$
+content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex	18	கொண்ட ஒரு !!{denumerable}	கொண்ட ஓர் !!{denumerable}
+content/normal-modal-logic/syntax-and-semantics/normal-modal-logics.tex	63	அங்கும் ஓர் \printtoken{p-gen}{formula}	அங்கும் ஒரு \printtoken{p-gen}{formula}
+content/normal-modal-logic/syntax-and-semantics/substitution.tex	13	இன் ஓர் \emph{நிகழ்வு}	இன் ஒரு \emph{நிகழ்வு}
+content/normal-modal-logic/syntax-and-semantics/truth-in-model.tex	36	ஏதோ ஒரு உலகில்	ஏதோ ஓர் உலகில்
+content/normal-modal-logic/tableaux/soundness.tex	78	ஏதோ ஓர் !!{formula}~$!A$	ஏதோ ஒரு !!{formula}~$!A$
+content/proof-theory/cut-elimination/ce-largest.tex	121	இல் ஓர் நிறுவல்~$\pi'$	இல் ஒரு நிறுவல்~$\pi'$
+content/proof-theory/cut-elimination/ce-largest.tex	344	அந்த !!{proof} ஆனது $\Gamma	அந்த !!{proof}[subj] $\Gamma
+content/proof-theory/cut-elimination/ce-largest.tex	446	மூலம், ஓர் \printtoken{s-loc}{proof}	மூலம், ஒரு \printtoken{s-loc}{proof}
+content/proof-theory/cut-elimination/ce-largest.tex	456	மூலம், ஓர் \printtoken{s-loculla}{proof}	மூலம், ஒரு \printtoken{s-loculla}{proof}
+content/proof-theory/cut-elimination/ce-topmost.tex	92	வெட்டு !!{height} ஆனது $<	வெட்டு !!{height}[subj] $<
+content/proof-theory/cut-elimination/ce-topmost.tex	1143	மூலம், ஓர் \printtoken{s-loc}{proof}	மூலம், ஒரு \printtoken{s-loc}{proof}
+content/proof-theory/cut-elimination/ce-topmost.tex	1154	பயன்படுத்தி, ஓர் \printtoken{s-loculla}{proof}	பயன்படுத்தி, ஒரு \printtoken{s-loculla}{proof}
+content/proof-theory/cut-elimination/ce-topmost.tex	1164	இல் ஓர் \printtoken{s-pred}{proof}	இல் ஒரு \printtoken{s-pred}{proof}
+content/proof-theory/cut-elimination/midsequent.tex	155	அப்படியானால், அந்த கூற்றுக்கணிப்பு	அப்படியானால், அந்தக் கூற்றுக்கணிப்பு
+content/proof-theory/natural-deduction/introduction.tex	31	(அதன் \emph{இறுதி-!!{formula}} ஐ) தனியாக	(அதன் \emph{இறுதி-!!{formula}[acc]}) தனியாக
+content/proof-theory/natural-deduction/rules-proofs.tex	49	சொல்கிறது. ஓர் \printtoken{s-loc}{proof}	சொல்கிறது. ஒரு \printtoken{s-loc}{proof}
+content/proof-theory/natural-deduction/rules-proofs.tex	124	ஏதோ ஓர் !!{formula}~$!A$,	ஏதோ ஒரு !!{formula}~$!A$,
+content/proof-theory/proof-search/tableaux.tex	36	கிடைத்தால், அந்த !!{structure},	கிடைத்தால், அந்தக் !!{structure},
+content/proof-theory/propositions-as-types/introduction.tex	24	இன் ஒரு உட்சொல்லை	இன் ஓர் உட்சொல்லை
+content/proof-theory/propositions-as-types/normalization.tex	160	இருக்கும் எந்த தகு	இருக்கும் எந்தத் தகு
+content/proof-theory/propositions-as-types/proof-terms.tex	151	!!{formula} ஒரு இணையலான	!!{formula} ஓர் இணையலான
+content/proof-theory/propositions-as-types/reduction.tex	214	$\lambd$-சொல் ஒரு \emph{இயல்புவடிவு}	$\lambd$-சொல் ஓர் \emph{இயல்புவடிவு}
+content/proof-theory/sequent-calculus/invertibility.tex	131	வேறு ஓர் !!{formula}	வேறு ஒரு !!{formula}
+content/proof-theory/sequent-calculus/invertibility.tex	276	வடிவிலான ஓர் !!{formula}	வடிவிலான ஒரு !!{formula}
+content/proof-theory/sequent-calculus/proof-examples.tex	145	மீண்டும் ஓர் !!{proof}	மீண்டும் ஒரு !!{proof}
+content/proof-theory/sequent-calculus/quantifiers.tex	46	$\Subst{\pi}{t}{c}$ ஒரு ஒழுங்கான	$\Subst{\pi}{t}{c}$ ஓர் ஒழுங்கான
+content/proof-theory/sequent-calculus/rules-G1i.tex	111	ஒரே ஓர் !!{formula}	ஒரே ஒரு !!{formula}
+content/proof-theory/sequent-calculus/rules-G3i.tex	88	ஒரே ஓர் !!{formula}	ஒரே ஒரு !!{formula}
+content/proof-theory/sequent-calculus/rules-proofs.tex	55	ஏதோ ஓர் !!{formula}~$!A$,	ஏதோ ஒரு !!{formula}~$!A$,
+content/proof-theory/sequent-calculus/rules-proofs.tex	133	!B$. ஓர் \printtoken{s-loc}{proof}	!B$. ஒரு \printtoken{s-loc}{proof}
+content/proof-theory/sequent-calculus/rules-proofs.tex	141	எனப்படும். ஓர் \printtoken{s-acc}{proof}த்	எனப்படும். ஒரு \printtoken{s-acc}{proof}த்
+content/proof-theory/sequent-calculus/rules-proofs.tex	148	தேவை. ஓர் \printtoken{s-loc}{proof}	தேவை. ஒரு \printtoken{s-loc}{proof}
+content/propositional-logic/syntax-and-semantics/introduction.tex	57	மட்டுமே, !!^a{formula} ஆனது !!a{valuation}~$\pAssign{v}$	மட்டுமே, !!^a{formula}[subj] !!a{valuation}~$\pAssign{v}$
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	53	!!a{formula}[gen] எந்த தகு	!!a{formula}[gen] எந்தத் தகு
+content/second-order-logic/metatheory/compactness.tex	24	ஒரு !!{derivation} ஆனது~% $\Gamma$	ஒரு !!{derivation}[subj]~% $\Gamma$
+content/second-order-logic/metatheory/loewenheim-skolem.tex	54	ஆகும் எந்த !!{structure}~$\Struct{M}$	ஆகும் எந்தக் !!{structure}~$\Struct{M}$
+content/second-order-logic/metatheory/second-order-arithmetic.tex	46	நிறைவுறுத்தும் எந்த \printtoken{s-um}{structure},	நிறைவுறுத்தும் எந்தக் \printtoken{s-um}{structure},
+content/second-order-logic/sol-and-set-theory/cardinalities.tex	15	முடிவிலாததா, !!{enumerable} ஆ அல்லது	முடிவிலாததா, !!{enumerable}தா அல்லது
+content/second-order-logic/sol-and-set-theory/cardinalities.tex	16	அல்லது !!{nonenumerable} ஆ என்று	அல்லது !!{nonenumerable}தா என்று
+content/second-order-logic/sol-and-set-theory/cardinalities.tex	18	முடிவிலாததா, !!{enumerable} ஆ அல்லது	முடிவிலாததா, !!{enumerable}தா அல்லது
+content/second-order-logic/sol-and-set-theory/cardinalities.tex	18	அல்லது !!{nonenumerable} ஆ என்ற	அல்லது !!{nonenumerable}தா என்ற
+content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	107	குறியீடாக்கும் அளவுக்கு !!{domain}	குறியீடாக்கும் அளவுக்குப் !!{domain}
+content/second-order-logic/syntax-and-semantics/inf-count.tex	78	கட்டமைப்பில் அந்த !!{structure}	கட்டமைப்பில் அந்தக் !!{structure}
+content/second-order-logic/syntax-and-semantics/introduction.tex	63	வாக்கியங்களும் எந்த \printtoken{s-locum}{structure}	வாக்கியங்களும் எந்தக் \printtoken{s-locum}{structure}
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	47	\end{explain} \begin{defn}[ஓர் சொல்லின்	\end{explain} \begin{defn}[ஒரு சொல்லின்
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	140	மாறிகளுக்கான பொருள்கோளை !!{structure}	மாறிகளுக்கான பொருள்கோளைக் !!{structure}
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	193	\] எந்த !!{structure}~$\Struct{M}$	\] எந்தக் !!{structure}~$\Struct{M}$
+content/set-theory/choice/countablechoice.tex	81	குறைந்தது ஒரு உறுப்பு	குறைந்தது ஓர் உறுப்பு
+content/set-theory/choice/countablechoice.tex	174	முயல்பவர் ஒரு அதிவேகப்	முயல்பவர் ஓர் அதிவேகப்
+content/set-theory/choice/justifications.tex	13	இல்லை. ஒரு \emph{உள்ளார்ந்த}	இல்லை. ஓர் \emph{உள்ளார்ந்த}
+content/set-theory/choice/vitali.tex	119	சரியாக ஒரு உறுப்பைக்	சரியாக ஓர் உறுப்பைக்
+content/set-theory/choice/vitali.tex	163	சரியாக ஒரு உறுப்பையே	சரியாக ஓர் உறுப்பையே
+content/set-theory/choice/vitali.tex	222	நிறுவுகிறோம்: எந்த \emph{கட்டற்ற	நிறுவுகிறோம்: எந்தக் \emph{கட்டற்ற
+content/set-theory/ord-arithmetic/addition.tex	85	ஆச்சரியமில்லாத ஒரு உண்மை	ஆச்சரியமில்லாத ஓர் உண்மை
+content/set-theory/ord-arithmetic/using-addition.tex	128	இந்த !!{injection} ஆனது $\alpha$	இந்த !!{injection}[subj] $\alpha$
+content/set-theory/ordinals/replacement.tex	50	\begin{cor} எந்த சொல்	\begin{cor} எந்தச் சொல்
+content/set-theory/ordinals/replacement.tex	79	அடிகோள்களுக்கு ஒரு \emph{ஆற்றல்வாய்ந்த}	அடிகோள்களுக்கு ஓர் \emph{ஆற்றல்வாய்ந்த}
+content/set-theory/replacement/absinf.tex	73	அனுப்பும் ஒரு இணைப்பு	அனுப்பும் ஓர் இணைப்பு
+content/set-theory/replacement/introduction.tex	19	கூறினால், ஓர் \emph{வெளிப்புற}	கூறினால், ஒரு \emph{வெளிப்புற}
+content/set-theory/spine/stagesbasics.tex	96	$V_\alpha$-கள் ஓர் \emph{மீளச்செயல்}	$V_\alpha$-கள் ஒரு \emph{மீளச்செயல்}
+content/set-theory/z/separation.tex	20	அடிகோள்களின் ஓர் \emph{திட்டம்}.	அடிகோள்களின் ஒரு \emph{திட்டம்}.
+content/sets-functions-relations/functions/composition.tex	32	இன் !!a{element} ஆனது $C$	இன் !!a{element}[subj] $C$
+content/sets-functions-relations/functions/function-basics.tex	15	இணைக்கும் ஒரு இணைப்பு.	இணைக்கும் ஓர் இணைப்பு.
+content/sets-functions-relations/functions/function-basics.tex	17	ஒரே ஒரு எண்	ஒரே ஓர் எண்
+content/sets-functions-relations/infinite/card-sb.tex	52	இன்னும் ஒரு உண்மை	இன்னும் ஓர் உண்மை
+content/sets-functions-relations/infinite/dedekinds-proof.tex	109	இங்கு ஒரு இடைவெளியைக்	இங்கு ஓர் இடைவெளியைக்
+content/sets-functions-relations/relations/operations.tex	58	A^2$ ஒரு இருமத்	A^2$ ஓர் இருமத்
+content/sets-functions-relations/relations/relations-as-sets.tex	140	தொடர்பின் !!{element}s[acc] பட்டியலிடுக.	தொடர்பின் !!{element}s[acc]ப் பட்டியலிடுக.
+content/sets-functions-relations/relations/trees.tex	132	இன் ஒரு \emph{உள்மரவுரு}.	இன் ஓர் \emph{உள்மரவுரு}.
+content/sets-functions-relations/sets/basics.tex	35	தனது !!{element}s[pred] கொண்ட	தனது !!{element}s[pred]க் கொண்ட
+content/sets-functions-relations/sets/basics.tex	77	\begin{ex} ஒரு எண்	\begin{ex} ஓர் எண்
+content/sets-functions-relations/sets/pairs-and-products.tex	89	அனைத்து !!{element}s[acc] பட்டியலிடுக.	அனைத்து !!{element}s[acc]ப் பட்டியலிடுக.
+content/sets-functions-relations/sets/unions-and-intersections.tex	65	அனைத்து !!{element}s[acc] கொண்டு	அனைத்து !!{element}s[acc]க் கொண்டு
+content/sets-functions-relations/sets/unions-and-intersections.tex	154	கணங்களுக்கான ஓர் \emph{குறியீட்டுக்	கணங்களுக்கான ஒரு \emph{குறியீட்டுக்
+content/sets-functions-relations/size-of-sets/comparing-size.tex	92	உம் ஒரு உட்கணம்	உம் ஓர் உட்கணம்
+content/sets-functions-relations/size-of-sets/enumerability-alt.tex	22	கணத்தின் !!{element}s[acc] பட்டியலிடுவதன்	கணத்தின் !!{element}s[acc]ப் பட்டியலிடுவதன்
+content/sets-functions-relations/size-of-sets/enumerability.tex	25	கணங்களின் !!{element}s[acc] பட்டியலிட்டு	கணங்களின் !!{element}s[acc]ப் பட்டியலிட்டு
+content/sets-functions-relations/size-of-sets/enumerability.tex	230	கணத்தின் !!{element}s[acc] பட்டியலிடும்போது,	கணத்தின் !!{element}s[acc]ப் பட்டியலிடும்போது,
+content/sets-functions-relations/size-of-sets/equinumerous-sets.tex	84	ஏதோ ஒரு !!{bijection}	ஏதோ ஓர் !!{bijection}
+content/sets-functions-relations/size-of-sets/introduction.tex	27	எல்லா !!{element}s[acc] பட்டியலிடுவதன்	எல்லா !!{element}s[acc]ப் பட்டியலிடுவதன்
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	38	இன் !!{element}s[acc] பட்டியலிடும்	இன் !!{element}s[acc]ப் பட்டியலிடும்
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	114	ஏதோ ஒரு உட்கணத்திற்கான	ஏதோ ஓர் உட்கணத்திற்கான
+content/sets-functions-relations/size-of-sets/pairing.tex	58	அது ஒரு எண்கணித	அது ஓர் எண்கணித
+content/sets-functions-relations/size-of-sets/pairing.tex	67	ஒரே ஒரு \emph{எண்ணால்}	ஒரே ஓர் \emph{எண்ணால்}
+content/sets-functions-relations/size-of-sets/zig-zag.tex	99	ஆகவே ஒரு அச்சை	ஆகவே ஓர் அச்சை
+content/turing-machines/machines-computations/representing-tms.tex	211	இருந்தாலும்) ஒரு \emph{இரட்டிப்பான்}.	இருந்தாலும்) ஓர் \emph{இரட்டிப்பான்}.
+content/turing-machines/machines-computations/turing-machines.tex	30	\item ஓர் \emph{தொடக்க	\item ஒரு \emph{தொடக்க
+content/turing-machines/undecidability/decision-problem.tex	13	கொடுக்கப்பட்ட ஓர் !!{sentence}	கொடுக்கப்பட்ட ஒரு !!{sentence}
+content/turing-machines/undecidability/enumerating-tms.tex	136	இன் ஒரு உட்கணமாக	இன் ஓர் உட்கணமாக
+content/turing-machines/undecidability/representing-tms.tex	191	கூறும் ஓர் \printtoken{s-acc}{sentence}க்	கூறும் ஒரு \printtoken{s-acc}{sentence}க்
+content/turing-machines/undecidability/trakhtenbrot.tex	246	தன்னிச்சையான ஓர் !!{sentence}	தன்னிச்சையான ஒரு !!{sentence}
+content/turing-machines/undecidability/universal-tm.tex	56	முதல் !!{element} ஆனது நிலைகளின்	முதல் !!{element}[subj] நிலைகளின்
+content/turing-machines/undecidability/unsolvability-decision-problem.tex	44	தன்னிச்சையான ஓர் !!{sentence}	தன்னிச்சையான ஒரு !!{sentence}
+content/turing-machines/undecidability/unsolvability-decision-problem.tex	70	ஏற்புடைய ஓர் !!{sentence} ஆ?'' என்ற	ஏற்புடைய ஒரு வாக்கியமா?'' என்ற
+textbooks/incompleteness-computability/include/ce-theories.tex	72	ஒரு !!{derivation} ஆனது $\Gamma$~\emph{இலிருந்தான}	ஒரு !!{derivation}[subj] $\Gamma$~\emph{இலிருந்தான}
+textbooks/incompleteness-computability/include/ce-theories.tex	73	$\Gamma$~\emph{இலிருந்தான} !!a{derivation} ஆ என்று	$\Gamma$~\emph{இலிருந்தான} ஒரு வருவித்தலா என்று
+textbooks/incompleteness-computability/include/summary-1.tex	4	கோட்பாடு \textbf{!!{complete}} ஆக இருக்கும்	கோட்பாடு \textbf{!!{complete}[pred]} இருக்கும்
+textbooks/incompleteness-computability/include/summary-3.tex	5	வாய்பாடுகளையோ !!{derivation}s ஐயோ அல்ல.	வாய்பாடுகளையோ !!{derivation}s[acc]யோ அல்ல.
+textbooks/intermediate-logic/include/summary-14.tex	4	கோட்பாடு \textbf{!!{complete}} ஆக இருக்கும்	கோட்பாடு \textbf{!!{complete}[pred]} இருக்கும்
+textbooks/intermediate-logic/include/summary-16.tex	5	வாய்பாடுகளையோ !!{derivation}s ஐயோ அல்ல.	வாய்பாடுகளையோ !!{derivation}s[acc]யோ அல்ல.
+open-logic-config.sty	936	\definetoken{s-um}{variable}{மாறியும்}	\definetoken{s-um}{variable}{மாறியும்} % "-ஆனது" (subject), 24 December 2026 \definetoken{s-subj}{derivation}{வருவித்தலானது} \definetoken{s-subj}{sentence}{வாக்கியமானது} \definetoken{s-subj}{formula}{வாய்பாடானது} \definetoken{s-subj}{structure}{கட்டமைப்பானது} \definetoken{s-subj}{element}{உறுப்பானது} \definetoken{s-subj}{valuation}{மெய்மதிப்பு ஒதுக்கீடானது} \definetoken{s-subj}{main operator}{முதன்மைச் செயலியானது} \definetoken{s-subj}{domain}{பொருட்களமானது} \definetoken{s-subj}{signed formula}{குறியிட்ட வாய்பாடானது} \definetoken{s-subj}{language}{மொழியானது} \definetoken{s-subj}{proof}{நிறுவலானது} \definetoken{s-subj}{height}{உயரமானது} \definetoken{s-subj}{injection}{ஒன்றுக்கொன்றான சார்பானது}

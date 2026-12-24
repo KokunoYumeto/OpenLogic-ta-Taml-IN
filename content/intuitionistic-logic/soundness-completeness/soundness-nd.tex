@@ -26,12 +26,12 @@
   நிறுவுகிறோம்.
 
   \begin{enumerate}
-  \item !!{derivation} ஆனது எடுகோள்~$!A$ ஐ மட்டுமே கொண்டிருந்தால்,
+  \item !!{derivation}[subj] எடுகோள்~$!A$ ஐ மட்டுமே கொண்டிருந்தால்,
     $!A \Proves !A$; $!A \Entails !A$ என்று காட்ட வேண்டும்.
     $\mSat{M}{!A}[w]$ எனக் கொள்க. அப்போது அற்பமாகவே
     $\mSat{M}{!A}[w]$.
 
-  \item !!{derivation} ஆனது $\Intro{\land}$ இல் முடிகிறது:
+  \item !!{derivation}[subj] $\Intro{\land}$ இல் முடிகிறது:
     \iftag{probAnd}{பயிற்சி.}{!!{undischarged} எடுகோள்கள்~$\Gamma$
       இலிருந்து~$!B$ என்ற முன்கோளுக்கும், !!{undischarged}
       எடுகோள்கள்~$\Delta$ இலிருந்து~$!C$ என்ற முன்கோளுக்கும் உள்ள
@@ -45,7 +45,7 @@
       $\mSat{M}{!B}[w]$. இதேபோல் $\mSat{M}{!C}[w]$. எனவே
       $\mSat{M}{!B \land !C}[w]$.}
 
-  \item !!{derivation} ஆனது $\Elim{\land}$ இல் முடிகிறது:
+  \item !!{derivation}[subj] $\Elim{\land}$ இல் முடிகிறது:
     \iftag{probAnd}{பயிற்சி.}{!!{undischarged} எடுகோள்கள்~$\Gamma$
       இலிருந்து $!B \land !C$ என்ற முன்கோளுக்கான !!{derivation},
       $\Gamma \Proves !B \land !C$ என்று காட்டுகிறது. தொகுத்தறிதல்
@@ -56,7 +56,7 @@
       $\mSat{M}{!B}[w]$ உம் மெய். $\Elim\land$ ஆனது~$!C$ இல்
       முடிந்தால் இதேபோல் $\Gamma \Entails !C$.}
 
-  \item !!{derivation} ஆனது $\Intro{\lor}$ இல் முடிகிறது:
+  \item !!{derivation}[subj] $\Intro{\lor}$ இல் முடிகிறது:
     \iftag{probOr}{பயிற்சி.}{முன்கோள்~$!B$ என்றும்,~$!B$ இல் முடியும்
       \printtoken{s-gen}{derivation} !!{undischarged} எடுகோள்கள்~$\Gamma$ என்றும்
       கொள்க. அப்போது $\Gamma \Proves !B$; தொகுத்தறிதல் எடுகோளின்படி
@@ -66,7 +66,7 @@
       மெய். இதேபோல் முன்கோள்~$!C$ எனில்,
       $\Gamma \Entails !C$.}
 
-  \item !!{derivation} ஆனது~$\Elim{\lor}$ இல் முடிகிறது:
+  \item !!{derivation}[subj]~$\Elim{\lor}$ இல் முடிகிறது:
     \iftag{probOr}{பயிற்சி.}{முன்கோள்களில் முடியும் !!{derivation}s,
       !!{undischarged} எடுகோள்கள்~$\Gamma$ இலிருந்து $!B \lor !C$ ஐயும்,
       !!{undischarged} எடுகோள்கள் $\Delta_1 \cup \{!B\}$ இலிருந்து~$!D$
@@ -90,7 +90,7 @@
     !C \Entails !D$ என்பதால் $\mSat{M}{!D}[w]$. எனவே இரு
     நேர்வுகளிலும், நாம் காட்ட விரும்பியபடி $\mSat{M}{!D}[w]$.}
 
-  \item !!{derivation} ஆனது $\Intro{\lif}$ இல் முடிந்து~$!B\lif !C$ ஐ
+  \item !!{derivation}[subj] $\Intro{\lif}$ இல் முடிந்து~$!B\lif !C$ ஐ
     முடிவாகக் கொண்டுள்ளது. அப்போது முன்கோள்~$!C$; அந்த முன்கோளில் முடியும்
     \printtoken{s-gen}{derivation} !!{undischarged} எடுகோள்கள்~$\Gamma \cup \{!B\}$.
     ஆகவே $\Gamma \cup \{!B\} \Proves !C$; தொகுத்தறிதல் எடுகோளின்படி
@@ -104,7 +104,7 @@
     $\mSat{M}{\Gamma}[w']$. $\Gamma \cup \{!B\} \Entails !C$ என்பதால்,
     நாம் காட்ட விரும்பியபடி $\mSat{M}{!C}[w']$.
 
-  \item !!{derivation} ஆனது $\Elim{\lif}$ இல் முடிந்து~$!C$ ஐ முடிவாகக்
+  \item !!{derivation}[subj] $\Elim{\lif}$ இல் முடிந்து~$!C$ ஐ முடிவாகக்
     கொண்டுள்ளது. முன்கோள்கள் $!B \lif !C$ மற்றும் $!B$; அவற்றுக்கான
     !!{derivation}s முறையே !!{undischarged} எடுகோள்கள்~$\Gamma$,
     $\Delta$ இலிருந்து வருகின்றன. ஆகவே $\Gamma \Proves !B \lif !C$ மற்றும்
@@ -122,7 +122,7 @@
     $\mSat{M}{!B}[w]$. எனவே நாம் காட்ட விரும்பியபடி
     $\mSat{M}{!C}[w]$.
 
-  \item !!{derivation} ஆனது $\FalseInt$ இல் முடிந்து~$!A$ ஐ முடிவாகக்
+  \item !!{derivation}[subj] $\FalseInt$ இல் முடிந்து~$!A$ ஐ முடிவாகக்
     கொண்டுள்ளது. முன்கோள்~$\lfalse$; அந்த முன்கோளுக்கான \printtoken{s-gen}{derivation}
     !!{undischarged} எடுகோள்கள்~$\Gamma$. அப்போது
     $\Gamma \Proves \lfalse$. தொகுத்தறிதல் எடுகோளின்படி
@@ -135,8 +135,8 @@
     என்பதால் $\mSat{M}{\lfalse}[w]$. ஆனால் வரையறையின்படி
     $\mSat/{M}{\lfalse}[w]$ என்பதால் இது இயலாது. எனவே
     $\Gamma \Entails !A$.
-  \item !!{derivation} ஆனது $\Intro\lnot$ இல் முடிகிறது: பயிற்சி.
-  \item !!{derivation} ஆனது $\Elim\lnot$ இல் முடிகிறது: பயிற்சி.
+  \item !!{derivation}[subj] $\Intro\lnot$ இல் முடிகிறது: பயிற்சி.
+  \item !!{derivation}[subj] $\Elim\lnot$ இல் முடிகிறது: பயிற்சி.
   \end{enumerate}
 \end{proof}
 

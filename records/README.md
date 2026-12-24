@@ -35,4 +35,6 @@ In the text the terms are tokens (`!!{formula}` and so on), which print the word
 
 About 100 places had a case ending on the direct form of a term (வாய்பாடுவின், or வாய்பாடு with வின் on the next line). They were corrected on 24 December 2026 by Claude Opus 5.6 (Anthropic) at effort max, with the forms the configuration has (`!!{formula}[gen]`) or the word written out; three forms were added to `open-logic-config.sty`. Five headings, and fifteen sentences that had the noun twice beside a reference, were corrected as well.
 
-- `case_forms_changes.tsv`: one row for each place (128 rows): the file, the line, and the text before and after, with one word on each side.
+A second look on the same day gave 308 more places. In 67 an ending that stood as a word of its own behind a token is joined to it, as in the rest of the text (வாக்கியமானது, வாய்பாட்டை); the form `[subj]` for -ஆனது is new in `open-logic-config.sty`. In 89 places the consonant at the beginning of a word is now doubled after an accusative, a dative and similar forms (எந்தக் கட்டமைப்பு), 75 of them beside a token. In 152 places ஒரு and ஓர் now fit the first letter of the next word.
+
+- `case_forms_changes.tsv`: one row for each place (437 rows): the file, the line, and the text before and after, with one word on each side.
