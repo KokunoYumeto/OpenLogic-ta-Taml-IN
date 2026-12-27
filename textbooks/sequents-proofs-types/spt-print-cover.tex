@@ -36,6 +36,10 @@
 \renewcommand*{\OLPtitlecoverfont}{\fontsize{39pt}{44pt}\sffamily\bfseries}
 \renewcommand*{\OLPsubtitlecoverfont}{\fontsize{18pt}{21pt}\sffamily\bfseries}
 
+% the title on the spine in a size at which it stays clear of the edition mark
+\usepackage{etoolbox}
+\patchcmd{\OLPprintcover}{\OLPbooktitle\hfil}{{\fontsize{13.5pt}{19pt}\selectfont\OLPbooktitle}\hfil}{}{\PackageError{OpenLogic}{The spine has another form}{}}
+
 \begin{document}
 
 % \OLPprintcover, as in the other print covers (the English calls \OLPscreencover here)

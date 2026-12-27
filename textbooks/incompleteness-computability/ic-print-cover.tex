@@ -31,8 +31,12 @@
 
 % the translated title needs a smaller title font on the cover than the English one (Richard sets
 % 40pt/45pt on his IC screen cover); size from tb7/ta/COVER_FONTS.tsv
-\renewcommand*{\OLPtitlecoverfont}{\fontsize{36pt}{41pt}\sffamily\bfseries}
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{34pt}{40pt}\sffamily\bfseries}
 \renewcommand*{\OLPsubtitlecoverfont}{\fontsize{18pt}{21pt}\sffamily\bfseries}
+
+% the title on the spine in a size at which it stays clear of the edition mark
+\usepackage{etoolbox}
+\patchcmd{\OLPprintcover}{\OLPbooktitle\hfil}{{\fontsize{13.5pt}{19pt}\selectfont\OLPbooktitle}\hfil}{}{\PackageError{OpenLogic}{The spine has another form}{}}
 
 \begin{document}
 
