@@ -13,7 +13,7 @@
 \olref[acc]{sec} இன் அணுகுமுறை, யூக்ளிடிய மாதிரிகள் அல்லது தொடர் பண்புடையதும்
 யூக்ளிடியமுமான மாதிரிகள் நேர்வில் செயல்படுவதில்லை.
 \olref{fig:ser-eucl} இன் மேலேயுள்ள, யூக்ளிடியமும் தொடர் பண்புடையதுமாகிய மாதிரியைக்
-கருதுக. $\Gamma = \{p, \Box p \}$ என்க. $\Gamma$ வழியாக
+கருதுக. \iftag{prvBox}{$\Gamma = \{p, \Box p \}$}{$\Gamma = \{p, \lnot p, \Diamond\lnot p, \Box p\}$} என்க. $\Gamma$ வழியாக
 ஒரு வடிகட்டலை எடுக்கும்போது, $w_1$ உம் $w_3$ உம் மட்டுமே
 $\Gamma$ மீது உடன்படும் உலகங்கள் என்பதால்
 $[w_1] = [w_3]$ ஆகும்.
@@ -22,7 +22,7 @@ $[w_1] = [w_3]$ ஆகும்.
 $\mModel{M}$ இலிருந்து மரபுவந்த அம்புகளையும் கொண்டிருக்கும். அந்த மாதிரி
 யூக்ளிடியமல்ல. மேலும், அதை யூக்ளிடியமாக்க அதற்கு அம்புகளைச் சேர்க்கவும்
 முடியாது. $[w_2]$ மற்றும் $[w_4]$ இடையே இருதிசை அம்புகளையும், பின்னர்
-$w_2$ மற்றும்~$w_5$ இடையேயும் இருதிசை அம்புகளையும் சேர்க்க வேண்டியிருக்கும்.
+$[w_2]$ மற்றும்~$[w_5]$ இடையேயும் இருதிசை அம்புகளையும் சேர்க்க வேண்டியிருக்கும்.
 ஆனால் $\Box p$ ஆனது~$w_2$ இல் மெய்யாக இருக்க வேண்டிய நிலையில், $p$
 ஆனது~$w_5$ இல் பொய்யாக உள்ளது.
 %
@@ -67,26 +67,26 @@ $w_2$ மற்றும்~$w_5$ இடையேயும் இருதிச
     \node[world] (w1)
           [label={left: \mFalse{p}},
             label={right:$[w_1]=[w_3]$},
-            label={below: $\mSat{{}}{\Box p}$}] {$[w_1]$};
+            label={below: $\mSat{{}}{\Box p}$}] {$[w_1]$}; 
     \node[world] (w2)
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
-           right=of w1, yshift=1.5cm] {$[w_2]$};
-    %
+           right=of w1, yshift=1.5cm] {$[w_2]$}; 
+    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},
            label={below: $\mSat/{{}}{\Box p}$},
            right=of w1,yshift=-1.5cm] {$[w_4]$};
     \draw[->] (w1) to (w4);
-    \draw[reflexive above] (w4) to (w4);
+    \draw[reflexive above] (w4) to (w4);     
     \node[world] (w5)
          [label={right: \mFalse{p}},
              label=below:$\mSat/{{}}{\Box p}$,
-             right=of w4] {$[w_5]$};
+             right=of w4] {$[w_5]$}; 
     \draw[->, bend left] (w4) to (w5);
     \draw[->, bend left] (w5) to (w4);
-    \draw[reflexive above] (w5) to (w5);
+    \draw[reflexive above] (w5) to (w5);     
   \end{tikzpicture}
   \caption{\olref{fig:ser-eucl} இலுள்ள மாதிரியின் வடிகட்டல்.}
   \ollabel{fig:ser-eucl2}

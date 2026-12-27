@@ -26,8 +26,8 @@
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     மற்றும் }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{விதியால்}{விதிகளால்} மட்டுமே
-  உருவாக்கப்படுகின்றன; அவற்றையும் ஒருமுறை மட்டுமே பயன்படுத்த வேண்டும் (மேலும்
-  அவை ஒவ்வொன்றும் ஒரே ஒரு புதிய முன்னொட்டை உருவாக்கும்).
+  உருவாக்கப்படுகின்றன; \iftag{notprvBox,notprvDiamond}{அதையும்}{அவை ஒவ்வொன்றையும்} ஒருமுறை மட்டுமே பயன்படுத்த வேண்டும் (மேலும்
+  \iftag{notprvBox,notprvDiamond}{அது}{அவை ஒவ்வொன்றும்} ஒரே ஒரு புதிய முன்னொட்டை உருவாக்கும்).
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     மற்றும் }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{விதியை}{விதிகளை} பலமுறை பயன்படுத்த
@@ -40,8 +40,8 @@
   \olref[cpl]{thm:tableau-completeness} இன் நிறுவல், முன்னொட்டுள்ள
   !!{formula}s[gen] மூலக் கணத்தை நிறைவுறுத்தும் வெளிப்படையான ஒரு மாதிரியைத்
   தருகிறது. ஆகவே $\Gamma \Entails !A$ எனில் ஒரு மூடிய !!{tableau} இருந்து
-$ \Gamma \Proves !A$ என்பது மட்டுமல்ல; மூடிய அட்டவணை மரத்தை உரிய முறையில்
-தேடி, இறுதியில் ஒரு ``முழுமையான'' அட்டவணை மரத்தைப் பெற்றால்,
+$ \Gamma \Proves !A$ என்பது மட்டுமல்ல; முடிவுறு~$\Gamma$ விற்கு மூடிய அட்டவணை மரத்தை உரிய முறையில்
+தேடி, திறந்த முழுமையான கிளை ஒன்றைப் பெற்றால்,
   $\Gamma \Entails/ !A$ என்று அறிந்துகொள்வதோடு உண்மையில் ஓர்
   எதிர்மாதிரியையும் கட்டமைக்க முடியும்.
 \end{explain}
@@ -76,8 +76,7 @@ $ \Gamma \Proves !A$ என்பது மட்டுமல்ல; மூட�
   !!{tableau} இன்னும் முடிவடையவில்லை என்பது தெளிவு. அடுத்த படியில்,
   சரிபார்ப்புக்குறி இல்லாத ஒரே வரியை, அதாவது வரி~$2$ இலுள்ள முன்னொட்டுள்ள
   !!{formula}~$\sFmla{\True}{\Box(p \lor q)}[1]$ ஐக் கருதுகிறோம்.
-  %
-  மூடிய அட்டவணை மரத்தின் கட்டமைப்பின்படி, கிளையில் பயன்படுத்தப்பட்ட
+  முழுமையான அட்டவணை மரத்தின் கட்டமைப்பின்படி, கிளையில் பயன்படுத்தப்பட்ட
   ஒவ்வொரு முன்னொட்டிற்கும், அதாவது $1.1$, $1.2$ ஆகிய இரண்டிற்கும்,
   $\TRule{\True}{\Box}$ விதியைப் பயன்படுத்த வேண்டும்:
   \begin{oltableau}
@@ -210,14 +209,12 @@ $ \Gamma \Proves !A$ என்பது மட்டுமல்ல; மூட�
   !!{tableau} இன்னும் முடிவடையவில்லை என்பது தெளிவு. அடுத்த படியில்,
   சரிபார்ப்புக்குறி இல்லாத ஒரே வரியை, அதாவது வரி~$3$ இலுள்ள முன்னொட்டுள்ள
   %
-  !!{formula}~$\sFmla{\True}{\Diamond(p \land q)}[1]$ ஐக் கருதுகிறோம்.
-  %
-  மூடிய அட்டவணை மரத்தின் கட்டமைப்பின்படி, கிளையில் பயன்படுத்தப்பட்ட
+  !!{formula}~$\sFmla{\False}{\Diamond(p \land q)}[1]$ ஐக் கருதுகிறோம்.
+  முழுமையான அட்டவணை மரத்தின் கட்டமைப்பின்படி, கிளையில் பயன்படுத்தப்பட்ட
   ஒவ்வொரு முன்னொட்டிற்கும், அதாவது $1.1$, $1.2$ ஆகிய இரண்டிற்கும்,
-  $\TRule{\True}{\Diamond}$ விதியைப் பயன்படுத்த வேண்டும்:
+  $\TRule{\False}{\Diamond}$ விதியைப் பயன்படுத்த வேண்டும்:
   \begin{oltableau}
-    %
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -227,13 +224,13 @@ $ \Gamma \Proves !A$ என்பது மட்டுமல்ல; மூட�
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1},
+              [\pFmla{\True}{p}{1.1}, 
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2},
+                [\pFmla{\True}{q}{1.2}, 
                   just = {\TRule{\True}{\Diamond}[5]}, checked
-                  [\pFmla{\False}{p \land q}{1.1},
+                  [\pFmla{\False}{p \land q}{1.1}, 
                     just = {\TRule{\False}{\Diamond}[3]}
-                    [\pFmla{\False}{p \land q}{1.2},
+                    [\pFmla{\False}{p \land q}{1.2}, 
                       just = {\TRule{\False}{\Diamond}[3]}
                     ]
                   ]
@@ -295,7 +292,7 @@ $ \Gamma \Proves !A$ என்பது மட்டுமல்ல; மூட�
   $\sFmla{\True}{p}[1.1]$ ஐக் கொண்டுள்ளது), $V(q) = \{1.2\}$ (ஏனெனில்
   வரி~7 ஆனது
   %
-  $\sFmla{\True}{q}[1.1]$ ஐக் கொண்டுள்ளது) என்ற ஒதுக்கீட்டையும் கொண்ட
+  $\sFmla{\True}{q}[1.2]$ ஐக் கொண்டுள்ளது) என்ற ஒதுக்கீட்டையும் கொண்ட
   மாதிரியை வரையறுக்கிறோம். மாதிரி \olref{fig:counter-Diamond} இல்
   படமாக்கப்பட்டுள்ளது; அது $(\Diamond p \land \Diamond q) \lif
   \Diamond (p \land q)$ க்கான எதிர்மாதிரி என்பதை நீங்கள் சரிபார்க்கலாம்.

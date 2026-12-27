@@ -153,7 +153,10 @@ $s$ என்பது நீளம்~$k$ உடைய தொடர் என�
 ஒவ்வொன்றும் அதிகபட்சம் $x+1$ அடுக்குக்கு உயர்த்தப்பட்டுள்ளது.
 வேறுவிதமாகக் கூறினால், பின்வருமாறு வரையறுத்தால்:
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) = \begin{cases}
+1 & \text{$k=0$ எனில்},\\
+p_{k-1}^{k \cdot (x+1)} & \text{$k>0$ எனில்},
+\end{cases}
 \]
 மேலே விவரிக்கப்பட்ட தொடர்~$s$ இன் எண் குறியீடு அதிகபட்சம்~%
 $\fn{sequenceBound}(x,k)$.
@@ -169,8 +172,9 @@ $\fn{sequenceBound}(x,k)$.
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}
@@ -192,8 +196,8 @@ $\fn{sequenceBound}(x,k)$.
 
 \begin{prop}
   \ollabel{prop:subseq}
-  $s$ இன் $i$-ஆவது உறுப்பில் தொடங்கும் நீளம்~$n$ உடைய உட்தொடரைத்
-  திருப்பித்தரும் சார்பு $\fn{subseq}(s, i, n)$ ஒரு முதன்மை
+  $s$ இன் $i$-ஆவது உறுப்பில் தொடங்கும் நீளம்~$n$ உடைய உட்தொடரையோ,
+  அத்தகையது இல்லையெனில் $0$ ஐயோ திருப்பித்தரும் சார்பு $\fn{subseq}(s, i, n)$ ஒரு முதன்மை
   மீள்வரையறைச் சார்பு.
 \end{prop}
 

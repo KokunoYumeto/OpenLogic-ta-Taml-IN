@@ -17,8 +17,9 @@
 $\sigma$ வையே முன்னொட்டாகக் கொண்ட புதிய \printtoken{p-acc}{formula} உருவாக்குகிறது.
 இது உள்ளுணர்வின்படி தெளிவாக இருக்க வேண்டும்: எடுத்துக்காட்டாக, $!A \land
 !B$ ஆனது~$\sigma$ பெயரிடும் ஓர் உலகில் மெய் எனில், $!A$ உம் $!B$ உம்~%
-$\sigma$ வில் மெய் (வேறெந்த உலகிலும் மெய்யல்ல). கூற்றுத்
-தருக்க விதிகளை \olref{tab:prop-rules} இல் தொகுத்துள்ளோம்.
+$\sigma$ வில் மெய் (மற்ற உலகங்களைப் பற்றி இவ்விதி எதுவும் கூறுவதில்லை). கூற்றுத்
+தருக்க விதிகளை \olref{tab:prop-rules} இல் தொகுத்துள்ளோம்.\iftag{prvIff}{ ($!A \liff !B$ என்பதை
+$(!A \lif !B) \land (!B \lif !A)$ என்பதன் சுருக்கமாகக் கொள்கிறோம்.)}{}
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -90,6 +91,7 @@ $\sigma$ வில் மெய் (வேறெந்த உலகிலும�
 \sFmla{\True}{!A}[\sigma] \quad\text{மற்றும்}\quad
 \sFmla{\False}{!A}[\sigma]
 \]
+\iftag{prvFalse}{ஒரு கிளை $\sFmla{\True}{\lfalse}[\sigma]$ ஐக் கொண்டிருந்தாலும் அது மூடியது. }{}\iftag{prvTrue}{ஒரு கிளை $\sFmla{\False}{\ltrue}[\sigma]$ ஐக் கொண்டிருந்தாலும் அது மூடியது.}{}
 
 எடுகோள்களை அமைப்பதற்கான விதிகளும் வழக்கமான \printtoken{p-datadj}{tableau}தைப்
 போன்றவையே; ஆனால் எடுகோள்களுக்கு எப்போதும் முன்னொட்டு~$1$ ஐப்
@@ -205,7 +207,7 @@ $\sigma$ வில் மெய் (வேறெந்த உலகிலும�
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -234,9 +236,7 @@ $\sigma$ வில் மெய் (வேறெந்த உலகிலும�
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1},
-          %
-          just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

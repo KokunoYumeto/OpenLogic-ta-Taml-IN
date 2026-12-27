@@ -36,8 +36,11 @@ $\tf{\star}[\Log L](x,y) =
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$,
     இங்கு $x, y \in \{\True, \False\}$.
   \end{enumerate}
-  அப்போது, $\pAssign v(p) \in \{\True,\False\}$ என
+  அப்போது, ஒவ்வொரு !!{propositional variable}~$p$ க்கும்
+  $\pAssign v(p) \in \{\True,\False\}$ என
   அமையும்~$V$-மதிப்புடைய எந்த மதிப்பீடு~$\pAssign v$ க்கும்,
+  \printtoken{p-abl}{propositional variable} இவ்விணைப்பிகளை மட்டுமே பயன்படுத்தி
+  உருவாக்கப்பட்ட ஒவ்வொரு !!{formula}~$!A$ க்கும்,
   $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -92,7 +95,7 @@ $!A \ident (!B \lor !C)$ மற்றும் $!A \ident (!B \lif !C)$ ஆக�
   $!A \in \Gamma$ க்கும் $\pValue v[\Log L](!A) =
   \True$; மேலும் $\pValue v[\Log L](!B) = \False$.
   $\True \in V^+$ மற்றும் $\False \notin V^+$ என்பதால்,
-  $\pAssign v \Entails[\Log L] \Gamma$ மற்றும் $\pAssign v \Entails/[\Log L] !B$; அதாவது,
+  $\pSat{v}{\Gamma}[\Log L]$ மற்றும் $\pSat/{v}{!B}[\Log L]$; அதாவது,
   $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

@@ -77,13 +77,16 @@
 \begin{prop}
   ஏதோ ஒரு !!{formula}~$!A$ க்கும் முன்னொட்டு~$\sigma$ விற்கும், $\Gamma$
   ஆனது $\sFmla{\True}{!A}[\sigma]$, $\sFmla{\False}{!A}[\sigma]$
-  ஆகிய இரண்டையும் கொண்டிருந்தால், $\Gamma$ நிறைவுறத்தக்கதல்ல.
+  ஆகிய இரண்டையும் கொண்டிருந்தால்\iftag{prvFalse}{, அல்லது $\sFmla{\True}{\lfalse}[\sigma]$ ஐக் கொண்டிருந்தால்}{}\iftag{prvTrue}{, அல்லது $\sFmla{\False}{\ltrue}[\sigma]$ ஐக் கொண்டிருந்தால்}{}, $\Gamma$ நிறைவுறத்தக்கதல்ல.
 \end{prop}
 
 \begin{proof}
   $\mSat{M}{!A}[f(\sigma)]$, $\mSat/{M}{!A}[f(\sigma)]$ ஆகிய இரண்டும்
   ஆகுமாறு ஒரு மாதிரி~$\mModel{M}$ உம் $P(\Gamma)$ இன் பொருள்கோள்~$f$ உம்
-  இருக்க முடியாது.
+  இருக்க முடியாது.\iftag{prvFalse}{ எப்போதும் $\mSat/{M}{\lfalse}[f(\sigma)]$; எனவே
+  $\mModel{M}$ ஆனது $\sFmla{\True}{\lfalse}[\sigma]$ ஐயும் நிறைவுறுத்த முடியாது.}{}\iftag{prvTrue}{ எப்போதும்
+  $\mSat{M}{\ltrue}[f(\sigma)]$; எனவே
+  $\mModel{M}$ ஆனது $\sFmla{\False}{\ltrue}[\sigma]$ ஐயும் நிறைவுறுத்த முடியாது.}{}
 \end{proof}
 
 \begin{thm}[சரித்தன்மை]
@@ -123,9 +126,7 @@
 நிறைவுறத்தக்கதாக இருக்கிறது என்று காட்ட வேண்டும். விதி கிளையைப் பிரித்தால்,
 விளைவாக வரும் இரண்டு கிளைகளில் குறைந்தது ஒன்று நிறைவுறத்தக்கது என்று காட்ட
 வேண்டும்.
-\tagfalse{prvDiamond}
-முதலில், ஒரே கிளையில் முடிவுகளைச் சேர்க்கும் இயலக்கூடிய அனுமானங்களைக்
-கருதுவோம்.
+முதலில், கிளையைப் பிரிக்காத விதிகளைக் கருதுவோம்.
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$ க்கு
   $\TRule{\True}{\lnot}$ ஐப் பயன்படுத்தி கிளை விரிவாக்கப்படுகிறது. அப்போது
@@ -147,7 +148,7 @@
   $\mSat{M}{!C}[f(\sigma)]$ உம். இதன் பொருள்,~$f$ ஐ ஒப்பிட்டு
   $\mModel{M}$ ஆனது $\sFmla{\True}{!B}[\sigma]$,
   $\sFmla{\True}{!C}[\sigma]$ ஆகிய இரண்டையும் நிறைவுறுத்துகிறது.
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$ க்கு
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$ க்கு
   $\TRule{\False}{\lor}$ ஐப் பயன்படுத்தி கிளை விரிவாக்கப்படுகிறது: பயிற்சி.
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$ க்கு
   $\TRule{\False}{\lif}$ ஐப் பயன்படுத்தி கிளை விரிவாக்கப்படுகிறது. இது
@@ -176,7 +177,7 @@
   $\TRule{\False}{\Box}$ ஐப் பயன்படுத்தி கிளை விரிவாக்கப்படுகிறது:
   \iftag{probBox}{பயிற்சி.}{இது,~$\sigma.n$ கிளையில் ஒரு புதிய முன்னொட்டாக,
     அதாவது $\sigma.n \notin P(\Gamma)$ ஆக இருக்குமாறு, கிளையில் புதிய
-    !!{signed formula}~$\sFmla{\False}{!A}[\sigma.n]$ ஐ விளைவிக்கிறது.
+    !!{signed formula}~$\sFmla{\False}{!B}[\sigma.n]$ ஐ விளைவிக்கிறது.
     $\Gamma$ நிறைவுறத்தக்கது என்பதால், $\mSat{M}{\Gamma}[f]$ ஆகுமாறு ஒரு
     $\mModel{M}$ உம் $P(\Gamma)$ இன் பொருள்கோள்~$f$ உம் உள்ளன; குறிப்பாக
     $\mSat/{M}{\Box !B}[f(\sigma)]$. $\Gamma \cup
@@ -202,7 +203,7 @@
   \iftag{probDiamond}{பயிற்சி.}{இது,~$\sigma.n$ கிளையில் ஒரு புதிய
     முன்னொட்டாக, அதாவது $\sigma.n \notin P(\Gamma)$ ஆக இருக்குமாறு, கிளையில்
     புதிய
-    !!{signed formula}~$\sFmla{\True}{!A}[\sigma.n]$ ஐ விளைவிக்கிறது.
+    !!{signed formula}~$\sFmla{\True}{!B}[\sigma.n]$ ஐ விளைவிக்கிறது.
     $\Gamma$ நிறைவுறத்தக்கது என்பதால், $\mSat{M}{\Gamma}[f]$ ஆகுமாறு ஒரு
     $\mModel{M}$ உம் $P(\Gamma)$ இன் பொருள்கோள்~$f$ உம் உள்ளன; குறிப்பாக
     $\mSat{M}{\Diamond !B}[f(\sigma)]$. $\Gamma \cup
@@ -233,7 +234,7 @@
     $\sFmla{\False}{!B}[\sigma.n]$ ஐ நிறைவுறுத்துகிறது.}
   }{}
 \end{enumerate}
-இப்போது ஒரு கிளையை இரண்டாகப் பிரிக்கும் இயலக்கூடிய அனுமானங்களைக் கருதுவோம்.
+இப்போது கிளையைப் பிரிக்கும் விதிகளைக் கருதுவோம்.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$ க்கு
   $\TRule{\False}{\land}$ ஐப் பயன்படுத்தி கிளை விரிவாக்கப்படுகிறது. இது
@@ -276,7 +277,7 @@ $\Gamma \Proves !A$ எனில், $\Gamma \Entails !A$.
   $\Delta$ வை நிறைவுறுத்துகிறது. ஆனால் \olref{thm:tableau-soundness} படி,
   $\Delta$ ஒரு மூடிய !!{tableau}[acc]க் கொண்டிருப்பதால் நிறைவுறத்தக்கதல்ல;
   இது ஒரு முரண்பாடு. ஆகவே இறுதியில்
-  $\Gamma \Proves !A$ என்றே இருக்க வேண்டும்.
+  $\Gamma \Entails !A$ என்றே இருக்க வேண்டும்.
 \end{proof}
 
 \begin{cor}

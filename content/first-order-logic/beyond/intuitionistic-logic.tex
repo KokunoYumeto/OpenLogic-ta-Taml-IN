@@ -145,6 +145,8 @@ $\lexists[x][!A(x)]$ இன் நிறுவல் என்பது~$x$ இ�
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -226,6 +228,8 @@ $\mSat{M}{!A}[w]$ இத்தொடர்பை மொழியிலுள்�
   $w' \geq w$ மற்றும் $\mSat{M}{!A}[w']$ ஆகும் போதெல்லாம்
   $\mSat{M}{!B}[w']$.
 \end{enumerate}
+($\lnot !A$, $\ltrue$, $!A \liff !B$ ஆகியவற்றை முறையே $!A \lif \lfalse$,
+$\lfalse \lif \lfalse$, $(!A \lif !B) \land (!B \lif !A)$ எனப் படிக்க.)
 $\lnot (p \land q) \lif
 (\lnot p \lor \lnot q)$ ஆனது உள்ளுணர்வுவாதத்தில் செல்லுபடியாகாது
 என்பதற்கு ஓர் எதிரெடுத்துக்காட்டைத் தரும் கிரிப்கே !!{structure}

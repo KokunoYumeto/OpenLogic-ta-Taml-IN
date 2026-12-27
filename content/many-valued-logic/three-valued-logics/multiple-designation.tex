@@ -21,8 +21,8 @@
 \emph{முரணுரையின் தருக்கம்}~$\LogLP$ பின்வரும் அணியைக் கொண்டு
 வரையறுக்கப்படுகிறது:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ ஆகியவற்றைக் கொண்ட செந்தரக்
-  கூற்று மொழி~$\Lang L_0$.
+  \item $\lnot$, $\land$, $\lor$, $\lif$ ஆகியவற்றை மட்டுமே கொண்ட,
+  $\Lang L_0$ இன் துணைமொழி.
   \item மெய்மதிப்புகளின் கணம்~$V = \{\True, \Undef, \False\}$.
   \item $\True$, $\Undef$ ஆகியவை நியமிக்கப்பட்டவை; அதாவது,
   $V^+ = \{\True, \Undef\}$.
@@ -34,8 +34,8 @@
 ஹால்டேனின் \emph{பொருளின்மையின் தருக்கம்}~$\LogHal$ பின்வரும் அணியைக் கொண்டு
 வரையறுக்கப்படுகிறது:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ மற்றும் ஒரு $1$-இட இணைப்பி~$+$
-  ஆகியவற்றைக் கொண்ட செந்தரக் கூற்று மொழி~$\Lang L_0$.
+  \item $\lnot$, $\land$, $\lor$, $\lif$ ஆகியவற்றை மட்டுமே கொண்ட,
+  $\Lang L_0$ இன் துணைமொழி; இது ஒரு $1$-இட இணைப்பி~$+$ ஆல் விரிவாக்கப்படுகிறது.
   \item மெய்மதிப்புகளின் கணம்~$V = \{\True, \Undef, \False\}$.
   \item $\True$, $\Undef$ ஆகியவை நியமிக்கப்பட்டவை; அதாவது,
   $V^+ = \{\True, \Undef\}$.
@@ -91,8 +91,10 @@
   \begin{enumerate}
     \item தொகுத்தறிதலின் அடிப்படை: $!A \ident p$.
     \olref[syn][val]{defn:pValue} ஆல்,
-    $\pValue v(!A)[\LogKs]
-    = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$; இது (a),~(b)
+    $\pValue v(!A)[\LogKs] = \pAssign v(p)$ மற்றும்
+    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$; மேலும்
+    $\pAssign v(p) \in \{\True, \False\}$ எனில்
+    $\pAssign {v'}(p) = \pAssign v(p)$; இது (a),~(b)
     இரண்டையும் தருகிறது.
 
     தொகுத்தறிதல் படிக்கு, பின்வரும் நேர்வுகளைக் கருதுக:
@@ -115,14 +117,14 @@
       \item $\pValue v(!B \land !C)[\LogKs] = \False$ என்க.
       $\tf{\land}[\LogKs]$ இன் வரையறையால்,
       $\pValue v(!B)[\LogKs]  = \False$ அல்லது
-      $\pValue v(!B)[\LogKs]  = \False$. தொகுத்தறிதல் கருதுகோளின்
+      $\pValue v(!C)[\LogKs]  = \False$. தொகுத்தறிதல் கருதுகோளின்
       நேர்வு~(a) ஆல், $\pValue {v'}(!B)[\LogCL]  = \False$ அல்லது
       $\pValue {v'}(!C)[\LogCL]  = \False$; ஆகவே
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item $\pValue v(!B \land !C)[\LogKs] = \True$ என்க.
       $\tf{\land}[\LogKs]$ இன் வரையறையால்,
       $\pValue v(!B)[\LogKs]  = \True$ மற்றும்
-      $\pValue v(!B)[\LogKs]  = \True$. தொகுத்தறிதல் கருதுகோளின்
+      $\pValue v(!C)[\LogKs]  = \True$. தொகுத்தறிதல் கருதுகோளின்
       நேர்வு~(b) ஆல், $\pValue {v'}(!B)[\LogCL]  = \True$ மற்றும்
       $\pValue {v'}(!C)[\LogCL]  = \True$; ஆகவே
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
@@ -168,7 +170,8 @@ $\lnot p, p \Entails/ q$ என்ற பொருளில் \emph{முர�
   \end{enumerate}
 \end{prob}
 
-$\LogLuk[3]$ இல்~$\Undef$ ஐ நியமிக்கப்பட்டதாக ஆக்கினால் என்ன நிகழும்?
+$\Undef$ நியமிக்கப்பட்டதாக உள்ள ஆர்வமூட்டும் வேறு தருக்கங்களும் உள்ளன;
+எடுத்துக்காட்டாக,~$\LogRM[3]$.
 
 \begin{defn}
   \emph{3-மதிப்பு R-Mingle தருக்கம்}~$\LogRM[3]$ பின்வரும் அணியைக்
@@ -179,9 +182,19 @@ $\LogLuk[3]$ இல்~$\Undef$ ஐ நியமிக்கப்பட்ட�
     \item மெய்மதிப்புகளின் கணம்~$V = \{\True, \Undef, \False\}$.
     \item $\True$, $\Undef$ ஆகியவை நியமிக்கப்பட்டவை; அதாவது,
     $V^+ = \{\True, \Undef\}$.
-    \item வாய்மைச் சார்புகள் லூகாசியேவிச்~(\L ukasiewicz)
+    \item $\lif$ க்கான வாய்மைச் சார்பு பின்வருமாறு தரப்படுகிறது:
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    மற்ற வாய்மைச் சார்புகள் லூகாசியேவிச்~(\L ukasiewicz)
     தருக்கம்~$\LogLuk[3]$ இல்
-    உள்ளவற்றைப் போன்றவை.
+    உள்ளவற்றைப் போன்றவை ($\tf{\lfalse} = \False$ எனக் கொண்டு).
   \end{enumerate}
 \end{defn}
 

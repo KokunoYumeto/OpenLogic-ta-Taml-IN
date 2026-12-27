@@ -85,11 +85,11 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ க்கும் பொருந்து�
 \begin{defn}
 $\Gamma^*$ ஆனது~$\Lang L$ என்ற மொழியிலுள்ள முரணற்ற, !!{complete} கணம்
 எனவும், $t$ ஒரு மூடிய சொல் எனவும், $\approx$ முந்தைய வரையறையில்
-உள்ளவாறு எனவும் கொள்க. அப்போது:
+உள்ளவாறு எனவும் கொள்க. $\Lang L$ இன் மூடிய சொற்களின் கணம்~$T_0$ என்க. அப்போது:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-மேலும் $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
+மேலும் $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$.
 \end{defn}
 
 \begin{defn}
@@ -98,7 +98,7 @@ $\Struct M = \Struct M(\Gamma^*)$ என்பது~\olref[mod]{defn:termmodel}
 தரப்பட்ட~$\Gamma^*$ இன் சொல் மாதிரி என்க. அப்போது
 $\Struct{\equivclass{M}{\approx}}$ என்பது பின்வரும் !!{structure}:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -110,7 +110,7 @@ $\Struct{\equivclass{M}{\approx}}$ என்பது பின்வரும�
 \end{defn}
 
 \begin{explain}
-$\equivclass{\Trm[L]}{\approx}$ இன் உறுப்புகளை
+$\equivclass{T_0}{\approx}$ இன் உறுப்புகளை
 $\equivrep{t}{\approx}$ என்று குறிப்பிட்டு, அதாவது
 $t \in \equivrep{t}{\approx}$ என்ற \emph{பிரதிநிதிகள்} வழியாக,
 $\Assign{f}{\equivclass{M}{\approx}}$ மற்றும்

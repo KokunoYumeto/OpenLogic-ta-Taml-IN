@@ -23,10 +23,11 @@ $\Obj p_i$ க்கான ஓரிட !!{predicate}~$P_i$ உம் இரு�
 
 \begin{defn}
   \emph{தரநிலை மொழிபெயர்ப்பு}~$\ST_x(!A)$ தொகுத்தறிவாகப் பின்வருமாறு
-  வரையறுக்கப்படுகிறது:
+  வரையறுக்கப்படுகிறது. வாய்ப்புநிலை உட்பிரிவுகளில், தேவைக்கேற்பக் கட்டுண்ட
+  மாறிகளை மறுபெயரிட்டு, $y$ ஐப் புதிய மாறியாகத் தேர்ந்தெடுக்க:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
   \item \indcase{!A}{\Obj p_i}{$\ST_x(\indfrm) = \Atom{P_i}{x}$.}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\ST_x(\indfrm) = \lnot \ST_x(!B)$.}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
@@ -87,8 +88,9 @@ $V(\Obj p_i)$ தான். வாய்ப்புநிலை மாதிர
 \end{prop}
 
 \begin{proof}
-  $i = 1$, \dots,~$n$ க்கு $\Assign{P_i}{M'} \subseteq W$ ஆக இருக்கும்
-  ஒவ்வொரு !!{structure}~$\mModel{M'}$ க்கும், $s(x) \in W$ ஆகும் ஒவ்வொரு~$s$
+  $\Domain{M'}=W$, $\Assign{Q}{M'}=R$ ஆகவும்,
+  $i = 1$, \dots,~$n$ க்கு $\Assign{P_i}{M'} \subseteq W$ ஆகவும் இருக்கும்
+  $\Struct{F'}$ இன் ஒவ்வொரு விரிவாக்கம்~$\Struct{M'}$ க்கும், $s(x) \in W$ ஆகும் ஒவ்வொரு~$s$
   க்கும் $\Sat{M'}{\ST_x(!A)}[s]$ எனில், எனில் மட்டுமே, $\Sat{F'}{!A'}$.
   \olref{prop:st} ஆல், இது~$\mModel{F}$ ஐ அடிப்படையாகக் கொண்ட எல்லா
   மாதிரிகள்~$\mModel{M}$ க்கும் ஒவ்வோர் உலகம்~$w \in W$ க்கும்
@@ -97,8 +99,8 @@ $V(\Obj p_i)$ தான். வாய்ப்புநிலை மாதிர
 \end{proof}
 
 \begin{defn}
-  ஒற்றை ஈரிடைப் !!{predicate}~$P$ உம், ஓரிடக் கண மாறிகளின்மீதான
-  அளவையடைகள் மட்டும் கொண்ட இரண்டாம்தர மொழியில்  !!a{sentence}~$!A$
+  ஒற்றை ஈரிடைப் !!{predicate}~$P$ உம், இரண்டாம்தர அளவையடைகளாக ஓரிடக்
+  கண மாறிகளின்மீதான அளவையடைகள் மட்டும் கொண்ட இரண்டாம்தர மொழியில்  !!a{sentence}~$!A$
   இருந்து, பின்வரும் நிபந்தனையை நிறைவுசெய்தால் சட்டகங்களின் வகுப்பு
   $\mClass{F}$ \emph{இரண்டாம்தரத்தில் வரையறுக்கத்தக்கது}: $\Domain{M} = W$,
   $\Assign{P}{M} = R$ ஆகியவற்றைக் கொண்ட !!a{structure}~$\Struct{M}$ இல்
@@ -132,9 +134,10 @@ $\lforall[x][\Atom{Q}{x,x}]$ என்ற \article{sentence}~\printtoken{s-ins}{
 அளவையிடப்பட்டுள்ளதால், மீதிப் பகுதி எந்த $x \in W$ க்கும் எந்தக் கணம்
 $X \subseteq W$ க்கும் மெய்யாக வேண்டும்; எடுத்துக்காட்டாக, $R =
 \Assign{Q}{M}$ எனும்போது $\Setabs{z}{Rxz}$ என்ற கணத்திற்கு. ஆகவே,
-$s(x) \in W$, $s(X) = \Setabs{z}{Rxz}$ என அமையும் எந்த~$s$ க்கும்
-$\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif \Atom{X}{y})] \lif
-    \Atom{X}{x}}$. ஆனால் $s(X)$ ஐ நாம் தேர்ந்தெடுத்த விதத்தால் இது
+$s(x) \in W$, $s(X) =
+\Setabs{z}{R s(x) z}$ என அமையும் எந்த~$s$ க்கும்
+$\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
+    \Atom{X}{y})] \lif \Atom{X}{x}}[s]$. ஆனால் $s(X)$ ஐ நாம் தேர்ந்தெடுத்த விதத்தால் இது
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif \Atom{Q}{x,y})] \lif
     \Atom{Q}{x,x}}[s]$ என்பதாகும். முன்னிலை செல்லுபடியாக இருப்பதால்,
 இது $\Atom{Q}{x,x}$ க்குச் சமானம். $s(x)$ ஏதேனுமாக இருப்பதால்,

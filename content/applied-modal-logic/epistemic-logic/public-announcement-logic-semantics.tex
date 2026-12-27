@@ -116,13 +116,17 @@ p}[w_1]$. ஆனால் அறிவிப்பின் விளைவை�
 இருப்பதை நிறுத்திவிடும் \printtoken{p-acc}{formula} மெய்யாக அறிவிக்க முடியும்.
 எடுத்துக்காட்டாக, \olref{fig:announcement-example} இல்~$w_1$ இல்
 $p \land \lnot \Knows_b p$ ஐ அறிவிப்பதன் விளைவுகளைக் கருதுக.
-உண்மையில்,
-$\mModel M \mid p$ உம்
-$\mModel M \mid (p \land \lnot \Knows_b p)$ உம் ஒரே மாதிரியாகும்.
-எனினும், நாம் ஏற்கெனவே குறிப்பிட்டபடி,
-$\mSat{M \mid p}{\Knows_b p}[w'_1]$.
-ஆகவே, $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$; எனவே இது அறிவிக்கப்பட்டவுடன்
+$\mSat{M}{\Knows_b p}[w_3]$ என்பதால்,
+$\mModel M \mid (p \land \lnot \Knows_b p)$ என்பது~$w'_3$ நீக்கப்பட்ட
+$\mModel M \mid p$ ஆகும். இவ்விரு மாதிரிகளிலும்~$w'_1$ இலிருந்து
+$b$-அணுகத்தக்க ஒரே உலகம் $w'_1$ தான்; எனவே
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$ என்பதைப் போலவே,
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ என்பதும்
+பொருந்துகிறது. ஆகவே,
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b p)}[w'_1],
+\]
+எனவே இது அறிவிக்கப்பட்டவுடன்
 பொய்யாகும்  !!a{formula}.
 %
 

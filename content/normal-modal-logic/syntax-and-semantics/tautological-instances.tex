@@ -72,7 +72,7 @@
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\pSat{v}{}$ இன் வரையறையால்}.
+        &\qquad \text{$\mSat{M}{}[w]$ இன் வரையறையால்}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -124,7 +124,7 @@
   %
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{ஒன்றில் } \pSat{v}{!B} \text{ மற்றும் } \pSat{v}{!C}\\
         & \text{அல்லது } \pSat/{v}{!B} \text{ மற்றும் } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ இன் வரையறையால்}\\
