@@ -67,8 +67,8 @@ $\Gamma \Proves !B$ ஆகிய இரண்டும் கிடைக்க�
 \item $\Gamma_0 \cup \{!A\} \Proves \lfalse$ எனக் கொள்வோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & கருதுகோள் \\
-2. & $\Gamma_1 \Proves !A$ & கருதுகோள் \\
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & கருதுகோள் \\*
+2. & $\Gamma_1 \Proves !A$ & கருதுகோள் \\*
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & வெட்டு \\
 \end{derivation}
 
@@ -78,9 +78,9 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. எனவே $\Gamma \Proves \lfalse$
 \item $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ எனக் கொள்வோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & கருதுகோள் \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & கருதுகோள் \\*
 2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & உய்த்தறிதல் தேற்றம் \\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0 \\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0 \\*
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
@@ -88,11 +88,11 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. எனவே $\Gamma \Proves \lfalse$
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ எனக் கொள்வோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & கருதுகோள் \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & கருதுகோள் \\*
 2. & $\Gamma_0 \Proves !A \lif \lfalse$ & உய்த்தறிதல் தேற்றம் \\
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & கருதுகோள் \\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
-5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4 \\
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4 \\*
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & வெட்டு 3, 5 \\
 \end{derivation}
 
@@ -107,8 +107,8 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. எனவே $\Gamma \Proves \lfalse$
 $\Gamma_0 \Proves !A$ எனக் கொள்வோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0 \\
+1. & $\Gamma_0 \Proves !A$ & கருதுகோள் \\*
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0 \\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -120,8 +120,8 @@ $\Gamma_0 \Proves !A$ எனக் கொள்வோம்.
 $\Gamma_0 \Proves !A \land !B$ எனக் கொள்வோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A \land !B$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0 \\
+1. & $\Gamma_0 \Proves !A \land !B$ & கருதுகோள் \\*
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0 \\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -137,8 +137,8 @@ $\Gamma_0 \Proves !A$ மற்றும் $\Gamma_0 \Proves !A \lif !B $
 ஆகிய இரண்டையும் கருதுவோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves !A \lif !B $ & கருதுகோள் \\
+1. & $\Gamma_0 \Proves !A$ & கருதுகோள் \\*
+2. & $\Gamma_0 \Proves !A \lif !B $ & கருதுகோள் \\*
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -149,16 +149,16 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$ என்பதால், $\Gamma \Pro
 முதலில் $\Gamma \Proves \lnot !A$ எனக் கொள்வோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lnot !A$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0 \\
+1. & $\Gamma_0 \Proves \lnot !A$ & கருதுகோள் \\*
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0 \\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2 \\
 \end{derivation}
 
 $\Gamma \Proves !B$ என்பதற்கான நிறுவலும் இதேபோன்றது:
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !B$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0 \\
+1. & $\Gamma_0 \Proves !B$ & கருதுகோள் \\*
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0 \\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2 \\
 \end{derivation}}}
 
@@ -321,8 +321,8 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \tagitem{prvAll}{ $\Gamma_0 \Proves \lforall[x][!A(x)]$ எனக் கொள்வோம்.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & கருதுகோள் \\
-2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & கருதுகோள் \\*
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\*
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\
 \end{derivation}}{}
 
