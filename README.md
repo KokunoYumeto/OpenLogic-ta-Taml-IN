@@ -39,6 +39,12 @@ latexmk -r ../../../latexmkrc completeness
 
 உரைத் திருத்தங்களை `content/` கோப்புகளுக்கான *pull request* ஆக அனுப்புங்கள். ஒரு கலைச்சொல்லை வேறுவிதமாக மொழிபெயர்க்க வேண்டும் எனக் கருதினால், “X ஐ Y என மொழிபெயர்க்க வேண்டும்” என்று ஓர் *issue* திறவுங்கள். கலைச்சொற்கள் `open-logic-config.sty`, [TERMS.tsv](TERMS.tsv) ஆகிய கோப்புகளில் உள்ளன.
 
+## கலைச்சொல் தொகுப்பு
+
+இந்த மொழிபெயர்ப்பின் கலைச்சொற்கள் ஒரு கலைச்சொல் தொகுப்பில் (*glossary*) சேர்க்கப்பட்டுள்ளன; அதை எவரும் பிற மொழிபெயர்ப்புகளுக்குப் பயன்படுத்தலாம்: [TERMS.tsv](TERMS.tsv).
+
+எங்கள் கலைச்சொல் தொகுப்புகள் அனைத்தும்: [ஒரு சொல்லைத் தேடுங்கள்](https://kokunoyumeto.github.io/mathematical-glossaries/) · [தமிழ்ச் சொற்கள் உள்ள பட்டியல்கள் அனைத்தும்](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/tamil.md) · [முழுத் தொகுப்பு](https://github.com/KokunoYumeto/mathematical-glossaries)
+
 ## நன்றியும் உரிமமும்
 
 மூலநூல் [Open Logic Project](https://openlogicproject.org/) மற்றும் அதன் பங்களிப்பாளர்களின் படைப்பு. ஒவ்வொரு பகுதியின் மூலமும் `content/` கோப்புகளில் குறிப்பிடப்பட்டுள்ளது.
